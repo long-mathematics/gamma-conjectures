@@ -1,0 +1,14 @@
+zone parity reverse leaves
+0 0 0 184
+0 0 1 156
+0 1 0 146
+0 1 1 127
+1 0 0 108
+1 0 1 60
+1 1 0 82
+1 1 1 45
+2 0 0 445
+2 0 1 273
+2 1 0 342
+2 1 1 213
+PASS 2181 leaves, 1990 transfer patterns

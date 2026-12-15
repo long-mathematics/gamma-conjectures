@@ -1,26 +1,42 @@
-# A degree filtration for symplectic Gamma flags
+# Unique matchings for symplectic Gamma flags
 
-[Proof draft](graded-paths.pdf) · [LaTeX](main.tex) · [Exact check](layers.py) · [Path replay](replay.py)
+[Proof draft](graded-paths.pdf) · [LaTeX](main.tex) · [All-rank checker](matching.py) · [Generate pairs](pairs.py)
 
-The fixed-reference problem is the question in [section 5 of the earlier draft](../marked-paths/main.tex). The new draft proves the equality of the two integral filtrations and gives an all-rank sufficient condition for elementary connectivity. In each degree the support of the leading reference matrix should have a unique perfect matching. The proof of this condition for arbitrary rank is open. The analytic identification on the smaller quotients also remains open.
+Theorem 3 gives a computer-assisted proof of unique perfect matching in every degree on the two-step symplectic flag for every rank $n\ge 2$. Section 6 gives explicit rows for the inverse of the reference matrix up to signs. Each uses at most four coordinates. The rows make the dual Joseph and Levi-induced relative Schubert matrices triangular in opposite directions. This identifies the inverse without Euler elimination.
 
-The matching check passes in every rank from 2 through 20. In conjunction with the path argument and the earlier winding theorem, this gives a proposed extension of the fixed-reference result from rank 7 to rank 20. The calculations verify finite premises. The derivations need independent review.
+Together with Theorem 2 and the [earlier winding argument](../marked-paths/main.tex), this gives the fixed-reference construction in every rank, conditional on the stated inputs. The analytic comparison on smaller quotients remains open. The draft and proof code need independent review.
 
-## Reproduction
+## All-rank proof and construction
+
+Run inside this directory with Python 3.12 and assertions enabled. Both scripts use only the standard library.
+
+```sh
+python matching.py
+python pairs.py 3 3
+python pairs.py 50 > pairs-50.txt
+```
+
+The checker takes no rank parameter. It checks all 12 choices of zone, parity and index order. Each leaf is a product of integer points and unbounded rays. A run of length at least four requires the complete normalized state vector to be fixed by the next letter. Any inconclusive comparison triggers a subdivision or an error. The [transcript](matching.log) ends with `PASS 2181 leaves, 1990 transfer patterns`.
+
+The generator accepts a rank and an optional degree. Its output columns are degree, first two signed letters of the Weyl label, and the two raw exponents. The positive increasing complement completes the label. Within a degree it peels singleton rows of the inverse formula and reverses the resulting order. Ties can give a different triangular order from the older elimination script. The matched pairs are unique. The generator uses linear storage per degree.
+
+For review, check the two character conventions against SVK, especially Lemmas 14.23–14.25. Compare the tables in §6.1 with `forms`, the transfer in §6.2 with `step` and `pumped`, and the coverage in §6.3 with `case` and `run`. The only possible equal-length exception uses the chosen reduced-word order.
+
+## Finite cross-checks
 
 Use the pinned Python 3.12 environment from the repository root. Run these commands inside this directory with assertions enabled.
 
 ```sh
+python audit_matching.py
 python layers.py --compare 2 3 4 5 6
 python layers.py 7 8 9 10 11 12 13 14 15 16 17 18 19 20
 python layers.py --verbose 8
 python replay.py 2 3 4 5 6 7 8 9 10
 ```
 
+* [audit_matching.log](audit_matching.log) checks the inverse formula directly against the full unfiltered Euler calculation for ranks 2 through 7. It also checks the transfer against direct character calculations. This audit uses the repository pins and takes several minutes.
 * [compare.log](compare.log) checks leading terms of both the dual Joseph and the orthogonalized exceptional classes against the older calculation using full characters. Both calculations share the original simple Demazure operator and Weyl pairing.
 * [ranks.log](ranks.log) gives the rank parameter, ambient rank, largest degree block and SHA-256 of the witness lines for each larger rank. The last ranks take several minutes. The verbose option prints the witnesses, one line per matched pair, with degree, first two signed letters of the Weyl label, raw exponent pair and diagonal entry. The rest of the label is the increasing positive complement. The digest includes a newline after each witness and excludes the summary line.
 * [replay.log](replay.log) checks the raw part of the path in reverse from the known endpoint. It computes the plane intersections by rational elimination with integral unit pivots and checks the adjacent mutation alternatives on both restrictions and the ambient lattice. This separate verification does not use the formulas for the extra columns. Counts exclude the coordinate extraction and reference sort. The algorithm makes no claim of minimality.
 
 To reconstruct the reference sort, first extract the labels of the two-step variety, preserving order within each part. Then move each successive witness label to the left of the remaining list by right mutations. The raw permutation path from that common flag to the unshifted endpoint is generated by `path` in [replay.py](replay.py). Its indices are zero-based. The pullback and winding arguments are in the earlier paper.
-
-For review, check the mixed-basis cut in Theorem 1, the degree and endpoint signs of the extra column, the two one-sided Euler tests, and the Levi straightening calculation. The remaining uniform problem concerns a single degree at a time. No choice of a new initial exceptional block enters this construction.

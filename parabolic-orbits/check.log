@@ -1,0 +1,14 @@
+C2  two-plane rank 4  layers 3  cycles 2
+C3  two-plane rank 12  layers 5  cycles 3
+C4  two-plane rank 24  layers 7  cycles 4
+C5  two-plane rank 40  layers 9  cycles 5
+C6  two-plane rank 60  layers 11  cycles 6
+C7  two-plane rank 84  layers 13  cycles 7
+C8  two-plane rank 112  layers 15  cycles 8
+C9  two-plane rank 144  layers 17  cycles 9
+C10  two-plane rank 180  layers 19  cycles 10
+C11  two-plane rank 220  layers 21  cycles 11
+C12  two-plane rank 264  layers 23  cycles 12
+C2  operator pairs 64  descent sets 4
+C3  operator pairs 2304  descent sets 8
+C4  operator pairs 147456  descent sets 16

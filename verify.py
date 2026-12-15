@@ -24,6 +24,7 @@ quick = [
     (M, "twist.log", ["twist.py 7 2 3 4 5 6"]),
 ]
 extended = [
+    ("parabolic-orbits", "check.log", ["check.py"]),
     ("complete-deformation", "a2.log", ["a2.py"]),
     ("complete-deformation", "check.log", ["check.py"]),
     ("quotient-flags", "check.log", ["check.py"]),

@@ -1,0 +1,649 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!45!black]{hyperref}
+\raggedbottom
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\C}{\mathbb C}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\UU}{\mathcal U}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\Ch}{\operatorname{Ch}}
+\newcommand{\IG}{\operatorname{IG}}
+\newcommand{\Gr}{\operatorname{Gr}}
+\newcommand{\Span}{\operatorname{span}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\Sp}{\operatorname{Sp}}
+\newcommand{\IFl}{\operatorname{IFl}}
+
+\title{An analytic mutation path on the complete symplectic flag}
+\author{Research draft for Christopher D. Long}
+\date{15 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We compare the Samokhin--van der Kallen basis with the projective
+tower on a flag of type $C_n$. Over the representation ring, ordering
+by the Weyl group of the fiber produces projective blocks. A filtration
+by absolute weight reduces their comparison to two generators at a
+time, and a nonconstant exterior character forces the first generator.
+This proves a mutation-orbit assertion for classes. With the analytic
+tower input it places the fixed reference on the continued big quantum
+manifold. From that point one can run the elementary paths to the
+marked two-step flag and its two proper positive-dimensional quotients.
+We specify which systems can share actual moving canonical coordinates.
+\end{abstract}
+
+\section{The two assertions}
+Let $G=\Sp_{2n}(\C)$, $F=G/B$, and let $x_i$ be the dual of the
+$i$th successive tautological line. Write $r_i=n+1-i$.
+The tower collection lists
+\begin{equation}\label{tower}
+ \prod_{i=1}^n x_i^{k_i},\qquad 1-r_i\le k_i\le r_i,
+\end{equation}
+in increasing integer order, $k_1$ fastest, $k_n$ slowest.
+Each step chooses a line in $U^\perp/U$, so the projective bundle
+formula gives the collection with these consecutive twists.
+Use the fixed reference $X_w$ of \cite{SVK}, in reverse of increasing
+length then lexicographically first reduced word, as in \cite{Paths}.
+Write $E(f,g)=\chi_G(f^*g)$ for the equivariant Euler pairing.
+We work with lists up to signs. A right mutation replaces an adjacent
+exceptional pair $(f,g)$ by $(g,f-E(f,g)g)$, and a left mutation is
+the inverse operation. All coefficients here are self-dual in $R(G)$.
+
+\begin{theorem}\label{orbit}
+The reference and \eqref{tower} belong to one mutation orbit over
+$R(G)$ for every $n\ge1$. After taking dimensions, an ordinary
+categorical mutation word starting at either collection realizes the
+ordered classes of the other, up to shifts.
+\end{theorem}
+The last assertion uses only the effect of mutations on classes.
+It does not identify the resulting objects with a prescribed collection
+of bundles. The proof in Sections~2--4 is independent of quantum
+cohomology and of the matching computation on the two-step flag.
+
+For $n\ge2$ write $Y=\IFl(1,2;2n)$, $P=\PP^{2n-1}$,
+$Z=\IG(2,2n)$. Put $J_{2b}=(0,1,-1,\ldots,b-1,1-b,b)$,
+with $J_2=(0,1)$. The marking $V(m)$ on $Y$ consists of the
+successive spans of
+\[
+ x_1^{m+i} x_2^j,\qquad i\in J_{2n},\quad j\in J_{2n-2}
+ \quad (i\text{ fastest}).
+\]
+Restrict a flag by intersecting with the pullback lattice and deleting
+repetitions. Write $P_m,Z_m$ for the restrictions of $V(m)$.
+An elementary step is an adjacent mutation which on every parabolic
+restriction gives a mutation or leaves the flag unchanged.
+Use the large-radius Gamma framing $\widehat\Gamma\Ch$ of
+\cite{GGI}, transported along the path, and order the Euler values
+by decreasing $\Re(e^{i\theta}u)$ for a small generic $\theta>0$.
+
+\begin{theorem}[With the companion inputs]\label{analytic}
+Assume the one-ray projective transfer and sector comparison of
+\cite[Sections 5--6]{Tower}. On the regular continuation of the
+tame big quantum germ of $F$, the fixed reference occurs as an
+asymptotic basis up to signs. Any finite signed mutation word from
+that reference can be followed by actual exchanges of Euler values.
+In particular, with the elementary walks of \cite{Paths,Marked,Match}
+and the quotient comparison of \cite{Quot}, one path starting at
+this reference can do all of the following.
+\begin{enumerate}
+\item Visit $V(0)$ as a first block on $Y$, then visit all $V(m)$
+for $-\lfloor n/2\rfloor-1\le m\le\lceil n/2\rceil$.
+\item Visit the actual local markings of $P$ and $Z$ as separate
+first blocks, returning to the reference between excursions.
+\item Keep every parabolic restriction elementary. On $Z$ and all
+consecutive flags $F_k=\IFl(1,\ldots,k;2n)$, including $P,Y$,
+the induced bases are simultaneously asymptotic bases along
+time-synchronized continued quantum paths. While working inside
+a chosen first block, its quotient may use exactly the corresponding
+subconfiguration of Euler values.
+\end{enumerate}
+\end{theorem}
+
+The preparation of the reference from a tower point is separate.
+We assert elementary restrictions from the reference onward.
+For parabolics outside the consecutive family, $Z$ and the point we assert
+realizability by exceptional collections, without asserting membership
+in their analytic orbits. The paths need not come from common Novikov
+parameters. We use separate continued Frobenius manifolds and do
+not claim equality of their metrics or a map of quantum connections.
+
+\section{Reordering the reference}
+Identify $K_G(F)=M=\Z[x_1^{\pm1},\ldots,x_n^{\pm1}]$.
+Let $A=R(G)=M^{W}$, for the signed permutation group $W$. Duality
+inverts each variable and fixes $A$ pointwise. Write $s_i$ for the
+adjacent transpositions and $s_n$ for the last sign change. Put
+\[
+ \lambda_w=\sum_{s_iw<w}\omega_i,\qquad e_w=w^{-1}\lambda_w,
+ \qquad h(w)=\|e_w\|_1=\sum_{s_iw<w}i .
+\]
+We use the two characters
+$T_w=[P(-e_w)^*]$, $Q_w=[Q(e_w)]$ of \cite{SVK}.
+Call an enumeration permissible if
+$E(T_i,Q_j)=0$ for $i$ before $j$. Here and below numerical
+subscripts in a chosen enumeration denote slots. The original increasing
+enumeration is permissible and $E(T_i,Q_i)=1$ by \cite[Theorem 7.6]{SVK}.
+
+\begin{lemma}\label{cut}
+For any permissible enumeration there is a unique basis $V_i$
+with $V_i=T_i$ modulo earlier $T$'s and $E(V_i,V_j)=0$ for $i<j$.
+It has $E(V_i,V_i)=1$ and $V_i=Q_i$ modulo later $Q$'s.
+For the original enumeration it is $X_i$. Reversing an enumeration
+gives the exceptional order. Any two resulting exceptional lists
+are connected by mutations over $A$.
+\end{lemma}
+\begin{proof}
+In fixed slots all mixed choices of $T_i,Q_i$ have the same
+determinant. Indeed each is a basis by \cite[Remark 9.25]{SVK}.
+In the Steinberg basis each is unitriangular in the antipodal
+excellent order. The extremal term is $e^{e_i}$ once, and the
+remaining weights are strictly earlier, by the weight orders of
+\cite[Sections 3 and 11]{SVK}. Apply Lemma 11.2 there with the
+Steinberg basis to these terms.
+
+Pair all $T$'s against the list with $T$ through slot $k$ and $Q$
+afterwards. Its pairing determinant is the same as against all $Q$'s,
+hence one. Its upper right rectangle is zero, and the lower right
+square is unit lower triangular. Thus every $T$-prefix Gram
+determinant is one. Successive elimination gives the claimed
+normalization. Since $E(T_j,V_i)=0$ for $j<i$ and $E(T_i,V_i)=1$,
+expansion against the triangular cross pairing gives the $Q$ assertion.
+For the initial order the identification follows from the projection
+triangles (25), (28) and the isomorphism in \cite[Sections 10--12]{SVK}.
+In characteristic zero their equivariant Euler identities may also
+be read by testing against all irreducible $G$-modules.
+
+The permissible orders are linear extensions of the constraints from
+nonzero off-diagonal cross pairings. Bring the next desired slot
+leftward across incomparable slots. For one swap the old normalized
+pair in enumeration order is $u,v$ with $E(u,v)=0$, $E(v,u)=c$.
+The new first vector is $v+a u$, since the earlier prefix is fixed
+and its orthogonal projection is unique. Norm one gives
+$a(a+c)=0$ in the domain $A$. Thus $a=0$ or $-c$. The second
+vector is obtained by correcting $u$ against the first. Later
+vectors are unchanged since their preceding span is unchanged.
+In reversed order these are precisely the two possible mutations.
+\end{proof}
+
+Filter $M$ by the largest $\ell^1$ norm in the weight support,
+write $M_{\le d}$ for a filtered piece, and give $A$ the induced
+filtration. Negative pieces vanish and $A_{\le0}=\Z$.
+\begin{lemma}\label{filter}
+In every permissible order
+\[
+ M_{\le d}=\bigoplus_i A_{\le d-h(i)}V_i .
+\]
+\end{lemma}
+\begin{proof}
+First take any mixed choice of $T$ and $Q$. Its column at $i$
+has degree at most $h(i)$ by the weight polytope bound.
+For the inverse statement track coefficients in
+\cite[Propositions 9.22--9.23, Remark 9.24 and Lemma 11.2]{SVK}.
+Induct in the antipodal excellent order. At a Steinberg weight
+subtract the chosen column. Its remaining weights are earlier
+and of no greater absolute degree. For a non-Steinberg weight
+$w\varpi$ with $\varpi$ dominant take the fundamental weight
+$\omega_j$ in that argument. In
+$e^{w(\varpi-\omega_j)}[\nabla_{\omega_j}]$ the desired weight
+occurs once and all others are earlier. Their absolute degrees are
+at most $\|\varpi-\omega_j\|_1+j=\|\varpi\|_1$ by dominance
+and convexity. The single weight before tensoring is shorter and
+the coefficient $[\nabla_{\omega_j}]$ costs at most $j$.
+This proves the inverse bound over $A$.
+
+The coefficient of $V_i$ in any element is exactly the coefficient
+at $Q_i$ in the mixed list with $T$ strictly before $i$ and $Q$
+from $i$ onward, by Lemma~\ref{cut}. This gives the inverse bound
+for $V$. Apply it to $T_i$ and subtract earlier $V$ terms
+inductively to get $V_i\in M_{\le h(i)}$ as well.
+\end{proof}
+
+\section{Ordering by the fiber Weyl group}
+Let $L$ denote the symplectic group on coordinates $2,\ldots,n$,
+with Weyl group $W_L$ and longest element $l$. Write $w=a u$ for
+the length-additive factorization with $a$ minimal in $wW_L$,
+$u\in W_L$. Thus $a$ retains the first signed letter and sorts the
+remaining absolute values increasingly, all positive. We first order
+by $u$ in the original increasing enumeration of $W_L$, retaining
+the old order within each group. Call this the fiber order.
+There are $2n$ entries per group.
+
+Write $D_i f=(f-e^{-\alpha_i}s_i f)/(1-e^{-\alpha_i})$
+and $\bar D_i=D_i-1$, and use products along reduced words.
+The character identities we need are
+\begin{equation}\label{dem}
+ T_w^*=D_{w^{-1}w_0}e^{\lambda_w},\qquad
+ Q_w=\bar D_{w^{-1}}e^{\lambda_w}.
+\end{equation}
+Indeed $w_0=-1$ and the first identity is the Demazure formula
+\cite[Section 3.2]{SVK}. For the second, for dominant $\lambda$
+one has $D_y e^\lambda=\sum_{z\le y}\bar D_z e^\lambda$.
+To see the operator identity, multiply on the left by $D_i$ at
+an ascent. Terms with a left descent die, and each other term
+gives the two members of its $s_i$ pair, exactly the enlarged
+Bruhat interval by the subword criterion. Nonminimal representatives
+for the stabilizer give zero on $e^\lambda$ by a final descent
+in the stabilizer. By \cite[Proposition 6.1]{SVK}, the same sum
+over minimal representatives gives the Demazure character with
+summands $[Q(z\lambda)]$, one for each distinct extremal weight.
+Induct on the interval and use minimality of $w^{-1}$ for
+$\lambda_w$, which follows from its right descents.
+
+\begin{lemma}\label{fiber}
+The fiber order is permissible. Let $V^L_u$ be the original
+normalized basis for $L$, extended to the Laurent ring $M$.
+In fiber order the normalized full columns have the form
+\[
+ V_{a u}=g_{a,u}V^L_u,\qquad
+ g_{a,u}\in B'=\Z[x_1^{\pm1}]\otimes R(L)=M^{W_L}.
+\]
+For each $u$ the coefficients form an $A$-basis of $B'$ with
+unit lower triangular Gram matrix for the projective Euler pairing.
+\end{lemma}
+\begin{proof}
+The key cancellation in the zero Hecke algebra is
+\[
+ D_{l u}\bar D_{v^{-1}}=0\quad\text{unless } v\le u
+ \qquad(u,v\in W_L).
+\]
+Write $v=v's_i$ reduced. If $u$ has an ascent at $i$, the
+first factor absorbs $D_i$ and the difference is zero. Otherwise
+the first step gives $D_{l u s_i}-D_{l u}$. Induction requires
+$v'\le us_i$ or $v'\le u$. In either case $v's_i\le u$ by
+the lifting property, since $v'$ has an ascent and $u$ a descent.
+
+The relative pushforward is $D_l$, and $D_i$ for $s_i\in W_L$
+is self-adjoint for $(f,g)\mapsto D_l(fg)$ by the projection
+formula for the minimal parabolic. By \eqref{dem}, $T_{a u}^*$
+lies in the image of $D_{u^{-1}l}$, since
+\[
+ (a u)^{-1}w_0=(u^{-1}l)(l a^{-1}w_0)
+\]
+is reduced by length additivity. Similarly $Q_{b v}$ lies in the
+image of $\bar D_{v^{-1}}$. Moving the first operator across the
+pairing reverses its word, giving the cancellation above. Thus even
+$D_l(T_{a u}^*Q_{b v})=0$ unless $v\le u$. Within one group
+permissibility follows from the old order.
+
+Pair instead against $Q^L_v$. The same cancellation and triangularity
+over $B'$ give $T_{a u}\in\sum_{v\preceq u} B' V^L_v$,
+where $\preceq$ denotes enumeration order. Through each whole group
+this inclusion of prefix spans is equality. Indeed $B'$ is free
+of rank $2n$ over $A$ by the projective bundle formula, and
+the two submodules have equal rank with the smaller a direct
+summand of $M$ over $A$. The quotient would be torsion inside a
+free module, hence zero.
+
+Write $E_P(b,c)=\chi_G(P,b^*c)$. On $B' V^L_u$ the full Euler
+pairing is $E_P$ by relative norm one. It is perfect by the
+consecutive projective basis. Earlier groups pair to zero against
+$B'V^L_u$ in that order. Hence imposing orthogonality from the
+earlier groups kills the entire earlier component, leaving precisely
+the asserted coefficients. Equality of successive group quotients
+proves they are a basis.
+\end{proof}
+
+\section{The projective calculation and induction}
+Set $x=x_1$, $K=\{1-n,\ldots,n\}$, and $S=\C^{2n}$ with its
+standard symplectic action.
+\begin{lemma}\label{cost}
+For fixed $u$ put $\delta_a=h(a u)-h_L(u)$.
+Then the $\delta_a$ are the multiset of $|k|$, $k\in K$, and
+\[
+ g_{a,u}=\sum_{k\in K} c_{ka}x^k,\qquad
+ c_{ka}\in A_{\le\delta_a-|k|}.
+\]
+The inverse change of basis satisfies the reverse degree bound.
+\end{lemma}
+\begin{proof}
+We check that $x^kV^L_v$ is a filtered $A$-basis of $M$ with
+degrees $|k|+h_L(v)$. Expand first in the last $n-1$ variables
+by Lemma~\ref{filter}. To reduce the coefficients, write
+$t_i=x_i+x_i^{-1}$ and $b_j$ for the elementary symmetric functions
+of $t_2,\ldots,t_n$. The induced filtration on $R(L)$ is the
+polynomial filtration giving $b_j$ degree $j$. Indeed the highest
+ordinary degree of a polynomial in the $t_i$ survives substitution
+by taking all positive exponents in that degree. The fundamental
+theorem of symmetric polynomials respects this grading.
+Use $b_j=e_j(t_1,\ldots,t_n)-t_1 b_{j-1}$, here with $e_j$
+an elementary symmetric function. This costs at most $j$.
+Finally use
+\[
+ \sum_{i=0}^{2n}(-1)^i[\wedge^i S]\,x^{n-i}=0 .
+\]
+Each coefficient costs at most $\min(i,2n-i)$ by symplectic duality.
+Reduce powers above $n$ by the first term and those at most $-n$
+by the last. Even the replacement of $x^{-n}$ by a sum involving
+$x^n$ respects the bound. This proves the inverse filtration assertion
+for the product basis. The forward one is immediate.
+
+By Lemma~\ref{filter} and the exact splitting of Lemma~\ref{fiber},
+both change matrices are block diagonal in $u$, with the two
+specified bounds after subtracting $h_L(u)$. A nonzero determinant
+term of the forward matrix matches $|k|\le\delta_a$ and one of the
+inverse matches the reverse inequality. The sums coincide, forcing
+equality on every matched pair. In particular the matrices on
+each equal-degree quotient are inverse integral matrices.
+\end{proof}
+
+\begin{lemma}\label{projective}
+Within each group the exceptional list of the $g_{a,u}$ is
+mutation-equivalent over $A$ to $(x^{1-n},\ldots,x^n)$.
+\end{lemma}
+\begin{proof}
+Use exceptional order throughout this proof. One can order the
+prefix spans of any exceptional list by any permutation of its
+original vectors. Bring the next selected vector leftward by right
+mutations. Unselected vectors still agree with the original ones
+modulo the selected span. Thus each new prefix has the required
+span, even though individual vectors may have changed.
+
+Apply this procedure to the $g$'s by increasing $\delta$, and to
+the consecutive projective list by increasing $|k|$. All complete
+degree cuts coincide by Lemma~\ref{cost}. The first and last layers
+have rank one. Fix $1\le k<n$. Modulo the lower span
+$D=\Span_A(x^{1-k},\ldots,x^{k-1})$ the next layer has coordinates
+$x^{-k},x^k$. Use the unique lifts $f_-,f_+$ in their cosets with
+$E_P(f_\pm,D)=0$. Explicitly
+\[
+ f_-=\sum_{j=0}^{2k-1}(-1)^j[\wedge^j S]x^{-k+j},
+ \qquad f_+=x^k .
+\]
+Indeed $E_P(x^a,x^b)=[\Sym^{b-a}S]$ for $b\ge a$ and is zero
+for $-2n<b-a<0$. The exterior and symmetric generating series
+are inverse after alternating signs. It follows that both norms
+are one, $E_P(f_+,f_-)=0$ and
+\[
+ E_P(f_-,f_+)=-[\wedge^{2k}S].
+\]
+The last character is nonconstant. For example its weights include
+a nonzero sum of two distinct positive coordinate weights together
+with $k-1$ canceling pairs on other coordinates.
+
+The first selected $g$ of this degree has lift $p f_-+q f_+$ with
+$p,q\in\Z$, by Lemma~\ref{cost} and the selection procedure. Its
+norm is one, so
+\[
+ p^2+q^2-pq[\wedge^{2k}S]=1 .
+\]
+Thus $pq=0$ and the first symbol is a signed coordinate vector.
+Choose this coordinate first in the projective tie. This aligns
+every prefix. Normalized adapted bases of an identical flag differ
+only by signs, by orthogonality and the fact that the only units
+of $A$ are $\pm1$. Reverse the projective sorting to finish.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{orbit}]
+In rank one use the preceding projective argument with the empty
+fiber. In higher rank use Lemma~\ref{cut} to pass to the fiber
+order. By Lemmas~\ref{fiber} and \ref{projective} make all groups
+the consecutive lists $x^kV^L_u$. By induction there is an
+$R(L)$ mutation word from the relative list to the smaller tower.
+Lift each adjacent mutation to an exchange of whole groups.
+
+To verify the lift, let $f,g$ be adjacent relative vectors in
+exceptional order and let $c=D_l(f^*g)\in R(L)$. In a right
+exchange move the $g$ list to the front unchanged, by crossing
+each of its entries through the $f$ list. The new vector from $x^k f$
+equals $x^k f$ modulo $B'g$ and pairs to zero against all of $B'g$
+in the first argument. It is exactly $x^k(f-cg)$, by the projection
+formula, $c^*=c$ and perfection of $E_P$. For the inverse exchange
+use the opposite orthogonality. This proves the lift without
+specializing the Levi characters to dimensions prematurely.
+The result is \eqref{tower}. Forgetting equivariance specializes
+every move, and ordinary mutations and shifts realize these classes.
+\end{proof}
+
+
+\subsection*{Consecutive partial flags}
+\begin{proposition}\label{partial}
+Theorem~\ref{orbit} holds also on
+$F_k=\IFl(1,\ldots,k;2n)$, $1\le k\le n$, for the restricted
+reference and the first $k$ windows of \eqref{tower}.
+\end{proposition}
+\begin{proof}
+Here is the descent of the argument, including the determinant
+issue for mixed lists. Let $H$ be the Weyl group on the last
+$n-k$ coordinates, $d$ its longest element, and $I=W^H$ the
+minimal representatives. On characters the pullback of pushforward
+is $D_d$, a projection onto $M^H$. If $w\notin I$ choose a right
+descent $s_i\in H$. Then $D_d Q_w=0$ since $\bar D_{w^{-1}}$
+begins with $\bar D_i$. For $w\in I$, $T_w$ is $H$-invariant:
+every such simple reflection is a left descent of $w^{-1}w_0$,
+so that $D_i T_w^*=T_w^*$.
+
+In the mixed basis consisting of $T$ on $I$ and $Q$ elsewhere
+the projection therefore keeps exactly the first set and kills
+the second. In particular these are bases of image and kernel.
+For an arbitrary mixture on $I$, use $T_w$ or $D_dQ_w$,
+completing upstairs by the same omitted $Q$'s. Projection changes
+the retained columns only by kernel columns. Thus the determinant
+argument of Lemma~\ref{cut} descends unchanged, and mixed
+coefficients on $M^H$ are the corresponding full coefficients.
+The filtration descends too, since each $D_i$ uses only the
+segment between a weight and its reflection. The cross pairings
+are the retained submatrix by projection. In the initial order
+the retained $X$'s are invariant by \cite[Theorem 14.7]{SVK}
+and give the normalization: expand $T_w$ in the original $X$'s,
+where the invariant $X$'s already span $M^H$ by triangularity
+and equal rank.
+
+For $k\ge1$ the retained letters $a u$ comprise whole fiber
+groups, those with $u\in W_L^H$. The relative expansion of
+$T_{a u}$ in the original $V^L$'s has only retained coefficients
+by invariance and the same basis argument for $L$. Hence the
+prefix equality and orthogonal splitting in Lemma~\ref{fiber}
+apply to just these groups. In Lemma~\ref{cost} use the descended
+filtered basis for the last $n-1$ variables. The projective
+calculation is identical. Induct from the point, lifting the
+relative word for the first $k-1$ stages in rank $n-1$.
+\end{proof}
+\section{From a mutation orbit to a joint deformation}
+\begin{lemma}\label{paths}
+At a tame marked point of a conformal Frobenius germ, any finite
+signed braid word can be realized, at fixed phase, on the regular
+continuation in canonical coordinates. A finite collection of such
+systems can realize prescribed words with common times for
+corresponding crossings. If a subsystem is required to follow a
+subset of the travelling labels, this is possible provided its
+initial order and signed crossing sequence are the induced ones.
+We allow preliminary motions inside the respective chambers.
+\end{lemma}
+\begin{proof}
+By \cite[Theorem 1.1]{Mil} the diagonal metric coefficients extend
+meromorphically to the universal cover of the ordered configuration
+space. Delete their zeros and poles. The canonical product, unit and
+Euler field have their coordinate formulas there. The Frobenius
+identities and flatness of the extended connection persist by analytic
+continuation. Continue the original calibration along the path.
+At a simple exchange of projected heights, the two possible overpasses
+act by the two inverse mutations, up to signs
+\cite[Sections 2.6--2.7 and 4.3--4.5]{GGI}.
+
+In the rotated plane use real part as height. Align two adjacent
+points horizontally at fixed heights, then make a half-turn about
+their midpoint. The open strip up to the neighboring heights is
+empty of other points. Choose the sense to give the desired letter
+and concatenate, smoothing away from the crossings. Lift with the
+travelling labels. A sufficiently small $C^1$ perturbation preserves
+the finite crossing sequence, including senses. A generic such
+perturbation avoids the excluded analytic locus by transversality
+to its strata, of real codimension at least two. Fix the regular
+initial point and allow a small endpoint motion inside the final
+chamber. This also works with a specified regular endpoint and
+a specified lift already joined by the unperturbed arc.
+
+For shared labels, start in the given chambers and identify the
+chosen coordinates after preliminary motions. Indeed an ordered
+height chamber is convex, and over it the covering is trivial.
+On the chosen sheets the projection forgetting the other coordinates
+is a submersion into the smaller chamber. Thus a generic common
+starting configuration is regular on all the prescribed sheets.
+Join to it inside the chambers avoiding the exceptional sets.
+Along the braid the same projection lifts locally to a submersion
+on the covers. The additional forbidden sets pull back to proper
+analytic sets, so make the perturbation on the large system only.
+The subconfigurations follow exactly, including crossings. One can
+apply this argument on just an interval with a fixed block of labels.
+For independent systems choose the arcs separately, then reparametrize
+monotonically to put corresponding crossings at the same times.
+Stationary letters require no wall. All paths here mean paths of
+analytic continuation, with flags taken in the open chambers and
+one-sided limits at a wall.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{analytic}]
+First obtain a tower point. At each step of \eqref{tower} the
+bundle $U^\perp/U$ is symplectic, so every translation
+$D_j=\ell_j c_1(U^\perp/U)$ in the one-ray comparison of
+\cite[Sections 5--6]{Tower} vanishes. With rank $2r$ and small
+positive $\theta$ use $-r\le j\le r-1$ there. The line exponent
+is $-j$ and the decreasing heights of
+$2r\exp(2\pi i j/(2r))$ give $J_{2r}$.
+All blocks use the same translated base. Inductively choose a tame
+base point with these strict height orders, then separate the next
+fiber scale as in that comparison. The raw prefix spans are the
+tower windows ordered from the center, with the last exponent
+outermost. If the base columns have already been normalized, within
+each new block this changes only their representatives modulo earlier
+columns. Thus the same raw prefixes result. Normalization and the
+selection procedure in Lemma~\ref{projective} put the tower marking
+in the orbit of \eqref{tower}. Here it is the specific prefix
+comparison of the transfer proof that is needed. Existence of some
+exceptional Gamma basis alone would not specify its orbit.
+
+Theorem~\ref{orbit} and Lemma~\ref{paths} now give a continued
+point with the reference marking. At this point start the desired
+walk. Use \cite[Theorems 2--3]{Match} to extract the $Y$ labels
+and reach $V(0)$. Use the adjacent windings of
+\cite[Sections 2--3]{Marked} down to the lower endpoint, then up
+through the interval. Retrace to the reference. The tower
+calculation truncated to two stages gives the analytic $Y$ marking
+$V(0)$. On $P$ use the projective marking $P_0$. On $Z$ use
+\cite[Theorems 1--2 and Section 4]{Quot}: the actual local plane
+flag is in the mutation orbit of $Z_0$. For $n\ge3$ their rank-three
+prefixes differ, so the separate visit is essential for these
+local markings.
+
+Each of the three reference bases on $P,Y,Z$ can therefore be
+prepared on its own continuation by reversing the corresponding
+word from the reference to that known marking. For $P$ and $Z$
+the required words are the restrictions of the word to $V(0)$,
+followed in the plane case by the comparison from $Z_0$ to the
+local plane flag. For every other consecutive quotient, Proposition~\ref{partial}
+and the same truncated tower argument prepare its reference directly.
+Each maximal quotient word also lifts as a
+separate excursion upstairs. Extract its reference subcollection
+and perform the word there. In fact the reference pullbacks
+$U_I$ are coordinate sublattices with $U_I\cap U_J=U_{I\cap J}$
+for retained divisor sets, by \cite[Theorems 14.5 and 14.7]{SVK}.
+The extraction uses coordinate sorting. Subsequent moves inside
+a first block affect another quotient only through that intersection,
+by \cite[Section 2]{Paths}. For a maximal parabolic quotient the
+intersection is the whole selected lattice or the point.
+This proves the elementary assertion.
+
+Finally apply Lemma~\ref{paths} to the concatenated word on $F$
+and to each restricted word after stationary steps are deleted.
+Equality of flags determines the normalized bases up to signs.
+During the extraction of a chosen block the selected labels keep
+their relative order. During its internal moves they perform just
+the selected word. Thus we may share these labels with the chosen
+quotient on that excursion, including the reverse trip. Inside open
+chambers adjust positions between excursions if necessary.
+Incomparable first blocks are visited at different times.
+This proves the theorem.
+\end{proof}
+
+\section{Two checks and a limit of the method}
+\paragraph{The complete flag of type $A_2$.}
+The six columns of \cite[Theorem 17]{Paths} give a particularly
+simple test. In the zero-based Weyl labels the order changes from
+$(5,4,3,2,1,0)$ to $(0,1,4,2,3,5)$ by right mutations at
+the following one-based positions:
+\[
+ 5,\ 4,\ 3,\ 2,\ 1,\quad 5,\ 4,\ 3,\ 2,\quad 3,\quad 5,\ 4,\ 5.
+\]
+No restoring moves are needed. In particular both plane
+subsequences $(4,1,0)$ and $(3,2,0)$ reverse, each by the
+three positions $(2,1,2)$. On each projective plane the ordinary
+consecutive line list has the same reference matrix
+\[
+ \begin{pmatrix}0&0&1\\0&-1&-3\\1&3&6\end{pmatrix}.
+\]
+Thus the two induced end flags are the consecutive line flags.
+The full endpoint uses the two exponent lists $(0,1,-1)$ and
+$(1,0,2)$ over relative exponents $0,1$, with the base angle $\theta+\pi j/3$ for relative exponent $j$ as in \cite[Section 8]{Paths}. Given that analytic
+endpoint and the projective orbits, prepare the references by
+the inverse words. Here every prefix throughout is a coordinate
+span in the original basis, as verified by \texttt{a2.py}. By Lemma~\ref{paths} both planes can
+follow their literal subconfigurations for the whole thirteen-letter
+word, sharing label $0$. This example uses no type $C$ orbit theorem.
+
+\paragraph{Why the full matching shortcut fails.}
+The accompanying \texttt{check.py} uses ordinary Euler characters
+modulo $1000003$ in $C_2,C_3,C_4$. It checks the two triangular
+cross pairings, both normalizations and all projective blocks
+by expansion in $x^k T^L_v$. On the diagonal group quotient
+$T^L_u$ represents $V^L_u$, so no premature specialization of
+the relative normalization is involved. The check also repeats the
+normalization and block comparison on every consecutive truncation.
+In $C_4$ the direct
+degree-three comparison of the original $X$ with the full raw
+windows is invertible modulo the prime. Repeatedly removing a
+singleton column and its matched row removes only 39 of 48 pairs.
+The nonempty residual square still has a perfect matching, and
+with no singleton column it has an alternating cycle. Both matchings
+survive over the integers since each used entry is nonzero modulo
+the prime. This obstruction concerns the direct comparison and
+leaves the two-step matching theorem intact.
+
+\paragraph{Scope.}
+The all-rank orbit proof uses no finite test. The analytic result
+depends on the cited draft inputs and on allowing regular
+continuation in big canonical coordinates. It does not put the
+path inside a specified convergence neighborhood or give a single
+\small-parameter specialization for all quotient products. A further
+question is whether one can maintain elementary restrictions also
+on a prescribed approach from the original tower point.
+Another is to identify the reference orbits on nonconsecutive
+quotients beyond $Z$. Neither question is needed for the prescribed
+walk starting at the prepared reference.
+
+\begin{thebibliography}{99}
+\small\setlength{\itemsep}{2pt}
+\raggedright
+\bibitem{GGI} S. Galkin, V. Golyshev and H. Iritani, \emph{Gamma
+classes and quantum cohomology of Fano manifolds: Gamma conjectures},
+\arx{1404.6407v4}.
+\bibitem{Mil} T. Milanov, \emph{Lectures on Painlev\'e property for
+semi-simple Frobenius manifolds}, \arx{1702.06630v1}.
+\bibitem{SVK} A. Samokhin and W. van der Kallen, \emph{Highest
+weight category structures on $\operatorname{rep}(B)$ and full
+exceptional collections on generalized flag varieties over $\Z$},
+\arx{2407.13653v5}.
+\bibitem{Tower} \emph{Gamma Conjecture II for flag fibrations},
+companion draft, \texttt{flag-fibrations/main.tex}, revision
+\texttt{0ce5a2f}.
+\bibitem{Paths} \emph{Connecting Gamma flags on parabolic quotients},
+companion draft, \texttt{parabolic-paths/main.tex}, revision
+\texttt{0ce5a2f}.
+\bibitem{Marked} \emph{Which logarithmic lifts connect on a symplectic
+flag?} Companion draft, \texttt{marked-paths/main.tex}, revision
+\texttt{0ce5a2f}.
+\bibitem{Match} \emph{Unique matchings for symplectic Gamma flags},
+companion draft, \texttt{graded-paths/main.tex}, revision
+\texttt{0d63d76}.
+\bibitem{Quot} \emph{Asymptotic flags on the line and two-plane
+quotients}, companion draft, \texttt{quotient-flags/main.tex},
+revision \texttt{ede5752}.
+\end{thebibliography}
+\end{document}

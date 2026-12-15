@@ -1,0 +1,9 @@
+C2  consecutive length 1  labels 4  blocks 1
+C2  labels 8  projective blocks 2  direct degree-three peeling 1/1
+C3  consecutive length 1  labels 6  blocks 1
+C3  consecutive length 2  labels 24  blocks 4
+C3  labels 48  projective blocks 8  direct degree-three peeling 14/14
+C4  consecutive length 1  labels 8  blocks 1
+C4  consecutive length 2  labels 48  blocks 6
+C4  consecutive length 3  labels 192  blocks 24
+C4  labels 384  projective blocks 48  direct degree-three peeling 39/48

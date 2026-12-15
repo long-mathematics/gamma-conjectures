@@ -24,6 +24,9 @@ quick = [
     (M, "twist.log", ["twist.py 7 2 3 4 5 6"]),
 ]
 extended = [
+    ("graded-paths", "compare.log", ["layers.py --compare 2 3 4 5 6"]),
+    ("graded-paths", "ranks.log", ["layers.py 7 8 9 10 11 12 13 14 15 16 17 18 19 20"]),
+    ("graded-paths", "replay.log", ["replay.py 2 3 4 5 6 7 8 9 10"]),
     ("seven", "checks.txt", ["verify.py", "check_lg.py"]),
     ("flag-fibrations", "checks.txt", [
         "check_descent.py", "check_grass.py", "check_spinors.py",

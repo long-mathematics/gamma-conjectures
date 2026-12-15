@@ -1,0 +1,575 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!45!black]{hyperref}
+\raggedbottom
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\sym}{\operatorname{Sym}}
+\newcommand{\gr}{\operatorname{gr}}
+\newcommand{\Span}{\operatorname{span}_{\Z}}
+\title{A degree filtration for symplectic Gamma flags\\[4pt]
+\large From the fixed exceptional collection to the two-step flag}
+\author{Research draft for Christopher D. Long}
+\date{15 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We compare the Samokhin--van der Kallen collection on a symplectic
+flag with the centred projective bundle basis. The sum of the left
+descent indices and the absolute degree of a Laurent monomial give
+the same integral filtration. We give a sufficient test inside each
+graded piece and prove that it controls both proper restrictions
+along an elementary path. Exact computations pass the test for
+$2\le n\le20$. The unique matching property in arbitrary rank and the
+analytic comparison on the smaller quotients remain open.
+\end{abstract}
+
+\section{The comparison}
+Put $N=2n\ge4$, $r=N-2$. On $Y=\mathrm{IFl}(1,2;N)$ let
+$x=L^\vee$ and $d=(\mathcal U/L)^\vee$ denote the two line classes.
+Write $p:Y\to\PP^{N-1}$ and $q:Y\to Z=\mathrm{IG}(2,N)$.
+The window $J_{2h}$ lists the integers from $1-h$ to $h$ by
+increasing absolute value, positive first on ties. The raw order
+$R$ lists $x^i d^j$ for $j\in J_r$, $i\in J_N$, with $i$ varying
+fastest. Its prefix flag is $V(0)$ of \cite{MP}. Set
+\[
+ F_m=\Span\{x^id^j:(i,j)\in R,\ |i|+|j|\le m\}.
+\]
+All lattices carry $\chi(A,B)=\chi(A^\vee B)$.
+A restriction intersects each prefix with a pullback lattice and
+removes repetitions. An elementary path uses adjacent mutations
+on the ambient flag and at most one per step on each restriction.
+The objects realizing these moves on different varieties can be
+chosen independently.
+
+Let $X_v$ denote the reference classes of \cite{SVK} in the conventions
+of \cite[\S5]{MP}. Enumerate the signed permutations by increasing
+length, then by lexicographically first reduced expression. The
+exceptional order is the reverse. The labels on $Y$ are the words
+$v=(a,b,\ldots)$ with distinct absolute first entries and a positive
+increasing tail. Put
+\[
+ h(v)=\sum_{s_i v<v}i,\qquad
+ \lambda_v=\sum_{s_i v<v}\omega_i,\qquad e_v=v^{-1}\lambda_v .
+\]
+Thus $h(v)=\|e_v\|_1$. The alphabet is
+$1<\cdots<n<-n<\cdots<-1$, with a final descent for a negative
+last entry.
+
+\begin{theorem}\label{fil}
+In every rank $F_m=\Span\{X_v:h(v)\le m,\ v\text{ a label on }Y\}$.
+The same assertion holds on the complete flag with the full sequence
+of centred windows $J_N,J_{N-2},\ldots,J_2$ and total absolute degree.
+\end{theorem}
+
+\paragraph{Test in degree $m$.}
+In $F_m/F_{m-1}$ form the matrix of the $X_v$ of degree $m$ in the raw
+monomials of degree $m$. Seek row and column orders giving an upper
+triangular matrix with diagonal $\pm1$. Equivalently, the bipartite support graph must have a unique
+perfect matching. Indeed a second matching is equivalent to an
+alternating cycle relative to a fixed matching. In its absence
+one can topologically sort the matched pairs, putting the owner
+of each off-diagonal row before the owner of the column.
+Unimodularity forces the matched entries to be units.
+Since a perfect matching of the full matrix can only use
+equal degrees by Theorem~\ref{fil}, this is exactly the
+unique matching test for the full raw comparison.
+
+\paragraph{The centre condition.}
+The following property of the raw order will be useful. A pair $\{(i,j),(j,i)\}$ with both entries available
+is complete when both have appeared. A diagonal completes upon its
+first appearance. Among nonnegative pairs require completion by
+increasing $|i-j|$, and independently do the same for nonpositive
+pairs. Ignore missing transposes. We will show that this holds automatically at the common flag.
+
+\begin{theorem}\label{bridge}
+If the test passes in every degree of rank $n$, there is an elementary
+path from the fixed reference on $\mathrm{Sp}_N/B$ to a collection with
+first block $V(0)$ on $Y$, with exceptional realizations on all
+parabolic restrictions. In every rank, even without this test, the
+stable sort of $R$ by increasing absolute degree is elementary.
+\end{theorem}
+
+\begin{corollary}\label{finite}
+Subject to the geometric inputs of \cite{SVK} and the winding results
+of \cite[\S\S2--3]{MP}, the fixed-reference conclusion of
+\cite[\S5]{MP} holds for $2\le n\le20$. The allowed logarithmic
+twists are exactly
+$-\lfloor n/2\rfloor-1\le m\le\lceil n/2\rceil$.
+\end{corollary}
+The finite premise is verified in \S\ref{calc}. These are statements
+about exceptional collections and flags of classes. The identification
+of a flag with a quantum asymptotic basis requires analytic input.
+
+\section{Why the two filtrations coincide}
+\begin{proof}[Proof of Theorem~\ref{fil}]
+Work first on the complete flag. For any cut at $v$ use the mixed
+basis of \cite[Remark 9.25, Lemma 10.3 and \S11]{SVK}
+\[
+ T_u=[P(-e_u)^*]\quad (u<v),\qquad Q_u=[Q(e_u)]\quad (u\ge v)
+\]
+where inequalities here mean increasing enumeration. The first
+part is unitriangular in earlier $X$'s and the second is unitriangular
+in later $X$'s, including the label itself. Indeed triangles (25)
+and (28), with $X_u\simeq Y_u$ in the notation there, give these
+relations after passing to bundles. Tensor factors from $G$ become
+trivial bundles. In particular the coefficient of $X_v$ in any class
+equals its coefficient at $Q_v$ in this mixed basis.
+
+Here is a filtration refinement of the generation argument in
+\cite[\S9.8, Lemma 11.2]{SVK}. For any mixed choice, a weight
+$\mu$ expands using labels with $h(u)\le\|\mu\|_1$.
+Induct in the antipodal excellent order of that paper.
+At a Steinberg weight subtract the chosen module. Its other weights
+are earlier and belong to the convex hull of the signed permutation
+orbit of the weight, hence satisfy the same bound.
+At a non-Steinberg weight $w\varpi$ use the fundamental weight
+$\omega_i$ supplied by Propositions 9.22--9.23 and Remark 9.24 there.
+The auxiliary module is the weight $w(\varpi-\omega_i)$ tensored
+with $\nabla_{\omega_i}$. The desired weight occurs once, and the
+others are earlier. Since $\varpi-\omega_i$ is dominant, every
+weight in this tensor product has norm at most
+\[
+ \|\varpi-\omega_i\|_1+\|\omega_i\|_1=\|\varpi\|_1.
+\]
+The single weight before tensoring is strictly shorter and the
+tensor factor contributes its dimension in ordinary $K$-theory.
+This proves the refinement. Cutting at each $v$ gives the asserted
+support bound in the $X$ basis. On $Y$ we may discard all other
+labels by \cite[Theorems 14.5 and 14.7]{SVK}.
+
+Both raw lists are integral bases by the iterated projective bundle
+formula. The mean absolute exponent in $J_{2h}$ is $h/2$.
+On the full group each left descent has probability $1/2$, so the
+two mean degrees agree. On $Y$, the inverse word has two randomly
+placed signed letters of absolute values $1,2$ and the remaining
+letters positive increasing. The probability of a descent at $i<n$
+is half the probability that at least one of the two positions is
+marked, hence $(2n-3)/(n(n-1))$. The last descent has probability
+$1/n$. The mean is $(2n-3)/2+1=n-1/2$, again the raw mean.
+In a nonzero determinant term every matched reference degree is
+at most the raw degree. Equality of sums forces equality throughout.
+Consequently the two lists have matching multiplicities in each
+degree and the diagonal blocks are unimodular. This proves the claim
+over $\Z$.
+\end{proof}
+
+\section{The two-plane lattice in the raw order}
+We give the details needed to control changes of order. Put
+\[
+ E_{s,t}=\sum_{h=s}^t x^{s+t-h}d^h
+     =q^*[\sym^{t-s}\mathcal U^\vee(s)],\qquad s\le t .
+\]
+Number the rows of $R$ by $k=1,\ldots,r$, with current vertical
+exponent $j$. The first $k$ vertical exponents form $[a,b]$ with
+$b=\lfloor k/2\rfloor$, $a=b+1-k$. Use these columns on $Z$,
+ordered by their indicated raw pivots within each row.
+\[
+\begin{array}{ccl}
+\toprule
+\text{row}&\text{ordinary pivots }(i,j)&\text{column}\\
+\midrule
+1 &(0,0)&1\\
+2b &(i,b),\ 1-b\le i\le b&E_{i,b}\\
+2b+1>1 &(i,-b),\ -b\le i\le b&E_{-b,i}\\
+\bottomrule
+\end{array}
+\]
+For each $k\ge n$ append the extra column of \cite[\S4]{MP},
+with pivot $(-b,b)$ for even $k$ and $(b+1,-b)$ for odd $k$.
+In both cases set
+\[
+ s=b+1,\quad t=a+r,\quad l=t-s=r-k,\quad
+ c_i=(-1)^i\binom Ni,\qquad
+ P_k=\sum_{0\le u\le v\le l}c_{v-u} E_{s-u,t-v}.
+\]
+This choice also works for $k=r$, where $P_r=E_{n,n}$.
+We use unprojected columns throughout.
+
+\begin{lemma}\label{support}
+Each column has last raw position its indicated pivot, with coefficient
+$\pm1$. Its support has absolute degree at most that of its pivot.
+For $k\ge n$ the terms of degree $k$ of $P_k$, up to a multiple of
+$x^bd^b$ for even $k$, are
+\[
+ -x^nd^{k-n}
+ -\sum_{h=a}^{-1}\!{}^{\prime}\,x^{k+h}d^h
+ +\sum_{h=k-n+1}^b x^{-k+h}d^h .
+\]
+The prime retains only $k+h\le n$. For $k=n$ the first term
+comes from vertical exponent zero.
+\end{lemma}
+\begin{proof}
+For ordinary columns this follows by convexity along the segment of
+exponents. For the extra column put
+\[
+ C(z)=\frac{(1-z)^N}{(1-xz)(1-x^{-1}z)}
+     =\sum_{j=0}^r C_j z^j .
+\]
+This is the alternating exterior polynomial of $L^\perp/L$.
+It is reciprocal and $C(d^{-1})=0$. Subtract $x^sd^t C(d^{-1})$.
+At height $h$ the subtracted coefficient is the sum of
+$c_{v-u}x^{s+t-h-u-v}$ over $0\le u\le v\le t-h$.
+For $h>b$ this cancels the entire coefficient. The remaining support
+is in $[a,b]$, since $s-l>a$. At $a$ the coefficient is $-x^s$.
+
+For $a\le h\le0$ the subtracted expression is $x^s C_{h-a}$.
+Its highest power is $x^{k+h}$ with coefficient one and its
+lowest exponent is $s-h+a>0$. Any original term has $u\ge s-h$
+and $v\le l$, so its exponent is between $2s-l-h$ and $l+h$,
+strictly inside the degree bound since $l<k$.
+For $h>0$ the difference equals minus the omitted terms, split
+into $u<s-h$ and $u\ge s-h,\ v>l$. In the first group complete
+each sum over $v$ through $u+N$ using $(1-x)^N=0$. The replacement
+tails have positive sign, $t-h+1\le v\le u+N$, and exponents
+from $-k+h$ through at most $b$. The minimum occurs only at
+$u=s-h-1,\ v=u+N$, with coefficient one. The second group has
+exponents between $s-t+h$ and $b$. Here $b\le k-h$ with equality
+only for $h=b$ and $k$ even.
+Reducing powers outside $[1-n,n]$ strictly lowers absolute degree
+except that $x^{-n}$ contributes $-x^n$ in degree $n$.
+This gives the displayed formula and the pivots, including the
+even last row.
+\end{proof}
+
+\begin{lemma}\label{row}
+Any subset of ordinary columns, together with any selection of
+extra columns for which all preceding rows and that row's ordinary
+columns are included, has Euler determinant one. In particular
+the entire list is an integral basis of $q^*K_0(Z)$.
+\end{lemma}
+\begin{proof}
+The projective bundle formula for $q$ gives
+$\chi(E_{s,t},f)=\chi_Y(x^sd^t,f)$ and
+$\chi(f,E_{s,t})=\chi_Y(f,x^td^s)$ for $f$ pulled back from $Z$.
+Along $p$ the powers $d^{-1},\ldots,d^{1-r}$ have zero pushforward
+and $p_*d^{-r}=-1$. Hence ordinary columns in a positive row
+pair to zero against preceding rows, and for a negative row the
+opposite pairing vanishes. Within either row the form is the
+projective space pairing on its $x^i$'s. Every subset has determinant
+one by increasing exponent order.
+
+For $f$ supported in the first $k$ rows,
+$\chi(P_k,f)=-\chi_{\PP}(x^s,f_a)$, where $f_a$ is its
+$d^a$ coefficient. Indeed only $u=v=0$ and height $a$ give
+vertical difference $-r$. The square is one. For odd $k$ the
+preceding rows have zero coefficient at $a$, and ordinary
+columns of this row have exponents at $a$ in $[a,b]$.
+For even $k$ this bound holds for the ordinary columns and
+the preceding negative row, including its extra column
+(with coefficient $-x^b$), or the initial row when $k=2$.
+All earlier rows have coefficient zero there. Thus the extra
+column pairs to zero against all predecessors. Removing the
+last row successively proves the determinant assertion. The
+number of columns is $\sum_{k=1}^r(k+\mathbf1_{k\ge n})=Nr/2$,
+the rank by the two projective bundle formulas. Determinant one
+forces index one.
+\end{proof}
+
+\section{Paths and restrictions}
+\begin{proof}[Proof of Theorem~\ref{bridge}]
+Recall two facts from \cite[\S\S1,3]{MP}. Every raw subset has
+determinant one by the projective bundle collection. If two
+unimodular flags differ at one rank and the two intermediate
+lines generate the intervening rank-two lattice, the exchange
+is a mutation. Indeed in an adapted pair $u,v$ with
+$c=\chi(u,v)$ the new first line is $v+au$ up to sign.
+Its square forces $a(a+c)=0$. All orders of the raw basis
+therefore change by single mutations under adjacent swaps.
+The same applies on the line restriction, which just keeps the
+row $j=0$.
+
+\paragraph{Stable sorting.}
+Sort $R$ by degree with adjacent inversion exchanges only.
+By Lemma~\ref{support} no term of a column can cross its pivot,
+so every induced prefix is spanned by exactly the columns whose
+pivots have appeared. This follows integrally by taking the last
+pivot in any nonzero combination. The extra pivot in row $k$
+has degree $k$. All preceding rows have smaller degree and all
+ordinary pivots in that row have degree at most $k$.
+Hence Lemma~\ref{row} applies at every step. Two crossing pivots
+exchange two basis columns on the restriction, and all other
+steps are constant there. This proves the unconditional assertion.
+
+\paragraph{The common flag.}
+Extract the $Y$ labels from the reference and sort them by degree
+with the chosen column orders within degrees. Moving each chosen
+label to the left by right mutations preserves coordinate prefix
+spans. Theorem~\ref{fil} and the triangular tests identify the
+result with the flag of the corresponding raw row orders.
+Sorting the reference preserves elementary restrictions by
+deleting the complementary strands, by \cite[Theorems 14.5,
+14.7]{SVK}. In particular the common flag is admissible.
+We connect it to the stable degree order one degree at a time.
+
+\paragraph{The intersection in a degree.}
+All lower degrees have already been included. The quotient of
+$q^*K_0(Z)\cap F_m$ by its preceding step embeds in $F_m/F_{m-1}$.
+Its basis is given by the symbols of the columns of pivot degree
+$m$ by stable sorting. For an ordinary column with endpoints of
+opposite signs, the symbol is the sum of its two transposed
+monomials. For endpoints of the same weak sign it is the sum of
+the monomials on the whole segment. Consecutive differences from
+the centre out give the separate transposed sums, with a single
+copy for a diagonal. These are precisely all pairs with both
+positions present, since the later position in $R$ of each such pair
+is one of the ordinary pivots.
+
+When $n\le m\le r$ there is also the symbol of $P_m$.
+Subtract the possible central diagonal term of Lemma~\ref{support}.
+The resulting vector has coefficient $-1$ on
+$z=(n,m-n)$, whose transpose is absent, and other entries in
+$\{0,1,-1\}$. It meets no complete weak same-sign pair.
+On each mixed pair at most one entry is nonzero. Indeed for
+the positive heights in the sum, the negative horizontal exponent
+has absolute value at least $m-b$, so its transpose has height at
+most $- (m-b)<a$. This last inequality uses $m-b=1-a$.
+The negative-height terms have positive horizontal exponent at
+least $m+a=b+1$, so their transposes likewise lie outside the
+first $m$ rows.
+
+\paragraph{Why the centre condition is forced.}
+We show that every admissible raw order in this degree satisfies it.
+There is nothing to prove for $m=0$. Consider the complete
+nonnegative pairs, indexed by their larger exponent $b$ from
+$\lceil m/2\rceil$ to $n-1$, whenever this interval is nonempty.
+Write $i=m-b$ and $A_b=E_{i,b}$. For any $f$ supported in
+$F_m$ and pulled back from $Z$ we have, with missing coordinates zero,
+\[
+ \chi(A_b,f)=f_{i,b}-f_{i-1,b+1}.
+\]
+Indeed $\chi_Y(x^id^b,f)$ sees only heights $h\ge b$.
+The coefficient of $z^l$ in
+$(1-xz)(1-x^{-1}z)/(1-z)^N$ gives $p_*d^l$ for $l\ge0$.
+Its exponents lie in $[-l,l]$ with coefficient at $l$ equal to
+$1,-1,0$ for $l=0,1,\ge2$ respectively. Thus after pushforward
+the horizontal exponents lie between $-i$ and $i$ before subtracting
+$i$. Since $2i<N$, only equality at the upper end contributes.
+For the nonpositive pairs, $\lceil m/2\rceil\le b\le n-2$,
+the analogous computation gives
+\[
+ \chi(f,E_{-b,-i})=f_{-i,-b}-f_{1-i,-b-1}.
+\]
+Here one uses $\chi_Y(f,x^{-i}d^{-b})$ and inverts the
+exponents of $f$.
+
+Consequently these one-sided tests annihilate all lower degrees
+and all other sectors, including the adjusted extra symbol. On
+their own list of segment sums the matrix is the identity.
+In an induced prefix, each weak same-sign sector is the direct
+summand spanned by its completed pairs, because all other symbols
+are disjoint from those positions. In the order from the centre
+out, the pair sums are the first segment and then successive
+differences of segments. The Gram matrix on these sums is
+tridiagonal with diagonal $1,2,2,\ldots$ and neighbours $-1$.
+Each sector contributes its principal minor as a factor of the
+prefix determinant, by the one-sided vanishings. A consecutive
+run of length $l$ beginning at the centre has determinant one,
+and any other run has determinant $l+1$, by the two-term
+determinant recurrence. Thus determinant one forces an initial
+segment on each side. This proves the claim.
+
+\paragraph{Delaying the extra column.}
+In each of the two orders slide $z$ to the end of its degree
+if the extra column exists. Every newly created proper prefix
+omits $z$. Its induced intersection modulo lower degrees consists
+just of the completed pairs. The centre condition is preserved.
+Such an intersection is spanned by a subset of the ordinary
+symbols, since the weak same-sign pairs have completed from the
+centre out. Together with the lower degrees these columns meet
+the hypotheses of Lemma~\ref{row}. Thus each new prefix has
+determinant one.
+
+With $z$ last, or when there is no extra column, the two orders
+are connected preserving the centre condition. To see this,
+give each pair one designated first entry and one completing
+entry. Move all first entries of nondiagonal pairs and all free
+singletons to the front, preserving the completing order. Sort
+the completing entries by any fixed interleaving respecting the
+two chains, using swaps of incomparable neighbours. To switch
+the designation within a pair, move its first entry next to its
+completion, exchange the two, and move the new first entry back.
+No other completion changes in this operation. Reorder the first
+entries as desired. This gives a common normal order on both sides.
+All proper prefixes encountered have the same determinant argument.
+The stable degree order satisfies the centre condition since the
+later height in a weak same-sign pair increases in absolute value
+with the distance from the diagonal.
+
+\paragraph{Integral exchanges.}
+For clarity, the determinant check alone would not suffice on
+an arbitrary sublattice. Here the matrix consisting of disjoint
+pair columns and the adjusted extra vector is totally unimodular.
+Indeed expand a square minor along singleton rows or columns.
+If none is available, two rows from a retained pair would both
+need nonzero extra entries, which is impossible. This argument
+also covers diagonal columns. For an adjacent exchange the
+intersection can change only at the intermediate prefix.
+If it changes, the rank rises by two from just before to just
+after the two positions, since a rise of one cannot yield two distinct
+intermediate subspaces once repetitions are removed.
+In this rank-two case projection onto the two positions is onto
+$\Z^2$ modulo the common prefix. To see this, impose vanishing
+on the rows after the pair, take independent such equations and
+adjoin the two coordinate rows. These are independent by the
+rank rise, hence have a unit maximal minor. The two intermediate
+lines therefore generate integrally. The mutation criterion
+applies even during the slides of $z$.
+
+Finally, reverse the stable degree sort. On a larger parabolic
+restriction the first block is seen only through the intersection
+of that parabolic with $Y$, since the reference pullbacks are
+coordinate sublattices. All later prefixes are unchanged.
+Full faithfulness of pullback lifts the mutation triangles,
+as in \cite[\S5]{MP}. This proves the result.
+\end{proof}
+
+\section{Computing one block}\label{calc}
+This section describes the exact check in \texttt{layers.py}.
+It requires no enumeration of the full Weyl group.
+In the associated graded ring of the full flag denote the positive
+and negative symbols of a coordinate by $x_i^+,x_i^-$, with
+$x_i^+x_i^-=0$, and put $u_i=x_i^++x_i^-$. Write $u=u_1,v=u_2$.
+Signed exponents below denote symbols, so $x^{-a}$ for $a>0$
+means $(x_1^-)^a$. The elementary symmetric functions of positive
+degree in the $u_i$ vanish by taking the highest degrees in the
+exterior powers of the trivial symplectic bundle with its paired
+line factors. Hence
+\[
+ u^n=v^n=0,\qquad H_{n-1}(u,v)=0,\qquad
+ H_j(u,v)=\sum_{a=0}^j u^a v^{j-a}.
+\]
+The last relation follows by taking the degree $n-1$ coefficient of
+$\prod_{i\ge3}(1+u_i z)=1/((1+uz)(1+vz))$.
+Here the multiplicative filtration by all weights of bounded
+absolute degree agrees with the centred basis filtration by
+Theorem~\ref{fil} and its proof. Thus these computations also
+give the symbols on $Y$, whose raw monomials form a subset of
+the complete flag basis.
+
+\paragraph{Short Demazure calculation.}
+Use $T_w=(D_{w^{-1}w_0}e^{\lambda_w})^\vee$ as in
+\cite[\S5]{MP} and \cite[Definitions 3.1--3.2, Lemma 3.3,
+Proposition 6.1]{SVK}. Factor the operator as
+$D_{w_L}D_{u'}$, where $w_L$ changes the signs of the tail
+coordinates and $u'=w_L w^{-1}w_0$. The factorization is reduced
+because the omitted simple roots are left descents of $w^{-1}w_0$.
+Apply the second factor on weights, discarding terms whose
+absolute degree drops. The simple-root strings lie in the segment
+between a weight and its reflection, so they cannot increase this
+degree.
+
+For each surviving weight straighten its tail by the Weyl character
+formula for $D_{w_L}$. A negative tail entry causes a strict drop because for the strictly positive Levi half-sum $\rho_L$,
+$\|\rho_L+\mu\|_1-\|\rho_L\|_1<\|\mu\|_1$ in that case.
+For a nonnegative tail sort $\rho_L+\mu$ decreasingly, dropping
+repeated entries and retaining the permutation sign. Subtract
+$\rho_L$ to get a partition $\lambda$ with parts at most two
+(the original left descent set has size at most two, and simple
+strings preserve the bound). Its top character is the Schur
+polynomial $s_\lambda(u_3,\ldots,u_n)$. Indeed the symplectic
+alternant after dividing each variable's row by $z-z^{-1}$
+uses monic polynomials in $z+z^{-1}$ of degrees
+$\lambda_i+n-2-i$, and the denominator is the Vandermonde.
+The elementary symmetric generating series above and the dual
+Jacobi--Trudi identity give
+\[
+ s_\lambda(u_3,\ldots,u_n)=(-1)^{|\lambda|}s_{\lambda'}(u,v).
+\]
+Dualize the first two exponents. For $\lambda'=(s,r')$ the
+two-variable polynomial is $\sum_{i=r'}^s u^i v^{s+r'-i}$.
+The displayed ring relations yield $x^{-n}=-x^n$,
+$d^{-n}=-d^n$, and $d^n=-\sum_{i=1}^{n-1}u^i d^{n-i}$.
+Use $H_{n-1}=0$ for $d^{1-n}$. Powers of absolute exponent
+greater than $n$ vanish. This yields the column of $T_w$ in its
+own degree.
+
+\paragraph{Recovering the reference.}
+Begin with the raw Euler matrix ordered by degree, using the
+type $C$ Weyl dimension formula of \cite[\S5]{MP}. At each stage
+write the remaining matrix as
+$\left(\begin{smallmatrix}B&C\\D&A\end{smallmatrix}\right)$
+with $B$ the present block. Pass to $A-DB^{-1}C$ for the next
+stage. This is the pairing after correcting classes to be left
+orthogonal to all lower degrees. Those degrees are coordinate
+in the reference by Theorem~\ref{fil}. Extracting them to the
+front by right mutations leaves the remaining classes unchanged
+modulo lower degrees and semiorthonormal in exceptional order
+for the corrected pairing.
+
+In increasing enumeration, $T_w-X_w$ uses only earlier labels.
+By the degree bound on $T_w$ and Theorem~\ref{fil} only labels
+of the same degree survive in its symbol. Thus orthogonalizing
+the symbol matrix against $B$ in increasing enumeration, enforcing
+$\chi(X_i,X_j)=0$ for $i<j$, recovers the exact reference symbols.
+The program checks the diagonal and all these zeroes. It peels
+a column with a single unused unit entry, checking the centre
+condition as a redundant safeguard whenever a pair completes, and checks the final triangular
+matrix. Success is a witness. A failed greedy choice would not
+exclude other paths.
+
+\begin{center}
+\begin{tabular}{rrrrrrr}
+\toprule
+$n$&2&6&7&10&15&20\\
+\midrule
+Raw rank&8&120&168&360&840&1520\\
+Largest block&3&19&23&35&55&75\\
+\bottomrule
+\end{tabular}
+\end{center}
+All nineteen ranks $2$ through $20$ passed. For $2\le n\le6$
+the program also compares both symbol matrices entry by entry
+with those obtained from full Demazure characters and the original
+unfiltered orthogonalization. The complete orders are generated by
+\texttt{-{}-verbose}. These are finite calculations.
+\paragraph{Size of the remaining problem.}
+By the window definition the rank polynomial is
+\[
+ (1+z)^2(1+z+\cdots+z^{n-1})(1+z+\cdots+z^{n-2}).
+\]
+The two geometric sums have convolution increasing to two equal
+central entries $n-1$ and then decreasing symmetrically. Multiplying
+by $(1+z)^2$ gives maximum $4n-5$, at degrees $n-1$ and $n$.
+Thus rank $20$ requires $40$ tests of size at most $75$, with
+$1520$ labels in all. This bound concerns the matching matrices.
+The implementation still initializes the full Euler matrix on $Y$.
+
+\paragraph{Independent path check.}
+For $2\le n\le10$ the script \texttt{replay.py} starts at $V(0)$,
+computes the plane sublattice from the symmetric powers of
+\cite[\S4]{MP}, and uses reverse elimination to find its pivots.
+The resulting matrix is checked to be integral with unit pivots.
+It then follows the raw swaps backwards to the common flag.
+For two pivot columns $a,b$ crossing at raw position $s$ followed
+by $t$, it verifies
+$b_s=0$ or $b_s=\chi(a,b)a_s$. These alternatives put respectively
+$b$ or $b-\chi(a,b)a$ first by one mutation, with zero at $s$.
+The same check runs on the ambient and line lattices. This
+replay checks the raw portion independently of the formula for
+$P_k$. The initial coordinate sort is covered by the proof.
+
+\paragraph{Open step.}
+A uniform proof
+could start by deriving interval formulas for the columns of the
+two-variable Schur calculation and tracking their leading positions
+through the orthogonalization. Neither the computations nor the
+filtration theorem imply such formulas by extrapolation.
+
+\begin{thebibliography}{9}
+\bibitem{MP} \emph{Which logarithmic lifts connect on a symplectic flag?}
+Companion working draft, 15 December 2026, \texttt{marked-paths/main.tex},
+revision \texttt{0ce5a2f}.
+\bibitem{SVK} A. Samokhin and W. van der Kallen,
+\emph{Highest weight category structures on $\operatorname{rep}(B)$ and
+full exceptional collections on generalized flag varieties over $\Z$},
+\href{https://arxiv.org/abs/2407.13653v5}{arXiv:2407.13653v5}.
+\end{thebibliography}
+\end{document}

@@ -2,7 +2,7 @@
 
 Research on **Gamma Conjecture II for Fano varieties** by Christopher D. Long. The central question is when the asymptotic basis of the quantum connection comes from a full exceptional collection via the Gamma class. The general conjecture remains open in this program.
 
-**Start with [Which logarithmic lifts connect on a symplectic flag?](marked-paths/marked-paths.pdf)** for the latest result, or [Virtual pushforwards for flag bundles](virtual-schubert/virtual-schubert.pdf) for the geometric input to several transfer arguments.
+**Start with [A degree filtration for symplectic Gamma flags](graded-paths/graded-paths.pdf)** for the latest draft, or [Virtual pushforwards for flag bundles](virtual-schubert/virtual-schubert.pdf) for the geometric input to several transfer arguments.
 
 This private collection includes submitted manuscripts, working drafts, automated proof audits and reproducible calculations. The manuscripts were developed with AI assistance. The proofs require independent mathematical review. Submission records establish deposit only.
 
@@ -19,6 +19,7 @@ Both submissions were deposited on 15 December 2026 under [CC BY 4.0](https://cr
 
 | Manuscript | Focus | Supporting material |
 | --- | --- | --- |
+| [A degree filtration for symplectic Gamma flags](graded-paths/graded-paths.pdf) | A reduction of the fixed-reference problem to unique matchings in each degree, checked through $C_{20}$. | [Proof guide and computations](graded-paths/) |
 | [Which logarithmic lifts connect on a symplectic flag?](marked-paths/marked-paths.pdf) | Exact interval of admissible twists, elementary paths, two-plane realization and finite reference comparisons through type $C_7$. | [Proof guide](marked-paths/) · [Signed words and checks](marked-paths/checks/) |
 | [Connecting Gamma flags on parabolic quotients](parabolic-paths/parabolic-paths.pdf) | Extension from a quotient, compatible collections in type $A$, symplectic obstructions and paths for selected markings. | [Dependencies](parabolic-paths/) · [Calculations](parabolic-paths/checks/) |
 | [Virtual pushforwards for flag bundles](virtual-schubert/virtual-schubert.pdf) | The genus-zero virtual Schubert pushforward in rational Chow, an independently reviewable all-genus extension and incidence bounds. | [Review guide](virtual-schubert/) |
@@ -38,8 +39,9 @@ $$
 
 There are $n+2$ such twists. The draft constructs elementary paths between them and gives the distance $(2n-2)(2n-1)$ between consecutive twists. It gives a categorical realization in every rank by replacing a generating block.
 
-A stronger question asks for a mutation word from a **fixed Samokhin–van der Kallen reference** preserving all parabolic restrictions. The certificates cover $2\le n\le7$. The fixed-reference construction in unbounded rank and the independent analytic comparison on smaller quotients remain open.
+A stronger question asks for a mutation word from a **fixed Samokhin–van der Kallen reference** preserving all parabolic restrictions. The original signed words cover $2\le n\le7$. The [degree filtration draft](graded-paths/) proves a sufficient matching criterion and verifies it through $n=20$. The fixed-reference construction in unbounded rank and the independent analytic comparison on smaller quotients remain open.
 
+- [Leading matrices](graded-paths/compare.log) agree with full character calculations through rank six. [Matching orders](graded-paths/ranks.log) are certified through rank twenty.
 - [Rank 2–6 words](marked-paths/checks/paths.log) and [rank 7 words](marked-paths/checks/seven.log) include the return moves and restriction counts.
 - [Twist sweep](marked-paths/checks/twist.log) records the first failed determinant or a pass for 84 rank-and-winding pairs.
 - [Triangular comparison](marked-paths/checks/plane.log) tests the proposed two-plane ordering through rank eight.

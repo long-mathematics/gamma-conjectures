@@ -1,0 +1,74 @@
+"""Run local checks with assertions enabled and compare stored transcripts."""
+import argparse
+from difflib import unified_diff
+from pathlib import Path
+import subprocess
+import sys
+
+ROOT = Path(__file__).resolve().parent
+M = "marked-paths/checks"
+P = "parabolic-paths/checks"
+
+# Each tuple is (directory, transcript or None, commands in transcript order).
+quick = [
+    ("hu-special-correlator", None, ["check_correlator.py"]),
+    ("archive", None, ["check_two_rows.py"]),
+    ("archive", "check-results.txt", ["check_even.py", "check_mutations.py"]),
+    ("virtual-schubert", "checks.txt", [
+        "check_content.py", "check_flags.py", "check_schubert.py",
+        "check_segre.py", "check_trace.py"]),
+    ("g2", "restriction-tests.txt", [
+        "restrict_flags.py --test", "restrict_flags.py g2-input.json"]),
+    (P, "check_symplectic.log", ["check_symplectic.py"]),
+    (M, "neighbours.log", ["neighbours.py 22"]),
+    (M, "twist.log", ["twist.py 7 2 3 4 5 6"]),
+]
+extended = [
+    ("seven", "checks.txt", ["verify.py", "check_lg.py"]),
+    ("flag-fibrations", "checks.txt", [
+        "check_descent.py", "check_grass.py", "check_spinors.py",
+        "check_character.py", "check_four.py", "check_twist.py",
+        "check_points.py", "check_schubert.py"]),
+    ("g2", "checks.txt", ["check_g2.py", "check_restrict.py", "check_scaling.py"]),
+    *((P, f"{test}.log", [f"{test}.py"]) for test in (
+        "check_type_a", "verify_svk", "verify_svk_b3", "check_og27", "check_two_steps")),
+    (M, "windings.log", ["check_windings.py 2 3 4 5 6"]),
+    (M, "explicit.log", ["explicit.py"]),
+    (M, "plane.log", ["plane_order.py 2 3 4 5 6 7 8"]),
+    (M, "paths.log", ["flag.py 2 3 4 5 6"]),
+    (M, "seven.log", ["flag.py 7"]),
+]
+
+def run(directory, transcript, commands):
+    folder = ROOT / directory
+    label = f"{directory}/{transcript or commands[0]}"
+    print(f"Running {label}", flush=True)
+    output = []
+    for command in commands:
+        result = subprocess.run(
+            [sys.executable, "-E", "-B", *command.split()],
+            cwd=folder, stdout=subprocess.PIPE, text=True, encoding="utf-8",
+            check=True,
+        )
+        output.append(result.stdout)
+    if transcript is not None:
+        expected = (folder / transcript).read_text(encoding="utf-8")
+        actual = "".join(output)
+        if expected != actual:
+            diff = unified_diff(expected.splitlines(True), actual.splitlines(True),
+                                fromfile=label, tofile="new output")
+            sys.exit("".join(diff)[:2500])
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--full", action="store_true", help="include the longer computations")
+    parser.add_argument("--only", help="restrict to a path substring, including extended checks")
+    args = parser.parse_args()
+    jobs = quick + extended if args.full or args.only else quick
+    if args.only:
+        jobs = [j for j in jobs if args.only in f"{j[0]}/{j[1] or j[2][0]}"]
+        if not jobs:
+            parser.error("no matching check")
+    for job in jobs:
+        run(*job)
+    print(f"Passed {len(jobs)} groups of finite checks.")

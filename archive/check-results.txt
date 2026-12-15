@@ -1,0 +1,28 @@
+dim  4   first central rank           1   predicted C_n  1/2   OK
+dim  6   first central rank          -8   predicted C_n -1/2   OK
+dim  8   first central rank         -12   predicted C_n  1/2   OK
+dim 10   first central rank          48   predicted C_n -1/2   OK
+dim 12   first central rank          80   predicted C_n  1/2   OK
+dim 14   first central rank        -256   predicted C_n -1/2   OK
+dim 16   first central rank        -448   predicted C_n  1/2   OK
+dim 18   first central rank        1280   predicted C_n -1/2   OK
+dim 20   first central rank        2304   predicted C_n  1/2   OK
+dim 22   first central rank       -6144   predicted C_n -1/2   OK
+dim 24   first central rank      -11264   predicted C_n  1/2   OK
+dim 26   first central rank       28672   predicted C_n -1/2   OK
+dim 28   first central rank       53248   predicted C_n  1/2   OK
+dim 30   first central rank     -131072   predicted C_n -1/2   OK
+dim 32   first central rank     -245760   predicted C_n  1/2   OK
+dim 34   first central rank      589824   predicted C_n -1/2   OK
+dim 36   first central rank     1114112   predicted C_n  1/2   OK
+dim 38   first central rank    -2621440   predicted C_n -1/2   OK
+dim 40   first central rank    -4980736   predicted C_n  1/2   OK
+dim 42   first central rank    11534336   predicted C_n -1/2   OK
+dim 44   first central rank    22020096   predicted C_n  1/2   OK
+dim 46   first central rank   -50331648   predicted C_n -1/2   OK
+dim 48   first central rank   -96468992   predicted C_n  1/2   OK
+Exact finite checks passed for 2 <= n <= 24.
+2 labels, 1 reversal words passed
+3 labels, 2 reversal words passed
+4 labels, 16 reversal words passed
+5 labels, 768 reversal words passed

@@ -1,0 +1,20 @@
+V5 root Gram [[2, 5, 5, 7], [5, 2, 3, 10], [5, 3, 2, 5], [7, 10, 5, 2]]
+V22 root Gram [[2, 7, 8, 18], [7, 2, 4, 13], [8, 4, 2, 4], [18, 13, 4, 2]]
+Trace and squarefree congruence checks passed.
+IG(2,6) projected antipodal classes [{(-2, 1): 1, (-1, 1): -6, (0, 1): 15, (1, 2): -15}, {(-1, 2): 1, (0, 2): -6, (1, 2): 15}, {(0, 3): 1}]
+IG(2,6) exterior ranks 5,5 and cyclic Euler pairing passed.
+IG(2,8) exterior ranks 10,11 and cyclic Euler pairing passed.
+IG(2,10) exterior ranks 18,18 and cyclic Euler pairing passed.
+IG(2,12) exterior ranks 27,28 and cyclic Euler pairing passed.
+IG(2,14) exterior ranks 39,39 and cyclic Euler pairing passed.
+IG(2,16) exterior ranks 52,53 and cyclic Euler pairing passed.
+IG(2,18) exterior ranks 68,68 and cyclic Euler pairing passed.
+IG(2,20) exterior ranks 85,86 and cyclic Euler pairing passed.
+IG(2,22) exterior ranks 105,105 and cyclic Euler pairing passed.
+IG(2,24) exterior ranks 126,127 and cyclic Euler pairing passed.
+Quadric winding and label tests passed for all odd dimensions 3 through 101.
+LG spectral criterion checked exactly for 1 <= n <= 13.
+b = 1 2y = -1 truncated imaginary parts at R, r, -r = [1716416, -460215, -136650304]
+b = 0 2y = 1 truncated imaginary parts at R, r, -r = [1716419, -460246, -136650293]
+b = 0 2y = -1 truncated imaginary parts at R, r, -r = [3432835, -920462, -273300598]
+LG(3,6) exact checks passed.

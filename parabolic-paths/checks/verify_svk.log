@@ -1,0 +1,22 @@
+G2 12 SVK coordinates of Steinberg lines, non-diagonal upper/lower 7 12
+G2 1 rank 6 crossings 11 9
+   geometric permutation (one-based) 4 5 2 3 6 1
+G2 2 rank 6 crossings 11 7
+   geometric permutation (one-based) 3 4 2 5 6 1
+G2 12 rank 12 crossings 46 14
+   geometric permutation (one-based) 4 5 2 3 6 1 9 8 10 11 7 12
+C3 48 SVK coordinates of Steinberg lines, non-diagonal upper/lower 47 138
+C3 1 rank 6 crossings 8 13
+   geometric permutation (one-based) 5 4 6 3 2 1
+C3 2 rank 12 crossings 41 26
+   geometric permutation (one-based) 7 5 4 9 8 3 2 1 10 6 11 12
+C3 3 rank 8 crossings 11 25
+   geometric permutation (one-based) 7 5 8 6 4 3 2 1
+C3 12 rank 24 crossings 140 159
+   geometric permutation (one-based) 19 17 7 16 4 21 20 15 14 13 2 9 22 18 1 23 5 24 8 3 10 6 11 12
+C3 13 rank 24 crossings 116 154
+   geometric permutation (one-based) 15 13 7 5 16 14 6 23 21 12 11 8 22 19 10 9 20 24 4 3 2 1 18 17
+C3 23 rank 24 crossings 127 148
+   geometric permutation (one-based) 19 7 17 5 16 4 21 20 9 15 8 14 6 13 22 18 3 2 23 10 24 11 12 1
+C3 123 rank 48 crossings 468 652
+   geometric permutation (one-based) 43 19 41 31 17 40 28 7 16 4 45 44 21 39 20 38 18 37 8 26 33 46 42 9 15 14 25 47 29 10 5 22 48 32 23 3 11 24 6 13 2 27 34 30 35 12 36 1

@@ -1,0 +1,1208 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!45!black]{hyperref}
+\raggedbottom
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\Gr}{\operatorname{Gr}}
+\newcommand{\Fl}{\operatorname{Fl}}
+\newcommand{\ev}{\operatorname{ev}}
+\newcommand{\st}{\operatorname{st}}
+\newcommand{\ch}{\operatorname{ch}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{\texttt{arXiv:#1}}}
+\newcommand{\Db}{D^{\rm b}}
+\newcommand{\vir}{\mathrm{vir}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\RHom}{\operatorname{RHom}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\Ch}{\operatorname{Ch}}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\IG}{\operatorname{IG}}
+\title{Which logarithmic lifts connect on a symplectic flag?\\[4pt]
+\large Euler determinants, adjacent mutations and two parabolic projections}
+\author{Research draft for Christopher D. Long}
+\date{15 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Consider the flag of line-bundle classes on $\mathrm{IFl}(1,2;2n)$
+obtained by ordering the two projective-bundle windows from the centre outwards.
+We compute exactly when every prefix has unimodular Euler pairing after
+intersection with both parabolic pullbacks. The admissible twists form an
+interval of $n+2$ integers. In every rank, consecutive admissible flags
+are joined by a shortest sequence of adjacent mutations. Each change on
+either restriction is itself a single mutation. A triangular comparison with Kuznetsov's collection gives
+exceptional realizations of all admissible first blocks and their
+restrictions in every rank. In ranks two through seven
+we give exact certificates connecting the entire interval to the
+Samokhin--van der Kallen reference while maintaining compatibility on
+all parabolics of the complete flag. The identification of the input
+flags with a quantum chamber is a separate analytic input.
+\end{abstract}
+
+\section{The flags and the question}
+
+Fix $N=2n\ge4$ and a symplectic vector space $\CC^N$. Write
+\[
+ \PP^{N-1}\xleftarrow{\ p\ }Y=\mathrm{IFl}(1,2;N)
+          \xrightarrow{\ q\ } Z=\IG(2,N)
+\]
+for the two projections. With $L\subset\mathcal U$ the tautological flag, put
+\[
+ x=[L^\vee],\qquad d=[(\mathcal U/L)^\vee],\qquad
+ y=xd,\qquad T=x+d,\qquad R=\ZZ[x]/(x-1)^N .
+\]
+On $K_0(Y)$ use the integral Euler pairing
+$\chi(A,B)=\chi(Y,A^\vee B)$. All our varieties are cellular and the
+lattices are torsion free. Pullbacks are split injections preserving the
+form, since the fibers have structure sheaf cohomology concentrated
+in degree zero and of dimension one. In particular $R=p^*K_0(\PP^{N-1})$.
+For even $s$ put $J_s=(0,1,-1,2,-2,\ldots,s/2)$, taking the positive
+member first at equal absolute value and omitting $-s/2$.
+Write $V(m)$ for the complete flag of successive spans of
+\begin{equation}\label{sp:raw}
+             x^{m+i}d^j,\qquad j\in J_{N-2},\quad i\in J_N
+                \quad (i\text{ varies fastest}),\qquad m\in\ZZ .
+\end{equation}
+We always take the integral saturation of a span. A restriction
+intersects every prefix with the specified pullback and suppresses
+repetitions. A flag is \emph{admissible} when the Euler determinant
+of each prefix on the variety and on every parabolic restriction is
+$+1$, with the empty determinant equal to one. For $Y$ the only
+nontrivial proper tests are $p$ and $q$. We call a path \emph{elementary}
+if each step is an adjacent mutation on the ambient flag and on every
+restriction it is either constant or one adjacent mutation. This
+condition is on flags of classes. The realizing mutations on separate
+quotients need not come from applying a projection functor to the same
+triangle.
+
+Each flag \eqref{sp:raw} by itself has a full exceptional realization.
+Indeed $p$ is the projective bundle of lines in $L^\perp/L$, of rank
+$N-2$. The increasing orders of the two intervals of exponents give
+the projective bundle collection \cite{Orl}. To prescribe a permutation
+of its original classes at the level of flags, successively move the
+chosen next member left by right mutations, retaining that member.
+A changed column differs from its original by earlier columns, up to
+sign. Thus all prefix spans are as prescribed, including during each
+move. This also proves that each subset of the original basis has
+Euler determinant one.
+
+\paragraph{Main conclusions.}
+Theorem~\ref{sp:wind} determines the precise interval of admissible
+$m$. Theorem~\ref{sp:toggle} joins its members by elementary paths.
+Theorem~\ref{sp:planezero} and Corollary~\ref{sp:exist}
+give categorical realizations throughout the interval in every rank.
+Thus one successful connection from a specified reference to
+\emph{any} member suffices for the entire interval. Theorem~\ref{sp:finite}
+supplies such a connection for $2\le n\le7$ with the reference of
+\cite{SVK}. All claims about the Euler lattice and mutations are
+independent of the proposed analytic interpretation.
+
+\paragraph{The marking.}
+In the convention of \cite{GGI}, with $h=c_1(L^\vee)$ and divisor
+logarithm $D$, the factor $\exp(-D)\widehat\Gamma\Ch(v)$ in the
+calibration gives $s_{x^m v}(D+2\pi i m h)=s_v(D)$. Here
+$\Ch$ includes the powers of $2\pi i$.
+The companion draft \cite[\S4]{Paths} identifies \eqref{sp:raw} at the
+small parameters $(\varepsilon^N,1)$ for $h,c_1((\mathcal U/L)^\vee)$,
+starting at real logarithms with a sufficiently small fixed positive
+inverse angle and then taking $\varepsilon>0$ sufficiently small.
+We use that identification only to interpret these results for Gamma
+flags. The two smaller systems are tested by lattice intersection.
+Their own asymptotic bases require separate comparisons.
+\section{Exactly which windings pass the determinant test?}
+\label{sec:spwind}
+Put $r=N-2$. In the notation of \eqref{sp:raw}, the following
+criterion concerns both proper positive-dimensional quotients of $Y$.
+It is numerical. To deduce categorical realizability one still
+needs a categorical realization in a starting chamber and a way
+of transporting it.
+
+\begin{theorem}\label{sp:wind}
+Every saturated prefix intersection of $V(m)$ with each of
+$p^*K_0(\PP^{N-1})$ and $q^*K_0(Z)$ has Euler determinant $+1$
+if and only if
+\[
+   -\lfloor n/2\rfloor-1\ \le m\le\ \lceil n/2\rceil.
+\]
+\end{theorem}
+
+We compute the Euler form for adding one row of the flag.
+Write $U=q^*K_0(Z)$, and put
+\[
+ F_0=0,\qquad F_k=U\cap\bigoplus_{v=0}^{k-1}R d^v,\qquad
+ a_k=\begin{cases}0&k<n,\\-1&k\ge n,\end{cases}
+ \quad 1\le k\le r.
+\]
+Let $h(t)=\binom{N-1+t}{N-1}$ with polynomial binomial
+coefficients. On any consecutive index set of size at most $N$
+denote by $H$ the upper unitriangular matrix $(h(v-u))_{u,v}$.
+An interval has length equal to its number of integer points. We index coordinate vectors $e_s$ from zero, even when the first
+exponent is $-1$.
+
+\begin{lemma}\label{sp:row}
+Taking the coefficient of $d^{k-1}$ identifies $F_k/F_{k-1}$
+integrally with
+\[
+ W_k=\ZZ\langle x^{a_k},\ldots,x^{k-1}\rangle.
+\]
+All $F_k$ have Euler determinant $+1$. After eliminating $F_{k-1}$
+by a Schur complement, the Euler matrix on $W_k$ in the displayed
+basis is
+\[
+ C_k=\begin{cases}
+ H&k<n,\\
+ H+e_0 e_{2k-N+2}^{\mathsf T}& k\ge n.
+ \end{cases}
+\]
+\end{lemma}
+
+\begin{proof}
+We use classes indexed by $-1\le j<i\le r$,
+\[
+ S_{ij}=\frac{x^i d^j-x^j d^i}{x-d}
+       =\big(q_*(x^{-j}d^{1-i})\big)^\vee .
+\]
+The displayed quotient denotes a Laurent polynomial. The identity is the
+rank-two projective bundle formula, and we identify classes on
+$Z$ with their pullbacks. Extend $S_{ij}$ by antisymmetry.
+For $f=\sum_{v=0}^{r-1} f_v d^v$ in $U$, projective bundle
+vanishing along $p$ gives, for $1\le i\le r$,
+\begin{equation}\label{sp:test}
+ \chi(S_{ij},f)=\chi_Y(x^j d^{i-1},f),\qquad
+ \chi(S_{ij},f)=\chi_{\PP^{N-1}}(x^j,f_{i-1})
+ \quad\text{if } f_v=0\text{ for }v\ge i.
+\end{equation}
+Indeed the powers $d^{-1},\ldots,d^{1-r}$ have zero pushforward.
+For $k\ge n-1$, let $D_{>k}$ be the span of $S_{ij}$ for
+$i>k$, $-1\le j<i$. Then $F_k$ is exactly its right orthogonal,
+meaning $\chi(D_{>k},F_k)=0$ with equality of $F_k$ and the full
+solution lattice. To see the converse, descend in $i$ from $r$ to
+$k+1$. The tests for $-1\le j\le r$ are all available by
+antisymmetry, and $x^{-1},\ldots,x^r$ give a basis of $R$ with
+Euler matrix $H$.
+
+We calculate the Gram matrix of $D_{\ge k}=D_{>k-1}$ for $k\ge n$.
+On $G=\Gr(2,N)$ the analogous $S_{ij}$ are the images of
+$X_i\wedge X_j$ under the map
+$\bigwedge^2 R\to K_0(G)$, $X_s=x^s$.
+Indeed the pushforward expression above on the ordinary flag
+variety factors through $R$ in both variables.
+Both tautological roots there satisfy $(X-1)^N=0$, by the
+projective space relation and the rank-two root exchange.
+On $G$ the Gram matrix is the exterior square of $H$,
+\[
+ \chi_G(S_{ij},S_{ab})=h(a-i)h(b-j)-h(b-i)h(a-j).
+\]
+For completeness, expand $S_{ab}$ as
+$\sum_{v=b}^{a-1}x^{a+b-1-v}d^v$. The ordinary flag over projective
+space has pushforward $d^s\mapsto h(s)-x h(s-1)$
+for $s\ge 2-N$ by the tautological sequence and projective bundle
+vanishing. Applying this to $x^{-j}d^{1-i}S_{ab}$ telescopes to
+the formula. In lexicographic order of $(i,j)$ this Gram matrix
+is upper unitriangular.
+
+The isotropic locus is a hyperplane section of $G$ with
+$\OO_G(1)=y$. Thus its Euler matrix on the indicated classes is
+obtained by applying $1-y^{-1}$ in the second variable before
+pairing on $G$. Multiplication by $y^{-1}$ is induced by
+$\bigwedge^2 M$, $M X_s=X_{s-1}$. Write $P_k$ for coordinate
+projection onto pairs with $i\ge k$ and put
+$B_k=P_k(\bigwedge^2 M)|_{\im P_k}$. The Gram matrix on
+$D_{\ge k}$ is therefore
+\[
+  L_k=G_k(1-B_k),
+\]
+where $G_k$ is the principal submatrix of the ordinary Gram
+matrix on these pairs. Pairs discarded by $P_k$ pair to zero
+against the retained rows by triangularity.
+
+Here $B_k$ is nilpotent. Each step decreases both indices by one,
+except that an index $-1$ is replaced using
+\begin{equation}\label{sp:wrap}
+ X_{-2}=-\sum_{v=-1}^{N-2}(-1)^v\binom N{v+2} X_v .
+\end{equation}
+Follow a nonzero term. Until a replacement index is at least $k$,
+the larger index decreases at every step. At such a replacement
+both new indices are at least $k-1$. They both fall below $k$
+within $N-1-k<k$ further steps, before a new replacement is
+possible. This proves nilpotence, so $\det L_k=1$.
+
+The rank of $U$ is $Nr/2$, by the two projective bundle formulas.
+For $k=n-1$ the classes $S_{ij}$ with $1\le i\le k$,
+$0\le j<i$ lie in $F_k$ and have upper unitriangular pairing
+by \eqref{sp:test}. Their number plus the number in $D_{>k}$
+is $Nr/2$. Together they have determinant one and therefore
+form an integral basis of $U$. This proves the lemma through
+$k=n-1$ by successive leading coefficients. For every $k\ge n$
+the same orthogonality description gives
+$\rk F_k-\rk F_{k-1}=k+1$. The unimodular lattice $D_{>k}$
+splits off from $U$ with complementary summand $F_k$, so
+$\det\chi|_{F_k}=1$.
+By \eqref{sp:test} and antisymmetry, $f_{k-1}$ for $f\in F_k$
+is right orthogonal to $x^k,\ldots,x^r$, hence lies in $W_k$.
+Each element of $W_k$ occurs. Indeed the functionals
+$\chi(S_{kj},-)$ for $-1\le j<k$ map $F_k$ onto $\ZZ^{k+1}$,
+since one can prescribe these values and zero on $D_{>k}$
+using $L_k^{-1}$ in $D_{\ge k}$. Their matrix on $W_k$ is $H$.
+
+It remains to calculate the Schur complement for $k\ge n$.
+Use the basis consisting of a basis of $F_{k-1}$ followed by
+$D_{\ge k}$ in the indicated order. Its Gram matrix is block
+upper triangular with last block $L_k$. Modulo $F_{k-1}$ the
+lifts of the basis of $W_k$ thus have coordinate matrix
+$L_k^{-1}\binom H0$ in the latter block by \eqref{sp:test}.
+Eliminating $F_{k-1}$ yields
+\[
+ C_k^{\mathsf T}=H^{\mathsf T}(L_k^{-1})_{kk}H
+  = H^{\mathsf T}\left(\sum_{s\ge0} B_k^s\right)_{kk},
+\]
+where $kk$ denotes the block with first index $k$ and we used
+the upper triangularity of $G_k$ with first diagonal block $H$.
+
+A positive-length return to this block is possible only from
+$X_k\wedge X_{-1}$. In \eqref{sp:wrap} the choice $v\ge k$
+produces $X_v\wedge X_{k-1}$ with coefficient
+$(-1)^v\binom N{v+2}$. After $v-k$ further steps this reaches
+$X_k\wedge X_{2k-v-1}$ and is discarded on the next step.
+Hence the return column at position $p=2k-v$ has entry
+$(-1)^{p-\tau}\binom N{p-\tau}$ for
+$\tau=2k-N+2\le p\le k$, and zero elsewhere. This is precisely
+$H^{-\mathsf T}e_\tau$ by the binomial series for $(1-z)^N$.
+Substitution gives the asserted correction to $H$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{sp:wind}]
+The first row exhausts $p^*K_0(\PP^{N-1})$. Its prefixes are
+consecutive intervals of powers of $x$ with Euler matrix $H$
+in increasing order. We need only treat $q$.
+
+Consider the first $t$ columns of row $k$, $1\le t\le N$,
+in addition to the preceding complete rows. When $k=2s$,
+tensor by $y^{s-1}$. When $k=2s+1$, first dualize and then
+tensor by $y^s$. These operations preserve $U$ and preserve
+Euler determinants, since duality transposes the pairing.
+The preceding rows now span $\bigoplus_{v=0}^{k-2}R d^v$,
+and the partial row is $d^{k-1}$ times the lattice of monomials
+with exponents in an interval $I=[l,u]$. Its successive exponents
+are
+\[
+ \begin{cases}
+ c+i,\quad c=s+m-1,&k=2s,\\
+ c-i,\quad c=s-m,&k=2s+1,
+ \end{cases}
+ \qquad i\text{ in the first } t\text{ positions of }J_N.
+\]
+All these spans are saturated by the projective bundle formula.
+By Lemma~\ref{sp:row} the requested determinant is the determinant
+of $C_k$ restricted to
+\[
+ W_k\cap\ZZ\langle x^j:j\in I\rangle.
+\]
+Write $[a,b]=[a_k,k-1]$ for the interval of $W_k$.
+
+If the smallest interval containing both intervals has length at
+most $N$, this intersection is spanned by the common monomials
+and has determinant one. Otherwise one endpoint has passed
+the opposite endpoint of $[a,b]$ by at least $N$. We record
+the calculation when $u\ge a+N$ and $l\le b+1$.
+Put $d_0=l-a>0$, $s_0=u-a-N+1$, so $1\le s_0\le d_0$.
+Besides the common monomials with exponents $l,\ldots,b$,
+the intersection has a basis given by the coefficients in degrees
+$a,\ldots,l-1$ of
+\[
+ x^{a+j}(1-x)^N,\qquad 0\le j<s_0.
+\]
+Indeed all relations on the union interval $[a,u]$ are generated
+integrally by these polynomials before truncation, by monic
+division. The truncated columns have unit triangular initial
+minor. They are the first $s_0$ columns of $H_{d_0}^{-\mathsf T}$,
+where a subscript specifies matrix size. In the ordinary form
+$H_{d_0}$ the induced determinant is one, since
+$H_{d_0}^{-1}H_{d_0}H_{d_0}^{-\mathsf T}=H_{d_0}^{-\mathsf T}$.
+The common monomials form the other diagonal block by
+triangularity. This argument works unchanged for $C_k$ whenever
+$k<n$ or $d_0\le\tau=2k-N+2$, because the correction is then
+absent from the first block.
+For $l\le b-N$ and $u\ge a$ the reflected argument always works.
+In fact the common monomials contain the first coordinate, the
+remaining tail has ordinary form, and reversing order just
+transposes the ordinary form.
+
+Set $z=2m$ for even $k$ and $z=-2m$ for odd $k$. Assume first
+that $-\lfloor n/2\rfloor-1\le m\le\lceil n/2\rceil$.
+The starting exponent $c$ lies strictly between $b-N$ and $a+N$
+by the displayed formulas for $c$. When the right endpoint first
+reaches $a+N$, if it does so, the left endpoint satisfies
+\[
+ l-a=k+z-N-1-2a.
+\]
+This follows because $l+u=2c+1$ at a rightward step for even $k$
+and $l+u=2c$ at a rightward step for odd $k$.
+For $k<n$ the bound $z\le N$ gives $l-a\le k-1$.
+For $k\ge n$ the bound $z\le k+1$ follows by parity from
+the assumed interval, so $l-a\le 2k-N+2\le k$.
+Subsequent left endpoints only decrease.
+When the left endpoint first reaches $b-N$, the right endpoint
+is $u=z+N-1$ by the analogous step formulas. This is at least
+$a$ for $n\ge3$ since $z\ge -2\lfloor n/2\rfloor-2$.
+For $n=2$ the same bound $u\ge a$ follows separately for each
+parity. Thus the preceding intersection calculation proves
+sufficiency.
+
+For necessity take $n=2$ first. The second row has
+$W_2=\langle x^{-1},1,x\rangle$ with $\tau=2$.
+For $m\ne -1,0$ its first two entries intersect $W_2$ in the
+primitive line spanned by
+\[
+ \frac{(m+2)x^m-(m-1)x^{m+1}}{\gcd(m-1,3)}.
+\]
+Indeed membership requires the coefficient of $(x-1)^3$ after
+multiplication by $x$ to vanish. Expanding the numerator in the
+displayed basis of $W_2$ gives coefficients
+$m(m-1)/2,\ (m+2)(1-m),\ (m+1)(m+2)/2$.
+Evaluating $C_2$ gives
+\[
+ \frac{(m(m+1)-5)^2+27}{4\gcd(m-1,3)^2}.
+\]
+For $m\ge2$ or $m\le-3$ this exceeds one. Indeed at $m=2,-3$
+it equals seven, and farther out the numerator exceeds $36$.
+
+Now let $n\ge3$. In row two at $t=N-1$ a vector $A+Bx$ of
+$W_2$ lies in the intersection precisely when
+\[
+ A\binom{n-1-m}{N-1}+B\binom{n-m}{N-1}=0.
+\]
+This follows by multiplying by $x^{n-1-m}$ and taking the
+coefficient of $(x-1)^{N-1}$. For $m\ge n+2$ and $m\le -n-1$
+a primitive vector has coordinates
+$(m-n,-(m+n-1))/\gcd(m-n,N-1)$. Its value under $H$ is
+\[
+ \frac{(N-1)^2-(N-2)(m-n)(m+n-1)}{\gcd(m-n,N-1)^2}<0.
+\]
+The numerator is symmetric under $m\mapsto1-m$ and is $5-4n^2$
+at $m=n+2$. This recovers the outer obstruction of \cite[\S4]{Paths}.
+
+For $\lceil n/2\rceil<m\le n$ take the smallest even $k\ge n$.
+For $-n\le m<-\lfloor n/2\rfloor-1$ take the smallest odd
+$k\ge n$. In either case $k\le r$ and $k+1<z\le N$.
+At the first $u=a+N=N-1$ we have
+\[
+ \tau<d_0=k+z+1-N\le k+1,\qquad s_0=1.
+\]
+This step exists since $c<N-1$ and the indicated interval has
+length $N+1-d_0$ between $1$ and $N$, even for even $k$ and
+odd for odd $k$. The single truncated column has entries
+$(-1)^j\binom Nj$ for $0\le j<d_0$. Since $\tau$ is even, its
+Euler determinant, including the correction, is
+$1+\binom N\tau>1$.
+
+Finally let $m=n+1$. In row $k=3$ one has $c=-n$.
+For $n\ge4$ take $t=N-2$, so $I=[1-N,-2]$ and $[a,b]=[0,2]$.
+A polynomial $A+Bx+Cx^2$ lies in the intersection precisely when
+the coefficients of $(x-1)^{N-2}$ and $(x-1)^{N-1}$ vanish
+in $x^{N-1}(A+Bx+Cx^2)$ modulo $(x-1)^N$. These two independent
+equations have solution line generated over $\QQ$ by
+\[
+ (A,B,C)=(N(N+1),-4(N+1),6).
+\]
+Its value under $H$ is $-4(2N^2-2N-13)<0$, so the primitive
+generator also has negative value. For $n=3$ take $t=3$,
+so $I=[-4,-2]$ and $[a,b]=[-1,2]$. The unique relation on
+the union gives the primitive column $(-20,15,-6,1)^{\mathsf T}$
+in $W_3$, of value $121$ under $C_3$. This exhausts the windings.
+\end{proof}
+
+\section{A shortest path between consecutive windings}
+
+We give an integral criterion for a single mutation. A complete flag
+with all prefix determinants one has a unique adapted semiorthonormal
+basis up to signs. Indeed, correct each lift of a quotient generator
+by the preceding basis so that it pairs to zero against all preceding
+entries in the second slot. Unimodularity makes the correction integral
+and the ratio of successive determinants gives square one.
+
+\begin{lemma}\label{lem:swap}
+Suppose two such flags differ only at rank $j$.
+Modulo the common lattice of rank $j-1$, suppose the two lines
+at rank $j$ generate the whole lattice of rank two supplied by
+rank $j+1$. Then the change is a single mutation, up to signs.
+\end{lemma}
+\begin{proof}
+Take the old adapted pair $u,v$ after correcting against the
+common prefix and put $c=\chi(u,v)$. The new first member can be
+written $v+a u$ after a sign, by the generation hypothesis.
+Its square is $1+a(a+c)$. Thus $a=0$ or $a=-c$, giving respectively
+the pairs $(v,u-cv)$ and $(v-cu,u)$ up to signs. These are the right
+and left mutation formulas. Uniqueness supplies the remaining classes.
+If the old basis comes from a full exceptional collection, the usual
+mutation triangle realizes the step.
+\end{proof}
+
+\begin{theorem}\label{sp:toggle}
+In every rank $n\ge2$, if $m$ and $m+1$ are admissible then the
+elementary distance from $V(m)$ to $V(m+1)$ is
+\[
+                         (N-2)(N-1).
+\]
+More generally, the distance between two admissible windings
+whose difference has absolute value $h\le n$ is exactly
+$h(N-2)(N-1)$. Consequently all admissible windings form one connected set in the
+graph of admissible flags. They admit paths using just prefixes of
+admissible windings.
+\end{theorem}
+\begin{proof}
+The complete rows of \eqref{sp:raw} are independent of $m$ as
+subspaces. Within a row the exponents of a prefix of length $t$ form
+\[
+ I_t(m)=[m-\lfloor(t-1)/2\rfloor,\ m+\lfloor t/2\rfloor].
+\]
+First change all odd $t<N$ to $I_t(m+1)$, then all even $t<N$.
+At each change the common predecessor corresponds to the overlap of
+the two intervals, and the common successor to their union. This is
+immediate from the two endpoints, including $t=1$ with empty overlap.
+For $t=N-1$ the union is $I_N(m)$, a basis of the whole row.
+Thus each change exchanges two extreme monomials modulo the
+overlap, and Lemma~\ref{lem:swap} applies. All intermediate prefixes
+occur at one of the two admissible endpoints.
+
+On $p$ only the first row matters and its steps are the same
+exchanges. For $q$ consider the union interval $[l,u]$ after the
+row transformation in the proof of Theorem~\ref{sp:wind}.
+Write $W=W_k$. The part on the two outer coordinates is the
+image of
+\[
+ W\cap\ZZ\langle x^l,\ldots,x^u\rangle
+       \longrightarrow \ZZ^2,\qquad
+       f\longmapsto (f_l,f_u)
+\]
+where $f_l,f_u$ are coefficients in this interval basis.
+The kernel comes from the common predecessor, after taking the
+quotient by the preceding complete rows on $q$.
+Only an image of rank two can change the restricted flag. In that
+case we claim that the image contains at least one standard coordinate
+vector. If the two intervals fit inside $N$ consecutive exponents,
+both extreme monomials must belong to $W$ by the common monomial
+description. In a right overrun the sufficiency estimates give
+$l\in[a,b]$, and in a left overrun $u\in[a,b]$. Indeed the union
+is the successor prefix at one of the two admissible windings.
+Thus one extreme monomial still belongs to $W$.
+Any rank-two subgroup of $\ZZ^2$ containing one standard vector
+splits as the sum of its two axis intersections, by subtraction.
+These intersections are precisely the old and new lines, so
+Lemma~\ref{lem:swap} again applies. This last argument avoids
+assuming that a path by single mutations upstairs automatically
+restricts to single mutations.
+
+There are $N-1$ changes per row. For every $t<N$ the two spans
+differ, since the union is part of a consecutive basis. A single
+adjacent mutation changes at most one rank. This proves optimality
+even if the restrictions are ignored.
+
+For the stronger distance claim work first with rational flags in
+one row. A single change at rank $j$ can change the inversion
+number of the relative position with a fixed flag by at most one.
+Indeed the two successive jump indices against the fixed flag at
+positions $j,j+1$ can only be exchanged or retained. For a sequence
+of changes at specified ranks relative to the initial flag, if the
+current pair of jump indices is increasing, the change necessarily
+exchanges them. In the two-dimensional quotient the initial filtration
+selects a unique first line with the smaller index, and the old flag
+already uses it. Here jump indices are the first filtration indices
+at which a new quotient dimension appears.
+
+One pass swaps positions $(1,2),(3,4),\ldots,(N-1,N)$ and then
+$(2,3),(4,5),\ldots,(N-2,N-1)$. On $N=2n$ labels, $n$ passes
+give reversal. Indeed the permutation sending each label to its
+next position is the cycle
+$(1,3,\ldots,N-1,N,N-2,\ldots,2)$, whose half-turn is reversal.
+The total number of swaps is $n(N-1)=\binom N2$, so each swap
+increases inversion number. The jump-index argument applies to
+every initial segment, even if the row basis changes between
+passes. For several rows the initial and final flags share the
+complete-row boundaries, so their relative permutation is the
+direct sum of the row permutations. Its inversion number is the
+claimed lower bound even for paths leaving those boundaries.
+The constructed path realizes it. For the extreme two windings
+at difference $n+1$ this argument gives no optimality assertion.
+\end{proof}
+
+\paragraph{Example.}
+In type $C_4$ the six admissible choices are $-3,-2,-1,0,1,2$.
+Each successive pair is at distance $42$ on $Y$.
+In type $C_6$ there are eight choices from $-4$ to $3$, with
+distance $110$ between neighbours. The first failing positive
+choice $m=4$ in type $C_6$ already has determinant $67$ at rank
+$70$ of the ambient flag.
+\begin{proposition}\label{prop:extreme}
+Write $D$ for the elementary distance between the two extreme
+admissible flags on $Y$.
+Then
+\[
+ (N-2)\left[\binom N2+n\right]\le D
+ \le (N-2)(n+1)(N-1).
+\]
+In particular the rational inversion bound is strictly too small.
+\end{proposition}
+\begin{proof}
+Work relative to an adapted integral basis of the initial flag.
+Eliminate each successive column of a current adapted basis over
+$\QQ$ using preceding columns, with last nonzero coordinate as
+pivot. More explicitly, kill all previous pivot coordinates in
+decreasing row order. The new pivot is its jump label. Record the
+absolute value $\lambda_i$ of the pivot at each label $i$. Initially
+all are one. Signs and earlier column additions do not affect these
+numbers.
+
+An elementary change at adjacent columns $A,B$ gives first
+column $\pm(B+aA)$ modulo preceding columns, $a\in\ZZ$, and
+preserves their exterior product up to sign there. If the labels
+$i,j$ are increasing, they exchange and the two numbers stay
+with their labels. The same holds if $i>j$ and the coefficient
+of the first vector in the new combination is zero after reducing
+$B$ against $A$. For clarity, in the decreasing case use
+$B_0=B-bA$ after clearing the pivot of $A$, with $b$ possibly
+rational. The first column is then $\pm(B_0+(a+b)A)$ modulo
+earlier columns. If $a+b\ne0$ the labels stay fixed and the
+two factors are rescaled by $|a+b|$ and its reciprocal.
+
+Call this last kind of move stationary. A stationary move affects
+at most two pivot values. A move exchanging labels affects no
+values with the labels held fixed. Subsequent columns are
+unaffected since the two-column span is preserved.
+
+The two flags have the same complete-row boundaries. In one row
+combine the initial prefix of length $N-t$ with the final prefix
+of length $t$ for $0<t<N$. Their exponents form $N+1$ consecutive
+integers with the single exponent at zero-based position $N-t$
+removed, since the centres differ by $n+1$. The absolute determinant
+is $\binom Nt$, by the one relation given by $(x-1)^N$.
+The raw and adapted prefix bases give the same determinant, by
+unimodularity. Hence within this row the jump labels are reversed
+and the product of the first $t$ final pivot values is $\binom Nt$.
+The same calculation at $t=N$ gives one. Thus for each within-row
+label $i$ its final value is $i/(N+1-i)$, always different from
+one since $N$ is even. At least $N(N-2)/2$ stationary moves are
+required, in addition to at least $(N-2)\binom N2$ exchanges.
+The upper bound is concatenation.
+\end{proof}
+\begin{proposition}
+For the two extremes, among elementary paths retaining the complete-row
+boundaries the upper bound of Proposition~\ref{prop:extreme} is exact.
+For $n=2$ it is exact without that restriction.
+\end{proposition}
+\begin{proof}
+A path retaining the boundaries acts within the rows. In each row
+the form after eliminating previous rows is the projective-space
+Euler form. Indeed the new vertical exponent is an extreme of a
+consecutive interval of length at most $r$, so one off-diagonal
+block vanishes by the projective bundle formula. This leaves
+the diagonal pairing unchanged.
+
+Write $q=p^e$ for the full power of a prime $p$ dividing $N$, using
+$q$ here only for this integer. Over $\mathbb F_p$ grade the row
+by exponents of $x$ modulo $q$. The relation $(x-1)^N=(x^q-1)^{N/q}$
+is homogeneous. Distinct degrees are orthogonal in both directions.
+Indeed in an increasing consecutive basis the positive differences
+use the series
+$(1-z)^{-N}=(1-z^q)^{-N/q}$, and negative differences give zero.
+The adapted bases at the endpoints are homogeneous of their
+corresponding monomial degrees by successive elimination. Every
+mutation exchanges the two degrees, since a nonzero correction
+modulo $p$ is possible only in equal degrees. A basis vector stays
+nonzero modulo $p$ by unimodularity.
+
+Consequently the permutation obtained by treating every elementary
+move as a transposition of positions must match the initial and
+final exponents modulo each $q$. The Chinese remainder theorem
+determines this matching modulo $N$, hence uniquely in each row.
+It matches by a translation of $n+1$ in exponent labels, up to
+the choice of permutation direction. In contrast, deleting all
+stationary steps gives the reversal of jump labels, which in
+the order $J_N$ is translation by $n$ modulo $N$.
+The quotient of these two permutations is an $N$-cycle.
+Each insertion of a deleted transposition changes the permutation
+by one conjugate transposition. At least $N-1$ stationary steps
+per row are therefore necessary, proving the bound.
+
+For $n=2$ the unrestricted lower and upper bounds are $16$ and $18$.
+To leave the row boundary, a jump from the second row must enter
+the first four positions. This creates a cross-row inversion that
+must later be removed. These two exchanges are additional to
+the within-row reversals and the stationary lower bound, so leaving
+the boundary cannot shorten the path.
+\end{proof}
+\section{The induced two-plane flag in every symplectic rank}
+\label{sec:planezero}
+
+\begin{theorem}\label{sp:planezero}
+For every $n\ge2$, the flag induced by $V(0)$ on
+$q^*K_0(Z)$, with repetitions removed, is realized by mutations
+of Kuznetsov's collection twisted by $1-n$. In particular the
+unshifted flag on $Y$ and both of its proper positive-dimensional
+restrictions are categorically realizable.
+\end{theorem}
+
+\begin{proof}
+First recall the comparison being used. If a semiorthonormal
+basis has coordinate matrix $M$ in an exceptional basis and some
+row and column orders $P,Q$ give
+\begin{equation}\label{eq:svktri}
+ M[P,Q]\ \text{upper triangular with diagonal entries }\pm1,
+\end{equation}
+then the two permuted lists have the same integral prefix flag.
+Sort each list to that order by moving the next chosen label left
+by right mutations. The coordinate flag property in Section~1
+applies on each side, including for a numerical list by the
+same formula on classes. The adapted bases now agree up to signs.
+Undoing the second word on the first collection realizes the
+second list by actual mutations. This argument requires no
+categorical lifts of the individual entries of the second list
+in advance.
+
+We construct a semiorthonormal list on $Z$ with distinct final
+nonzero positions in the raw basis \eqref{sp:raw}. We then give
+a signed triangular comparison with Kuznetsov's collection as in
+\eqref{eq:svktri}. Throughout $r=N-2$, and $\chi_P$ denotes the
+Euler pairing on $\PP^{N-1}$. Use the classes
+\[
+ E_{s,t}=[\operatorname{Sym}^{t-s}\mathcal U^\vee(s)]
+       =\sum_{h=s}^t x^{s+t-h}d^h,\qquad s\le t .
+\]
+Suppress pullbacks. The rank-two projective bundle formula gives
+$q_*(x^t d^s)=E_{s,t}$ and $q_*(x^{-s}d^{-t})=E_{s,t}^\vee$.
+Consequently for any class $f$ from $Z$,
+\begin{equation}\label{sp:planetest}
+ \chi(E_{s,t},f)=\chi_Y(x^s d^t,f),\qquad
+ \chi(f,E_{s,t})=\chi_Y(f,x^t d^s).
+\end{equation}
+Along $p$ the powers $d^{-1},\ldots,d^{1-r}$ have zero
+pushforward, while $p_*d^{-r}=-1$ since $r$ is even and the
+bundle $L^\perp/L$ has trivial determinant.
+
+Write $c_h=(-1)^h\binom Nh$ and set
+\[
+ D_i=\sum_{h=0}^{\max(0,-2i)}c_h x^{i+h}.
+\]
+These are the semiorthonormal columns in order $J_N$ for $x^i$.
+Indeed $\chi_P(x^u,x^v)=\binom{N-1+v-u}{N-1}$, and convolution
+of $(1-z)^N$ with $(1-z)^{-N}$ gives orthogonality for $i<0$.
+In subsequent projections to the left orthogonal of a preceding
+list we subtract its integral combinations so the new column
+pairs to zero against each predecessor.
+
+\paragraph{Positions of the columns.}
+Construct the list in the order of \eqref{sp:raw}, using the
+following positions $(i,j)$. Within each interval for $i$ retain
+the order of $J_N$.
+\[
+\begin{array}{c|c|c}
+ j &\text{ordinary }i&\text{additional }i\\\hline
+ 0&0&\text{none}\\
+ b,\quad 1\le b\le n-1&1-b\le i\le b&-b\quad(2b\ge n)\\
+ -b,\quad 1\le b\le n-2&-b\le i\le b&b+1\quad(2b+1\ge n)
+\end{array}
+\]
+Thus the $k$th row has $k+\mathbf{1}_{k\ge n}$ columns, totaling
+$Nr/2=\rk K_0(Z)$ by the two projective bundle formulas. The
+initial column is $1$. Previous rows refer to earlier values of
+$j$ in $J_r$.
+
+\paragraph{A formula for the additional columns.}
+In this construction $a$ and $b$ are the endpoints of the
+current interval of vertical exponents, including the row
+being constructed. We use the formula only when $b\le n-2$
+and $a=-b$ or $a=1-b$. Set
+\[
+ t=a+r,\qquad l=t-b-1,\qquad
+ \Psi_s=\sum_{0\le u\le v\le l} c_{v-u} E_{s-u,t-v},
+ \qquad s\le b+1,\quad s-l>a .
+\]
+Here $l\ge0$. The indices satisfy $s-u\le b+1\le t-v$.
+In the projective bundle basis along $p$, $\Psi_s$ has vertical
+support in $[a,b]$, with coefficient $-x^s$ on $d^a$.
+Indeed
+\[
+ C(z)=\frac{(1-z)^N}{(1-xz)(1-x^{-1}z)}
+    =\sum_{h=0}^r(-1)^h[\Lambda^h(L^\perp/L)]z^h
+\]
+satisfies $C(d^{-1})=0$. For $0\le h\le l$ the coefficient
+of $d^{t-h}$ in the defining sum equals
+\[
+ x^s\sum_{0\le u\le v\le h}c_{v-u} x^{h-v-u}
+     = x^s[z^h]C(z).
+\]
+Subtract $x^s d^t C(d^{-1})$ to get the claimed support and
+coefficient. Moreover, if $f=\sum_{h=a}^b f_h d^h$ comes from $Z$,
+then
+\begin{equation}\label{sp:planetestpsi}
+       \chi(\Psi_s,f)=-\chi_P(x^s,f_a).
+\end{equation}
+In \eqref{sp:planetest} all vertical differences lie from $-r$
+to $-1$, and only $u=v=0$ and $h=a$ give $-r$.
+
+\paragraph{Positive rows before the last.}
+Let $j=b\le n-2$, $b>0$, so $a=1-b$. For ordinary indices put
+\begin{equation}\label{sp:planepos}
+     B_{i,b}=\sum_{h=0}^{\max(0,-2i)} c_h E_{i+h,b}.
+\end{equation}
+The coefficient on $d^b$ is $D_i$. The first identity of
+\eqref{sp:planetest} gives zero against previous rows, and the
+pairing within this list is that of the $D_i$. If $2b\ge n$,
+take $\Psi_{b+1}$ as the additional column. Here $l=r-2b$ and
+$b+1-l>a$. Its square is one by \eqref{sp:planetestpsi}.
+The coefficient $f_a$ in that formula for every preceding column
+is a combination of $x^a,\ldots,x^b$. Indeed rows before
+$j=1-b$ have no such coefficient, the row $1-b$ has these bounds
+by the negative-row construction below (or is the initial row),
+and \eqref{sp:planepos} also has these bounds. Hence this last
+column is left orthogonal to all preceding ones.
+
+We check its precise final position. At $h=l+1$ the coefficient
+calculation for $\Psi_{b+1}$ omits the terms $u=0$ and the terms
+$v=l+1$, $u>0$. After the subtraction above, the coefficient of
+$d^b$ is therefore
+\[
+ -\sum_{v=0}^{l+1}c_v x^{N-b-v}
+ -\sum_{u=1}^{l+1}c_{l+1-u}x^{b+1-u}
+ = D_{-b}-\sum_{u=1}^{l+1}c_{l+1-u}x^{b+1-u}.
+\]
+Here $x^{-b}(1-x)^N=0$ and $c_v=c_{N-v}$. Since $l\le2b-2$,
+only the first term on the right contains $x^{-b}$ and all other
+powers precede it.
+
+\paragraph{Negative rows.}
+Take $j=a=-b$, $1\le b\le n-2$. For $a\le i\le b$ first
+use $E_{a,i}$, projecting it to the left orthogonal of previous
+rows. This is possible since the list so far is semiorthonormal.
+Call the projected class $M_i$. It has coefficient $x^i$ on
+$d^a$, and
+\[
+ \chi(M_i,M_k)=\chi(M_i,E_{a,k})=\chi_P(x^i,x^k)
+\]
+by the second identity of \eqref{sp:planetest}. Set
+\[
+ B_{i,a}=\sum_{h=0}^{\max(0,-2i)} c_h M_{i+h}.
+\]
+Thus the $d^a$ coefficients are $D_i$, and this row is again
+semiorthonormal. If $2b+1\ge n$, append $-\Psi_{b+1}$, for which
+$b+1-l>a$. Its $d^a$ coefficient is $x^{b+1}$, and its
+orthogonalities and square follow from \eqref{sp:planetestpsi}.
+
+\paragraph{Last row.}
+Take $b=n-1$. For $1\le i\le b$ take $E_{i,b}$. For
+$-b\le i\le0$ take $E_{-b,i}$, projecting it to the left
+orthogonal of all preceding columns, including earlier columns
+of this row. Interleave the two rules in the specified $J_N$
+order. In the interval $[1-b,b]$ the coefficient of $d^b$ in
+$E_{-b,i}$ is $-x^i$, since the relation for $d$ replaces
+$d^{-b}$ by $-d^b$ plus lower powers in the interval.
+For $f$ written on this interval one has
+\[
+ \chi(E_{i,b},f)=\chi_P(x^i,f_b)\quad(i>0),\qquad
+ \chi(f,E_{-b,k})=-\chi_P(f_b,x^k)\quad(-b\le k\le0).
+\]
+The first formula proves left orthogonality of each positive
+column to its predecessors and gives its square. For $i\le0$
+the projection changes $-x^i$ only by higher powers, so pairing
+the projected class against $E_{-b,i}$ by the second formula
+gives square one. This also proves the claimed final positions.
+
+We have constructed a full-rank semiorthonormal list. It is an
+integral basis, since its Gram determinant is one. Distinct final
+positions, in increasing order, show that every intersection with
+a raw prefix is spanned integrally by exactly the columns ending
+there or earlier. As a consequence, in a negative row with
+$i-a\ge n$ and $i\le b$ one has $M_i=-\Psi_i$. Indeed
+$i-l>a$ since $i\ge n-b$ and $2b\ge n$. The difference has zero
+coefficient on $d^a$, so lies in the span of the previous rows,
+and both classes are left orthogonal to that span by construction
+and \eqref{sp:planetestpsi}.
+
+\paragraph{Triangular comparison.}
+Kuznetsov's collection \cite[Appendix, (9.10)]{OrderIG}, twisted
+by $1-n$, consists of $E_{s,t}$ in lexicographic order with
+\[
+ 1-n\le s\le n-1,\qquad
+ 0\le t-s\le
+ \begin{cases}n-1&s<0,\\ n-2&s\ge0.\end{cases}
+\]
+Use the following new order on these labels.
+\begin{enumerate}
+\item First take $s+t>0$ and $(0,0)$, by increasing $t$, then
+decreasing $s$.
+\item Then take all other labels, by decreasing $s$, then
+decreasing $t$.
+\end{enumerate}
+The table gives the last nonzero row of each constructed column
+in this order. The entry in that row is a unit. Here $b>0$.
+\[
+\begin{array}{c|l|c}
+ j&\text{condition}&(s,t)\\\hline
+ 0&i=0&(0,0)\\
+ b<n-1& b-i<n &(i,b)\\
+ b<n-1& b-i\ge n &(b+1,i+N-1)\\
+ -b& i+b<n &(-b,i)\\
+ -b& i+b\ge n &(i,r-b)\\
+ n-1&i>0&(i,n-1)\\
+ n-1&i\le0&(1-n,i)
+\end{array}
+\]
+
+For ordinary positive rows with $b-i<n$ the claim follows from
+\eqref{sp:planepos}. If $b-i\ge n$, complete the sum there to
+$h=b-i$ and use
+\[
+ \sum_{h=0}^{b-i}c_h E_{i+h,b}
+   =\sum_{h=0}^{r-b+i} c_h E_{b+1,i+N-1-h}.
+\]
+Indeed writing $Q=\CC^N/\mathcal U$, the left side is
+$(-1)^{b-i}[\Lambda^{b-i}Q](b)$ by the exterior power formula,
+and the right side follows from the same exterior power formula for
+$Q^\vee$, using $r$ even and $\det Q=\OO(1)$.
+All terms added to complete the sum have positive left index and
+right endpoint $b$. All terms used after the replacement are
+in the first part of the order, with the claimed last label.
+
+For each occurrence of $\pm\Psi_s$ the leading label is $(s,t)$
+in its defining formula. Indeed $t-v\ge b+1$ and
+$0\le(t-v)-(s-u)\le t-s\le n-2$, while $2b+1\ge n$.
+Thus all its terms are in the first part of the order, since
+$2(t-v)-(n-2)\ge2(b+1)-(n-2)>0$, and
+$v>0$ gives smaller right endpoint. These occurrences include
+the additional column in each nonfinal row admitting one. In the
+negative row with $i+b\ge n$ we have $i>0$, so $B_{i,-b}=M_i$
+for ordinary indices.
+
+For a negative row with $i+b<n$, let $f=B_{i,-b}$. For any
+Kuznetsov label $(u,v)$ lexicographically preceding $(-b,i)$,
+one has $\chi(f,E_{u,v})=0$. For $u<-b$ this follows from
+vertical vanishing in the second formula of \eqref{sp:planetest},
+as $b\le n-2$ and $u\ge1-n$. For $u=-b$ it follows from
+$\chi_P(D_i,x^v)=0$ for $v<i$. At $(-b,i)$ the pairing is one.
+Upper unitriangularity in the original lexicographic order now
+proves the claim, since the second part reverses the original order and $(-b,i)$ belongs to the second part of
+the new order. The last row with $i\le0$ follows in the same
+way using $-\chi_P(f_b,x^v)$. Its positive columns already
+are the indicated classes.
+
+The labels in the table are distinct. In the first part, labels
+with $t\le n-1$ are immediate. For $t\ge n$ the positive rows
+give $s+t\ge N$, the negative rows $s+t\le N-1$, and within each
+case the formula is injective. In the second part the row $j$
+is recovered from $s$, with $s=1-n$ reserved for the final row.
+Thus the table orders the constructed columns to give exactly
+\eqref{eq:svktri}. Sorting both lists and undoing the second
+sorting realizes the desired ordered classes up to signs by
+mutations of Kuznetsov's collection. One may perform the second
+sorting entirely in the Euler lattice, since only
+semiorthonormality is needed for the calculation. Finally the
+projective-space restriction is already exhausted by $j=0$.
+Its flag comes from sorting the consecutive line bundles, and
+the assertion for $Y$ was explained after \eqref{sp:raw}.
+\end{proof}
+
+\section{Connecting to a reference on the complete flag}
+
+Let $X=\mathrm{Sp}_N/B$. Index parabolic quotients $X_J$ by
+the retained dimensions $J\subseteq\{1,\ldots,n\}$, so that
+$Y=X_{\{1,2\}}$. We use the Samokhin--van der Kallen reference
+\cite[Theorems 14.5 and 14.7]{SVK} on $X$. In that exceptional
+basis each pullback is the coordinate lattice on the Weyl labels
+whose right descents are contained in $J$.
+In particular the intersection for $I,J$ is the lattice for
+$I\cap J$.
+
+
+\begin{corollary}\label{sp:exist}
+For every $n\ge2$ the following conditions are equivalent.
+\begin{enumerate}
+\item $-\lfloor n/2\rfloor-1\le m\le\lceil n/2\rceil$.
+\item There exists a full exceptional collection on $X$ whose
+first block has the pulled back flag $V(m)$ and whose induced
+flag on \emph{every} parabolic quotient admits a full exceptional
+realization.
+\end{enumerate}
+One may choose these collections so that consecutive windings
+are connected by elementary paths on $X$, with the same lengths
+as on $Y$.
+\end{corollary}
+\begin{proof}
+Necessity follows by restricting the first block to $Z$.
+For sufficiency, first sort the compatible reference so that the
+labels for $Y$ precede all others, without changing the orders
+within the two parts. Its first block generates the pullback of
+$\Db(Y)$. Replace it with the pullback of the exceptional
+realization of $V(0)$, which generates the same subcategory.
+This preserves fullness and the orthogonalities with the suffix.
+
+On $X_J$, the sorted reference flag is obtained by deleting all
+other labels. Its first block consists of the labels for
+$X_{\{1,2\}\cap J}$. The restriction of the new flag changes
+only that block, by intersection of coordinate lattices. Replace
+it there by a pullback from the intersection quotient, using
+Theorem~\ref{sp:planezero}, the projective-space construction,
+or $V(0)$ itself, as appropriate. The point case is automatic.
+These replacements realize the prescribed flags independently.
+Apply Theorem~\ref{sp:toggle} inside the block and lift each
+mutation triangle by full faithfulness. On every restriction
+the same argument applies to the intersection quotient, while
+all later prefixes are fixed.
+\end{proof}
+
+The initial replacement of a generating collection by another
+one in the same subcategory is a choice of starting collection.
+By itself it supplies no mutation word between them.
+The next theorem addresses this stronger requirement.
+\begin{theorem}\label{sp:finite}
+For $2\le n\le7$ there is an elementary path from the reference
+on $X$ to an exceptional collection whose first block has flag
+$V(m)$ pulled back from $Y$, with exceptional realizations on
+every parabolic restriction, if and only if
+\[
+                 -\lfloor n/2\rfloor-1\le m\le\lceil n/2\rceil.
+\]
+Here an exceptional realization specifies the ordered classes
+up to sign. The necessity holds in every rank.
+\end{theorem}
+
+\begin{proof}
+A failed determinant on a first block cannot be repaired by its
+suffix. This gives necessity. For sufficiency, move the labels
+of $Y$ to the front, preserving the relative order of each part.
+Every crossing is a right mutation keeping the selected member.
+Every prefix stays coordinate in the original basis. Deleting
+labels gives the corresponding path on each restriction, with
+constant steps suppressed. In a fixed suffix after this sort,
+any change inside the first block is seen on $X_J$ only through
+the restriction to $X_{\{1,2\}\cap J}$. Later prefixes already
+contain the whole first block and remain fixed. Mutations of
+the pulled back objects lift by full faithfulness. Thus we need
+only connect the reference on $Y$ to $V(0)$ and check $p,q$
+throughout. Theorem~\ref{sp:toggle} will then finish.
+
+\paragraph{Coordinates.}
+We spell out the finite computations. Enumerate signed permutations
+by length and then lexicographically by the first reduced word,
+numbering from zero. Read them in reverse order for the exceptional
+basis. Use the negative Borel. In increasing enumeration order let
+\[
+ \lambda_v=\sum_{s_i v<v}\omega_i,\qquad
+ T_v=(D_{v^{-1}w_0}e^{-w_0\lambda_v})^\vee,\qquad
+ D_i e^\mu=\frac{e^\mu-e^{s_i\mu-\alpha_i}}{1-e^{-\alpha_i}} .
+\]
+The input and triangular prescription are those of
+\cite[Definitions 3.1--3.2, Proposition 6.1, Lemma 10.3 and (25)]{SVK},
+as detailed in \cite[\S5]{Paths}. Specifically, $X_v-T_v$
+lies in the span of preceding classes, and
+$\chi(X_u,X_v)=0$ for $u$ earlier than $v$ in increasing order.
+This determines $X_v$ by starting with $T_v$ and subtracting
+$\chi(X_u,-)X_u$ successively in increasing order.
+
+It is sufficient to compute only the $N(N-2)$ labels of $Y$.
+For such a $v$ every $i\ge3$ is a left descent of $v^{-1}w_0$,
+since $vs_i>v$. Hence $T_v$ is invariant under the Levi Weyl
+group, by the Demazure formula. It descends as a virtual Levi
+character. Both $T_v$ and $X_v$ therefore lie in the selected
+coordinate sublattice, so the preceding correction uses only
+earlier selected labels. All pairings are computed on the flag by
+linear extension of
+\[
+ \chi(e^\mu,e^\nu)=\frac{D(\rho+\nu-\mu)}{D(\rho)},\qquad
+ D(z)=\prod_i z_i\prod_{i<j}(z_i^2-z_j^2),\qquad \rho=(n,n-1,\ldots,1).
+\]
+This is the Weyl dimension polynomial in orthogonal coordinates.
+The raw columns of \eqref{sp:raw} for $m=0$ have weights
+$(i,j,0,\ldots,0)$.
+
+\paragraph{Two sorts.}
+Let $M$ express the raw columns in the selected exceptional basis.
+At each step choose the first unused raw column with just one
+nonzero entry in unused rows, of absolute value one. Delete its
+row and column. Let $P,Q$ be the resulting row and column orders.
+The check exhausts the matrix, so $M[P,Q]$ is upper triangular
+with diagonal $\pm1$. Sort the reference by $P$, moving the next
+desired label left at each stage. The resulting flag is also the
+flag of the raw columns in order $Q$.
+
+Now undo the analogous sort of the raw columns from their original
+order into $Q$. As the raw columns form an integral basis and any
+subset has determinant one, Lemma~\ref{lem:swap} gives one mutation
+at every exchange. The program also computes its sign and replays
+the whole word in the lattice. The common flag ensures the two
+adapted bases agree up to signs. This step uses raw columns for the
+permutation, and adapted columns for the mutation formulas.
+
+\begin{center}
+\begin{tabular}{rrrrrrr}
+\toprule
+$n$ & rank on $Y$ & extraction & sort on $Y$ & return & changes on $Z$ & adapted pivots\\
+\midrule
+2&8&0&22&0&0&8\\
+3&24&370&190&32&5&24\\
+4&48&11\,260&730&165&26&30\\
+5&80&235\,687&1\,940&546&82&43\\
+6&120&4\,762\,398&4\,251&1\,356&203&58\\
+7&168&99\,923\,545&8\,127&2\,856&421&75\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The extraction count is $\sum_j(p_j-j)$ for the increasing
+one-based positions $p_j$ of the selected labels on $X$. It is
+computed from the enumeration without forming the full Gram
+matrix. The last column counts successful deletions when one
+tries the adapted basis of $V(0)$ in place of the raw columns.
+It is a diagnostic for that particular triangular comparison.
+
+\paragraph{Restriction audit.}
+For each restriction begin with its own sorted reference. Express
+its adapted columns in the reordered raw basis. Each has a distinct
+last nonzero position, its pivot. These pivots describe the
+entire induced flag. Indeed, the largest pivot in a nonzero
+combination cannot cancel. When swapping two neighbouring rows,
+zero or one pivot in them changes no restricted flag. Update its
+position if necessary. For two pivots let $a,b$ be the corresponding
+adapted columns, $s$ the first of the two old coordinate labels,
+and $c=\chi(a,b)$. The program checks
+\[
+                  b_s=0 \qquad\text{or}\qquad b_s=c\,a_s .
+\]
+In the first case take $(b,a-cb)$, in the second $(b-ca,a)$.
+The new first column has zero at $s$ and a nonzero entry at the
+other coordinate. The new second has pivot $s$. This proves the
+pivot invariant and shows each nonconstant step is one mutation.
+The table counts nonconstant steps on $Z$ during the return.
+There were none on projective space during that portion.
+Together with the coordinate sorts and Theorem~\ref{sp:toggle}
+this proves the assertion.
+\end{proof}
+
+\paragraph{Why the intermediate order matters.}
+A single fixed order of reference labels need not serve both
+the raw flag and a separate Grassmannian collection. In
+$C_4$ take the Kuznetsov collection of \cite[Appendix, (9.10)]{OrderIG}
+twisted by $y^{-3}$, indexed from one. Its column $8$ has matched
+row $117$ and a nonzero entry at $50$. Raw column $34$ on $Y$
+has matched row $50$ and a nonzero entry at $117$. Each triangular
+matrix has a unique perfect matching of its support, as seen by
+successive deletion. Thus one comparison forces $50$ before $117$
+and the other forces the reverse. The separate paths evade this
+incompatibility. The example rules out just this simultaneous
+coordinate ordering for the specified inputs.
+\section{A finite test for other one-parameter twists}\label{sec:sieve}
+
+The interval in Theorem~\ref{sp:wind} is specific to these flags.
+There is a more general way to decide which integers can pass
+the same necessary tests.
+
+\begin{proposition}
+Let $\Lambda$ be a free abelian group of finite rank with integral
+bilinear form $\chi$, and let $T$ be an automorphism satisfying
+$(T-1)^{d+1}=0$. Fix finitely many pairs of saturated sublattices
+$(U,V)$ and require
+\[
+                    \det\bigl(\chi|_{U\cap T^m V}\bigr)=1
+\]
+for all the pairs. The set of acceptable integers $m$ is effectively
+periodic outside a computable finite set. A single nonconstant
+numerator in the construction below forces the answer to be finite.
+\end{proposition}
+\begin{proof}
+Consider one pair and take coordinates splitting off $U$.
+Write $A(m)$ for the matrix of a transported basis of $V$ of rank $j$.
+By the finite binomial expansion of $T^m$, valid also for negative
+$m$, the entries are polynomials over $\QQ$ of degree at most $d$.
+The rows outside $U$ have generic rank $b$. Fix $b$ such rows
+and a nonzero minor witnessing that rank, taking the empty minor to be
+one. Set aside the integral zeros of this minor.
+
+Contract the exterior product of the $j$ columns with the $b$ chosen
+coordinate functionals and project to $\bigwedge^{j-b}U$. This
+gives, up to sign, the vector of minors using those rows and any
+$j-b$ rows inside $U$. It is nonzero and spans the exterior line
+of the rational intersection. Indeed in the transported space
+the chosen functionals have the same common kernel as all outside
+coordinates. The degree is at most $jd$. Divide out the polynomial
+gcd over $\QQ$ and clear constant denominators, obtaining
+$p(m)$ with integral polynomial coordinates. B\'ezout over
+$\QQ[m]$ and clearing denominators give
+$\sum_i b_i(m)p_i(m)=C\ne0$ with $b_i\in\ZZ[m]$ and $C\in\ZZ$.
+Consequently the positive content $g(m)$ of $p(m)$ equals
+$\gcd(C,p_1(m),\ldots)$ and is periodic modulo $|C|$.
+
+The saturated intersection is a direct summand in $U$. Its primitive
+exterior generator is therefore $p(m)/g(m)$ up to sign. The desired
+determinant is $F(m)/g(m)^2$, where
+\[
+ F(m)=p(m)^{\mathsf T}
+       \bigl(\textstyle\bigwedge^{j-b}\chi|_U\bigr)p(m),
+ \qquad \deg F\le 2jd .
+\]
+If $F$ is constant, the test is periodic. Otherwise it suffices to
+test the integral roots of $F(m)-a^2$ for positive divisors $a$ of
+$|C|$. Recompute the excluded minor zeros by integral kernel reduction.
+Intersect the resulting descriptions over all pairs.
+\end{proof}
+
+For a line-bundle twist on a cellular variety of dimension $d$, the
+nilpotence hypothesis follows from the rational Chern character
+and torsion freeness. One may test all prefixes of a prescribed
+finite path this way. The proposition detects determinant
+obstructions. It does not construct the categorical starting point.
+\section{Scope and reproducibility}
+The criterion concerns the one-parameter twists of the specified
+projective-bundle chamber. It does not classify arbitrary chambers
+or all paths in the quantum parameter space. In particular an
+elementary path of flags alone does not verify the analytic conditions
+of the strategy theorem of Hu, Ke, Li and Su \cite[Theorem 3.10]{HKLS}.
+The open uniform step here is a proof of the reference connection
+for $V(0)$ in unbounded rank. The interval theorem then supplies
+every other admissible lift without further searches.
+
+The source includes \texttt{flag.py} for the finite paths, their
+signed words and the pivot checks. Its optional
+\texttt{--kernels} mode independently checks each changed prefix
+by integral nullspace bases with identity rows. The second script
+\texttt{check\_windings.py} uses the Weyl pairing, the fixed
+lattice of the involution exchanging $x,d$, and Hermite reduction.
+Indeed $K_0(Y)$ is free on $1,x$ over $K_0(Z)$, and invariance
+of $a+bx$ forces $2b=0$, hence $b=0$. This check uses neither
+the row calculation nor the chosen reference.
+The direct sweep covers $2\le n\le6$. For speed
+\texttt{twist.py} computes the fixed lattice at zero once,
+changes the basis on each projective-space row using the
+binomial expansions of $x^{i-m}$, and takes column Hermite form
+again. This gives the same first failures in all overlapping
+cases and checks the range $-n-2\le m\le n+2$ through $C_7$.
+The script \texttt{plane\_order.py} separately checks
+the order in Theorem~\ref{sp:planezero} through $C_8$. The script \texttt{explicit.py} checks the individual formulas for its columns.
+The script \texttt{neighbours.py} checks the combinatorial
+interval and axis conditions through $C_{22}$. All computations
+are exact and automated. The arguments and analytic dependencies
+remain subject to independent review.
+\begin{thebibliography}{99}
+\bibitem{Orl} D. O. Orlov, \href{https://www.mi-ras.ru/~orlov/papers/1992_Izv_Math.pdf}{\emph{Projective bundles, monoidal transformations, and derived categories of coherent sheaves}}, Izv. Math. \textbf{41} (1993), 133--141.
+\bibitem{SVK} A.~Samokhin and W.~van der Kallen, \emph{Highest weight category structures on $\operatorname{rep}(B)$ and full exceptional collections on generalized flag varieties over $\mathbb Z$}, \arx{2407.13653v5}.
+\bibitem{GGI} S. Galkin, V. Golyshev and H. Iritani, \emph{Gamma classes and quantum cohomology of Fano manifolds: Gamma conjectures}, \arx{1404.6407}.
+\bibitem{Paths} \emph{Connecting Gamma flags on parabolic quotients}, companion research draft, 15 December 2026.
+\bibitem{OrderIG} J. A. Cruz Morales, A. Mellit, N. Perrin and M. Smirnov, \emph{On quantum cohomology of Grassmannians of isotropic lines, unfoldings of $A_n$-singularities, and Lefschetz exceptional collections}, appendix by A. Kuznetsov, \arx{1705.01819}.
+\bibitem{HKLS} J. Hu, H.-Z. Ke, C. Li and Z. Su, \emph{Gamma conjecture II via global Gamma-I}, \arx{2606.07418}.
+\end{thebibliography}
+\end{document}
+

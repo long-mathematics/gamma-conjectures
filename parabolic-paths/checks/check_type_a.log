@@ -1,0 +1,5 @@
+n=2: 2 permutations, 2 flag types, 2 Euler entries, 3 Levi decompositions.
+n=3: 6 permutations, 4 flag types, 8 Euler entries, 13 Levi decompositions.
+n=4: 24 permutations, 8 flag types, 65 Euler entries, 75 Levi decompositions.
+n=5: 120 permutations, 16 flag types, 1025 Euler entries, 541 Levi decompositions.
+n=6: 720 permutations, 32 flag types, 27166 Euler entries, 4683 Levi decompositions.

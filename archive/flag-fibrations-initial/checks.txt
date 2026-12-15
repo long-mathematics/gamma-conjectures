@@ -1,0 +1,14 @@
+SL(5) Borel-Weil-Bott tests passed, including the unchanged object.
+Extended type A weights passed for N=6,...,30.
+2026 subset, window and Seidel logarithm checks passed.
+r=2, 5 rays, maximum normalized error at 36 is 0.0058211, largest 36/18 ratio 0.50199.
+r=3, 5 rays, maximum normalized error at 36 is 0.0078014, largest 36/18 ratio 0.50273.
+r=4, 5 rays, maximum normalized error at 36 is 0.0115385, largest 36/18 ratio 0.50127.
+r=5, 5 rays, maximum normalized error at 36 is 0.0146855, largest 36/18 ratio 0.50105.
+Q3, maximum coefficient errors at 12 and 24: 0.014731785, 0.0073657203
+Q4, maximum coefficient errors at 12 and 24: 0.010416685, 0.0052083346
+Q5, maximum coefficient errors at 12 and 24: 0.014731392, 0.0073656956
+Q6, maximum coefficient errors at 12 and 24: 0.010416667, 0.0052083333
+Q7, maximum coefficient errors at 12 and 24: 0.014731391, 0.0073656956
+Q8, maximum coefficient errors at 12 and 24: 0.010416667, 0.0052083333
+8166 exact cyclotomic section-character checks passed for ranks 2 through 12.

@@ -1,0 +1,1784 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!45!black]{hyperref}
+\raggedbottom
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\Gr}{\operatorname{Gr}}
+\newcommand{\Fl}{\operatorname{Fl}}
+\newcommand{\ev}{\operatorname{ev}}
+\newcommand{\st}{\operatorname{st}}
+\newcommand{\ch}{\operatorname{ch}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{\texttt{arXiv:#1}}}
+\newcommand{\Db}{D^{\rm b}}
+\newcommand{\vir}{\mathrm{vir}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\RHom}{\operatorname{RHom}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\Ch}{\operatorname{Ch}}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\eps}{\varepsilon}
+
+\title{Changing the parabolic in type \texorpdfstring{$G_2$}{G2}\\[3pt]\large The first asymptotic block and its categorical mutations}
+\author{Research draft for Christopher D. Long}
+\date{15 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+The two maximal parabolic projections of the complete flag of type
+$G_2$ are projective-line bundles over a five-quadric and the
+adjoint fivefold. We compare their ordered Gamma-framed asymptotic
+bases by a braid of twelve eigenvalues. A calculation with
+exceptional objects realizes the first six terms as the full
+pullback from the adjoint variety and the remaining six as a
+twisted pullback. This gives a proposed proof of Gamma Conjecture II
+for the adjoint fivefold. A separate relative statement transports
+the categorical calculation to flag bundles. A further transfer result for Fano bundles uses the genus-zero virtual pushforward in a companion draft. We give exact polynomial
+and Euler-pairing checks of the braid.
+\end{abstract}
+
+\noindent\textit{Status.} Research argument awaiting independent
+review. The numerical calculations can be reproduced from the
+accompanying scripts. The analytic comparisons and categorical
+identifications require their own verification.
+
+\section{The target and conventions}
+Write $X=G_2/B$, $Q=Q^5$ for the short fundamental orbit and
+$Y=G_2/P_{\rm long}$ for the orbit of the highest root line,
+where the subscript refers to the omitted root. The morphisms
+$p:X\to Q$ and $\pi:X\to Y$ forget one step of the flag.
+The principal claims are Theorems~\ref{g2adjoint}
+and~\ref{g2actualthm}. Theorem~\ref{thm:restrict} gives a second proof of the first-block identification and a sufficient test for any parabolic. The starting point is the projective
+bundle description and the two collections used by Kuznetsov
+\cite[(2)--(7)]{KuzG}. Our task is to determine the collection
+selected by the quantum connection, and to check a particular
+sequence of categorical mutations. The latter is stronger than
+checking Euler matrices.
+
+\subsection{Ordered flags of flat sections}
+We use the convention of Galkin--Golyshev--Iritani
+\cite[\S\S2--4]{GGI}. For a flag variety $Z$ of dimension $d$
+let $\mu$ act on $H^{2j}$ by $j-d/2$, and put $t=1/z$.
+Use logarithmic Novikov coordinates and analytic continuation
+on their cover. Put $\Ch_j=(2\pi i)^j\ch_j$. For an index
+$v\in K_0(Z)\otimes\CC$ the calibrated section is
+\[
+ s_v(q,1/t)=(2\pi)^{-d/2}L_Z(q,1/t)t^\mu
+       \exp\left(-c_1(Z)\log t-\sum_a H_a\log q_a\right)
+       \widehat\Gamma_Z\Ch(v)
+\]
+where $L_Z$ has the classical divisor exponential removed and
+constant term the identity at large radius. The Gamma class
+uses $\Gamma(1+x)$ on each tangent root $x$. We use cup
+multiplication inside the exponential. The equations are
+\[
+ \partial_t s=(-A+\mu/t)s,\qquad
+ q_a\partial_{q_a}s=-t(H_a\star_q)s,
+ \qquad A=c_1(Z)\star_q .
+\]
+On the small torus quantum multiplication is polynomial here
+by Fano grading, and one can work entirely with these equations.
+The calibration extends with the vertical parameter fixed as
+used below by the regular singular divisor equations.
+
+At a point where $A$ has distinct eigenvalues $u_i$, choose an
+inverse ray $t=e^{i\theta}s$, $s>0$, with distinct projected
+heights $\re(e^{i\theta}u_i)$. Use phase $-\pi/2-\theta$
+in the $z$-plane. The ray lies in the canonical sector since
+its opening exceeds $\pi$. Order the heights from largest to
+smallest. The subspace of indices with growth
+$O(e^{-as})$, for $a$ between successive heights, equals the
+corresponding prefix span of the canonical indices. Indeed, in
+the normalized asymptotic fundamental matrix the projected
+exponentials have distinct rates and the leading matrix is
+invertible. The bilinear Euler matrix in this ordered basis
+is upper unitriangular by the Stokes pairing. The normalized
+basis of a complete flag with this property is unique up to
+signs, since the next line is the left Euler orthogonal of the
+preceding span inside the next span. In these cellular spaces the
+Chern character identifies the complexified Grothendieck group
+with cohomology and the integral group has no torsion.
+
+Gamma Conjecture II asks for a full exceptional collection whose
+classes give the indicated indices, up to shifts. Adjacent Stokes
+exchanges act by mutations with signs. Thus one ordered basis
+suffices in the connected tame germ, using categorical mutations
+along continuation as in \cite{GGI}. We specify a basis at a
+small quantum point. For general background on Gamma II for
+quadrics see Hu--Ke \cite{HK}. We derive the particular sector
+lifts needed here directly.
+
+\begin{lemma}[Sorting a full exceptional collection]\label{sortlemma}
+Let $(E_1,\ldots,E_N)$ be full exceptional and let $\sigma$ be a
+permutation. There is a full exceptional collection whose $j$th
+prefix spans the classes of $E_{\sigma(1)},\ldots,E_{\sigma(j)}$
+for every $j$.
+\end{lemma}
+\begin{proof}
+Select the desired first label and move it to the front, retaining
+it and right-mutating each object it passes through it. Repeat
+on the remaining suffix. Each unselected class differs from its
+original class up to sign by a member of the selected span.
+This proves the prefix assertion by induction. All moves preserve
+fullness and exceptionality. We always allow shifts of individual
+objects.
+\end{proof}
+
+\section{Comparing the two projective-line boundaries}
+We give the precise analytic comparison used in the calculation.
+It does not use integrality of Stokes matrices on general flags.
+Write $B_0$ for either base $Q$ or $Y$, $D$ for its positive
+generator, and $a$ for its index, respectively $5$ or $3$.
+Write $J$ for the other fundamental divisor on $X$, of degree
+one on the projective lines. Thus $X=\PP_{B_0}(V)$ parametrizes
+lines, $\OO(J)=S^\vee$ and
+\[
+ c_1(V)=cD,\qquad (a,c)=(5,-3)\ \text{or}\ (3,-1),\qquad
+ P=J+\tfrac12 cD,\quad c_1(T_{X/B_0})=2P .
+\]
+These formulas follow also from \cite[(2)--(5)]{KuzG}.
+We suppress pullbacks in this section. Take vertical parameter
+one and horizontal parameter $\varepsilon^a Q_0$ with
+$\varepsilon>0$ real and $Q_0>0$. The logarithm is initially real.
+
+\begin{theorem}\label{projline}
+Fix a small positive inverse angle $\theta$ giving distinct
+heights on both base systems below. For sufficiently small
+$\varepsilon>0$ the first six Gamma-framed indices on $X$ are
+the pullbacks of the base indices at $\log Q_0$, up to signs.
+The second six are the pullbacks of the indices at
+$\log Q_0+\pi i c$, tensored by $\OO(J)$, up to signs.
+The corresponding blocks of Euler eigenvalues are
+$\pm2+\varepsilon u_i^\pm+O(\varepsilon^2)$, where $u_i^\pm$
+are the base Euler eigenvalues at the two logarithms.
+\end{theorem}
+
+\subsection{A finite check on the equations}
+Use the decomposition $H^*(X)=H^*(B_0)\otimes\langle 1,P\rangle$
+with ordinary cup products. Write $D_\varepsilon$ for multiplication
+by $\varepsilon^j$ in base codimension $j$. On $\langle1,P\rangle$
+write $C(1)=P,\ C(P)=1$. With $q_h=\varepsilon^a u$, $q_v=1$,
+put
+\[
+  M^\varepsilon=\varepsilon^{-1}D_\varepsilon
+      (D\star_X)D_\varepsilon^{-1},\qquad
+  A^\varepsilon=D_\varepsilon(c_1(X)\star_X)D_\varepsilon^{-1}.
+\]
+Both matrices are polynomial in $\varepsilon,u$. Denote by
+$\Pi_\pm$ the projections onto the two $C$-eigenspaces, extended
+by the identity on the base. Then
+\begin{equation}\label{eq:scaling}
+\begin{split}
+ A^0&=2C,\qquad M^\varepsilon(0)=D\cup,\\
+ M^0|_{\Pi_\pm}&=D\star_{B_0,\pm u},\qquad
+ \Pi_\pm(\partial_\varepsilon A^\varepsilon|_0)\Pi_\pm
+                         =a\,D\star_{B_0,\pm u}.
+\end{split}
+\end{equation}
+The restricted operators here and below use the natural base
+identification. We specify the calculation so it can be verified
+without a general projection theorem. Use the twelve-dimensional
+Chevalley matrix rule in Section~\ref{g2change}, keeping $q_1^m q_2^n$
+in place of $s^m$ and using the corresponding simple-coroot
+coefficient for each divisor. In the classical specialization set
+\[
+ v_j=\frac{(D\cup_X)^j 1}{[(D\cup_{B_0})^j 1]_j},
+ \qquad 0\le j\le5 ,
+\]
+where the denominator is the coefficient of the unique length-$j$
+Schubert class. Thus these are its pullbacks. In the ordered
+columns $v_j,P\cup v_j$, with the six $v_j$ first, conjugate and
+scale an entry from $j$ to $k$ by $\varepsilon^{k-j}$.
+For the base rule take the shorter representative modulo the
+other reflection, coefficient equal to the coroot component $m$
+or $n$ for $D$, and quantum length correction $am$ or $an$.
+Substitution gives \eqref{eq:scaling} by testing on
+$(v,\pm v)$ and, in the last identity, projecting by
+$(x,y)\mapsto (x\pm y)/2$. The exact polynomial calculations for
+both projections are in \texttt{check\_scaling.py}. All statements
+are equalities of matrices, including the absence of negative
+powers. The first-order restrictions have simple spectrum by the
+base polynomials below. Analytic spectral projection therefore
+gives the asserted eigenvalue expansions.
+
+\subsection{The vertical normalization}
+Write $\mu_X=\mu_{B_0}+\mu_f$ in the indicated coordinates,
+where $\mu_f$ acts by $-1/2,1/2$. Work at horizontal degree zero.
+The vertical calibration $L_0(1/t)$ is linear over base cup
+multiplication by the projection formula on vertical maps.
+For $j=0,1$ write
+\[
+ R_j(t)=(2\pi)^{-1/2}L_0(1/t)t^{\mu_X}t^{-2P}
+                     \widehat\Gamma(T_{X/B_0})\Ch(\OO(jJ)).
+\]
+We claim that, near our ray,
+\begin{equation}\label{eq:bess}
+ e^{2(-1)^j t}t^{-\mu_{B_0}}R_j(t)
+       \longrightarrow e^{-\pi i j cD}\otimes w_j,\qquad
+           0\ne w_j\in\CC(1+(-1)^jP).
+\end{equation}
+Here $P$ as the second fiber basis vector is distinguished from
+the base coefficient in the exponential.
+
+For details let $v$ denote half the difference of the two formal
+Chern roots of $V$. In the centered basis the vertical product has
+$P\star P=v^2+q_v$. This follows by degree and the degree-one
+line invariant, the constant part being the projective bundle
+relation. At parameter $q_v=t^2$ let $f=f_0+Pf_1$ solve
+\[
+ (t\partial_t/2)f=-P\star_{t^2}f,\qquad
+ f|_{\rm initial}=t^{-2P}\Gamma(1+P+v)\Gamma(1+P-v).
+\]
+The initial value specifies the degree-zero logarithmic term.
+The relative Euler sequence gives these Gamma factors. By
+grading, $t^{-\mu_{B_0}}R_0(t)=(2\pi)^{-1/2}t^{\mu_f}f(t)$. Indeed
+moving the grading through the vertical calibration multiplies
+each curve term by $t^{2d}$ in degree $d$, and leaves the base
+coefficients in the displayed initial value unscaled.
+With $\partial=t\partial_t/2$ one has $f_0=-\partial f_1$ and
+$(\partial^2-v^2)f_1=t^2 f_1$. Explicitly
+\[
+ f_1=\frac1{2\pi i}\int_{\Re s=b}
+       \Gamma(s+v)\Gamma(s-v)t^{-2s}\,ds
+      =2K_{2v}(2t),\qquad b>|\Re v|.
+\]
+The residues at $\pm v$ give the required initial coefficient
+by taking the difference of the initial values at $P=\pm v$
+and dividing by $2v$. The scalar equation follows by shifting
+the contour. The integral equals
+$\int_0^\infty y^{2v}e^{-t(y+1/y)}\,dy/y$ by Mellin convolution.
+Laplace expansion and differentiation give
+$f_1=(\pi/t)^{1/2}e^{-2t}(1+O(1/t))$ and
+$f_0=t(\pi/t)^{1/2}e^{-2t}(1+O(1/t))$ on the positive ray.
+The expansion holds on closed subsectors of $|\arg t|<\pi$
+by the usual Bessel expansion \cite[\S10.40]{DLMF}.
+It is uniform for $v$ in a sufficiently small complex disc,
+so one can specialize symmetric Taylor coefficients to cohomology.
+Replacing $t$ by $e^{-\pi i}t$ on this lift inserts $e^{2\pi iP}$
+in the initial value. Multiplication by $e^{-\pi i cD}$ then
+inserts $\Ch(\OO(J))$. The two grading factors acquire opposite
+relative signs. This proves \eqref{eq:bess}. The second argument
+$\theta-\pi$ lies strictly inside the stated sector.
+
+
+\subsection{From a scaled limit to the entire ordered flag}
+\begin{proof}[Completion of the proof of Theorem~\ref{projline}]
+Put $t=x/\varepsilon$, $\sigma=(-1)^j$, $j=0,1$. We first
+claim that for every base index $v$,
+\begin{equation}\label{eq:scaledlim}
+ e^{2\sigma t}\varepsilon^{\mu_{B_0}}
+ s^X_{\OO(jJ)\otimes v}(\varepsilon^a Q_0,1;1/t)
+ \ \longrightarrow\
+ s^{B_0}_v(\log Q_0+\pi i jc,1/x)\otimes w_j ,
+\end{equation}
+where we use a logarithm for the base argument on the right.
+Convergence is local uniform on compact subsets of a sector about
+the ray in the punctured $x$-plane.
+
+Allow $Q_0$ to vary, writing it as $u$. The left side satisfies
+$u\partial_u Z=-x M^\varepsilon(u) Z$. A fundamental solution is
+$F_\varepsilon(u,x)u^{-xD\cup}$ with $F_\varepsilon(0,x)=I$.
+Indeed the $n$th coefficient is obtained by applying
+$(n+x\,\operatorname{ad}_{D\cup})^{-1}$ to the convolution of
+the lower coefficients with the positive powers in
+$-xM^\varepsilon$. This inverse is a finite sum since the
+adjoint operator is nilpotent. It is bounded by $C/n$ on compact
+$x$-sets. The polynomial coefficients of $M^\varepsilon$ are
+uniformly bounded there for small $\varepsilon$, so the scalar
+exponential majorant obtained by integrating
+$\sum_{k>0} C'\,u^{k-1}$ over its finitely many powers gives
+local uniform convergence, including at $\varepsilon=0$.
+
+The constant vector after removal of this fundamental solution
+is the log-free coefficient at $u=0$. It equals
+\[
+ (2\pi)^{-5/2}x^{\mu_{B_0}}
+ \left[
+ \big(e^{-aD\log x}\widehat\Gamma_{B_0}\Ch(v)\big)
+ \cup \big(e^{2\sigma t}t^{-\mu_{B_0}}R_j(t)\big)
+ \right].
+\]
+Indeed the classical horizontal logarithms combine as
+$a\log t+a\log\varepsilon=a\log x$, and a base factor of
+codimension $k$ moves through $t^{\mu_X}$ with factor $t^k$.
+Here multiplication by base classes preserves the two fiber
+coordinates. By \eqref{eq:bess} the limiting vector belongs to
+the $\sigma$-space. By \eqref{eq:scaling} the limiting horizontal
+equation on this space is the base equation at $\sigma u$.
+Since $c$ is odd, the extra factor $e^{-\pi i jcD}$ specifies
+exactly its indicated logarithmic lift. This proves
+\eqref{eq:scaledlim}.
+
+It is important that \eqref{eq:scaledlim} alone does not exchange
+the limits $\varepsilon\to0$ and $|x|\to\infty$. We give the
+growth argument. At fixed angle, every prefix in the constant
+space of indices is independent of $\varepsilon$ throughout
+a sufficiently small positive interval. Locally take two cuts
+in the same gap, with room on either side. Parallel transport in
+the divisor equation over a sufficiently short parameter interval
+costs at most $\exp(C|t|\,|\Delta\log\varepsilon|)$ for a fixed
+local $C$. Thus the stronger estimate at one end implies the
+weaker estimate at the other. The dimensions agree by the
+asymptotic bases, proving local constancy, and hence constancy.
+
+Write $x=e^{i\theta}r$ and choose an eigenframe of $A^\varepsilon$
+converging to the eigenframes of its two first-order restrictions.
+This is possible by the simplicity already checked, first
+projecting to the two clusters and then dividing out the
+common constant and the factor $\varepsilon$. In this frame the
+radial equation for the centered scaled section has diagonal part
+\[
+ -e^{i\theta}\operatorname{diag}
+          \big((u_i^X-2\sigma)/\varepsilon\big)
+\]
+and remainder of norm at most $K/r$, uniformly in $\varepsilon$,
+since $\mu_X$ commutes with the base rescaling. Subtract the
+midpoint of the two adjacent real growth rates from all rates
+by a common scalar exponential. The earlier ones now have real
+parts $\le-\eta$, the later ones $\ge\eta$ for some uniform
+$\eta>0$ for each cut. Denote their coordinate vectors by
+$S$ and $T$ respectively. Then
+\[
+ \frac{d}{dr}(\|T\|^2-\|S\|^2)
+ \ \ge\ 2(\eta-K/r)(\|T\|^2+\|S\|^2).
+\]
+For a member of the prefix both vectors tend to zero after the
+common shift. Thus $\|T\|\le\|S\|$ on a fixed tail independent
+of $\varepsilon$. This inequality is unchanged on undoing the
+common shift.
+
+At the gap between the two clusters, decompose any fixed prefix
+member as $v_0+\OO(J)v_1$ by the projective bundle formula
+\cite{Orl}. Center at $-2$. In \eqref{eq:scaledlim} the first
+summand now acquires an additional $e^{-4x/\varepsilon}$,
+so only the later cluster can survive. The inequality forces its
+limit to vanish, hence $v_1=0$. Equality of dimensions identifies
+this prefix with all pullbacks. At a cut inside the first cluster
+we may therefore center at $+2$ using only $v_0$. At a cut inside
+the second we first subtract the entire $v_0$ contribution and
+center at $-2$. Passing to the limit at each fixed $r$ on the
+tail gives the same norm inequality in the corresponding base
+eigenframe. A nonzero coefficient on any later base exponential
+would violate it as $r\to\infty$, since the slowest occurring
+exponential has its leading vector in that later coordinate.
+Thus each prefix is contained in the claimed base prefix and
+equality follows by dimensions. The Euler forms on the two
+copies are the base form and the reverse cross pairing vanishes
+by the fiber cohomology of $\OO(-1)$. Uniqueness up to signs
+finishes the proof.
+\end{proof}
+
+
+\section{Which markings on the five-quadric?}
+\begin{lemma}\label{quadmarks}
+Write $h$ for the hyperplane class on $Q$ and $S$ for the
+spinor with $[S]+[S(h)]=8[\OO]$. At parameter one and inverse
+angle $\vartheta=\theta$ or $\theta-3\pi/5$ for small positive
+$\theta$, take the five line bundles $\OO(kh)$ with
+$|\vartheta-2\pi k/5|<\pi$ and take $S$. Attach them respectively
+to $5\cdot4^{1/5} e^{-2\pi i k/5}$ and $0$.
+Ordered by decreasing projected height, their classes give the
+prefix spans of the Gamma-framed basis.
+\end{lemma}
+\begin{proof}
+We include the sector calculation because a change of lift affects
+the braid. Put $\delta=t\partial_t/5$ and write the solution,
+omitting its scalar normalization, as $t^\mu f$. Then
+\[
+ \delta f=-h\star_{t^5}f,\qquad
+ f|_{\rm initial}=t^{-5h}\frac{\Gamma(1+h)^7}{\Gamma(1+2h)}
+                              \Ch(v).
+\]
+This follows by grading and the tangent sequence of the quadric.
+The lifted logarithm $L$ in the base parameter replaces $t$ by
+$t e^{L/5}$ and multiplies the resulting solution on the left by
+$e^{-L\mu/5}$, by exactly the same grading calculation.
+By Chevalley in the cup powers, the two modified columns of
+$h\star_q$ are $h^4\mapsto h^5+2q$, $h^5\mapsto 2qh$.
+For $g=\int_Q f$, self-adjointness gives
+\[
+ (-\delta)^j g=\int_Q h^j f\quad(0\le j<5),\qquad
+ (-\delta)^5g=\int_Q(h^5+2t^5)f,\qquad
+ (-\delta)^6g=2t^5(-2\delta-1)g .
+\]
+The first six rows recover $f$ uniquely. For $v=\OO,S$ take
+\[
+ \begin{gathered}
+ g=\frac1{2\pi i}\int_{\Re z=b}
+        G(z)M_v(z)t^{-5z}\,dz,\quad 0<b<1/2,\\
+ G(z)=2\sqrt\pi\,4^{-z}\frac{\Gamma(z)^6}{\Gamma(z+1/2)},
+ \quad M_\OO=1,\quad M_S=\frac8{1+e^{2\pi i z}} .
+ \end{gathered}
+\]
+Stirling gives convergence with derivatives on $|\arg t|<\pi/2$
+for the line and $-9\pi/10<\arg t<\pi/2$ for the spinor.
+The recurrence $z^6G(z)=2(2z+1)G(z+1)$ and periodicity give
+the scalar equation by a unit shift. In the shifted expression
+the potential spinor pole at $-1/2$ is cancelled by $2z+1$.
+Moving the original line slightly left of zero gives precisely
+the required logarithmic polynomial since
+$G(z)=2\Gamma(1+z)^7/(z^6\Gamma(1+2z))$ and $\int_Q h^5=2$.
+The error and its logarithmic derivatives vanish to positive
+order. These data determine the solution at this regular singular
+point, whose residue is nilpotent. For the spinor, moving right
+past $1/2$ gives a nonzero multiple of $t^{-5/2}$ plus a
+smaller power, with derivative estimates. By the six rows
+$t^\mu f$ tends to a nonzero vector (the top component is
+nonzero). It is the zero eigenvector by the differential equation
+and the differentiated estimates.
+
+For $\OO$ put $T=4^{1/5}t$. On the positive ray the beta integral
+for $\Gamma(z)/\Gamma(z+1/2)$ and multiplicative convolution for
+the other five factors give
+\[
+ 2\int_0^1\int_{(0,\infty)^4}
+    \exp\left(-T v^{-1/5}\sum_{i=1}^5 y_i\right)
+     \prod_{i=1}^4\frac{dy_i}{y_i}\,
+             \frac{dv}{v\sqrt{1-v}},\qquad
+    y_5=(y_1 y_2 y_3 y_4)^{-1}.
+\]
+The minimum is $5$ at $v=1$, $y_i=1$. In log coordinates the
+Hessian in the four $y$ variables is the identity plus the
+all-ones matrix, and the inward derivative in $1-v$ is one.
+The phase is proper towards all other ends. Laplace expansion
+therefore gives $(-\delta)^j g=C T^{j-5/2}e^{-5T}(1+O(T^{-1}))$
+with the same $C>0$ for $0\le j\le5$. The rows recover a nonzero
+leading eigenvector times $e^{-5T}$ after grading.
+
+For clarity this last asymptotic continues to $|\arg t|<\pi$.
+Diagonalize $-5h\star_1$, with diagonal entries $d_i$, the
+smallest real part being $d_1=-5\cdot4^{1/5}$. In this frame
+$\mu$ has zero diagonal by skew-adjointness for the Poincar\'e
+form and orthogonality of the eigenlines. A change $I+B/t$
+removes the remaining $1/t$ terms by division by differences of
+eigenvalues. After extracting $e^{d_1t}$, write
+$y'=\operatorname{diag}(d_i-d_1)y+R(t)y$, $R=O(t^{-2})$.
+Normalize the leading vector to $e_1$. The integral equation
+\[
+ y(t)=e_1-\int_0^\infty
+    \operatorname{diag}(e^{-(d_i-d_1)r})R(t+r)y(t+r)\,dr
+\]
+is a contraction far out on horizontal half-lines where the
+distance to zero is large. On any closed subsector of the
+indicated sector $|t+r|\ge c(|t|+r)$, so the iterates starting
+at $e_1$ converge holomorphically there for large $|t|$, giving
+$e_1+O(1/t)$. They agree with the positive-ray solution by
+uniqueness. This proves the continuation. Rotation by
+$-2\pi k/5$ in the argument inserts $\Ch(\OO(kh))$ in the initial
+term, up to the constant grading adjustment. The six distinct
+rates give the asserted prefixes by the growth characterization.
+\end{proof}
+
+\section{A change of parabolic in type \texorpdfstring{$G_2$}{G2}}\label{g2change}
+
+Let $X=G_2/B$ and use the short and long simple roots in that
+order. Write $h,H$ for the two fundamental divisors. The two
+projective-line bundle projections are
+\[
+     Q^5 \xleftarrow{\ p\ } X \xrightarrow{\ \pi\ } Y,
+\]
+where $Y$ is the five-dimensional adjoint variety for the long
+fundamental weight. In particular $h$ comes from $Q^5$ and $H$
+from $Y$. Let $\mathcal U$ be the rank-two tautological bundle on
+$Y\subset\operatorname{Gr}(2,7)$.
+
+\begin{theorem}\label{g2adjoint}
+Under the projective-line comparison of Theorem~\ref{projline}
+and the quadric markings of \ref{quadmarks},
+Gamma Conjecture II holds for $Y$. More precisely start with
+Kuznetsov's ordered collection
+\[
+ \mathcal K=\big(
+ \mathcal O(-H),\mathcal U,\mathcal O,\mathcal U^\vee,
+ \mathcal O(H),\mathcal U^\vee(H)\big).
+\]
+Left-mutate the last pair, keeping $\mathcal O(H)$ as its
+second member. Apply the sorting mutations of
+\ref{sortlemma} with the order
+$(3,4,2,5,6,1)$ in this changed list. The result, up to shifts,
+realizes the asymptotic basis at positive small quantum parameter
+for inverse ray angle $\theta>0$ sufficiently small.
+
+On $X$ near the $\pi$-boundary the first six columns are
+realized by the pullbacks of these objects. For the second six
+take the same left mutation of $\mathcal K$, sort instead by
+$(3,1,2,4,5,6)$, pull back and tensor by $\mathcal O(h)$.
+\end{theorem}
+
+We use \cite[(3)--(7), Remark 6]{KuzG} for the bundles, pullback
+sequences and fullness of $\mathcal K$. The argument identifies
+the classes analytically by a braid in the complete flag manifold.
+It then constructs a realization of the resulting flag of classes
+using actual mutations on $Y$. It does not require that any one
+choice of mutated objects on $X$ automatically descend.
+
+\subsection{The two endpoints}
+
+Take small quantum parameters $(q_1,q_2)=(s,1)$ on $X$ and let
+$s$ travel from small positive to large positive values, with the
+detours specified below. The anticanonical class of $X$ is $2h+2H$. Use
+$x$ for the eigenvalue of multiplication by $h+H$, half the
+Euler eigenvalue. The positive factor two has no effect on the
+braid. We use the inverse ray angle $\theta$ and sort by decreasing
+$\operatorname{Re}(e^{i\theta}x)$.
+
+Here are the exact polynomial data used in the argument. If
+$F(s,x)=\det(xI-(h+H)\star)$, then $F(s,x)=P_s(x^2)$, with $P_s$
+monic of degree six. For reproducibility, the following short rule
+specifies the whole polynomial without large coefficients.
+Use the Cartan matrix
+$A=\left(\begin{smallmatrix}2&-3\\-1&2\end{smallmatrix}\right)$,
+with the reflections $I-e_i A_{i,\bullet}$ on root columns.
+In the column indexed by $w$, for each positive root $\alpha$ with
+coroot $(m,n)$ in simple coroot coordinates, add to row
+$ws_\alpha$ the entry
+\[
+ (m+n)\big(
+  {\bf1}_{\ell(ws_\alpha)=\ell(w)+1}
+  +s^m{\bf1}_{\ell(ws_\alpha)=\ell(w)+1-2m-2n}\big).
+\]
+This is the quantum Chevalley formula
+\cite[Theorem 10.1]{ChG}. For $Y$ one takes the shorter length
+in the coset modulo the first reflection, uses the coefficient
+$n$ and quantum length correction $3n$. At parameter one,
+multiplication by $H$ in increasing Schubert length has matrix
+\[
+ \begin{pmatrix}
+ 0&0&1&0&0&2\\
+ 1&0&0&1&0&0\\
+ 0&3&0&0&1&0\\
+ 0&0&2&0&0&1\\
+ 0&0&0&3&0&0\\
+ 0&0&0&0&1&0
+ \end{pmatrix}.
+\]
+Its characteristic polynomial $x^6-18x^3-27$ has distinct roots.
+Thus the adjoint base is tame. Positive changes of scale preserve
+the ordering and the framed indices by grading and continuation.
+
+At the two ends the following leading terms follow by expansion
+for $w\to0$.
+\begin{align*}
+ F(w^5,1+wz)&=w^6\big(8z(8z^5-3125)+O(w)\big),\\
+ w^{36}F(w^{-6},w^{-3}(1+w^2z))
+   &=w^{12}\big(64z^6-3888z^3-19683+O(w)\big).
+\end{align*}
+The second leading polynomial is the characteristic polynomial of
+$\frac32 H\star_Y$ multiplied by $64$. The six roots at each
+end are simple in these scaled coordinates. Negation gives the
+other six roots. At the second end one may equivalently rescale
+the parameters by the positive grading action to $(1,1/s)$.
+
+At the first end label the six $x$ near $+1$ by
+$A,b,B,C,d,D$. The labels indicate, respectively, the positive
+real perturbation, the two arguments $-2\pi/5,2\pi/5$, the
+zero first-order perturbation, and the two arguments
+$-4\pi/5,4\pi/5$. Thus $b=\overline B$, $d=\overline D$ on the
+real axis. Label the remaining roots by negation. For small
+positive $\theta$ the order and the raw classes giving the
+prefixes are
+\[
+\begin{array}{c|rrrrrr}
+\text{label}&A&b&B&C&d&D\\ \hline
+\text{class pulled back by }p
+ &\mathcal O&\mathcal O(h)&\mathcal O(-h)&S&
+  \mathcal O(2h)&\mathcal O(-2h)\\[2pt]
+\text{label}&-D&-d&-C&-B&-b&-A\\ \hline
+\text{class before tensor by }\mathcal O(H)
+ &\mathcal O(-h)&\mathcal O(-2h)&S&\mathcal O&
+  \mathcal O(-3h)&\mathcal O(h)
+\end{array}
+\]
+Here $S$ is the negative spinor of the five-quadric. To justify
+the second row of classes, the relative determinant for $p$ is
+$-3h$ in the subspace convention, since
+$c_1(T_{X/Q})=2H-3h$. The two projective-line lifts are
+$0,-\pi i$ at this angle, with bundles
+$\mathcal O,\mathcal O(H)$. The shifted logarithm on the second
+copy has imaginary part $-3\pi$ in the $h$ coordinate. Hence
+the corresponding inverse angle on the quadric is
+$\theta-3\pi/5$. Both quadric angles are in the sector of
+$S$, and the two sets of line exponents are $-2,\ldots,2$ and
+$-3,\ldots,1$. Sorting their pentagons together with zero gives
+the table by \ref{projline} and \ref{quadmarks}. In particular the
+choice of lift is needed even though the shifted base parameter
+is simply negative.
+
+\subsection{Certification of the braid}\label{g2braid}
+
+The following verification uses only polynomial arithmetic,
+including rational disk bounds. Exact instructions are included in
+\texttt{check\_g2.py}. We give the details because sampling roots
+could miss a crossing. Set
+\begin{align*}
+ q(s)&=s^3+57s^2-289s-1,\\
+ r(s)&=531441s^4+5117580s^3+32101758s^2-1145262500s+9765625.
+\end{align*}
+The determinant gives
+\[
+ P_s(0)=q(s)^2,\qquad
+ \operatorname{disc}_y P_s
+ =4096s^6(19683s^2+16524s+3125)^3 r(s)^2 .
+\]
+There is one simple positive zero of $q$ between $4$ and $5$.
+The two positive zeros of $r$ are in the intervals
+$(852,853)10^{-5}$ and $(920722,920723)10^{-5}$.
+They are simple and disjoint from the zeros of $q$.
+At either of them $P_s$ has precisely one double root, negative.
+Indeed the degree-one subresultant of $P_s,\partial_y P_s$
+is $u(s)y+v(s)$ with $u$ invertible modulo $r$, and
+$v/u$ modulo $r$ is
+\[
+ \frac{3209037}{7379288}
+ +\frac{1074897161}{922411000}s
+ +\frac{16215147}{184482200}s^2
+ +\frac{6082047}{922411000}s^3.
+\]
+
+Starting at small $s>0$, $P_s$ has two positive roots and two
+nonreal conjugate pairs. At an $r$-zero the local quadratic
+factor has discriminant vanishing to order two. Thus its two
+branches are analytic, with simple difference, and are nonreal
+on both sides since they are conjugate and nonreal on the
+incoming side. Taking their square roots near the positive
+imaginary axis gives a crossing of opposite real parts, and
+likewise near the negative imaginary axis. At the $q$-zero
+the simple root of $P_s$ at zero vanishes to order two as a
+function of $s$. Its square roots cross with simple difference.
+The two real roots of $P_s$ away from these points stay positive
+and distinct, so $C$ crosses $-C$ and $A$ stays positive and
+larger in absolute value. In particular all the relevant
+branches of $x$ are analytic at the three positive collision
+parameters. Replace the path by small semicircles there to keep
+the Euler spectrum simple. No mutation formula at a point with
+multiple Euler values is needed.
+
+We next verify
+\[
+                 \operatorname{Im} B>\operatorname{Im} D>0
+\]
+along the real path, continuing the labels analytically through
+the three exceptional parameters. For each four-element subset
+of the six roots of $P_s$ let $e_i$ be its elementary symmetric
+functions. Form the product
+\[
+ R(s)=\prod_{|J|=4}\big((e_1^2-4e_2)^2-64e_4\big).
+\]
+The factor for four roots $y_j$ equals the product of the
+eight signed sums of their square roots with the first sign
+positive. Equality of the two imaginary parts would make such
+a sum vanish, by subtracting the two conjugate differences.
+This test works also at coincident roots, counted with their
+multiplicities.
+
+Here is a small determinant for computing $R$. Write the coefficients
+of $P_s$ after the leading one as $a_1,\ldots,a_6$. On the second
+exterior power of its companion space let $U$ be the additive
+compound of the companion matrix and $V$ its exterior square.
+On eigenvectors indexed by a pair they have eigenvalues the sum
+and product of the corresponding two roots. Divide out this
+pair by computing
+\[
+ C_{-1}=0,\quad C_0=I,\quad
+ C_i=a_i I+U C_{i-1}-V C_{i-2}\quad (1\le i\le4).
+\]
+Then $R=\det((C_1^2-4C_2)^2-64C_4)$ by the complementary
+four roots. The identity holds at all parameters by polynomial
+continuation. The degree of $a_j$ is at most $j$, so $R$ has
+degree at most $60$ by weighted homogeneity. The program uses
+exact interpolation at $s=0,1,\ldots,60$.
+
+After removing $-2^{24}s^9$ the remaining polynomial has degree
+$36$ and precisely five positive zeros, all simple. The first
+column below gives an interval $(m,m+1)10^{-5}$ for each one.
+The next two columns give centers $(p+iq)/1000$ of disks of
+radius $1/1000$ containing roots of $F$ at that parameter.
+\[
+\begin{array}{r|rr}
+ m &(p,q)&(p,q)\\ \hline
+ 63       &(398,415)&(1204,739)\\
+ 15466    &(785,1099)&(1373,2255)\\
+ 50222    &(1310,1332)&(1310,2842)\\
+ 941270   &(4239,2138)&(23,4894)\\
+ 11952178 &(12772,3240)&(6389,7629)
+\end{array}
+\]
+To replicate the test, isolate the real roots by rational
+intervals of width at most $10^{-16}$ inside the indicated intervals.
+Let $s_0$ and $\eta$ be the midpoint and half-width, and $x_0$ a
+listed disk center. Write
+$F(s_0+u,x_0+v)=\sum c_{jk}u^jv^k$.
+In each case, with $\rho=10^{-3}$,
+\[
+ \rho\max(|\operatorname{Re}c_{01}|,|\operatorname{Im}c_{01}|)
+ >
+ \sum_{(j,k)\ne(0,1)}
+ (|\operatorname{Re}c_{jk}|+|\operatorname{Im}c_{jk}|)
+            \eta^j\rho^k.
+\]
+Thus Rouch\'e's theorem gives one root per disk uniformly on
+the refined interval. The disks lie in the first quadrant and
+have disjoint imaginary projections. These two roots and their
+conjugates and negatives account for all eight nonreal roots.
+No equality of the imaginary levels occurs. Their order therefore
+follows from the initial expansion. To identify the two $r$-crossings,
+repeat the same test with center pairs $(1303,1254)$ and
+$(4200,2130)$ respectively, one disk for the noncolliding pair
+at each parameter. The negative double root displayed above gives
+the other positive imaginary level, in $(0.66,0.68)$ and
+$(4.86,4.89)$ respectively after taking its square root.
+Thus $D,d$ change the signs of their real parts first, then $C$,
+and finally $B,b$.
+
+\paragraph{A braid representative.}
+The five ordered horizontal levels, from lowest to highest, carry
+the groups
+\[
+       (b,-B),\quad (d,-D),\quad
+       (A,C,-C,-A),\quad (D,-d),\quad (B,-b).
+\]
+Only the relative positions inside each level can affect the
+braid before projection. To see this, truncate the path at
+sufficiently small and large positive parameters. On this compact
+interval the different levels have uniformly separated imaginary
+parts, including at the collisions. The small detours preserve
+this separation between groups. Move the levels by an increasing
+change of vertical coordinate to $-2,-1,0,1,2$, retaining small
+semicircles within the groups at their crossings. At the endpoints
+this change may be done after choosing $\theta>0$ sufficiently
+small to preserve the projected order. For a fixed order of
+abscissas in each level the real coordinates belong to a convex
+set. Hence between crossings one may interpolate them at will
+with that order fixed. At each crossing the difference of the
+two branches has a simple zero, so the small detour is one
+half-turn, of sign specified by the chosen semicircle. Disjoint
+simultaneous crossings commute.
+
+Use the following successive abscissas for $(A,B,C,D)$, keeping
+conjugates and negatives as indicated. Straight segments with
+the small detours just described suffice.
+\[
+ \begin{array}{c|rrrr}
+      & A&B&C&D\\ \hline
+ 0&7&5&3&1\\
+ 1&7&5&3&-1\\
+ 2&7&5&1&-3\\
+ 3&7&3&1&-5\\
+ 4&7&3&-1&-5\\
+ 5&7&1&-3&-5\\
+ 6&7&-1&-3&-5
+ \end{array}
+\]
+Only endpoint configurations within chambers have been changed.
+In particular the last row has the correct order. In the second
+endpoint expansion the cubes of $z$ are
+$243/8\pm81\sqrt3/4$, one positive and one negative. The larger
+absolute cube gives the larger imaginary pair. Its cube root in
+absolute value is more than twice that of the other, as follows
+by cubing the inequality. Thus in the right cluster the order
+is $A,-D,-d,-C,-B,-b$, with the two conjugate ties broken
+by the small positive angle. This also explains why the path
+may be truncated before taking the angle arbitrarily small.
+At both ends, apart from conjugates, all real orderings are
+strict already at the first nontrivial order of the expansion.
+The initial and final chambers therefore stabilize uniformly
+for all sufficiently small positive angles.
+
+\subsection{Calculation in the Euler lattice and categorical lift}
+
+For clarity we spell out the crossed-pair convention. For adjacent
+indices $(u,v)$ and $c=\chi(u,v)$, use the operations
+\[
+       R:(v,u-cv),\qquad L:(v-cu,u)
+\]
+up to signs. At an exchange of projected height where the earlier
+eigenvalue has larger imaginary part after rotation by $e^{i\theta}$,
+the move is $R$. Indeed the difference is positive imaginary at
+the tie. The second exponential is then faster in the interior
+of the inverse sector centered at $\theta+\pi/2$. It is the second
+column that is retained. Reversing the imaginary comparison gives
+$L$, in accordance with the Stokes mutation rule of \cite{GGI}.
+For small angles this comparison between different groups agrees
+with comparison of their levels. On each of the six segments the
+projected heights are affine away from the small detours. Each
+reversed pair crosses once. The detours can be taken much smaller
+than the separation between different projected levels at the
+collision. A pair within a level also crosses once there.
+The reduced words for each endpoint permutation give the same
+action with these signs. In fact at a triple interchange between
+different levels the imaginary order is fixed and the two crossing
+orders are related by the braid relation with its inverses.
+The within-level crossings occur on the first, fourth and sixth
+segments, where the two disjoint within-level moves on either side
+of the central pair commute, or there is just one move.
+
+Use the raw list at the first end in the order displayed above.
+For each successive class $v$, run through the already normalized
+classes $u$ from first to last and replace $v$ by $v-\chi(v,u)u$.
+This recovers the unique semiorthonormal list up to signs with
+the given prefix spans. One can perform every calculation in the
+rational basis $\mathcal O(ih+jH)$, $0\le i\le5$, $0\le j\le1$,
+using the projective bundle formula and the Vandermonde basis on
+the quadric. For any difference of exponents $(a,b)$, the Euler
+pairing of line bundles is
+\[
+      \frac{(a+1)(b+1)(a+3b+4)(2a+3b+5)(a+b+2)(a+2b+3)}
+                {120}
+\]
+by the Weyl dimension formula and polynomial continuation.
+The spinor has class $8/(1+[\mathcal O(h)])$. The pullback
+of $\mathcal U^\vee$ has class
+$[\mathcal O(h)]+[\mathcal O(H-h)]$.
+
+On each segment slide the desired first label left, then the
+second, and so on, applying the crossed-pair rule. Here are
+the signed positions, with $+j$ meaning $R$ at $j,j+1$ and
+$-j$ meaning $L$. The last column lists the Euler coefficients
+before the moves. Either sign works at every within-level
+crossing since its coefficient vanishes.
+\[
+\begin{array}{c|r|r}
+\text{segment}&\text{positions}&\text{Euler coefficients}\\ \hline
+1&6,-5,-7,-6&0,0,0,0\\
+2&4,-5,8,-7&-1,1,-1,-1\\
+3&3,-2,4,-3,9,8,-10,-9&-8,-1,-1,0,8,-1,-1,0\\
+4&-6&0\\
+5&5,-4,7,-8&0,0,0,0\\
+6&6,-5,-7,-6&0,0,0,0
+\end{array}
+\]
+The final order is
+$A,-D,-d,-C,-B,-b,b,B,C,d,D,-A$.
+In the pullback basis $\pi^*\mathcal K$ for the first six and its
+$h$-twist for the last six, the result is block diagonal with
+matrices
+\[
+\begin{pmatrix}
+0&0&0&0&0&-1\\
+0&0&-1&0&0&7\\
+1&0&7&0&0&-35\\
+0&1&-8&0&0&22\\
+0&0&0&7&1&-35\\
+0&0&0&-1&0&7
+\end{pmatrix},\qquad
+\begin{pmatrix}
+0&-1&0&0&0&0\\
+0&0&-1&0&0&0\\
+1&14&7&0&0&0\\
+0&0&0&1&0&0\\
+0&0&0&0&-7&1\\
+0&0&0&0&1&0
+\end{pmatrix}.
+\]
+Each column is one transported class. For clarity, the resulting
+Euler matrix on the first six in this particular choice of signs is
+\[
+\begin{pmatrix}
+1&7&-49&34&14&77\\
+0&1&-8&8&7&64\\
+0&0&1&-8&-22&-259\\
+0&0&0&1&7&91\\
+0&0&0&0&1&14\\
+0&0&0&0&0&1
+\end{pmatrix}.
+\]
+
+\begin{proof}[Conclusion of Theorem~\ref{g2adjoint}]
+The first-block assertion of \ref{projline} identifies the first
+matrix with the asymptotic indices on $Y$ in the indicated basis.
+No winding of a Novikov coordinate occurs. Write $K_i$ for the
+members of $\mathcal K$. The class of the left mutation of $K_6$
+through $K_5$ is $[K_6]-7[K_5]$. In the resulting basis the prefix
+spans of the first matrix are precisely those in order
+$(3,4,2,5,6,1)$, since the four nontrivial terms of the initial
+prefix of length four are generated by
+$[K_3],[K_4],[K_2],[K_6]-7[K_5]$ in that order.
+The same check gives $(3,1,2,4,5,6)$ for the second matrix.
+By \ref{sortlemma} these prefixes are realized by categorical
+mutations. Uniqueness of the semiorthonormal bases of the flags up
+to signs and individual shifts gives the claim on $Y$. Pullback of
+the two resulting collections with the indicated twist on the second
+gives a full exceptional collection on $X$ by the projective bundle
+formula. Its first block is exactly $\pi^*D^{\mathrm b}(Y)$.
+\end{proof}
+
+
+\section{Restricting a braid to a parabolic}\label{sec:restrict}
+We now give a second explanation of the first matrix and a
+criterion for other homogeneous spaces. Its conclusion concerns
+existence of a categorical realization of the prescribed classes.
+It does not assert descent of an arbitrary initial choice of
+objects. The latter will be proved separately for our $G_2$ word.
+
+Let $\pi:G/B\to G/P$ be a parabolic projection, with $G$
+simply connected semisimple. Put
+$\Lambda=K_0(G/B)$ and $U=\pi^*K_0(G/P)$, of rank $r$.
+The embedding is split and preserves the Euler form since
+$R\pi_*\OO=\OO$. A complete flag $V_\bullet$ of rational
+subspaces in $\Lambda_{\QQ}$ induces a flag on $U$ by taking
+$V_j\cap U$ and removing repetitions. Use the actual sublattices,
+so all intersections are saturated. Write $p_i$ for the first
+$j$ with $\rk(V_j\cap U)=i$, for $1\le i\le r$. Set
+\[
+                 d_U(V)=\sum_{i=1}^r(p_i-i).
+\]
+For a lattice $L$ with a restricted Euler pairing let
+$\Delta(L)$ be its Gram determinant in any integral basis.
+It is independent of that basis. Define $\Delta(0)=1$.
+
+\begin{theorem}[Restriction along adjacent exchanges]\label{thm:restrict}
+Let $V^0,\ldots,V^m$ be complete flags in $\Lambda_{\QQ}$
+with each step changing at most one intermediate subspace, as
+in an adjacent Stokes exchange. Assume the last flag has
+$V^m_r=U_{\QQ}$, and that the first induced flag is realized by
+a full exceptional collection on $G/P$.
+\begin{enumerate}
+\item One has $m\ge d_U(V^0)$. At most $m-d_U(V^0)$ steps can
+alter the induced flag. In particular if $m=d_U(V^0)$,
+the initial induced collection already realizes the final
+first block up to signs, provided the latter is semiorthonormal.
+\item If every lattice in the induced flags has determinant
+$+1$, there is a sequence of categorical mutations on $G/P$
+realizing these flags in order. A single step upstairs may
+require several mutations downstairs. For the endpoint conclusion
+alone, when $m\le d_U(V^0)+1$, it suffices that the final
+induced flag have all determinants $+1$.
+\end{enumerate}
+Here a realization specifies the ordered prefix spans. If the
+final first block is the pullback of the Gamma-framed
+asymptotic basis, either sufficient criterion gives Gamma II
+on $G/P$.
+\end{theorem}
+\begin{proof}
+For a change at position $k$ the surrounding intersections at
+$k-1,k+1$ are fixed. If their ranks differ by zero or one,
+the induced flag cannot change, since nested saturated lattices
+of the same rank coincide. One pivot may move by one position.
+If the ranks differ by two, the two pivots stay at $k,k+1$
+and only the intermediate member of the induced flag can change.
+Thus each step decreases $d_U$ by at most one, and a step
+altering the induced flag cannot decrease it. At the end
+$d_U=0$, proving the first assertion.
+
+Any saturated flag with determinants $+1$ has an adapted integral
+semiorthonormal basis unique up to signs. At each rank lift a
+generator of the quotient by the preceding lattice and subtract
+its unique integral correction in that lattice making it left
+orthogonal to the lattice. This uses unimodularity. The ratio
+of the two determinants gives norm one. Thus a single change of
+an intermediate member only changes an ordered pair in a fixed
+rank-two lattice, the left orthogonal of the preceding prefix in
+the following prefix. All later orthogonal lines stay fixed.
+
+For completeness let the pair have Gram matrix
+$\left(\begin{smallmatrix}1&c\\0&1\end{smallmatrix}\right)$.
+After a sign change take $c\ge0$. A possible new first member
+has coordinates $(x,y)$ with
+\[
+                 x^2+cxy+y^2=1.
+\]
+Right mutation followed by a sign on its second member gives
+the pair $(v,-u+cv)$ from $(u,v)$, preserving this Gram
+matrix. The coordinate transformation with these columns is
+$T(x,y)=(-y,x+cy)$. For $c=0$ or $1$ the solutions are the
+two coordinate lines and, for $c=1$, the line of $(1,-1)$,
+up to signs. They lie in the orbit of the first coordinate
+under powers of $T$. For $c\ge2$ a solution with both entries
+nonzero has opposite signs and unequal absolute values.
+If $|x|>|y|$, applying $T$ reduces the maximum absolute value
+since $|x+cy|=(y^2-1)/|x|<|y|$. For $|y|>|x|$ use $T^{-1}$
+instead. This terminates on a coordinate axis, proving the
+same orbit assertion. The second member is forced up to sign
+by left orthogonality. These operations are realized by actual
+mutations and shifts of the exceptional pair. Induction gives
+the second assertion, including the one-change case where the
+only two induced flags are the initial and final ones.
+\end{proof}
+
+\begin{corollary}\label{cor:graph}
+Make a graph of complete saturated flags in the integral Euler
+lattice of $G/P$ with determinant $+1$ at every rank. Join two
+vertices if they differ at just one rank. The connected component
+of any vertex realized by a full exceptional collection is
+exactly the set of flags realized by the mutation orbit of that
+collection, allowing shifts.
+\end{corollary}
+\begin{proof}
+Every mutation gives an edge or fixes the flag. For the converse
+the rank-two argument in Theorem~\ref{thm:restrict} realizes
+each edge by mutations inside a consecutive pair. This also
+gives an algorithm to turn a finite path into a word.
+\end{proof}
+The graph need not be assumed connected. In applications any
+portion of an induced path with singular or nonunit determinants
+can be replaced by a path in this graph with the same endpoints,
+if one is found. The criterion does not require that the auxiliary
+path itself be a Stokes path.
+
+\paragraph{Application to the adjoint fivefold.}
+In the basis of $\mathcal K$ let $e_i$ be the coordinate columns.
+At the quadric end intersect the raw prefixes in the table of
+Section~\ref{g2change} with $U=\pi^*K_0(Y)$. One obtains
+\[
+\begin{array}{c|rrrrrr}
+ \text{position of jump} &1&7&8&9&10&11\\ \hline
+ \text{generator added} &e_3&e_4&e_2&e_6-7e_5&e_5&e_1 .
+\end{array}
+\]
+For example this can be computed by writing the twelve raw
+columns as a matrix $B$ in the line basis above, and
+$\pi^*\mathcal K$ as a matrix $T_0$ in that basis.
+At prefix $j$ take the kernel of the bottom $12-j$ rows of
+$B^{-1}T_0$, intersected with $\ZZ^6$. The table follows by
+row reduction. Equivalently use the semiorthonormal columns,
+which have the same spans. See \texttt{check\_restrict.py}.
+The indicated flag is realized by the single preliminary left
+mutation and the sorting in Theorem~\ref{g2adjoint}. Now
+$d_U=5+5+5+5+5=25$. The braid representative has exactly 25
+exchanges, and Theorem~\ref{projline} supplies the endpoint
+subspace. Hence the first part of Theorem~\ref{thm:restrict}
+alone identifies the base flag. It needs neither the signs of
+the exchanges nor a computation of the intermediate Euler
+entries. Those data are important for the stronger statement
+on actual objects.
+
+\subsection{One starting collection for all parabolics}
+Use the complete-flag collection of Samokhin and van der Kallen
+\cite[Theorems 13.1, 14.5 and 14.7]{SVK}, in exceptional order
+with the convention of this paper. For the parabolic of a set
+$I$ of simple roots, keep exactly the labels
+\[
+       W^I=\{w:\ell(ws_i)>\ell(w)\text{ for all }i\in I\}.
+\]
+Their objects are the pullbacks of a full exceptional collection
+on the quotient. In particular the initial intersection flag
+is realized on every quotient simultaneously, since these
+labels give a subset of a basis. Any permutation of these
+starting classes followed by the sorting of Lemma~\ref{sortlemma}
+has the same property with that permutation restricted to each
+subset. This applies even when the unselected objects themselves
+have changed. Thus one can begin the test of
+Theorem~\ref{thm:restrict} at any such flag, including by
+prepending any known mutation path to the initial analytic
+chamber.
+
+There is also a criterion for the very same objects to work.
+Track labels through an arbitrary signed word, attaching a
+label to its mutated version when it changes. At a crossing
+that retains label $a$ and mutates label $b$, require
+\[
+ b\in W^I\quad\Longrightarrow\quad a\in W^I
+\]
+unless the pair is completely orthogonal. Then deleting all
+unselected strands yields the actual mutations of the selected
+objects on $G/P_I$. Indeed at a mixed crossing the selected
+object is unchanged up to shift, and at an internal crossing
+full faithfulness identifies the mutation triangles. Induct
+over the word. The test works simultaneously for every $I$ if
+at each nonorthogonal crossing the right descent set of $a$
+is contained in that of $b$. This is equivalent to the displayed
+condition for all singleton $I$, hence for all $I$.
+
+For a chosen quotient only, a mixed crossing with zero Euler
+coefficient can always be oriented to retain its selected
+object if only classes are prescribed. This may change the
+mutated objects, although every subsequent Euler calculation
+is unchanged. A mixed crossing in the opposite direction
+can sometimes be handled by the local projection test below.
+The remaining general problem is to connect analytic flags to
+such starting flags, or verify the determinant conditions on
+a connecting path. The existence of the simultaneous starting
+collection by itself does not make a Stokes braid satisfy these
+conditions.
+
+\subsection{Extracting components by local mutations}
+Here is a useful criterion when a complete exceptional collection
+on the total space is available and a proposed mutation word is
+known. It requires only the pieces crossed at an individual step.
+
+\begin{lemma}\label{g2extract}
+Suppose $\mathcal D=\langle i\mathcal A,j\mathcal B\rangle$
+is a semiorthogonal decomposition with admissible components.
+Write $i^*$ for the left adjoint of $i$ and $j^!$ for the right
+adjoint of $j$. For an exceptional subsequence
+$(jB_1,\ldots,jB_m,E)$, the left mutation of $E$ through the
+listed $jB$'s belongs to $i\mathcal A$ precisely when
+\[
+          j^! E\in\langle B_1,\ldots,B_m\rangle.
+\]
+If so the result is $ii^*E$ up to shift. Dually for a subsequence
+$(E,iA_1,\ldots,iA_m)$ the right mutation through the listed
+$iA$'s belongs to $j\mathcal B$ precisely when
+$i^* E\in\langle A_1,\ldots,A_m\rangle$. In this case it is
+$jj^!E$ up to shift.
+\end{lemma}
+\begin{proof}
+The projection triangle is $jj^!E\to E\to ii^*E\to jj^!E[1]$.
+Under the first membership hypothesis its initial term belongs
+to the crossed subcategory and the third is right orthogonal
+to it. This characterizes the left mutation. Conversely if the
+mutation lies in $i\mathcal A$, applying $j^!$ to the mutation
+triangle gives the membership. The second statement follows by
+the same argument with $i^*$.
+\end{proof}
+
+Membership in the span of the indicated exceptional list is
+equivalent to vanishing after projection through that list.
+This amounts to finitely many cone operations. For
+$\pi:X\to Y$ a projectivization of a rank-two bundle with
+relative degree-one line $L$, take $i=\pi^*$,
+$j=L\otimes\pi^*$. The two tests use
+\[
+ i^* E=R\pi_*(E\otimes\omega_{X/Y})[1],
+ \qquad j^! E=R\pi_*(E\otimes L^{-1}).
+\]
+A useful special case occurs when one of these images is itself
+a shifted exceptional object already present in the crossed list.
+After every entry has been placed in its intended component,
+any adjacent inverted pair interchanges orthogonally. Fullness
+of the initial list then forces fullness in each component,
+since the projection functors annihilate the opposite component.
+
+\section{Descent along the actual mutation word}\label{g2actual}
+
+We strengthen the class calculation to a statement about objects.
+Continue to write bundles from either base also for their pullbacks
+to $X$. All identifications of individual exceptional objects below
+allow shifts. We use $L_A B$ and $R_B A$ for the two mutations of
+an exceptional pair $(A,B)$, retaining $A$ on the right and $B$ on
+the left respectively.
+
+\begin{theorem}\label{g2actualthm}
+Use the two sorted quadric collections of the initial table of
+Section~\ref{g2change}, formed by the sorting mutations of
+\ref{sortlemma} from the two consecutive windows in Kapranov's
+collection. Transport these objects by the signed braid of
+Section~\ref{g2braid}. The first six objects generate
+$\pi^*D^{\mathrm b}(Y)$ and the last six generate its twist by
+$\mathcal O(h)$. The same holds for either detour at each collision.
+The resulting collections agree, up to shifts, with the two
+constructions of Theorem~\ref{g2adjoint}.
+\end{theorem}
+
+\subsection{A sequence on the incidence variety}
+Write $V$ for the seven-dimensional representation with its invariant
+quadratic form and put $W=\mathcal U^\perp$. The three sequences
+we will use are
+\begin{gather}
+ 0\longrightarrow W\longrightarrow V\otimes\mathcal O
+    \longrightarrow\mathcal U^\vee\longrightarrow0,\label{g2W}\\
+ 0\longrightarrow\mathcal O(H-h)\longrightarrow\mathcal U^\vee
+    \longrightarrow\mathcal O(h)\longrightarrow0,\label{g2U}\\
+ 0\longrightarrow S\longrightarrow W
+    \longrightarrow\mathcal O(2h-H)\longrightarrow0.\label{g2S}
+\end{gather}
+The middle one is \cite[(5)]{KuzG}. We give details for the last.
+As a homogeneous bundle on $Y$,
+$W/\mathcal U=\operatorname{Sym}^2(\mathcal U^\vee)(-H)$.
+Indeed the seven weights of $V$ are
+$0,\pm h,\pm(H-h),\pm(2h-H)$, here expressed in the weight
+notation for the fundamental line bundles.
+The two weights of $\mathcal U$ are $-h,h-H$. On the quotient
+the three remaining weights $0,\pm(2h-H)$ have equal central
+weight for the Levi and form its three-dimensional irreducible
+$\operatorname{SL}_2$ string. The unipotent radical acts trivially
+since it changes the central weight in a strict direction.
+Project this symmetric square onto $\mathcal O(2h-H)$ by
+\eqref{g2U}. Its kernel is $\mathcal U^\vee(-h)$, by taking the
+product with the line kernel in \eqref{g2U}. Thus the kernel $J$
+of the composite from $W$ is an extension
+\[
+ 0\longrightarrow\mathcal U\longrightarrow J
+       \longrightarrow\mathcal U^\vee(-h)\longrightarrow0 .
+\]
+It cannot split. On a $p$-fiber $\mathcal U^\vee(-h)$ has a
+positive line summand by \eqref{g2U}, whereas $J$ is a subbundle
+of the trivial bundle. By \cite[Lemma 1, Proposition 3 and
+Lemma 4]{KuzG} this unique nonsplit extension is $S$, giving
+\eqref{g2S}.
+
+We have $R\Gamma(W)=0$ by \eqref{g2W} and Borel--Weil, since
+$V\to H^0(\mathcal U^\vee)$ is an isomorphism. The relative
+canonical bundle for $\pi$ is $\mathcal O(H-2h)$. Consequently
+$R\Gamma(W(H-2h))=0$ and
+\[
+ \operatorname{RHom}(\mathcal O(2h),S(H))=\mathbb C[-1].
+\]
+The boundary map of \eqref{g2S} twisted by $H$ is its generator,
+so $L_{\mathcal O(2h)}S(H)=W(H)$. By dualizing and twisting
+by $h+H$, using $S^\vee=S(h)$, we also have
+$R_{\mathcal O(H-h)}S(2h)=W^\vee(h)$.
+We will also use $R_{\mathcal O}S=S(h)$, up to shift, by the
+spinor sequence $0\to S\to\mathcal O^8\to S(h)\to0$.
+Indeed $R\Gamma(S)=0$ by the quadric collection, so the quotient
+in that sequence is generated by precisely the eight indicated
+sections.
+
+\subsection{Following the mutations}
+In this proof letters for eigenvalue labels will denote the
+associated objects when the context is clear. Set
+\[
+ A=\mathcal O,\quad b=\mathcal O(h),\quad d=\mathcal O(2h),
+ \quad D=\mathcal O(3h),\quad C=S(2h),\quad
+ B=R_b R_A\mathcal O(-h).
+\]
+For the six negative labels $-D,-d,-C,-B,-b,-A$ use respectively
+\[
+\begin{split}
+ &L=\mathcal O(H-h),\qquad N=R_L\mathcal O(H-2h),\qquad
+ P=S(H),\\
+ &E=\mathcal O(H),\qquad F=L_T\mathcal O(H+2h),\qquad
+ T=\mathcal O(H+h).
+\end{split}
+\]
+The initial collection is then
+$(A,b,B,C,d,D,L,N,P,E,F,T)$.
+To check this categorically, start on $Q^5$ with
+$\mathcal O(-2h),\mathcal O(-h),S,\mathcal O,\mathcal O(h),
+\mathcal O(2h)$, obtained by a helix rotation of
+\cite[(6)]{KuzG}. Select the raw objects in the first-table
+order by right-mutating each object passed through the selected
+one. The spinor passes through $A,b$, becoming $C$, and
+$\mathcal O(-2h)$ passes through the entire rest, becoming $D$
+by the inverse Serre functor. In the second window use precisely
+\cite[(6)]{KuzG} twisted by $H$. The selection of $L$ produces
+$N$ in the next position. The object beginning at
+$\mathcal O(H-3h)$ ends immediately before $T$. Passing it also
+through $T$ would give $\mathcal O(H+2h)$ by the inverse Serre
+functor on the quadric. Thus before this last move it is $F$.
+This proves the asserted starting list.
+
+The first segment just interchanges $(d,D)$ and $(L,N)$.
+All four pairs are orthogonal both ways. In the nonautomatic
+direction it suffices to check the lines
+$\mathcal O(H-jh)$ for $j=3,4,5$, all acyclic by
+Borel--Weil--Bott. Indeed their shifted weights $(1-j,2)$
+are singular. The signs of the detours have no effect.
+
+The second segment gives
+\[
+ (A,b,B,L,N',C',P',d,D',E,F,T)
+\]
+where
+\[
+ C'=R_L C=W^\vee(h),\qquad N'=L_{C'}N,\qquad
+ P'=L_d P=W(H),\qquad D'=R_P D.
+\]
+To see that $N'$ descends, use the fully faithful functor
+$J_1(Z)=\pi^*Z(h)$ and its right adjoint
+$T_1(Z)=R\pi_*(Z(-h))$. Write $J_0=\pi^*$.
+The projective bundle decomposition is
+$\langle J_0D^{\mathrm b}(Y),J_1D^{\mathrm b}(Y)\rangle$.
+Let $Q_0$ be the quotient of $V\otimes\mathcal O$ by
+$\mathcal O(-h)$. Then $N=Q_0(H-h)$ up to shift, by the
+coevaluation of the seven sections of $\mathcal O(h)$.
+In computing $T_1N$, the map from the quotient presentation is
+\[
+ R\pi_*\mathcal O(H-3h)\longrightarrow
+     V\otimes R\pi_*\mathcal O(H-2h),
+ \qquad \mathcal U[-1]\longrightarrow V\otimes\mathcal O[-1].
+\]
+It is the tautological inclusion by relative duality and
+\eqref{g2U}. Thus $T_1N=W^\vee[-1]$ with this choice of
+shift for $N$. In particular $J_1 T_1N$ is $C'$ up to shift.
+The mutation defining $N'$ is the cone of the counit
+$J_1T_1N\to N$, since $C'$ is exceptional and the adjunction
+identifies the map with the identity of $T_1N$. Hence
+$N'\in J_0D^{\mathrm b}(Y)$.
+
+The third segment gives
+\[
+       (A,L',N',b,B_2,C',P',E,F',d',D_2,T)
+\]
+with
+\[
+\begin{array}{lll}
+ L'=L_b L=\mathcal U^\vee,&
+ B_1=R_L B,&B_2=R_{N'}B_1,\\
+ d'=R_E d=\mathcal U^\vee(h),&
+ D_2=R_E D',&F'=L_{D_2}F .
+\end{array}
+\]
+The formulas for $L'$ and $d'$ follow from \eqref{g2U} and its
+$h$-twist since $R\Gamma(\mathcal O(H-2h))=\mathbb C[-1]$
+and the extension is nonsplit on each $\pi$-fiber. The move
+between $b$ and $N'$ is an orthogonal interchange by descent of
+$N'$.
+
+For $D_2$, the rotation $R_EP=S(H+h)$ up to shift and
+$R_ED=D$ by acyclicity of $\mathcal O(H-3h)$ give
+\[
+ D_2=R_E R_P D=R_{R_EP}R_E D
+     =R_{S(H+h)}\mathcal O(3h)=W(H+h).
+\]
+The last equality is \eqref{g2S} twisted by $H+h$, using the
+same one-dimensional extension as for $P'$.
+Up to shift, $F$ is the kernel of
+$V\otimes\mathcal O(H+h)\to\mathcal O(H+2h)$.
+Factoring through $\mathcal U^\vee(H+h)$ gives
+\[
+       0\longrightarrow W(H+h)\longrightarrow F
+           \longrightarrow\mathcal O(2H)\longrightarrow0.
+\]
+The last term lies in the first projective bundle block, so
+$F'=\mathcal O(2H)$ by the mutation triangle. The move between
+$d'$ and $F'$ is again an orthogonal interchange.
+
+\subsection{The remaining component}
+It remains to show that $B_2$ is in the second block.
+The subsequence $(A,L',N',P',E,F')$ is already exceptional
+and lies in the first block. Ignoring pullbacks, its third member
+must be
+\[
+        N'_Y=R_{\langle\mathcal O,\mathcal U^\vee\rangle}
+                  \mathcal U
+\]
+up to shift. Indeed rotate the initial $\mathcal O(-H)$ of
+$\mathcal K$ to the end, where it becomes $\mathcal O(2H)$.
+Left-mutate $\mathcal U^\vee(H)$ through $\mathcal O(H)$,
+giving $W(H)$ by \eqref{g2W}, and move $\mathcal U$ to the
+right across $\mathcal O,\mathcal U^\vee$. This gives a full
+collection with the same other five entries. Their common
+orthogonality conditions in the indicated directions leave
+precisely one copy of $D^{\mathrm b}(\mathbb C)$, so any
+exceptional third member agrees up to shift.
+
+Use the left adjoint $T_0(Z)=R\pi_*(Z(H-2h))[1]$ of $J_0$.
+It kills the second block. Right mutation of an object through
+$J_0 Z$ for $Z$ exceptional commutes with applying $T_0$ and
+mutating through $Z$, directly by the adjunction on the
+coevaluation map. We have
+\[
+ B_1=R_{\langle A,b,L\rangle}\mathcal O(-h)
+     =R_{\langle A,L',b\rangle}\mathcal O(-h).
+\]
+Since $T_0\mathcal O(-h)=\mathcal U$ and $T_0 b=0$, we obtain
+$T_0B_1=N'_Y$ up to shift. Consequently
+$T_0B_2=R_{N'_Y}T_0B_1=0$, as desired.
+
+All remaining crossings are between an earlier twisted pullback
+and a later untwisted pullback. In one direction they are
+orthogonal by the projective bundle decomposition and in the
+other by exceptionality of the current list. Each operation
+therefore just interchanges the two objects. This also proves
+independence of the remaining detour signs.
+
+\begin{proof}[Conclusion of Theorem~\ref{g2actualthm}]
+The first six objects were identified above with the stated
+rotation and mutations of $\mathcal K$. The last six after
+untwisting are
+\[
+  \mathcal O,\ B_{2,Y},\ W^\vee,\ \mathcal U^\vee,\ W(H),
+           \ \mathcal O(H),
+ \qquad J_1(B_{2,Y})=B_2.
+\]
+Applying the second sorting prescription of
+Theorem~\ref{g2adjoint} moves $\mathcal O$ ahead of
+$\mathcal O(-H),\mathcal U$. In particular it replaces
+$\mathcal U$ by $W^\vee$, by dualizing \eqref{g2W}.
+The other four unchanged entries also agree. Uniqueness of an
+exceptional object in the remaining single component gives
+$B_{2,Y}=R_{\mathcal O}\mathcal O(-H)$ up to shift. This proves
+the claimed identifications for both blocks.
+\end{proof}
+
+\subsection{The same word in families}
+\begin{corollary}\label{g2torsor}
+Let $Z$ be smooth projective and $\mathcal P\to Z$ a principal
+$G_2$-bundle. Associate the two incidence projections to this
+torsor. On the resulting flag bundle $X_Z$, replace each entry
+$D$ of the initial collection of Theorem~\ref{g2actualthm} by
+the subcategory
+\[
+          D_Z\otimes f^*D^{\mathrm b}(Z),
+   \qquad f:X_Z\longrightarrow Z,
+\]
+where $D_Z$ is the associated object. The same word of 25
+adjacent block mutations changes this decomposition to the
+one obtained from the two collections on the adjoint bundle
+$Y_Z$ in Theorem~\ref{g2actualthm}, with the second twisted by
+the relative $h$-line. In particular the resulting first six
+blocks generate $\pi_Z^*D^{\mathrm b}(Y_Z)$.
+\end{corollary}
+
+\begin{proof}
+The bundles are $G_2$-equivariant, as are the evaluation and
+coevaluation triangles with their full representations on
+the Hom complexes. Every isomorphism up to shift between the
+exceptional objects identified in Theorem~\ref{g2actualthm}
+can be chosen equivariant. Indeed its line of isomorphisms
+together with zero is a one-dimensional representation of
+$G_2$, hence trivial, and taking invariants is exact.
+
+Each associated block functor is fully faithful by the relative
+endomorphism complex, which is $\mathcal O_Z$. Relative
+orthogonality follows by the same calculation for a pair, and
+fullness follows by restriction of a common right orthogonal
+to each fiber. For adjacent objects $D,D'$ the relative Hom
+complex
+\[
+      Rf_*(D_Z^\vee\otimes D'_Z)
+\]
+is associated to $\operatorname{RHom}(D,D')$ with its group
+action. This follows by flat base change in local frames and
+equivariant descent, or by pulling back from the classifying
+stack. The evaluation morphism is associated to the ordinary
+equivariant evaluation by the same argument. Projection formula
+then identifies the left block mutation of $D'_Z\otimes f^*M$
+through the block of $D_Z$ with
+$(L_DD')_Z\otimes f^*M$. Dual coevaluation gives the right
+mutation identity. Apply this at all 25 crossings and use
+fiberwise fullness on $Y_Z$ as well.
+\end{proof}
+
+If $Z$ has a full exceptional collection one can refine each
+block by it. Swapping two successive blocks by mutation then
+uses only adjacent object mutations, by successively mutating
+the members of the moving block through the other entire
+block. This is a categorical assertion in families. No
+asymptotic statement for $X_Z$ or $Y_Z$ is required.
+
+
+\section{A transfer to associated bundles}\label{g2double}
+This extension uses only the genus-zero primary part of the
+companion draft \cite[Theorem 1]{VS}. We spell out the dependency
+so that the absolute result above can be evaluated separately.
+
+\begin{theorem}\label{g2family}
+Let $Z$ be smooth projective Fano with a full exceptional
+collection realizing Gamma II at a point of its small quantum
+torus with simple Euler spectrum. Use a principal $G_2$-bundle
+on $Z$ and suppose the associated varieties $Q_Z,X_Z,Y_Z$
+are Fano. Assuming the genus-zero virtual Schubert formula of
+\cite{VS}, all three admit Gamma II collections at tame small
+quantum points. On $X_Z$ the change of parabolic is realized
+by the same 25 block mutations, with common refinement by an
+asymptotic collection of $Z$.
+\end{theorem}
+
+Use the small-quantum formulation throughout. One can choose a
+sufficiently small positive inverse angle separating the base
+spectrum, and change the given collection by mutations to that
+angle. Chern characters span the cohomology by the hypothesis,
+and all the cohomology is even. Relative Schubert lifts and
+Leray--Hirsch give the required frames on the total spaces.
+We use the integral fiber generators $h,H$ on the corresponding
+bundles and the pullbacks of base parameters. In particular
+\[
+ c_1(X_Z)=2h+2H+c_Z,\quad c_1(Q_Z)=5h+c_Z,\quad
+ c_1(Y_Z)=3H+c_Z,\qquad c_Z=c_1(TZ).
+\]
+There are no base character corrections since $G_2$ is semisimple
+and simply connected.
+
+\subsection{The leading multiplication and its derivative}
+Here is a more general consequence of the pushforward, useful
+also for other parabolics. Let $T\to B$ be a Fano bundle over
+a Fano base with fiber $F=G/P$ whose structure group lifts to
+the simply connected semisimple group. Use the normalized fiber
+generators and homogeneous characteristic lifts of a Schubert
+basis including the unit. Set $c_B=c_1(TB)$ and take horizontal
+variables $\varepsilon^{c_B}Q$, meaning that a projected class
+$\beta$ contributes $\varepsilon^{c_B\cdot\beta}Q^\beta$.
+Conjugate by $D_\varepsilon$ in base degree as before. At fixed
+nonzero fiber parameters $q$ the scaled algebra
+\[
+ D_\varepsilon(D_\varepsilon^{-1}x\star_T
+                        D_\varepsilon^{-1}y)
+ \quad\longrightarrow\quad
+ x\,(\star_Q\otimes\star_q)\,y
+\]
+is regular at zero. The limit uses the product in
+$(H^*(B),\star_Q)\otimes(H^*(F),\star_q)$. In this assertion use algebraic characteristic
+lifts, and one may take even base cohomology spanned by algebraic
+classes, as in the applications.
+
+Indeed let $i,j$ be the two base input codimensions, $k$ the
+output base codimension. The exponent of the scale for a
+three-point contribution is
+$e=c_B\cdot\beta+k-i-j$. The dual basis at the third marking has
+leading base degree $\dim B-k$ with ordinary dual factors and
+corrections of additional base degree $l>0$. This follows by
+triangular inversion of the pairing, integrating along the
+fiber. The fiber codimension used is exactly the relative virtual
+dimension plus $e-l$, including $l=0$ for the leading term.
+Negative $e-l$ gives zero by the virtual formula. At $e=0$
+only the leading term remains and the fiber shift is trivial
+because the group lifts. The three-point fiber coefficient
+multiplies the base three-point invariant, as asserted.
+This calculation also deals with fiber degrees not represented
+by a lift with maps, by using the zero class on the left of the
+pushforward. The lattice of possible lift degrees is the usual
+integer lattice here. Indeed a base stable map admits a
+topological section of the pulled back flag bundle over its
+nodal curve since the fiber is simply connected, and one may
+change an integral lift by any fiber curve class. All sums for
+the multiplication matrices are finite by Fano grading and
+boundedness in ample degree.
+
+For rank-two projectivizations $T=\PP_B(V)$ with fiber parameter
+one we use $J$ and $P=J+c_1(V)/2$ as above. The same calculation
+on the two vertical eigenlines gives the two base algebras at
+logarithms $L$ and $L+\pi i c_1(V)$ where $L=\log Q$.
+Indeed the three-point shift at one is $P^{-c_1(V)\cdot\beta}$
+in the fiber quantum ring by the ordinary flag formula of
+\cite{VS}. This evaluates to the appropriate sign on the second
+line. We record horizontal degrees using pullbacks and vertical
+degrees using $J$, so no fractional Novikov power is required.
+
+Let $A^\varepsilon$ be the conjugated Euler operator of $T$
+and $M^\varepsilon$ the conjugated multiplication by $c_B$
+divided by $\varepsilon$. The above calculation gives
+$A^0=A_F$ and identifies $M^0$ on each fiber eigenline with
+the base Euler operator at the stated parameters. In addition
+\begin{equation}\label{eq:compress}
+  \Pi_i\,(\partial_\varepsilon A^\varepsilon|_0)\,\Pi_i
+                  =\Pi_i M^0\Pi_i
+\end{equation}
+for every simple fiber Euler eigenvalue, using its projector
+$\Pi_i$. To see this, vary $Q$ to $\rho^{c_B}Q$ and let
+$\partial=\rho\partial_\rho$. Compatibility of the two flat
+equations gives
+$\partial A^\varepsilon=\varepsilon(M^\varepsilon+
+[M^\varepsilon,\mu_T])$ by direct differentiation.
+On compression at order one the fiber grading commutator
+disappears, since $M^0$ preserves the eigenspaces and the
+compressed fiber grading is scalar. The remaining right hand
+side after removing $\varepsilon$ is exactly $\partial$ of
+the base Euler operator by the base flat equations. At $\rho=0$
+only vertical maps remain. Their operations are the corresponding
+equivariant operations evaluated on the bundle, by the description
+of the fiber moduli as associated bundles. There is no
+characteristic term of base codimension one for a semisimple
+group. For $\PP(V)$ the same is true in the centered basis,
+since $P$ comes from the adjoint group rationally. Hence the
+first-order term at $\rho=0$ is just classical base multiplication
+by $c_B$. This proves \eqref{eq:compress}, including the constant
+of integration. We use the calculation for the three $G_2$ fibers
+over $Z$ and the two projective lines over $Q_Z,Y_Z$.
+
+\subsection{Checking the framed comparisons}
+The proof of Theorem~\ref{projline} now works over either
+$Q_Z$ or $Y_Z$. The horizontal variable in its proof is the
+single radial variable $\rho$ just used, its residue divisor
+$c_B$, and the constant horizontal logarithm is $L$.
+The vertical calculation uses $c_1(V)$ in place of $cD$.
+The constant vector after removal of the Frobenius solution
+has $e^{-c_B\log x-L}$ in place of $e^{-aD\log x}$.
+The rest of the proof, including the cone estimate, is unchanged.
+The relative determinants are $-3h$ and $-H$ respectively.
+This gives both projective-line comparisons whenever the base
+spectra at the two lifts have distinct heights internally.
+
+For $Q_Z$ over $Z$ we need the five-quadric calculation at both
+$L_f=0$ and $L_f=-3\pi i$ in the fiber coordinate. We supply
+details of its uniform version. The orthogonal representation
+of dimension seven lifts to the spin group since $G_2$ is
+simply connected. Denote the formal roots by $0,\pm u_a$,
+$1\le a\le3$, and set $P(z)=\prod_a(z^2-u_a^2)$, using $P$
+locally for this polynomial. The relative projective embedding
+as a quadric gives
+\[
+ P(h)=0,\qquad \pi_*B(h)=\frac{2}{2\pi i}
+                \oint\frac{B(z)}{P(z)}\,dz .
+\]
+In fact the equation of the quadric contributes $2h$ in the
+ambient projective bundle with relation $hP(h)=0$, and the
+relative pairing is nondegenerate. The vertical Chevalley
+corrections are still $2q$ and $2qh$ since by grading only
+a characteristic class of codimension one could change them.
+In Lemma~\ref{quadmarks} replace $(-\delta)^6$ by
+$P(-\delta)$ in the scalar equation. This follows by the same
+six rows and the last multiplication, using $P(h)=0$ and
+the absence of a fifth-power term. The Mellin factors become
+\[
+ G(z)=2\sqrt\pi\,4^{-z}
+        \frac{\prod_a\Gamma(z+u_a)\Gamma(z-u_a)}{\Gamma(z+1/2)},
+ \qquad
+ M_S(z)=\frac{\prod_a 2\cos(\pi u_a)}{1+e^{2\pi i z}} .
+\]
+Indeed the relative tangent Gamma class is
+$\Gamma(1+h)\prod_a\Gamma(1+h+u_a)\Gamma(1+h-u_a)/\Gamma(1+2h)$
+by adjunction. The relative spinor sequence has middle term
+the ambient spin representation with the displayed numerator
+as its modified Chern character. The residue computation now
+encloses the six small roots. This proves the initial condition,
+and the shifted recurrence uses $P(z)$.
+
+
+In the spinor residue at $1/2$ all root dependence cancels by
+$\Gamma(1/2+u)\Gamma(1/2-u)=\pi/\cos(\pi u)$. In the line
+integral separate $\Gamma(z+u_3)/\Gamma(z+1/2)$ by the beta
+integral. The five remaining shifts sum to $-u_3$, so their
+convolution at $Y=T v^{-1/5}$ has the same phase as before
+with factor $Y^{-u_3}$ and an amplitude equal to one at the
+saddle. Indeed substituting $Y y_i$ in each multiplicative
+factor leaves the product of the $y_i$ to the corresponding
+shifts. The beta density is now
+$v^{u_3-1}(1-v)^{-1/2-u_3}/\Gamma(1/2-u_3)$.
+Its endpoint contributes $T^{u_3-1/2}$ after the gamma
+cancellation. Thus the leading term in every row is independent
+of the roots, uniformly on a sufficiently small polydisc.
+Inverting the six rows after the fiber grading gives the same
+limiting vectors as for zero roots. More explicitly for
+$f=\sum_{k=0}^5 f_k h^k$ the triangular row of order $5-k$
+begins with $2f_k$ and involves only $f_l$, $l>k$, besides
+the known term $2t^5g$ in row five. For the line these higher
+indices have at least one power less of $t$ in the ungraded
+coefficients. For the spinor all $f_k$ with $k>0$ are
+$O(t^{-5/2})$, and $f_0=-t^5g+O(t^{-5/2})$.
+The continuation of the line estimate also works uniformly.
+After fiber grading the changed relation $P(h)=0$ contributes
+only $O(t^{-2})$ in the radial system, because its coefficients
+start in codimension two. The same contraction proof applies.
+Cauchy estimates now justify specializing the symmetric Taylor
+coefficients to the base. At logarithm $L_f$ use
+$t'=t e^{L_f/5}$ and the fiber grading adjustment
+$e^{-L_f\mu_f/5}$, where now $\mu_f$ grades the quadric.
+This follows by moving the total grading through the vertical
+calibration and then removing the base grading, exactly as in
+\eqref{eq:bess}. In particular the logarithm on $Z$ is unaltered.
+
+Apply the radial Frobenius argument of \eqref{eq:scaledlim} to
+each of these six raw entries tensored with a base index.
+With the appropriate fiber exponential removed the limit is
+the base section times the indicated nonzero fiber eigenvector.
+To apply the cone argument to more than two clusters, express
+a prefix member in these six raw copies of the base. They
+form a basis by the relative exceptional collections, or by
+Leray--Hirsch and the Chern character. If a copy strictly later
+than the cut occurs, center at the last nonzero one. All earlier
+ones disappear exponentially, contradicting the cone inequality.
+At a cut within a copy, remove the earlier copies which are
+already in the prefix by dimensions, then apply the internal
+argument of Theorem~\ref{projline}. This proves the claimed
+ordered prefixes at both lifts. The two relative sorted quadric
+collections realize them. Indeed a relative mutation through
+a selected block changes classes only by that entire block,
+so the selection argument of Lemma~\ref{sortlemma} works also
+for the refined prefixes inside each newly selected block.
+The projection to that block modulo earlier ones is unchanged
+up to shift. Fullness and the relative Hom calculation are
+as in Corollary~\ref{g2torsor}.
+
+\subsection{Compatibility at the two corners}
+\begin{proof}[Completion of the proof of Theorem~\ref{g2family}]
+Use the $h,H$ fiber parameters and the parameters from $Z$.
+At the initial end specialize the three sets of parameters to
+\[
+       (\varepsilon^5,1,(\varepsilon\eta)^{c_Z}Q).
+\]
+Conjugate the Euler matrix by $\varepsilon^{d_Q}\eta^{d_Z}$
+where $d_Q,d_Z$ are the two base codimensions in nested
+Leray bases. Here $Q$ denotes the chosen small base point, and $c_Z=c_1(TZ)$. Such bases can be chosen compatibly at this
+end using powers of $h$ and the relative powers $1,H$. Changing from the centered relative divisor to the integral one adds a base divisor, hence gives a triangular change equal to the identity at $\varepsilon=0$ after scaling. Such changes do not alter the compressed derivative.
+The entries are finite Laurent polynomials by the Fano
+dimension bound. Regularity at $\varepsilon=0$ for each
+fixed positive $\eta$ follows from the projective-line comparison,
+including the constant-in-$\varepsilon$ change by the
+$\eta$ grading. The calculation over $Z$ gives regularity at
+$\eta=0$ for each fixed positive $\varepsilon$. Thus the
+entries are jointly regular at the corner.
+
+First separate the two clusters centered at $\pm2$ by their
+analytic spectral projections. Identify their images with
+the limiting spaces by projection of the initial bases, so
+that on the face $\eta=0$ these identifications preserve
+the tensor factor of $Z$. Subtract the corresponding scalar
+and divide the restricted matrix by $\varepsilon$. This is
+regular since the entire face $\varepsilon=0$ is scalar
+in each cluster. On $\varepsilon=0$ the quotient is the
+scaled $Q_Z$ matrix at its indicated shift, so its corner
+value is the corresponding quadric matrix tensored with
+the identity. On $\eta=0$ the quotient is at every small
+$\varepsilon$ a matrix on the fiber factor tensored with
+the identity on $Z$. Split again at the six simple quadric
+values. The matrix on each new block at $\eta=0$ is scalar,
+say $a(\varepsilon)$. Subtract this scalar and divide by
+$\eta$. The resulting regular matrix has corner value
+$A_Z$ up to conjugation, by the comparison over $Z$ applied
+to $Q_Z$. Consequently the orders are constant throughout
+a sufficiently small positive rectangle. The same argument
+at the other end uses
+$(1,\varepsilon^3,(\varepsilon\eta)^{c_Z}Q)$ and the simple
+adjoint spectrum on each of the two shifts. This proves
+that the endpoints obtained by fixing a small vertical
+ratio and then reducing horizontal parameters have the
+same framed flags as those from successive bundle
+comparisons in the opposite order.
+
+Now truncate the fiber path of Section~\ref{g2braid} within
+these endpoint rectangles. Choose a representative in the
+small torus with finitely many transverse height crossings,
+separating simultaneous ties by a small perturbation.
+Indeed on a complex neighborhood of the compact lifted
+path the roots are simple. The equal-height loci for a pair
+are real analytic, and the derivative of their projected
+difference with respect to angle is nonzero at a tie.
+One may vary the angle slightly along the path to remove
+tangencies, treating coincident walls by a nearby generic
+braid projection. Equivalently one can work in the
+configuration space of the distinct fiber roots and use
+disjoint small disks about the roots to lift paths by replacing
+each root by its ordered cluster. We use this latter description
+to avoid any transversality assumptions on the parameter map.
+
+At fixed small horizontal scale the total spectrum along
+the path consists of parallel copies of each moving fiber
+root, displaced to first order by the eigenvalues of $A_Z$.
+The estimate is uniform by compactness and the analytic
+spectral projections. If a common positive scaling of the
+fiber parameters is used to normalize the end, scale also
+the horizontal parameters by the corresponding positive
+grading action. In particular the final positive normalization from
+$(s,1)$ to $(1,1/s)$ multiplies the horizontal scale by $s^{-1/2}$. The first-order displacements then have the
+same positive common scalar factor. The spectrum is homotopic
+to these parallel copies by straight interpolation of the
+higher-order errors. This homotopy keeps intracluster and
+intercluster separation by their respective uniform bounds
+of order the scale and order one. The parallel-copy construction
+also lifts the braid homotopy of Section~\ref{g2braid} by
+first shrinking the horizontal scale, keeping the internal
+order fixed.
+
+Each crossing of fiber strands now exchanges two whole
+ordered blocks with a single sign, retaining the internal
+orders. Adjacent mutations realizing such an exchange
+are the corresponding block mutation. At the initial end
+the quadric and projective-line comparisons supply a full realization
+by the associated sorted quadric collections refined by
+the same base collection. By Corollary~\ref{g2torsor}, the
+result at the other end is a collection whose first half
+is pulled back from $Y_Z$ and generates its pullback block.
+The final projective-line comparison identifies the first
+half with the asymptotic basis on $Y_Z$. Full faithfulness
+gives the claim there, while the initial realization already
+gives the claim on $X_Z$.
+\end{proof}
+
+\begin{thebibliography}{99}
+\bibitem{KuzG} A. Kuznetsov, \emph{Derived equivalence of Ito--Miura--Okawa--Ueda Calabi--Yau $3$-folds}, \arx{1611.08386}.
+\bibitem{GGI} S. Galkin, V. Golyshev and H. Iritani, \emph{Gamma classes and quantum cohomology of Fano manifolds: Gamma conjectures}, \arx{1404.6407}.
+\bibitem{HK} X. Hu and H.-Z. Ke, \emph{Gamma conjecture II for quadrics}, \arx{2103.15143}.
+\bibitem{DLMF} NIST Digital Library of Mathematical Functions, \emph{Modified Bessel functions, asymptotic expansions for large argument}, \url{https://dlmf.nist.gov/10.40}.
+\bibitem{Orl} D. O. Orlov, \href{https://www.mi-ras.ru/~orlov/papers/1992_Izv_Math.pdf}{\emph{Projective bundles, monoidal transformations, and derived categories of coherent sheaves}}, Izv. Math. \textbf{41} (1993), 133--141.
+\bibitem{ChG} W. Fulton and C. Woodward, \emph{On the quantum product of Schubert classes}, \arx{math/0112183}.
+\bibitem{SVK} A.~Samokhin and W.~van der Kallen, \emph{Highest weight category structures on $\operatorname{rep}(B)$ and full exceptional collections on generalized flag varieties over $\mathbb Z$}, \arx{2407.13653v5}.
+\bibitem{VS} \emph{Virtual pushforwards for flag bundles. Schubert insertions, descendants and the section class}, companion research draft, 15 December 2026, supplied with this text.
+\end{thebibliography}
+\end{document}
+

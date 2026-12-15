@@ -1,0 +1,2162 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!45!black]{hyperref}
+\raggedbottom
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\Gr}{\operatorname{Gr}}
+\newcommand{\Fl}{\operatorname{Fl}}
+\newcommand{\ev}{\operatorname{ev}}
+\newcommand{\st}{\operatorname{st}}
+\newcommand{\ch}{\operatorname{ch}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{\texttt{arXiv:#1}}}
+\newcommand{\Db}{D^{\rm b}}
+\newcommand{\vir}{\mathrm{vir}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\RHom}{\operatorname{RHom}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\Ch}{\operatorname{Ch}}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\eps}{\varepsilon}
+
+\title{Virtual pushforwards for flag bundles\\[3pt]\large Schubert insertions, descendants and the section class}
+\author{Research draft for Christopher D. Long}
+\date{15 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study projection and stabilization of genus-zero stable maps to a
+flag bundle over a smooth projective base. When the insertions use
+exactly the relative virtual dimension, we obtain a multiple of the
+base virtual class. We compute this multiple by one coefficient in
+the small quantum ring of the fiber, using a Schubert class determined
+by the topological type on the projected curve. Genuine cotangent
+lines on the total map space contribute two-point operators computed
+recursively from quantum divisor multiplication. For ordinary flags
+we give the shift explicitly in all Pl\"ucker degrees. For Grassmann
+bundles the primary point formula reduces to a divisibility test. We also propose an extension to higher genus
+with a power of the quantum Euler class. Applications include sharp bounds on the degrees of reductions of principal bundles on a fixed curve, and positivity and prime divisibility for Grassmannians.
+\end{abstract}
+
+\noindent\textit{Status.} This is a proposed proof for independent
+review. All arguments are over $\CC$, with rational Chow groups.
+The higher-genus argument is separated in Section~\ref{sec:allgenus}. The application to reductions on curves has a second proof in Appendix~\ref{sec:gpbackup}.
+Neither analytic convergence nor semisimplicity is assumed.
+
+\section{The problem and the formula}
+Let $Y$ be smooth, connected and projective, let $G$ be a connected
+semisimple group of adjoint type and let $B\subset P\subset G$ be
+a Borel and a parabolic. Fix a maximal torus $T\subset B$. Consider
+a principal $G$-bundle $\mathcal E$ on $Y$ and the associated bundle
+\[
+             \pi:X=\mathcal E\times^G F\longrightarrow Y,
+             \qquad F=G/P,\qquad f=\dim F .
+\]
+We first give the general formula. For a partial flag bundle
+of an ordinary vector bundle, Section~\ref{sec:ordinary} gives
+instructions using just integers and subspaces. One can pass to
+an adjoint structure group since the center acts trivially on
+the homogeneous space.
+
+Write $M_Y(\beta)=\overline M_{0,n}(Y,\beta)$ and fix the projected
+integral homology class $\beta$. Take $n\ge 0$ if $\beta\ne0$, and
+$n\ge3$ otherwise. We keep the base class even if some chosen
+ambient embedding identifies several curve classes. The
+stabilization morphism $p$ first projects to $Y$, then contracts
+unstable components.
+
+\subsection{Conventions for degrees}
+Use the basis of $H_2(F,\ZZ)$ of simple Schubert curves, dual to
+the nef generators of $\operatorname{Pic}(F)$ indexed by the
+simple roots omitted from the Levi of $P$. Write $L_i$ for these
+line bundles. A positive multiple of each is $G$-linearized.
+Its associated bundle divided by that multiple defines a rational
+class $\mathcal H_i$ on $X$. Let
+$c_i$ be the anticanonical degrees of these curves, all positive.
+Then $c_1(T_{X/Y})=\sum_i c_i\mathcal H_i$, since the two
+$P$-characters agree rationally. We fix a tuple of degrees
+$a_i=\int_\gamma\mathcal H_i$ for lifts $\pi_*\gamma=\beta$,
+and take the union of all components with these data, denoted by
+$M_X(\beta,\mathbf a)$. This is a finite union. An ample class
+is obtained from a relatively ample positive linear combination
+and a sufficiently positive base class, hence has fixed degree.
+Put
+\[
+        D=f+\sum_i c_i a_i .
+\]
+This is the relative virtual dimension. Lifts with no stable
+representatives are allowed and have zero virtual class.
+
+Use $(eg,v)\sim(e,gv)$ for associated bundles.
+The topological type $\xi\in\pi_1(G)$ is the evaluation on
+$\beta$ of the class of $\mathcal E$ in degree two with coefficients
+in $\pi_1(G)$. Equivalently classify on the components of a
+rational tree and add the types. Use the convention that a
+cocharacter $\lambda$ gives degree $\langle\chi,\lambda\rangle$
+for a line of weight $\chi$ on $\PP^1$. Choose the unique dominant
+representative of $\xi$ in the closed fundamental alcove, so that
+\[
+     \langle\alpha,\lambda\rangle\in\{0,1\}
+                       \quad(\alpha>0).
+\]
+Indeed the affine Weyl group acts by the finite Weyl group and
+coroot translations. The finite Weyl action is trivial modulo
+coroots, and the alcove inequalities have the stated consequence
+for integral coweights. This convention includes $\lambda=0$.
+Use the resulting bundle $X_\lambda\to\PP^1$ and the constant
+section at $o=eP$. Denote its degrees by $a_i^0$ and put
+\[
+        \mathbf b=\mathbf a-\mathbf a^0,\qquad
+        \Omega_\lambda=Z_G(\lambda)o\subset F .
+\]
+Here the centralizer is connected and its orbit is a projective
+flag variety. It is a Schubert variety because the positive root
+groups of strictly positive $\lambda$-weight lie in the unipotent
+radical of the parabolic of $\lambda$, which fixes the centralizer
+orbit pointwise. Its Levi Borel has a dense orbit there.
+
+For a lift, $\mathbf b$ is integral. Indeed $X=\mathcal E/P$
+has a tautological $P$-bundle. Its type projects to $\xi$.
+Two $P$-types lifting $\xi$ differ by an element of
+$\pi_2(F)=H_2(F,\ZZ)$ by the homotopy sequence, since
+$\pi_2(G)=0$. The degree pairing with the $\mathcal H_i$ on
+this kernel is precisely the Schubert curve pairing. Throughout,
+a coefficient outside the nonnegative integral lattice is zero.
+
+\subsection{Insertions and two-point operators}
+Let $\widetilde u_j$ be homogeneous polynomials in Chern classes
+of bundles associated to representations of $P$ on $X$.
+Write $u_j$ for their restrictions to $F$. Such lifts include
+all rational Schubert classes. Indeed the Borel presentation \cite[Theorem 2.6]{GPRigid}
+uses polynomials invariant under the Levi Weyl group, modulo
+the positive-degree $G$-invariants. The invariant polynomials
+are spanned in each degree by orbit sums of powers of characters
+by polarization. Orbit sums in the group algebra are virtual
+Levi characters by triangularity, and their homogeneous Chern
+characters give these polynomials. A finite-index character lattice
+suffices over $\QQ$. The Chow and cohomology calculations agree
+on $F$ by cellularity. We also allow sums with additional base
+factors of positive codimension, as explained below.
+
+For the small quantum product $\star$ on $F$ retain the full
+curve monomial $\mathbf q^{\mathbf d}$. Define $T_0(u)=u$ and,
+for $m>0$, define
+\begin{equation}\label{eq:tail}
+ T_m(u)=\sum_{\mathbf d>0}\mathbf q^{\mathbf d}
+   (\ev_2)_*\left(\psi_1^{m-1}\ev_1^*u\ \cap\
+     [\overline M_{0,2}(F,\mathbf d)]^\vir\right).
+\end{equation}
+Here $\mathbf d>0$ means effective and nonzero. The coefficient
+has codimension $|u|+m-\sum_i c_i d_i$, with $|u|$ complex
+codimension. Thus these polynomials have finite support.
+In all integrals on the fiber take the ordinary top component.
+
+\begin{theorem}\label{thm:push}
+Set $\eta=\prod_{j=1}^n\psi_j^{m_j}\ev_j^*\widetilde u_j$,
+where $\psi_j$ is the actual cotangent line class on the map
+space of $X$. Write $e=\sum_j(m_j+|\widetilde u_j|)$.
+In rational Chow groups one has
+\[
+ p_*(\eta\cap[M_X(\beta,\mathbf a)]^\vir)=
+ \begin{cases}
+ 0,&e<D,\\
+ N[M_Y(\beta)]^\vir,&e=D,
+ \end{cases}
+\]
+where
+\begin{equation}\label{eq:main}
+ \boxed{\displaystyle
+ N=[\mathbf q^{\mathbf b}]\int_F
+       [\Omega_\lambda]\star T_{m_1}(u_1)\star\cdots
+                             \star T_{m_n}(u_n).}
+\end{equation}
+The empty product is the unit. Additional operational classes on
+the base moduli space may be inserted by projection.
+\end{theorem}
+
+The distinction between the two cotangent lines matters.
+Pulling a cotangent class from $M_Y(\beta)$ just multiplies the
+answer. A cotangent class on $M_X(\beta,\mathbf a)$ can detect
+a component that disappears under stabilization.
+Nothing in \eqref{eq:main} computes arbitrary classes of codimension
+$e>D$.
+
+\subsection{Relation to earlier work}
+Manolache's virtual pullback and pushforward results
+\cite{Man,ManP} are the starting point. In particular,
+\cite[Proposition 5.22, Corollaries 5.23--5.27]{Man} compares
+projective bundles in specified embedding and positivity settings.
+We use the comparison by two embeddings and track the topological
+components. See also Qu \cite{Qu} for the bivariant point of view.
+Hyvrier \cite[Theorem A]{Hy} proves a numerical product formula in
+the Hamiltonian setting under relative semipositivity, restrictions
+on insertions and an irreducibility hypothesis on the projected class.
+Ciocan-Fontanine and Koto \cite[Theorem 4.1]{CFK} give a mirror
+theorem for partial flag bundles.
+
+The fiber shift belongs to the theory of Seidel elements and
+quantum Schubert symmetries \cite{BelShift,CMPaff,CPcorr}. We
+give a direct dimension proof for its entire section evaluation
+cycle to specify the sign and the degree convention. Fixed-source
+primary invariants are familiar from Tevelev theory \cite{BP}.
+The descendant operation is the two-point correction in the
+ancestor--descendant relation \cite{KM}. Our aim is to compute
+the class over the full base map space, including when its actual
+dimension exceeds the virtual dimension.
+
+
+\section{A homogeneous comparison in genus zero}\label{sec:gpamb}
+Use the conventions of Theorem~\ref{thm:push}, with
+$I$ the index set of omitted simple roots. The class $\mathcal H_i$
+comes from the rational character $-\omega_i$, so
+$a_i^0=-\langle\omega_i,\lambda\rangle$. Assume $\beta\ne0$.
+We compare with the invariant of the bundle $X_\lambda$ in base
+degree one and the same tuple $\mathbf a$. We give this argument
+independently of the higher-genus extension.
+\paragraph{An ambient homogeneous bundle.}
+Fix a faithful representation $\rho$ of $G$ and use the closed
+embedding
+\[
+ H=G\times\mathbb G_m\longrightarrow {\rm GL}_N,\qquad
+ (g,z)\longmapsto z\,(\rho(g)\oplus 1).
+\]
+The extra summand recovers the scalar, so this construction
+does not divide the type group by a central subgroup.
+Take $U=\operatorname{Inj}(\mathbb C^N,\mathbb C^M)$ with $M>N$ and
+$K=P\times\mathbb G_m\subset H$. Put
+\[
+ Z=(U/H)\times\mathbb P^b,\qquad
+ Z'=(U/K)\times\mathbb P^b,\qquad q:Z'\longrightarrow Z .
+\]
+These are smooth quasi-projective homogeneous spaces under
+$\mathrm{GL}_M\times\mathrm{PGL}_{b+1}$. In fact $U$ is a homogeneous
+space of $\mathrm{GL}_M$ and the two right quotients enlarge the
+stabilizer of the standard injection by $H$ or $K$ acting on
+the first $N$ coordinates. See \cite[Theorems 8.43--8.44]{GPMilne}
+for quasi-projectivity. The tangent bundles are globally generated
+by the Lie algebra action. The projection is the associated smooth
+projective $F$-bundle. Projectivity follows from an equivariant
+projective embedding of $F$ by a very ample power of $-K_F$.
+
+Take a sufficiently negative line bundle $L$ on $Y$ and set
+$v=c_1(L)\cdot\beta$. The bundle
+$(\mathcal E(\rho)\oplus\mathcal O_Y)\otimes L$ has globally
+generated dual. The same holds on the test curve for the
+representation of the principal bundle induced by $\lambda$
+and scalar line $\mathcal O(v)$. Indeed the splitting degrees
+before the scalar twist are fixed and $v$ can be made arbitrarily
+negative. Increase $M$ and embed both vector bundles as subbundles
+of trivial bundles of rank $M$. Equivalently these are
+$H$-equivariant maps of the two principal bundles to $U$.
+They induce maps to $U/H$ classifying those bundles. Add a
+projective embedding of $Y$ in the second factor and a rational
+normal curve of degree equal to its degree on $\beta$, enlarging
+$b$ as necessary. This gives two closed immersions
+\[
+ i:Y\hookrightarrow Z,\qquad g:\mathbb P^1\hookrightarrow Z .
+\]
+The two base changes of $q$ are $X$ and $X_\lambda$.
+All the insertion polynomials extend from $Z'$ via the universal
+$K$-bundle, ignoring the scalar factor.
+
+\paragraph{Homology classes.}
+The complement of $U$ has complex codimension $M-N+1\ge2$
+in affine space. Transversality to its rank strata implies
+$\pi_1(U)=\pi_2(U)=0$, since maps from disks of real dimension
+at most three can be perturbed off these strata relative to the
+boundary. The homotopy sequence of the principal bundle and
+Hurewicz give $H_2(U/H,\mathbb Z)=\pi_1(H)$ by the classifying
+map, and similarly for $K$. In particular
+\[
+ i_*\beta=g_*[\mathbb P^1]=:\alpha\quad\text{in }H_2(Z,\mathbb Z)
+\]
+since the $G$-type, scalar degree and projective degree all agree.
+This equality retains finite types even when divisor pairings
+cannot distinguish them.
+
+Both $Z$ and $Z'$ are simply connected. The homotopy sequence
+of $q$ and Hurewicz give an exact sequence
+\[
+ 0\longrightarrow H_2(F,\mathbb Z)\longrightarrow
+ H_2(Z',\mathbb Z)\longrightarrow H_2(Z,\mathbb Z)\longrightarrow 0 .
+\]
+Injectivity on the left follows directly by pairing with
+the extended rational $\mathcal H_i$, since the source is free on the
+simple Schubert curves. The image of $\sigma_0$ gives one lift
+of $\alpha$. Thus a lift of $\alpha$ with the prescribed degrees
+exists in integral homology exactly when $\mathbf b$ is integral,
+and is then unique. Denote it by $\alpha'$. No effectivity of
+$\alpha'$ is assumed. In particular the union convention on $X$
+takes exactly the components with prescribed projection and
+prescribed image in $Z'$.
+
+\paragraph{Properness of the stable-map projection.}
+Choose a smooth projective compactification $\widehat Z$.
+Take the closure of the graph of $q$ and a quasi-projective
+immersion of $Z'$ into projective space, inside
+$\widehat Z\times\mathbb P^m$. Over $Z$ it is already closed
+since $q$ is proper. Resolve the closure without changing this
+smooth open set. This gives a projective morphism
+$\widehat q:\widehat Z'\to\widehat Z$ with
+$\widehat q^{-1}(Z)=Z'$.
+
+The stable-map stacks with images in the two open targets are open
+substacks in the corresponding compactified degrees. In each,
+a prescribed integral homology class in the open target selects
+an open and closed union of components. Indeed cycle class in
+singular homology is locally constant in a proper family of
+curves mapping to that target. To see this near a given fiber,
+choose a compact neighborhood of its image inside the target
+and shrink the base analytically so all images stay inside.
+In the proper flat family, specialization preserves the integral
+fundamental cycle, with multiplicities on all components.
+Equivalently along a small arc in a disk through a nodal
+degeneration, the oriented trace of the fibers gives a chain
+between the two fundamental cycles. The local equations $xy=t^m$
+give the two branches with multiplicity one at the special end.
+Persistent nodes glue along a set of real codimension two in the
+trace. Pushing to the target gives equality including torsion.
+Checking on smooth curve bases suffices by curve selection or
+normalization of connecting curves on an atlas. These stacks
+are of finite type as open substacks of finite type stable-map
+stacks, so these component choices are algebraic.
+
+In the compactifications the projection followed by stabilization
+is proper. Its inverse image over maps to $Z$ consists of maps
+to $Z'$, since stabilization does not change the set-theoretic
+image of a map. Restricting to the indicated open and closed
+components therefore gives a proper map of Deligne--Mumford stacks
+\[
+ \bar q:M_{Z'}(\alpha')\longrightarrow M_Z(\alpha).
+\]
+This does not require properness of either open stack over
+$\mathbb C$.
+
+\paragraph{Irreducibility in the base.}
+The stack of $H$-bundles on $\mathbb P^1$ in the indicated
+topological type is smooth and connected, hence irreducible
+\cite[Theorems 3.0.1 and 3.1.1]{GPFV}. The types agree with the
+topological convention above by functoriality from a maximal torus.
+On the open substack where the associated rank-$N$ bundle has
+globally generated dual, that dual has vanishing $H^1$. Maps
+from the bundle to $\mathcal O^M$ form a vector bundle on this
+open substack by cohomology and base change. The subbundle
+injections are a nonempty open, as the non-injectivity locus
+projects properly from the curve. These data, up to isomorphism,
+are precisely maps $\mathbb P^1\to U/H$ of the indicated type.
+They have no residual automorphisms since the representation
+is faithful and the map is a subbundle injection.
+Adding a map to $\mathbb P^b$ of the specified positive degree,
+adding distinct markings and dividing by source automorphisms
+preserves irreducibility.
+
+Every genus-zero map to $Z$ has $H^1(C,f^*T_Z)=0$ by global
+generation and $H^1(C,\mathcal O_C)=0$. Thus the stable-map
+stack is smooth over the stack of prestable curves, so its
+smooth-source locus is dense. This proves irreducibility and
+the expected dimension of $M_Z(\alpha)$, with virtual class
+equal to its ordinary class. The same unobstructedness holds for
+$Z'$.
+
+\paragraph{Virtual base change.}
+Let $j:X\hookrightarrow Z'$ be the induced closed embedding,
+and write bars for the corresponding maps of stable-map stacks.
+The square with horizontal arrows $\bar j,\bar i$ and vertical
+arrows $p,\bar q$ is Cartesian. Indeed the composite map to $Z$
+factors through its stabilized source and hence through $Y$.
+The resulting map to the fiber product is unique, and all its
+possible degree components were included above.
+For precision, \cite[Proposition 5.4]{Man} is stated for
+projective targets. Apply (i) and the cotangent-complex
+comparison in (ii) on the chosen compactifications and
+restrict to the open targets and the indicated components.
+The compactified projection is smooth over $Z$, so the required
+cotangent-complex identification holds on $X$.
+
+Here perfectness on the open targets follows directly.
+The normal bundle $N_{Y/Z}$ is globally generated as a quotient
+of $i^*T_Z$, and $N_{X/Z'}=\pi^*N_{Y/Z}$. Their sections on
+genus-zero trees have vanishing $H^1$ and commute with base
+change. Stabilization contracts rational trees with derived
+pushforward of the structure sheaf equal to the structure sheaf.
+Hence the vector bundles of normal sections for the embeddings
+of map spaces agree by pullback. This identifies the obstruction
+maps as well. On a square-zero thickening the obstruction to
+factoring a map through the embedded target is the normal
+component given by its local defining equations. Upstairs these
+equations pull back from downstairs along the contraction to
+the stabilized curve, including in families. Applied on first
+infinitesimal neighborhoods, this identifies the induced
+conormal maps, hence the embeddings of normal cones. Each
+embedding separately preserves the source, so the tangent-normal
+sequence gives the compatible obstruction theories over the
+smooth stack of prestable curves.
+
+The stacks here admit stratifications by global quotients, as
+open substacks of stable-map stacks for projective targets
+\cite{FP}. The normal-section bundles are ordinary vector bundles.
+Apply \cite[Theorems 4.1(i),(iii), 4.4 and Corollary 4.9]{Man}, with
+the proper morphism $\bar q$ and these embedding theories.
+The genuine $\psi$ classes pull back through the horizontal
+embeddings, which preserve the marked source. For the extended insertion $\eta'$ one obtains
+\[
+ p_*(\eta\cap[M_X(\beta,\mathbf a)]^{\rm vir})
+  =\bar i^!\bar q_*(\eta'\cap[M_{Z'}(\alpha')]^{\rm vir}),
+ \qquad
+ \bar i^![M_Z(\alpha)]=[M_Y(\beta)]^{\rm vir}.
+\]
+No relative obstruction theory for a projection contracting
+components is used. The ambient dimension difference is $D$.
+Irreducibility of $M_Z(\alpha)$ gives zero for $e<D$ and a scalar
+multiple of its fundamental class for $e=D$. The same comparison
+for $g$ gives that identical scalar on the test curve. 
+To see that terms with extra base factors vanish at equality, pull the factors
+outside $p_*$ and apply the strict inequality to what remains.
+The argument also applies for any number of marks in this positive
+base degree. For base degree zero, see Section~\ref{sec:glue}.
+
+
+\section{The section evaluation cycle}\label{sec:sec}
+Consider the associated bundle $X_\lambda$ of Section 1.
+Write $\sigma_w$ for the constant section at the torus fixed point
+$wP$, and write $\mathbf a(w)$ for its degrees. In particular
+$\mathbf a(o)=\mathbf a^0$. A section class is determined by
+its base degree one and the tuple of degrees. For
+$\mathbf a'=\mathbf a^0+\mathbf B$, let $Z_{\mathbf B}$ be the
+cycle on $F$ obtained by evaluating the one-marked section virtual
+class in a prescribed fiber. More precisely take the refined
+pullback by the base point at the marking, then push forward to
+the fiber. This cycle has dimension
+\[
+       D_{\mathbf B}=f+\sum_i c_i(a_i^0+B_i).
+\]
+
+\begin{lemma}\label{sec:shift}
+The section space is empty if any $B_i<0$. Otherwise
+\[
+ Z_{\mathbf B}=
+ \begin{cases}
+ [\Omega_\lambda] & \mathbf B=0,\\
+ 0 & \mathbf B\ne0 .
+ \end{cases}
+\]
+\end{lemma}
+\begin{proof}
+Choose a positive linearized multiple $L_i^{N_i}$ of each
+fundamental polarization. The corresponding highest weight
+maps embed the flag into a product of projective spaces.
+In the resulting projective bundles the line of the constant
+section at $o$ has maximal degree because the pairing of a highest
+weight with dominant $\lambda$ is maximal among its weights.
+No line subbundle on the degree-one component can have larger
+degree. This bounds each $a_i'$ below by $a_i^0$ since vertical
+bubbles have nonnegative degree. The collection of inequalities
+is componentwise.
+
+\paragraph{Bounding the image.}
+Stratify the specified fiber by Bruhat cells $BwP/P$.
+If the proper evaluation image meets one such cell, it contains
+$wP$. Indeed a regular dominant one-parameter subgroup of $T$
+contracts every point of the cell to $wP$. The evaluation fiber
+over $wP$ then contains a torus-fixed map, by applying the fixed
+point theorem to its proper coarse space. The torus acts on the
+associated bundle since it commutes with $\lambda$.
+
+The principal component of a fixed map is a constant section
+$\sigma_u$. Its projection is an isomorphism and the $T$-fixed
+locus of the bundle consists of the disjoint fixed sections.
+The path of vertical components from $uP$ to $wP$ runs through
+covers of invariant root curves, allowing contracted components.
+Indeed the torus preserves every component image and each
+nonconstant invariant curve in $G/P$ is a root curve
+\cite{FW}. For a root curve $C$ joining fixed points $v,v'$, the
+two weights of $L_i^{N_i}$ at its endpoints differ up to sign by
+$N_i(L_i\cdot C)\alpha$ for a root $\alpha$, by the equivariant
+degree formula on $\PP^1$. Thus
+\[
+     |a_i(v)-a_i(v')|\le L_i\cdot C
+\]
+by the alcove condition. Adding these inequalities along the
+chain, and counting degrees on all remaining components, proves
+$\mathbf a'\ge\mathbf a(w)$ coordinatewise.
+
+At $wP$ let $n_+,n_0,n_-$ count the tangent weights of $\lambda$
+of signs $+,0,-$. Their values are $1,0,-1$.
+The tangent to the Bruhat cell has only nonnegative weights, so
+\[
+ \dim BwP/P\le n_++n_0,\qquad
+ D_{\mathbf B}\ge f+n_+-n_-=2n_++n_0 .
+\]
+In the second inequality equality requires
+$\mathbf a'=\mathbf a(w)$ since $c_i>0$.
+If $n_+=0$, then $wP\in\Omega_\lambda$.
+In detail $w^{-1}\lambda$ pairs nonnegatively with all positive
+roots outside the Levi. A Levi Weyl element can make it dominant
+on the Levi while permuting those outside positive roots.
+Dominant representatives in a Weyl orbit are unique. Hence
+$w$ belongs to the product of the stabilizer of $\lambda$ with
+the Levi Weyl group, proving the assertion. On that orbit the
+degrees equal $\mathbf a^0$.
+For $\mathbf B\ne0$ every cell met by the image therefore has
+dimension strictly less than $D_{\mathbf B}$. Proper pushforward
+of the virtual cycle is zero by dimension, even if the actual
+map space has excess dimension.
+
+\paragraph{Multiplicity at the minimum.}
+For $\mathbf B=0$ there are no nonconstant vertical components
+by relative ampleness, and stable contracted trees are impossible
+with just one mark. Each line in the highest weight maps must
+lie in the highest $\lambda$-weight summand. After removing the
+common line twist it is constant. Thus the section is constant
+in the flag coordinates and fixed by $\lambda$. Its value lies
+in $\Omega_\lambda$ since each fixed component is an orbit of the
+centralizer containing a torus fixed point, and a maximum in
+all the linear systems has no positive tangent weight in their
+product. 
+Conversely every point of $\Omega_\lambda$ gives such a section.
+The vertical tangent on it splits into lines of degrees zero
+and $-1$. Its $H^1$ vanishes, and the free moving marking maps
+submersively to the base. These sections are therefore regular
+of the indicated dimension. The degree-one projection rules out
+automorphisms. Evaluation has degree one onto the smooth orbit,
+as required.
+\end{proof}
+
+\section{Splitting off the marked components}\label{sec:glue}
+We finish the proof of Theorem~\ref{thm:push}. The comparison
+above reduces the nonzero base case to $X_\lambda\to\PP^1$.
+The one-marked calculation by itself would not justify multiplying
+arbitrary insertions. We explain that step, including the effect
+of true cotangent classes. We use the usual virtual genus-zero
+axioms \cite{Bgw,BM}.
+
+\subsection{A degree-one base}
+Put $h=[\mathrm{pt}]$ on $\PP^1$ and use the same letter for its
+pullback. Evaluate the equality of cycles for the test bundle
+against a point constraint on the base at each of the $n$ marks.
+The base integral is one since over distinct prescribed images the
+degree-one map is an isomorphism with unique markings. This
+also holds for $n=0,1,2$. The scalar is consequently the ordinary
+section invariant with insertions $\tau_{m_j}(h\widetilde u_j)$.
+One can add markings with primary insertion $h$ freely by the
+divisor equation. The degree is one and every correction contains
+$h^2=0$. First use this to reach at least three marks.
+
+If $m_j>0$, apply the genus-zero topological recursion relation
+at mark $j$ with any two other marks as anchors
+\cite[formula (TRR)]{Giv}. Both anchors lie on the same side of
+the split. That side has base degree one since the product of
+two copies of $h$ vanishes on a connected vertical map. Thus the
+side containing $j$ has base degree zero and contains no other
+marking for the same reason. Stability forces a nonzero vertical
+degree $\mathbf d$. At the node it contributes
+$\iota_*[\mathbf q^{\mathbf d}]T_{m_j}(u_j)$, where $\iota$
+is the inclusion of a fiber. Indeed, over its specified base value
+the entire twig is a map to $F$ with two markings and power
+$m_j-1$ at the first. This node class equals $h$ times any
+tautological lift of the fiber class. The number of markings on
+the other side, including the node, has not changed. Other
+descendant powers there are ordinary descendant powers by the
+splitting axiom. Iteration gives exactly the factors in
+\eqref{eq:tail}, subtracting their multidegrees from the section
+class. From now on we can work with primary insertions.
+
+\subsection{Primary insertions}
+For clarity denote the remaining primary classes by $v_i$.
+Add two spare unit markings with base conditions $h$. On the
+base moduli space of degree-one maps with $n+2$ marks there is
+a second test with integral one, namely
+\[
+ \st^*[\mathrm{pt}]_{\overline M_{0,n+2}}\,
+       \ev_1^*h\,\ev_{n+1}^*h\,\ev_{n+2}^*h .
+\]
+Three distinct images fix an isomorphism of a smooth marked
+source uniquely and transversely. A boundary map over that
+source would have to lose its degree-one component when forgetting
+the map. That component could then have at most two special
+points and at most two distinct marked images. This is impossible.
+The already proved scalar comparison for primary classes with
+$n+2$ marks therefore lets us replace the first test by the
+second. Stabilization of the pointed source is unchanged by
+projecting and stabilizing first.
+
+Represent the fixed source by a boundary point with the two
+spare markings and a node on one component, and the other marks
+and the node on the other. The point class can be so represented
+since $\overline M_{0,n+2}$ is smooth projective rational.
+Splitting gives base degree one on the spare side, forced by
+its two factors $h$. The other component lies over the point
+prescribed at mark one. Pairing its node with a test class
+restricts that class to this fiber. Splitting the fixed vertical
+curve into three-pointed components therefore gives at its node
+the fiber pushforward of the coefficient of
+$v_1\star\cdots\star v_n$ in the corresponding vertical degree.
+Removing the spare divisors by the divisor equation on the
+three-pointed section side leaves exactly the one-marked
+evaluation in Lemma~\ref{sec:shift}. The total excess multidegree
+$\mathbf b$ is shared by the descendant twigs, the fixed vertical
+component and that section. The last part must be zero.
+This is \eqref{eq:main}, with each degree retained separately.
+
+\subsection{Constant base}
+Here $M_Y(0)=Y\times\overline M_{0,n}$ and $n\ge3$.
+Its top-dimensional Chow group is generated by its fundamental
+class. The vertical theory on a prescribed fiber is the ordinary
+theory of $F$. This follows by local triviality in the \'etale
+topology and $H^1(C,\OO_C)=0$, or by smoothness of the family
+of vertical maps to homogeneous fibers. Testing with a fixed
+base point and a fixed source recovers the scalar.
+Use the ancestor--descendant formula \cite[Theorem 1.2, (4)]{KM}
+on $F$ against the point of $\overline M_{0,n}$. The term with
+an extra ancestor class vanishes. Each remaining term is the
+two-point correction in \eqref{eq:tail}. One may represent the
+point by a power $\bar\psi_1^{n-3}$ since it has integral one.
+Iteration and fixed-source splitting of the remaining primary
+insertions give the same answer with $\Omega_0=F$ and
+$\mathbf a^0=0$. This completes the proof.\hfill$\square$
+
+\section{Computing the coefficients}
+\begin{proposition}\label{recurs}
+Let $H$ be an ample divisor on $F$ and let
+$C_{\mathbf d}=[\mathbf q^{\mathbf d}](H\star -)$.
+Put $T_{m,\mathbf d}=[\mathbf q^{\mathbf d}]T_m$. For $m\ge1$
+and $\mathbf d>0$,
+\[
+ (H\cdot\mathbf d)T_{m,\mathbf d}
+ =\sum_{\mathbf e\le\mathbf d} C_{\mathbf e}T_{m-1,\mathbf d-\mathbf e}
+                   -T_{m-1,\mathbf d}C_0 .
+\]
+Thus all the corrections can be computed from quantum divisor
+multiplication. The remaining primary product uses the full small
+quantum ring.
+\end{proposition}
+\begin{proof}
+Pair with a test class $v$ and evaluate
+$\langle\tau_{m-1}(u),v,H\rangle_{\mathbf d}$ in two ways.
+The divisor equation gives the left side plus
+$T_{m-1,\mathbf d}C_0$. For $m>1$ topological recursion gives
+the convolution on the right by splitting off the $u$-mark.
+For $m=1$ it is $C_{\mathbf d}$ by the definition of the product.
+The initial conditions are $T_{0,0}=1$ as an operator and
+$T_{m,0}=0$ for $m>0$.
+\end{proof}
+
+For example on $\PP^1$ with point class $p$, $p\star p=q$.
+Then $T_1(p)=q$, $T_2(1)=-q$ and $T_3(p)=q^2/2$.
+On a trivial $\PP^1$-bundle with three markings, the insertions
+$(\tau_2(1),p,1)$ at relative degree one give coefficient $-1$.
+The insertions $(\tau_3(p),p,1)$ at degree two give $1/2$.
+These signs and denominators are among the reasons to distinguish
+between the two types of cotangent lines.
+
+
+\section{Ordinary flag bundles}\label{sec:ordinary}
+Let $V$ be a vector bundle of rank $r$ on $Y$ and
+\[
+  0=k_0<k_1<\cdots<k_\ell<k_{\ell+1}=r,\qquad
+  X=\operatorname{Fl}_Y(k_1,\ldots,k_\ell;V).
+\]
+Use subspaces and write $S_i$ for the tautological bundles.
+In this section the integral Pl\"ucker classes are
+$H_i=c_1(\det S_i^\vee)$ with degrees $A_i$. Write
+$d_i=k_i-k_{i-1}$, $\lambda_i=d_i+d_{i+1}$ for $1\le i\le\ell$
+and $d_{\ell+1}=r-k_\ell$. Set
+\[
+ c=c_1(V)\cdot\beta=rj+t,\quad 0\le t<r,\qquad
+ s_i=\min(k_i,t),\qquad b_i=A_i+k_i j+s_i.
+\]
+For a fixed $t$-plane $T_0\subset\CC^r$ put
+\[
+ \Omega_t=\{A_\bullet\in F:\dim(A_i\cap T_0)=s_i\text{ for all }i\}.
+\]
+\begin{corollary}\label{thm:partialpush}
+In Theorem~\ref{thm:push} use
+\[
+  D=f+k_\ell c+\sum_i\lambda_i A_i,\quad
+  \mathbf b=(b_i),\qquad [\Omega_\lambda]=[\Omega_t].
+\]
+One may use any homogeneous polynomials in the Chern classes of
+$S_i$ and $V$ for the lifts.
+\end{corollary}
+\begin{proof}
+Use the adjoint group $\operatorname{PGL}_r$.
+The normalized divisors are
+$\mathcal H_i=H_i+(k_i/r)\pi^*c_1(V)$.
+The dominant representative is the image of the cocharacter
+with $t$ weights one and the others zero. Its section at the
+standard flag has normalized degrees $-s_i+k_i t/r$ and its
+centralizer orbit is precisely $\Omega_t$. The tangent filtration
+has factors $\Hom(S_i/S_{i-1},S_j/S_{j-1})$ for $i<j$, with
+$S_{\ell+1}=\pi^*V$. Taking determinants gives the asserted $D$.
+For the lifts, center every Chern root by subtracting the pullback
+of $c_1(V)/r$. Block-symmetric polynomials in these roots come
+from rational characteristic classes of the adjoint parabolic
+by the same orbit-sum argument as in Section 1. Undoing the
+centering adds terms with base factors, which disappear in
+the required range. A twist of $V$ by a line of degree $v$
+changes $(c,A_i)$ to $(c+rv,A_i-k_i v)$, preserving the formula.
+\end{proof}
+
+\paragraph{Why the multidegree matters.}
+Take $F=\Fl(1,2;3)$, $c=0$, and three fiber insertions
+$H_1,H_1,[{\rm pt}]$. Both $(1,0)$ and $(0,1)$ have $D=5$.
+In the first degree the coefficient is one because through the specified
+point the curve is the fiber of forgetting the line, with its
+degree-one map and the two hyperplane conditions. In the second
+degree it is zero by the divisor equation for $H_1$. Setting all
+quantum parameters to one loses this distinction.
+
+\subsection{An independent incidence calculation}
+We verify Lemma~\ref{sec:shift} in these coordinates. Normalize
+the balanced test bundle to
+$W=\OO(1)^t\oplus\OO^{r-t}$ and let $T_0$ denote its first block.
+The Pl\"ucker degrees for one-marked sections are
+$-s_i+B_i$. A principal rank-$k_i$ subbundle has degree at
+most $s_i$ by splitting, so $B_i\ge0$ even with vertical bubbles.
+\paragraph{Incidence bound.}
+For the evaluated flag put
+\[
+ h_i=\dim(A_i\cap T_0),\quad x_i=s_i-h_i,\quad
+ p_i=s_i-s_{i-1},\quad w_i=h_i-h_{i-1}
+ \qquad(1\le i\le\ell+1),
+\]
+with $h_0=s_0=0$, $h_{\ell+1}=s_{\ell+1}=t$ and
+$x_0=x_{\ell+1}=0$. Projecting to the $i$th Grassmannian gives
+$0\le x_i\le B_i$. Indeed on the principal component a subbundle
+of degree $s_i-B_i^{\rm main}$ has at least that many summands of
+degree one whenever this degree is positive. Those summands land
+in $T_0\otimes\mathcal O(1)$. On a vertical component of $H_i$-degree
+$e$ at least $k_i-e$ directions are constant, so along a bubble
+chain intersection with $T_0$ drops by at most the sum of the degrees.
+
+The stratum with given intersection dimensions $\mathbf h$ has
+codimension
+\[
+ C(\mathbf h)=\sum_{i<j}w_i(d_j-w_j).
+\]
+In fact the flags in $T_0$ and $\mathbb C^r/T_0$ have successive
+dimensions $w_i$ and $d_i-w_i$. Once they are chosen, the lifts
+have dimension $\sum_{i<j}(d_i-w_i)w_j$, by lifting the new
+quotient directions at step $i$ modulo $A_i\cap T_0$.
+Subtracting the two flag dimensions and this lift dimension
+from $f=\sum_{i<j}d_i d_j$ gives the formula.
+
+In particular
+$C(\mathbf s)=\sum_i\lambda_i s_i-k_\ell t$.
+Indeed $C(\mathbf s)=\sum_i p_i(r-k_i-t+s_i)$, and
+$p_i(t-s_i)=d_i(t-s_i)$. The virtual dimension after fixing
+the base value of the mark is therefore
+$D_{\mathbf B}=f-C(\mathbf s)+\sum_i\lambda_i B_i$.
+Using
+\[
+ C(\mathbf h)=\sum_i w_i(r-k_i-t)
+                      +\tfrac12\left(t^2+\sum_i w_i^2\right),
+ \qquad w_i=p_i-x_i+x_{i-1},
+\]
+we obtain the exact difference
+\[
+\begin{split}
+ D_{\mathbf B}-\big(f-C(\mathbf h)\big)
+ &=\sum_{i=1}^\ell\lambda_i(B_i-x_i)
+   +\sum_{i=1}^\ell x_i(d_i-p_i+p_{i+1})\\
+ &\hspace{1em}+\frac12\sum_{i=1}^{\ell+1}(x_i-x_{i-1})^2.
+\end{split}
+\]
+Every term is nonnegative. Equality forces $\mathbf x=0$ by the
+last sum, then $\mathbf B=0$ by the first. For nonzero
+$\mathbf B$ the evaluation image is thus a finite union of strata
+or subsets of strata of dimension strictly smaller than the cycle
+dimension, which kills its proper pushforward.
+
+\paragraph{Minimal degree.}
+When $\mathbf B=0$, no nonconstant vertical component is possible
+since the sum of the $H_i$ is relatively ample. A tree of contracted
+components cannot be stable with one marking. The principal
+subbundles all have maximal degree. For $k_i\le t$ they are
+constant subspaces of $T_0$ tensored with $\mathcal O(1)$.
+For $k_i>t$ they contain $T_0\otimes\mathcal O(1)$ and have constant
+image in the trivial quotient. These choices are nested precisely
+along $\Omega_t$. The relative tangent filtration on these sections
+has graded summands of degrees at least $-1$, so $H^1=0$.
+The projection and moving mark are unobstructed and the base value
+of the marking is transverse. Thus evaluation has degree one onto
+$\Omega_t$ with multiplicity one. This recovers the same section evaluation class.
+
+\subsection{A divisibility rule for point conditions}\label{points}
+Let $F=\Gr(k,r)$ and put $\delta=c_k(S^\vee|_F)$, $P_F=[{\rm pt}]$.
+When the relative dimension is saturated, grading determines the
+one possible quantum exponent, so we may set $q=1$.
+In this ring
+\[
+    \delta^r=1,\qquad P_F=\delta^{r-k},\qquad
+                        [\Omega_t]=\delta^{-c}.
+\]
+Indeed the ordinary quantum Schur presentation
+\cite[\S6]{GGI} evaluates on $k$-subsets of the roots of
+$x^r=(-1)^{k-1}$. Multiplication by $\delta$ adds one to all
+the exponents in the Schur alternant. A wrap contributes
+$(-1)^{k-1}$, canceled by moving that column to the other end.
+Thus $\delta$ rotates the exponent subsets. Starting from
+$\{0,\ldots,k-1\}$ the shifts $r-k$ and $-t$ give respectively
+the full rectangle and the rectangle
+$((r-\max(k,t))^{\min(k,t)})$ of $\Omega_t$.
+The full rectangle has orbit of length $r$.
+
+For $l\ge1$ fiber point conditions, with units elsewhere, put
+$m=(r-k)(l-1)-c$. Equality forces $rA_1=km$. When $A_1$ is integral
+the scalar is
+\[
+          \int_F\delta^m\star P_F={\bf1}_{r\mid m}.
+\]
+For example over $\PP^2$ with $V=\OO(-1)\oplus\OO^3$ and $k=2$,
+take all $3d-1$ marks to be points on the total space, by pulling
+back base points as well. At plane degree two, $m=10$ and $A_1=5$.
+The invariant upstairs is zero, whereas the base conic count is
+one. At plane degree four, $m=24$ and $A_1=12$. The invariant
+upstairs equals the plane quartic invariant.
+
+A scalar exceeding one already occurs with primary insertions.
+At $c=A_1=0$ on $\Gr(2,4)$ four Pl\"ucker divisors give coefficient
+two by the degree of the Pl\"ucker quadric.
+
+
+\section{An extension to all genera}\label{sec:allgenus}
+This section uses additional geometry. In positive genus the
+normal-section bundles of the closed embeddings need not be
+unobstructed. Instead we use a relative virtual class for the
+smooth projection of targets, including stabilization, and a
+connectedness argument. The proof in genus zero is independent
+of this section.
+
+Choose dual homogeneous Schubert bases $\phi_\alpha,\phi^\alpha$ on
+$F$. Define the quantum Euler class
+$\mathcal E_F=\sum_\alpha\phi_\alpha\star\phi^\alpha$.
+\begin{theorem}\label{thm:allgenus}
+Use the notation of Theorem~\ref{thm:push} for connected genus
+$g$ maps, with $2g-2+n>0$ if $\beta=0$. Put
+\[
+ D_g=(1-g)f+\sum_i c_i a_i.
+\]
+For $e<D_g$ the virtual pushforward vanishes. At $e=D_g$ it is
+$N_g$ times the virtual class on $\overline M_{g,n}(Y,\beta)$,
+where
+\begin{equation}\label{eq:allN}
+ N_g=[\mathbf q^{\mathbf b}]\int_F
+ [\Omega_\lambda]\star\mathcal E_F^{\star g}\star
+ T_{m_1}(u_1)\star\cdots\star T_{m_n}(u_n).
+\end{equation}
+\end{theorem}
+
+This extends the role of the quantum Euler class in fixed-source
+invariants \cite[Theorem 1.3]{BP}. For Grassmannian primary
+insertions, compare the degree operators and handle factors in
+Goller's weighted theory of Quot schemes \cite[Main Theorem]{Goller}
+and Holla's maximal subbundle calculations \cite{Holla}.
+Our moduli problem concerns stable maps, and we make no
+identification of the compactifications.
+
+\subsection{The projection with stabilization}
+Use $q:Z'\to Z$ and the closed embeddings of
+Section~\ref{sec:gpamb}. For $\beta=0$ we need only the embedding
+of $Y$, and will compare with the inclusion of a point of $Z$.
+Use $M_T$ for the classical map stack of genus $g$ in the
+specified degree components and $\mathbf M_T$ for its derived
+enhancement. We use the usual obstruction theory from derived
+maps \cite[\S2.2]{STV}. The construction restricts to these open
+stacks of maps to smooth quasi-projective targets. The properness
+argument in Section~\ref{sec:gpamb} works in every genus.
+\begin{lemma}\label{lem:projcart}
+The stable-map projection $\mathbf M_{Z'}\to\mathbf M_Z$
+has perfect relative cotangent complex of amplitude $[-1,0]$.
+With the prescribed union of degrees there is a derived Cartesian
+square
+\[
+\begin{array}{ccc}
+ \mathbf M_X &\longrightarrow &\mathbf M_{Z'}\\
+ \downarrow &&\downarrow\\
+ \mathbf M_Y &\longrightarrow &\mathbf M_Z .
+\end{array}
+\]
+In particular the virtual pullback for the right arrow induces the
+usual virtual class upstairs when applied to $[M_Y]^{\rm vir}$.
+\end{lemma}
+
+\begin{proof}
+We explain the construction to account for rational components
+contracted on projection. Compare the labelled curves in
+\cite[\S2, Proposition 2.0.2, and \S7]{Cost} and
+\cite[\S5]{ManP}. Let
+$\mathfrak C_+$ denote the smooth Artin stack of prestable pointed
+curves with components labelled by the nonnegative ambient degrees
+on $Z'$ and label-zero components stable. Use as labels a pair of degrees, from a very ample class of
+$\widehat Z$ and a very ample class of $\widehat Z'$ in that
+order. The first detects components nonconstant in the base and
+the second detects all nonconstant components. Integral
+homology classes are fixed separately. These choices apply unchanged to the
+embedded targets, using the pulled-back degrees. On the stable-map
+stacks the degree labelling lifts canonically to the derived
+enhancements by \'etaleness.
+
+Let $\mathfrak C_0$ be the analogous smooth Artin stack using
+only the first (horizontal) degree, again requiring stability
+on components labelled zero. Both labelled stacks are \'etale
+over the stack of prestable curves, with labels adding at nodes
+that are smoothed, as in \cite[Proposition 2.0.2]{Cost}.
+There is a map $\mathfrak C_+\to\mathfrak C_0$ which retains the
+horizontal labels and stabilizes. Denote the contraction of universal
+curves over $\mathfrak C_+$ by $a:C_+\to C_0$. To construct it locally,
+add three auxiliary smooth disjoint points for each unit of total
+horizontal degree on each component. After forgetting the labels,
+stabilize the enlarged pointed curve, then retain the horizontal
+labels and erase the auxiliary points. This contracts exactly the
+unstable horizontal-degree-zero parts, including any made unstable
+by earlier contractions. The auxiliary choices exist smoothly
+locally, since points extend in the smooth locus and labels add
+under smoothing. Two disjoint choices have the same contraction by
+using their union and then forgetting either set. A third disjoint
+choice gives this comparison in general. Uniqueness of the
+stabilization with its contraction gives descent. This construction
+also works with no auxiliary points when the total horizontal
+degree is zero.
+
+For $B=Z$ or $Y$, the prestable derived mapping stack to $B$ on
+$C_+$ with the prescribed horizontal component degrees is
+\[
+          \mathfrak C_+\times^h_{\mathfrak C_0}\mathbf M_B.
+\]
+Indeed pull maps back along $a$. The prescribed label condition
+on prestable maps is open, by equality of the two labellings
+in the \'etale stack of component labels (before requiring
+horizontal stability). Equivalently, near any fixed type matching
+degrees continue to match since both label systems add upon
+smoothing. Over a fixed geometric curve every such map factors
+uniquely through $a$, since the contracted components are rational
+trees mapped to points. The map on relative tangent complexes at
+a geometric point $v:C_0\to B$ is
+\[
+  R\Gamma(C_0,v^*TB)\longrightarrow R\Gamma(C_+,a^*v^*TB).
+\]
+It is an isomorphism by $Ra_*\mathcal O_{C_+}=\mathcal O_{C_0}$,
+which follows on nodal curves by normalization and vanishing of
+$H^1$ on the contracted trees. This verifies the equivalence
+also for derived families. More explicitly, both relative mapping
+stacks are locally of finite presentation with perfect relative
+cotangent complex by the prestable mapping construction
+\cite[\S2.2]{STV}. Their relative comparison has zero cotangent
+complex by the tangent calculation and perfectness. It is therefore
+\'etale, and it is an isomorphism on geometric fibers of truncations
+by the description of maps on a fixed curve. The relative stacks
+of maps on fixed curves have no additional automorphisms, so this
+\'etale morphism is an equivalence.
+
+Thus projection of maps to $Z'$ factors through the displayed
+stack with $B=Z$. The first map, over the same prestable domain,
+has relative tangent complex $R\Gamma(C_+,w^*T_{Z'/Z})$ at a map
+$w$, of amplitude $[0,1]$. This follows from smoothness of $q$
+and the relative mapping description. The second map is a derived
+base change of a morphism between smooth Artin stacks. Its relative
+cotangent complex has no degrees below $-1$ by transitivity.
+The composite therefore has perfect cotangent complex with no
+degrees below $-1$ and no positive degrees since source and target
+are derived Deligne--Mumford stacks.
+
+On the same domain $C_+$, mapping into $X=Z'\times_ZY$ is a derived
+fiber product of mapping stacks, because $q$ is smooth and mapping
+into a target preserves homotopy limits. The degree labels and the
+stability requirements agree. Substituting the preceding description
+of both prestable base mapping stacks cancels the common
+$\mathfrak C_+$ factor in the relative base change. This gives the
+claimed square. More explicitly, the base change on $C_+$ is along
+\[
+ \mathfrak C_+\times^h_{\mathfrak C_0}\mathbf M_Y
+ \longrightarrow
+ \mathfrak C_+\times^h_{\mathfrak C_0}\mathbf M_Z,
+\]
+itself the base change of $\mathbf M_Y\to\mathbf M_Z$.
+The horizontal maps preserve the source curve since the target
+maps are embeddings.
+
+Finally the relative cotangent complex restricts on truncations
+to a perfect obstruction theory compatible with the two absolute
+theories by the cotangent triangles \cite[\S1.2, Proposition 1.5]{STV}.
+In the derived square its base change is the relative cotangent
+complex for the left arrow, with the induced map to the classical
+relative cotangent complex. Thus the pullback is compatible as a
+bivariant class, by \cite[Theorems 4.1, 4.4 and Corollary 4.9]{Man}.
+\end{proof}
+
+\subsection{A connected locus for the open homogeneous approximation}
+\label{sec:gpconnect}
+
+For the approximation of Section~\ref{sec:gpamb} the ambient
+stack of maps is generally nonproper. Two observations suffice.
+First, a degree-zero operation is constant on connected components.
+Second, only the components meeting the given base and the test
+line need to be compared. We use this argument to extend the degree-zero scalar calculation of \cite[Lemma 3.1]{Qu} to this situation. We do not require connectedness of the
+whole ambient stack.
+
+\begin{lemma}\label{lem:opzero}
+Let $\mathcal S$ be a finite type Deligne--Mumford stack over
+$\mathbb C$. A rational operational Chow class in degree zero
+acts on cycles over each connected component by a single scalar.
+This conclusion also holds for an operation on finite type
+Deligne--Mumford tests commuting with proper pushforward, flat
+pullback and refined pullback for regular embeddings.
+\end{lemma}
+\begin{proof}
+At a complex point $s:\operatorname{Spec}\mathbb C\to\mathcal S$
+let $c(s)$ be the scalar on the class of that point as a test.
+On any smooth integral scheme mapping to $\mathcal S$ the
+operation sends the fundamental class to a scalar multiple of
+itself by top dimension. Refined pullback to each closed point
+of this smooth scheme shows that scalar equals $c(s)$ at all
+its points. On an arbitrary integral scheme of finite type over
+$\mathbb C$, every closed point is joined to the smooth locus
+by an integral curve unless the scheme is a point. Indeed one
+may cut by successive general hypersurfaces through the given
+point on an affine neighborhood, cutting the complementary
+proper closed subset simultaneously until it has dimension
+zero near the point. Normalize a curve component through the
+point and use the smooth case. Thus the function $c$ is constant
+on each component of an \'etale scheme atlas. It agrees on
+intersections by its pointwise definition, hence is locally
+constant on the stack. On an integral test stack the coefficient
+of its fundamental class is recovered by flat pullback to a
+nonempty smooth open of an \'etale atlas. Closed substack
+pushforward gives the assertion on all cycles. This reasoning
+does not use a degree map for zero-cycles on $\mathcal S$.
+\end{proof}
+
+\begin{lemma}\label{lem:gpconnect}
+Fix $g\ge1$, $\beta\ne0$ and a finite range of numbers of marks.
+In the construction of $Z$ of Section~\ref{sec:gpamb} the scalar
+twist, auxiliary embedding and ambient dimensions can be chosen
+so that, for each such $n$, the images of
+\[
+ \overline M_{g,n}(Y,\beta),\qquad
+ \overline M_{g,n}(\mathbb P^1,1)
+ \quad\text{in}\quad \overline M_{g,n}(Z,\alpha)
+\]
+lie together in a single connected component.
+\end{lemma}
+
+\begin{proof}
+Fix a very ample $A$ on $Y$ and let $h=c_1(A)\cdot\beta>0$.
+Use $A_*=A$ on $Y$ and $A_*=\mathcal O(h)$ on the test line,
+and use the respective principal $G$-bundles introduced above.
+On the normalization of a source of a map to either target
+let $h_i$ denote the $A_*$-degree on the $i$th component.
+The positive components have $h_i\ge1$, $\sum h_i=h$, and all
+other components are contracted. The number of nodes is at most
+$3g-3+n+3h$. Indeed adding three smooth markings to each positive
+component makes the source a stable pointed curve.
+Let $R$ bound the total number of branches over nodes plus the
+number of markings, uniformly for the chosen range of $n$.
+
+Choose an integer $s>2g+R+3$ congruent to one modulo the
+exponent of the finite group $\pi_1(G)$, with no congruence
+condition for the trivial group. Put $N_0=sm$ with $m$
+sufficiently large. In the construction of $Z$, take scalar
+line $A_*^{-N_0}$ and auxiliary projective embedding by
+$A_*^{N_0}$. Thus the common ambient type is
+$(\xi,-N_0h,N_0h)$, recording the $G$-type and the degrees of
+the scalar and the auxiliary lines in that order.
+
+Here are the uniform bounds on $m$. Write $W$ for the bundle
+associated to an $H$-bundle by the faithful rank-$N$ representation,
+where $H=G\times\mathbb G_m$ as above. For the two given bundles
+before scalar twist, their duals become globally generated after
+tensoring by $A_*^{m_0}$ for some fixed $m_0$.
+On the normalization $C_i$ of each positive component, let $D_i$
+be the reduced divisor of branches over nodes, counting both
+branches of each self-node. For each of the actual maps the
+twisted dual $W_i^\vee$ on $C_i$ is a quotient of a direct sum
+of copies of the pullback of $A_*^{N_0-m_0}$. Hence
+\[
+ H^1(C_i,W_i^\vee(-D_i))=0,\qquad
+ H^1(C_i,L_i(-D_i))=0 ,
+\]
+where $L_i$ is the pullback of the auxiliary projective line
+bundle. This follows from $(N_0-m_0)h_i-R>2g-2$ and vanishing
+of second cohomology on curves.
+
+For every $\xi\in\pi_1(G)$ choose a representative cocharacter.
+For each such choice and every $1\le h_i\le h$ take the induced
+$G$-bundle on $\mathbb P^1$, scalar line $\mathcal O(-mh_i)$
+and auxiliary line $\mathcal O(mh_i)$. Increase $m$ so each
+summand of the dual associated bundle on these finitely many
+test lines has degree at least one. Its pullback by any degree
+$s$ pencil on $C_i$ therefore satisfies the same $H^1$
+vanishing after subtraction of $D_i$. Increase $M$ and $b$ to
+accommodate the original two embeddings and all these additional
+rational maps to $Z$. Using transitivity of the ambient group,
+arrange that the rational maps take $0$ to a common point $z$.
+They need only be maps, not embeddings.
+
+\paragraph{Varying the map on a fixed nodal curve.}
+Start with a specific map from either space in the lemma.
+For each positive component let $\xi_i$ be its principal $G$-type.
+On its normalization vary the principal $H$-bundle of type
+$(\xi_i,-N_0 h_i)$ and auxiliary line of degree $N_0 h_i$.
+The parameter stack is smooth irreducible by
+\cite[Theorems 3.0.1 and 3.1.1]{GPFV}, applied on the fixed
+smooth curve. Restrict to the nonempty open where the two
+$H^1$ vanishings above hold. On each connected union of contracted
+components keep both bundles trivial, with a single trivialization
+on that union, including identity gluing at its internal nodes.
+This includes the actual data because the given map is constant
+on the union. Vary all other node identifications of the two
+bundles. These choices are locally torsors of isomorphisms with
+geometrically irreducible smooth fibers $H$ and $\mathbb G_m$.
+Thus the combined parameter stack remains irreducible.
+
+On this stack the choices of maps $W\to\mathcal O^M$ and tuples
+of $b+1$ auxiliary sections on the whole curve form a vector
+bundle. Indeed on each positive normalization the sections form
+vector bundles by the vanishings, and their evaluations onto all
+the branch fibers together are surjective. On each connected
+contracted union the sections are constant in the chosen frames.
+The equations identifying values across the remaining nodes
+give a surjection onto the node constraints, because each
+constraint uses at least one freely assignable positive branch
+and different nodes use different branches. The kernel therefore
+has constant rank. The open where the first map is a subbundle
+injection everywhere and the tuple generates the auxiliary line
+is irreducible and contains the original data. It gives a family
+of stable maps to $Z$ on the fixed curve. Positive components
+stay nonconstant by their auxiliary degrees, while contracted
+components stay constant and stable.
+
+For each positive normalization $C_i$, choose a pencil
+$f_i:C_i\to\mathbb P^1$ of degree $s$ having zeros at all
+node branches and markings, and simple poles away from these
+points. To do this, enlarge the prescribed zeros to a reduced
+effective divisor of degree $s$ and divide its section by a
+general section of that very ample line bundle. Compose $f_i$
+with the rational map $u_i:\mathbb P^1\to Z$ chosen above of
+type $(\xi_i,-mh_i,mh_i)$. Put the constant value $z$ on all
+contracted components. This produces a point of the same open
+parameter stack, since $s\xi_i=\xi_i$, the two degrees agree,
+the required vanishings hold and gluing at $z$ is available.
+Thus the given ambient map is connected to this factored map.
+
+\paragraph{Splitting off rational components.}
+Scale each pencil by the same parameter $a$ in the affine
+coordinate, replacing $f_i$ by $af_i$. All branches over nodes
+continue to map to zero. Blow up each pole in the special fiber
+at $a=0$. In a coordinate $x$ with a simple pole the pencil is
+$[a\,u(x):x]$ for a unit $u(x)$, so one blowup resolves it
+and the exceptional curve maps isomorphically to $\mathbb P^1$.
+The resulting stable map is constant with value $z$ on the
+original source and has $s$ new rational components on each
+formerly positive component, each carrying $u_i$. The core is
+stable with these attachment points since $s\ge3$.
+
+Let $a_0$ be the total number of new components. Vary the
+constant core, keeping the attachments labelled, in the connected
+stack $\overline M_{g,n+a_0}$ \cite{GPDM,GPKnud}.
+We may thus place all the attachments on one rational component
+joined at a single node to a fixed smooth genus-$g$ component
+carrying the original marks. This latter component is stable
+since $g\ge1$ and it has an attaching point. The rational
+component with its attached maps and one distinguished point now
+represents an element of $\overline M_{0,1}(Z,\alpha)$.
+Indeed the rational pieces together have type
+\[
+  \sum_{i:h_i>0}s(\xi_i,-mh_i,mh_i)
+     =(\xi,-N_0h,N_0h).
+\]
+Here the type adds under normalization by additivity of the
+fundamental cycle, and contracted components have type zero.
+
+Finally the whole stack $\overline M_{0,1}(Z,\alpha)$ is
+irreducible by the genus-zero argument in
+Section~\ref{sec:gpamb}. Attach the same pointed genus-$g$
+component to its distinguished mark, mapping that component
+constantly to the evaluation of the distinguished mark.
+This gives a connected locus independent of the initial curve,
+component degrees and number of rational pieces. The attaching
+image may move, so no irreducibility assertion about a fiber of
+evaluation is used. Both given images meet this same locus by
+the constructed families, as desired.
+\end{proof}
+
+
+\subsection{The scalar and the handle factors}
+\begin{proof}[Proof of Theorem~\ref{thm:allgenus}]
+Use $\bar q$ for the projection on ambient map stacks.
+Let $\eta'$ be the same insertion polynomial with cotangent factors
+on the ambient source map space. The proper pushforward
+\[
+    \bar q_*(\eta'\cdot\bar q^!)\ \in\ A^{e-D_g}(M_Z)
+\]
+is an operational Chow class with rational coefficients.
+Here the virtual relative dimension is $D_g$ by subtraction,
+including the term $(1-g)f$. Negative operational degrees vanish
+by dimension on each integral test cycle. In degree zero the class
+acts by one scalar on the component in
+Lemma~\ref{lem:gpconnect} by Lemma~\ref{lem:opzero}. If $\beta=0$
+then $M_Z=Z\times\overline M_{g,n}$ is connected and the same
+conclusion holds. By Lemma~\ref{lem:projcart}
+we get that same scalar on $[M_Y]^{\rm vir}$. Cotangent lines and
+the insertions pull back through the horizontal maps because no
+source component is contracted by those maps. Terms of positive
+base codimension in a lift can be removed at equality by the
+strict inequality and projection formula, as in genus zero.
+
+For $\beta=0$ compare to a point of $Z$, so the scalar is computed
+by fixing a stable curve on maps to $F$. Use the class of a
+labelled trivalent graph of rational components, a zero-cycle of
+degree one obtained by gluing points of $\overline M_{0,3}$, without
+dividing by graph automorphisms. Such a connected graph exists
+in every stable type, for instance by starting with a trivalent
+tree with $n+2g$ legs and identifying $g$ pairs. Apply the virtual
+splitting axioms \cite[Theorem 6, Axioms III and V]{Bgw}. They
+apply also with cotangent factors by projection formula since
+gluing nodes preserves the cotangent lines of the original marks.
+On each three-pointed vertex, genus-zero topological recursion at
+a descendant mark pulls off a positive-degree two-point tail and
+precisely replaces that marking by $T_{m_h}(u_h)$ if
+$m_h>0$. This is the three-point relation
+\cite[Corollary 1.3]{KM}, applied successively at the original
+marks. Cutting the loops and contracting the remaining tree now
+uses the three-point definition of the small quantum product.
+Each pair of identified legs gives $\mathcal E_F$ by duality.
+Here $\lambda=0$ and $\mathbf b=\mathbf a$, proving the formula.
+
+Suppose $\beta\ne0$. Use the embedded test line in $Z$ carrying the bundle of type
+$\lambda$, with projected degree one.
+The second projective factor realizes the required positive
+auxiliary degree exactly as in genus zero. Denote the test bundle
+space by $P$ and the base point class on $\mathbb P^1$ by $h$.
+For $n\ge3$ use a stable graph $\Gamma$ with one rational vertex
+carrying all $n$ marks and $g$ additional rational vertices.
+Each additional vertex has one edge to the main vertex and one
+self-loop, hence is trivalent. Use the labelled gluing map
+\[
+ \xi_\Gamma:\overline M_{0,n+g}\times(\overline M_{0,3})^g
+                     \longrightarrow\overline M_{g,n}.
+\]
+On the base map space $\overline M_{g,n}(\mathbb P^1,1)$
+of virtual dimension $2g+n$, take
+\[
+  {\rm st}^*(\xi_\Gamma)_*[\,\overline M_{0,n+g}
+                       \times(\overline M_{0,3})^g\,]\,
+        \prod_{i=1}^n {\rm ev}_i^*h .
+\]
+The graph has codimension $2g$. Its pullback to maps to $P$
+has the same formula since stabilization to curves commutes with
+projection. No Hodge insertion or division by a virtual class is
+needed.
+
+Under splitting the main vertex must carry base degree one since
+it has at least two factors $h$. Each other vertex therefore
+has base degree zero. For the base target $\mathbb P^1$ alone the
+two loop flags at such a vertex give the pullback of the diagonal
+along itself, hence $2h$ at the attaching point. The remaining
+integral is over degree-one genus-zero maps with $n+g$ markings
+and $n+g$ prescribed point images. It is one, so the test evaluates
+to $2^g$. This computation uses the pushforward of the labelled
+graph, including the ordering of the two flags of each loop.
+
+For the total target $P$, a trivalent vertex with a self-loop is a
+vertical genus-zero map with all three evaluations over a common
+base point. In $P\times_{\mathbb P^1}P$ the restriction of the
+absolute diagonal class is
+\[
+   2h\cdot [\Delta_{P/\mathbb P^1}] .
+\]
+Indeed the excess line is the pullback of $T\mathbb P^1$.
+After taking out $2h$, the relative diagonal restricts on the
+specified fiber to the ordinary diagonal of $F$. Vertical
+genus-zero maps to $P$ are locally the product of the base with
+maps to $F$, with unobstructed base directions. Thus the output
+of this vertex at the attaching point is the pushforward from a
+fiber of $2\mathcal E_F$, with its own multidegree recorded.
+Equivalently, the two loop insertions give the two dual classes in
+the definition of $\mathcal E_F$. In each case the gluing identity
+is an identity on virtual cycles before inserting the original
+marking classes, by the same splitting axioms used above.
+
+We are left with a genus-zero section computation, with a base
+point factor at every marking, including the $g$ attaching
+points. For a descendant at an original marking choose two other
+marks as anchors in the genus-zero topological recursion relation
+\cite[{\rm(TRR)}]{Giv}. The side with the anchors must have
+base degree one because the square of $h$ vanishes. The side with
+the descendant is vertical and cannot carry a second marking
+other than the gluing point, for the same reason. Stability makes
+its vertical degree nonzero. Its node output is therefore precisely
+the fiber pushforward of $T_{m_h}(u_h)$. The new node
+marking on the main side still carries a base point factor. Iterate
+until all the insertions are primary. The genus-zero section formula
+of Theorem~\ref{thm:push} now gives the scalar in the
+statement, multiplied by $2^g$. Indeed the vertical tail and loop
+degrees are added to the remaining shifted section degree
+$\mathbf b_{\rm main}$ to give $\mathbf b$. At each step the
+dimension requirement is preserved since a vertical term of
+degree $\mathbf v$ in $T_m(u)$ costs
+$\sum_i c_i v_i$ in codimension relative to $|u|+m$, and
+$\mathcal E_F$ has total graded degree $f$. Dividing by the
+nonzero base test gives the result.
+
+For $n<3$ with $\beta\ne0$ carry out the comparison with the
+test line first, then add enough primary unit markings there to
+reach three. For each added mark cap the pushed cycle with the
+evaluation of $h$ there, and push along the map forgetting
+that mark. On the other side of the identity first apply the
+projection formula and then forget upstairs before projecting.
+These two proper composites agree by uniqueness of stabilization.
+The cycle divisor equation, with degree one, gives the desired
+reduction.
+Its descendant corrections on the total space have an extra
+factor of the pulled-back $h$ at an old mark. After projection
+that factor comes from the base map space, and the remaining
+vertical plus cotangent codimension is strictly below $D_g$,
+so all corrections vanish by the strict inequality already proved.
+The degree-one base virtual class at the smaller number
+of markings is nonzero. Indeed this follows from the flat unit axiom
+\cite[Theorem 6, Axiom IV]{Bgw}
+$[M_{g,n+1}(\mathbb P^1,1)]^{\rm vir}
+ ={\rm forget}^*[M_{g,n}(\mathbb P^1,1)]^{\rm vir}$,
+iterated as necessary. Since the enlarged virtual class is
+nonzero, the smaller one is nonzero as well. Thus the divisor
+comparison of pushed virtual cycles determines the same scalar.
+\end{proof}
+
+
+
+In particular on a projective bundle of lines in a rank $r$
+bundle, a saturated list of primary hyperplane powers between
+zero and $r-1$ gives $r^g$. At parameter one we have $H^r=1$
+and $\mathcal E_F=rH^{r-1}$. The dimension condition forces
+the total exponent including the shift to be $r-1$ modulo $r$.
+
+\section{Reductions on a fixed curve and a sharp Segre bound}
+\label{sec:reductions}
+
+Let $C$ be a fixed smooth connected projective curve of genus $g$.
+Use the adjoint group and type $\xi$ above. Write $\Omega=\Omega_\lambda$ for the
+minimal section locus on the fiber and put
+\[
+ A(\mathbf q)=[\Omega]\star_{\mathbf q}\mathcal E_F^{\star g},
+ \quad s(\mathbf a)=\sum_ic_i a_i,\quad
+ D_g(\mathbf a)=s(\mathbf a)-(g-1)f,\quad
+ \mathbf a=\mathbf a^0+\mathbf b.
+\]
+Here $X=\mathcal E/P$ over $C$. For a reduction $\sigma:C\to\mathcal E/P$ of degrees $\mathbf a$,
+$s(\mathbf a)=\deg\sigma^*T_{X/C}$.
+
+In genus zero Teleman--Woodward \cite{GPTW} relate parabolic
+reductions to Schubert conditions and Gromov--Witten invariants.
+For Grassmannians compare Holla's maximal subbundle counts
+\cite{Holla} and Goller's weighted theory of Quot schemes
+\cite{Goller}. Isotropic analogues are treated in
+\cite{GPLag,GPOrth}. Holla \cite[\S6]{GPHR} establishes the
+expected-dimension lower bound on reduction degrees for generic
+stable principal bundles and studies their compactifications.
+Our use of the cycle formula identifies the degrees attaining
+the sharp bound by a finite quantum multiplication. The proof of
+Corollary~\ref{cor:gpreductions} below uses Theorem~\ref{thm:allgenus}.
+Appendix~\ref{sec:gpbackup} gives a second argument using only
+the genus-zero formula and ordinary deformations of sections.
+
+\begin{corollary}\label{cor:gpreductions}
+For a general principal bundle of type $\xi$, impose independent
+general translates of Schubert conditions $u_h$ at distinct fixed
+points of $C$, of total codimension $D_g(\mathbf a)$. The scheme
+of reductions of degrees $\mathbf a$ satisfying them is finite
+and reduced, of cardinality
+\[
+ [\mathbf q^{\mathbf b}]\int_F A(\mathbf q)
+                      \star_{\mathbf q}u_1\star_{\mathbf q}\cdots
+                      \star_{\mathbf q}u_n .
+\]
+\end{corollary}
+\begin{proof}
+Work on a smooth irreducible finite type chart of
+$\operatorname{Bun}_G^\xi(C)$. Sections are the fibers of
+$\operatorname{Bun}_P(C)\to\operatorname{Bun}_G(C)$, representable
+by section schemes. For fixed degrees these are of finite type
+over the chart by the Hilbert polynomials of the graphs.
+Both stacks are smooth \cite[Theorem 3.0.1]{GPFV}.
+Riemann--Roch for the relative deformation complex
+$R\Gamma(C,\sigma^*T_{X/C})$ gives relative dimension $D_g$.
+Thus generic smoothness gives smooth fibers of expected dimension
+or empty fibers, with $H^1(C,\sigma^*T_{X/C})=0$ at every surviving
+section. This applies simultaneously to finitely many degrees.
+Each $a_i$ is bounded below on this chart, since an integral
+multiple of $H_i$ comes from a highest-weight projective embedding
+of the corresponding maximal parabolic quotient and becomes
+generated on the fibers after a uniform ample twist from $C$.
+Hence only finitely many section degrees occur below any fixed
+bound on $s$.
+
+A stable map of genus $g$ and base degree one consists of a
+section with rational trees attached. At the prescribed base values
+a tree of positive multidegree $\mathbf v$ carries $r=0$ or $1$
+mark. Its dimension with fixed attaching value is
+$\sum_ic_i v_i+r-2$ by homogeneity and convexity of $F$.
+Its location contributes $1-r$ parameters. Thus each tree costs
+one dimension compared with the section dimension for the total
+degree. Independent translates under $G^n$ avoid all such boundary
+strata and are transverse on the smooth section locus, by generic
+transversality. Singular loci of the Schubert varieties are avoided
+by the same dimension argument. The base map space over distinct
+images is the configuration space on $C$ with its ordinary class,
+since the degree-one map there is an isomorphism. The vanishing of
+$H^1$ above gives the ordinary class upstairs at the surviving
+sections. Applying the cycle formula with these base point tests
+proves the assertion.
+\end{proof}
+
+\begin{theorem}\label{thm:sharpsegre}
+Set $s_P(\mathcal E)=\min_\sigma\deg\sigma^*T_{X/C}$ as in
+\cite[Definition 1.2]{GPHZ}. For every fixed $C$ and $\xi$,
+\[
+ \max_{\mathcal E\ {\rm of\ type}\ \xi}s_P(\mathcal E)
+   =\min_{[\mathbf q^{\mathbf b}]A\ne0}
+                           s(\mathbf a^0+\mathbf b).
+\]
+The maximum is attained on a dense open. Equivalently, for an
+ample integral divisor $H$ on $F$ it is $(g-1)f$ plus
+\[
+ \min\{0\le d\le f:\ \textstyle\int_F
+              A(\mathbf 1)\star H^{\star d}>0\},
+\]
+where every quantum parameter in this test equals one.
+\end{theorem}
+\begin{proof}
+Any nonzero coefficient of $A$ has codimension $f-D_g(\mathbf a)$.
+Pair it with a complementary Schubert class of nonzero pairing.
+At that same multidegree the integral of the quantum product
+is the ordinary pairing, by the unit axiom. The corollary gives
+a reduction of that degree for general bundles. The relative
+stable-map compactification of sections in this degree is proper
+over the bundle stack, by the projective stable-map construction
+on charts. Its image is thus closed and contains the generic point.
+Every bundle admits a stable map of the given degree. Removing
+vertical trees can only decrease $s$.
+
+Conversely, at any unobstructed section set $d=D_g(\mathbf a)$.
+Choose $d$ distinct evaluation points and hyperplanes in a fixed
+very ample system in the class of a multiple of $H$, each passing
+through the corresponding value, with independent differentials
+on the section space. At each step a nonzero tangent vector still
+in the kernel is a section nonzero away from finitely many points,
+and very ampleness detects its value. The resulting transverse
+solution persists for general hyperplanes and general bundles by
+smoothness. The corollary applies by the same transversality
+argument for general hyperplanes. Therefore
+$[\mathbf q^{\mathbf b}]\int_F A\star_{\mathbf q} H^{\star d}>0$,
+so some coefficient of $A$ with exponent componentwise at most
+$\mathbf b$ is nonzero. There exists at least one unobstructed
+example. In type $\xi$ take a sufficiently antidominant
+cocharacter by subtracting large multiples of the sum of positive
+coroots, and induce from a degree-one line on $C$. At the standard
+reduction the negative non-Levi roots give summands of degrees
+greater than $2g-2$. This proves nonemptiness of the support.
+By the finite-degree and generic smoothness arguments above,
+every section below the proposed bound is excluded on a dense
+open, proving sharpness.
+
+Finally $A$ has nonnegative Schubert coefficients by homogeneity.
+An ample divisor has positive ordinary top intersection on each
+Schubert variety. Thus the smallest power in the test at one is
+exactly the smallest $D_g$ in the support. Indeed quantum corrections
+can consume positive degree but cannot lower the power needed to
+reach top codimension. This proves the equivalent formula.
+\end{proof}
+
+For $g\ge1$ the last test is the trace of
+$M_{[\Omega]}M_{\mathcal E_F}^{g-1}M_H^d$ by Frobenius duality,
+where $M$ denotes quantum multiplication at one. In particular
+the difference from $(g-1)f$ is eventually periodic in $g$ for
+fixed $F$ and $\xi$. The supports of powers of a fixed
+nonnegative matrix evolve by Boolean matrix multiplication on
+a finite set.
+
+
+
+\begin{corollary}\label{cor:GLthree}
+For rank three, degree $\delta$, genus $g\ge2$ and complete flags,
+\[
+ \max_{\deg V=\delta}s_B(V)=
+ 3(g-1)+{\bf1}_{\,2\mid g}+2{\bf1}_{\,g=3,\ 3\mid\delta}.
+\]
+In particular the value in \cite[Theorem C(iii)]{GPHZ} holds for
+all odd $g\ge5$ and every degree.
+\end{corollary}
+\begin{proof}
+Use $\mathrm{PGL}_3$ and type $\delta\bmod3$. The projection
+from rank-three bundles of degree $\delta$ has nonempty open
+image in this bundle stack since it is smooth, the relative
+obstruction group being $H^2(C,\mathcal O_C)=0$. Thus the generic
+maximum is attained also among vector bundles. In the fiber ring
+at $q_1=q_2=1$ write $x,y$ for the simple Schubert divisors and
+$p$ for the point class. The quantum Chevalley formula
+\cite[Theorem 10.1]{FW} gives the two codimension-two Schubert
+classes $a=x^2-1$, $b=y^2-1$ and
+\[
+ xy=a+b,\qquad xa=y,\qquad yb=x,\qquad xb=ya=p,\qquad xp=1+b .
+\]
+Hence $a^2=b$, $b^2=a$, $ab=1$, $p^2=a+b$, $pa=x$, $pb=y$.
+The dual pairs $(1,p),(x,b),(y,a)$ give $\mathcal E_F=6p$.
+The shift is $1$ when $3\mid\delta$, and $a$ or $b$ otherwise,
+by the two possible nontrivial incidence conditions. For
+$g\ge4$, $(a+b)^2=2+a+b$ gives support $\{1,a,b\}$ in even
+genus and $\{p,x,y\}$ in odd genus, both preserved by the shift.
+For $g=2$ the shifted support always contains a codimension-two
+class. For $g=3$, $p^3=x+y$ has a point term after shifting
+exactly when $3\nmid\delta$. Subtract the highest supported
+codimension from three to obtain the correction to $3(g-1)$.
+\end{proof}
+
+
+
+\subsection{Which multidegrees occur with incidence conditions?}
+
+The same computation determines all possible degrees for a general
+bundle with Schubert conditions. The upward closure in the unconstrained
+case is due to Holla \cite[Corollary 6.10]{GPHR} in the generic stable
+setting. We use his attachment argument with marked points.
+
+\begin{theorem}\label{thm:gpincidence}
+Fix a smooth marked curve with distinct markings and Schubert
+classes $u_1,\ldots,u_n$. Write
+\[
+ A_{\mathbf u}(\mathbf q)=A(\mathbf q)\star_{\mathbf q}u_1
+                \star_{\mathbf q}\cdots\star_{\mathbf q}u_n.
+\]
+For a general bundle of type $\xi$ with general frames at the
+markings, simultaneously for all $\mathbf b$, there exists
+a reduction of degrees $\mathbf a^0+\mathbf b$ through the
+specified Schubert cells in these frames if and only if
+\[
+ [\mathbf q^{\mathbf c}]A_{\mathbf u}\ne0
+ \quad\text{for some }\mathbf c\le\mathbf b
+ \quad\text{componentwise}.
+\]
+The same criterion holds for the closed Schubert varieties.
+\end{theorem}
+\begin{proof}
+First fix $\mathbf b$. For general translates,
+nonemptiness for closed conditions implies
+nonemptiness for cells. Indeed in the incidence scheme allowing the
+translations to vary, the cell locus is dense. Over each section
+this follows from smooth surjectivity of each orbit map from $G$
+to $F$. Thus if the incidence dominates the translation parameters
+so does its cell locus. The latter is transverse for general
+translations, of dimension
+$d=D_g(\mathbf a^0+\mathbf b)-\sum_h\operatorname{codim}u_h$.
+If nonempty, cut it by $d$ additional hyperplane conditions at
+new distinct points as in Theorem~\ref{thm:sharpsegre}. The count
+is positive, so some exponent of $A_{\mathbf u}$ is at most
+$\mathbf b$.
+
+Conversely pair a nonzero coefficient at $\mathbf c$ with a dual
+Schubert condition at one further point. By the unit axiom and
+Corollary~\ref{cor:gpreductions} there is an honest reduction of
+degrees $\mathbf a^0+\mathbf c$ through the required cells. The
+lower strata are avoided by the same dimension count. Forget
+the extra condition. The solution is unobstructed and transverse
+even with the extra condition, hence also without it. Attach
+vertical Schubert lines realizing
+$\mathbf b-\mathbf c$ at distinct unmarked points, translating
+each line through the prescribed attaching value. Smooth the domain
+over $C$ by blowing up $C\times\mathbb A^1$ at the chosen points
+of the central fiber. The map on this nodal fiber is a section of
+the pulled-back flag bundle. Its sheaf of vertical tangent vectors
+subject to the linearized cell conditions has vanishing $H^1$.
+Indeed this holds on $C$ by transversality and unobstructedness,
+and the tangent bundle of $F$ on each tooth is generated, so its
+sections surject at the attaching point. Apply the normalization
+sequence. Thus the relative constrained section scheme is smooth
+over the smoothing at this solution, by the ordinary infinitesimal
+lifting criterion for sections. This gives the required reduction
+on $C$ for the same bundle and frames. Since the support is finite,
+this proves sufficiency on a single dense open for all degrees.
+
+We spell out uniformity of necessity. Work on an irreducible finite
+type chart with frames, with coordinatewise lower bounds for
+$\mathbf b$ as before. For a subset $J$ of the degree indices,
+let $G/Q$ be the quotient retaining precisely the divisors indexed
+by $J$, and project the closed conditions to $G/Q$. Every solution
+of this projected problem lifts to a solution of the full closed
+conditions in some degree with the same $J$-coordinates. Indeed
+the principal $Q$-bundle of the solution has a Borel reduction by
+Theorem~\ref{thm:sharpsegre} for the adjoint group of its Levi
+quotient, taking the complete flag. It is therefore trivial on an
+open containing all marked points, since a split Borel torsor over
+their semilocal ring is trivial by the torus and successive additive
+quotients. Choose lifts in the prescribed closed varieties at these
+points. In $Q/P$ a single translated big cell contains all these
+values. Interpolate its affine coordinates by rational functions
+regular at the marks and extend the resulting rational section by
+properness. When there are no marks, one may trivialize near any
+one auxiliary point.
+
+Put $S=\operatorname{supp} A_{\mathbf u}$. The lifting argument for
+$J=\varnothing$ already implies $S\ne\varnothing$. Indeed the
+constructible loci of full solutions in countably many degrees
+cover the chart, so one is dense by uncountability of $\mathbb C$,
+and fixed-degree necessity applies. For a degree failing the test
+take $J=\{i:b_i<\max_{\mathbf c\in S}c_i\}$. There are finitely
+many possible $(J,\mathbf b_J)$ and no $\mathbf c\in S$ satisfies
+$\mathbf c_J\le\mathbf b_J$. The corresponding projected incidence
+locus cannot be dense. Otherwise it contains a nonempty open by
+constructibility, and the same lifting and uncountability argument
+produces a dense full solution locus in one fixed degree with these
+$J$-coordinates, contradicting fixed-degree necessity. Remove the
+closures of these finitely many projected loci.
+\end{proof}
+
+\begin{corollary}
+For $P\subset Q$ let $J$ be the retained degree coordinates and
+$\bar u_h$ the Schubert varieties obtained by taking the images of
+the given varieties. The upward closure of the projection to $J$
+of $\operatorname{supp} A_{\mathbf u}^{G/P}$ equals the upward
+closure of $\operatorname{supp} A_{\bar{\mathbf u}}^{G/Q}$.
+\end{corollary}
+\begin{proof}
+Choose a framed bundle in both dense opens of
+Theorem~\ref{thm:gpincidence}. The normalized polarizations
+and the degrees of the minimal section agree on the retained
+coordinates. Projection preserves the closed conditions, and a
+solution of the projected closed conditions lifts by the
+interpolation argument in that proof. Thus the two sets of
+realizable degree tuples on the smaller quotient coincide.
+\end{proof}
+\subsection{The optimal residue in sufficiently large genus}
+\label{sec:perron}
+For $G$ simple and $P\ne G$, let $r=\gcd_ic_i$ be the
+Fano index, and $N_j$ the number of Schubert classes of codimension
+$j\bmod r$ on $F$. Put
+\[
+ m=\frac r{\gcd(r,f)},\qquad
+ B_0=\max_{j\bmod r}\big((N_j-1)^2+1\big).
+\]
+Use the quantum ring at all parameters one, graded by codimension
+modulo $r$, with handle element $E=\mathcal E_F|_{\mathbf q=\mathbf 1}$.
+
+\begin{theorem}\label{thm:perron}
+For $g\ge m B_0$, multiplication by $E^{\star g}$ has strictly
+positive entries in every position allowed by the grading.
+Consequently
+\[
+ \max_{\mathcal E\ {\rm of\ type}\ \xi}s_P(\mathcal E)
+       =(g-1)f+d_0,\qquad
+ 0\le d_0<r,\qquad d_0\equiv s(\mathbf a^0)-(g-1)f\pmod r .
+\]
+\end{theorem}
+\begin{proof}
+By Cheong--Li \cite[Proposition 4.2 and Corollary 4.11]{CL},
+$M_{c_1(F)}$ is nonnegative irreducible of imprimitivity
+index $r$. All grades occur, since this matrix raises grade by
+one and has no zero column. Multiplication operators preserve
+its positive Perron line by commutativity, hence define a
+character $v$. For every Schubert class $\sigma$, one has
+$v(\sigma)>0$ by nonnegativity and the nonzero unit column of
+$M_\sigma$. The positive left Perron vector is a common left
+eigenvector with the same eigenvalues by pairing.
+Every complex character $\chi$ satisfies
+$|\chi(\sigma)|\le v(\sigma)$ by the positive right eigenvector.
+Indeed $\chi$ is a left eigenvector and diagonal conjugation
+by the positive vector gives constant row sum $v(\sigma)$.
+
+If $|\chi(E)|=v(E)$, equality for
+$E=\sum_\sigma\sigma\star\sigma^\vee$ forces equality in every
+one of these bounds. The phases
+$\zeta_\sigma=\chi(\sigma)/v(\sigma)$ therefore multiply on each
+nonzero Schubert structure coefficient by equality in the triangle
+inequality. In particular all Schubert divisors have one common
+phase, as follows. For a highest root $\theta$, choose $w'$ in
+the Weyl group carrying it to a simple root $\alpha$. Write
+$w'=wu$ with $u$ in the Levi Weyl group and $w$ the minimal
+coset representative. Put $\nu=u\theta$. It is positive, since
+the coefficients outside the Levi are still positive by
+irreducibility of the root system. Now
+$ws_\nu=s_\alpha w$ has length $\ell(w)+1$ and is still minimal.
+Indeed $s_\alpha$ preserves positive roots other than $\alpha$,
+and $w$ carries no Levi root to $\alpha$. In the ordinary
+Chevalley formula this common cover of $w$ occurs for every
+Schubert divisor, since
+$\langle\omega_i,\nu^\vee\rangle
+=\langle\omega_i,\theta^\vee\rangle>0$ for all omitted roots.
+The same terms occur in the quantum product \cite[Theorem 10.1]{FW},
+so the phases agree.
+
+It follows that $|\chi(c_1(F))|=v(c_1(F))$. The $r$ grading
+rotations $\sigma\mapsto z^{|\sigma|}v(\sigma)$, $z^r=1$,
+already account for every peripheral eigenvalue of $M_{c_1(F)}$,
+each simple. Thus these are exactly the characters attaining
+$|\chi(E)|=v(E)$, each with multiplicity one in the regular
+representation. This argument uses simultaneous triangularization
+of commuting matrices and requires no semisimplicity assumption.
+
+The matrix $M_E^m$ preserves grades and has exactly $r$ eigenvalues
+of maximal modulus, counted with multiplicity, all equal to
+$v(E)^m$. On each grade its restriction has positive left and
+right eigenvectors for that eigenvalue. It is therefore simple
+on each grade with a strict spectral gap. Normalized powers
+converge to the strictly positive rank-one projector, proving
+primitivity of each block. Wielandt's bound \cite{GPWielandt}
+gives strictly positive blocks at power $B_0$.
+Further multiplication by $M_E$ preserves positivity in the
+shifted blocks since it has no zero row. This proves the first
+assertion.
+
+In particular $[\Omega]\star E^{\star g}$ has full support in
+grade $gf-s(\mathbf a^0)$. The largest possible ordinary
+codimension there is $f-d_0$, and that codimension occurs since
+there are Schubert classes in every codimension from zero to $f$.
+Theorem~\ref{thm:sharpsegre} gives the formula.
+\end{proof}
+
+For a product of simple groups, apply the formula to each
+positive-dimensional factor and add the answers. The choices of
+reductions are independent and the relative tangent degrees add.
+
+
+
+\section{Strict positivity in positive genus}\label{sec:positive}
+In this section the fiber is $F=\Gr(k,r)$ with $1\le k<r$. Let $c$ be any integer representing the type $\xi\in\ZZ/r$ in the convention of Section~\ref{sec:ordinary}. Work at
+quantum parameter one. The grading by codimension modulo $r$
+survives this specialization. Put
+\[
+    s=r-k,\qquad N=\binom rk,\qquad p_0=\frac r{\gcd(r,k)} .
+\]
+For a class $x$ let $m_x$ denote quantum multiplication by $x$ and
+put $\operatorname{Tr}(x)=\operatorname{tr}(m_x)$.
+
+\begin{lemma}\label{lem:trpos}
+For every partition $\lambda\subset s^k$,
+$\operatorname{Tr}(\sigma_\lambda)$ vanishes if $r\nmid|\lambda|$.
+If $r\mid|\lambda|$, it is a positive integer divisible by $p_0$.
+\end{lemma}
+\begin{proof}
+The vanishing is immediate from grading. For divisibility, recall that
+multiplication by $\delta=c_k(S^\vee)$ rotates the $k$-subsets of
+$\mathbb Z/r$ indexing the Schubert basis. Indeed the descending
+alternant exponents $\lambda_i+k-i$ are all incremented by one.
+If the largest wraps around, the factor $(-1)^{k-1}$ from reduction
+cancels the sign of moving the column to the other end. The stabilizer
+of a subset acts freely on its $k$ elements, so its order divides
+$\gcd(r,k)$. Each orbit therefore has length divisible by $p_0$.
+The integer diagonal entries of $m_{\sigma_\lambda}$ are constant
+on such orbits by commutativity.
+
+It remains to exhibit a positive diagonal entry. For $k=1$ this is
+immediate. Suppose $k\ge2$ and write $|\lambda|=rd$. We construct
+a partition $\mu\subset s^k$ such that
+\[
+          [q^d\sigma_\mu](\sigma_\lambda\star_q\sigma_\mu)>0 .
+\]
+We use the type $A$ projection formula of Korff
+\cite[Proposition 1.5, (1.14)]{KorProj}. For a diagram $\rho$ in the
+box, pad its column list to length $s$ by zeros and reduce the
+heights modulo $k$. The multiplicities of residues are the affine
+Dynkin labels of a level-$s$ weight $\widehat\rho$ for
+$\widehat{\mathfrak{sl}}_k$. Thus a full column is treated as an
+empty column. Write $R$ for the rotation which increments all
+residues by one, i.e.\ adds a row of length $s$ and removes full
+columns. With this convention the coefficient sought is the
+three-point fusion coefficient
+\[
+        N_{\widehat\lambda,\widehat\mu}^{R^d\widehat\mu}.
+\]
+Here the sign of the rotation can also be fixed by noting that
+the quotient imposing $e_k=1$ sends $q$ to the complete symmetric
+function $h_s$ by the Grassmannian relations. If fusion multiplicity
+is expressed as a conformal block rank, the third input is the dual
+of the indicated output.
+
+At level one the weights are indexed by residues $i\in\mathbb Z/k$
+and fusion adds residues with coefficient one. This special case
+also follows by applying the same projection to
+$\operatorname{Gr}(k,k+1)\cong\mathbb P^k$ and multiplying
+hyperplane powers. A sum of triples with this property has positive
+fusion coefficient at the sum of the levels. Indeed one adds one
+level-one triple at a time using the surjection of
+\cite[Proposition 2.1]{BGMpos} for a rank-one factor.
+Dualizing the third input commutes with addition.
+
+Let $h_1,\ldots,h_s$ be the column heights of $\lambda$ including
+the padding. Define residues by
+\[
+ x_1=0,\qquad x_{j+1}=x_j+h_j-d\pmod k\qquad(1\le j\le s).
+\]
+They close up, since $\sum_j(h_j-d)=rd-sd=kd$.
+Take $\mu$ with columns the representatives in $\{0,\ldots,k-1\}$
+of $x_1,\ldots,x_s$, sorted in decreasing order. The level-one
+triples have inputs $(h_j\bmod k,x_j)$ and output $x_{j+1}+d$.
+Their input sums are $\widehat\lambda,\widehat\mu$ and the output
+sum is $R^d\widehat\mu$ by cyclic closure. This proves positivity
+of the desired diagonal entry. All other diagonal entries are
+nonnegative by quantum Schubert positivity.
+\end{proof}
+
+\begin{corollary}\label{cor:allpos}
+Let $g\ge1$ and let the insertions in Theorem~\ref{thm:allgenus}
+be primary, each restricting to a single Schubert class, possibly
+the unit. At equality in the relative dimension bound the scalar
+$b=N_g$ satisfies
+\[
+          b\in p_0^g\mathbb Z,\qquad b\ \ge\ p_0N^{g-1}.
+\]
+This concerns the scalar given by the formula, even if the virtual
+class on the base vanishes.
+\end{corollary}
+\begin{proof}
+Write $P=[{\rm pt}]_F$, $E=\mathcal E_F|_{q=1}$ and
+$U=\delta^{-c}\star\prod_i^\star u_i$. Frobenius duality gives
+$\int_F x\star E=\operatorname{Tr}(x)$. The coefficient of $P$
+in $E$ is $N$, by the ordinary dual pairs and the grading before
+specialization. All coefficients are nonnegative. Hence
+\[
+ b=\operatorname{Tr}(U\star E^{\star(g-1)})
+   \ \ge\ N^{g-1}\operatorname{Tr}(U\star P^{\star(g-1)}).
+\]
+Both trace arguments have grade zero by the dimension hypothesis.
+The lemma gives divisibility from the first and the claimed bound
+from the second, provided $U\star P^{\star(g-1)}\ne0$. To see
+nonvanishing, evaluate on $k$ consecutive roots of
+$x^r=(-1)^{k-1}$. Every Schubert class has nonzero value there.
+Up to nonzero factors both alternants in the Schur ratio are
+Vandermonde determinants on distinct powers of a primitive $r$th
+root, since all exponents are distinct in $\{0,\ldots,r-1\}$.
+In fact each Schubert coefficient of $E$ is
+$\operatorname{Tr}(\sigma_{\lambda^\vee})$ by Frobenius duality,
+so $p_0^{g-1}$ divides the class inside the first trace.
+The lemma contributes one further $p_0$. If $\|x\|_1$ denotes
+the sum of Schubert coefficients for a nonnegative class,
+then $\|x\star y\|_1\ge\|x\|_1\|y\|_1$ on this cone, since every
+pair of Schubert classes has nonzero product by the same
+Vandermonde argument, and the coefficients are integral.
+Consequently $b\ge p_0\|U\|_1\|E\|_1^{g-1}$. Here
+$\|E\|_1>N$ if $1<k<r-1$, since there is then a diagram of size
+$r$ and its trace is positive.
+\end{proof}
+
+For $l$ point insertions and units otherwise, set
+$M=(r-k)(l+g-1)-c$ and $b_0=\gcd(r,M)$. The same comparison gives
+\[
+        b\ \ge\ N^{g-1}\binom{b_0}{kb_0/r},
+\]
+with equality in genus one. Indeed the last trace is that of
+$\delta^M$, counting subsets fixed by rotation through $M$.
+There are $b_0$ cycles of length $r/b_0$ and $r\mid kM$ by
+saturation. This is the cyclic count of \cite[Theorem 3.10]{BP}
+in the shifted degree. For instance on $\operatorname{Gr}(2,4)$
+the genus-one answer is $2$ for $M\equiv2\pmod 4$ and $6$ for
+$M\equiv0\pmod 4$. The former attains the uniform lower bound.
+
+
+
+\subsection{Prime divisibility of the handle contributions}
+The same Grassmannian scalars admit a stronger divisibility estimate.
+For a prime $\ell\mid r$ write $a=v_\ell(r)$ and put
+\[
+ b_j=k\bmod\ell^j\ \in\{0,\ldots,\ell^j-1\},\qquad
+ w_j=\frac{1}{\ell^{j-1}(\ell-1)}\quad(1\le j\le a),\qquad
+ w_{a+1}=0.
+\]
+Define the nonnegative rational number
+\[
+   e_\ell=\sum_{j=1}^{a}(w_j-w_{j+1})b_j(\ell^j-b_j).
+\]
+
+\begin{proposition}\label{prop:valuation}
+Under the hypotheses of Corollary~\ref{cor:allpos}, the scalar
+$N_g$ is divisible by
+\[
+     p_0\prod_{\ell\mid r,\ \ell\ {\rm prime}}
+                    \ell^{\lceil(g-1)e_\ell\rceil}.
+\]
+This integer is a multiple of $p_0^g$. For example it is
+$2^{2g-1}$ for $\Gr(2,4)$ and $5^{1+\lceil3(g-1)/2\rceil}$
+for $\Gr(2,5)$.
+\end{proposition}
+\begin{proof}
+Let $R$ be the roots of $x^r=(-1)^{k-1}$. For a $k$-subset
+$I\subset R$ we have
+\[
+    E(I)=\prod_{x\in I,\ y\in R\setminus I}(x-y).
+\]
+In fact $s_{\lambda^\vee}(I)=(\prod_{x\in I}x)^s s_\lambda(I^{-1})$
+for the complementary partition. Summing the products of the
+two Schur alternants by Cauchy--Binet gives the determinant with
+entries $\sum_{d=0}^{r-1}(x/x')^d$ for $x,x'\in I$, equal to $r^k$.
+The two Vandermonde denominators then give
+\[
+ E(I)=\frac{\prod_{x\in I}r x^{r-1}}
+          {\prod_{x,x'\in I,\ x\ne x'}(x-x')}.
+\]
+Factoring the derivative at each root proves the formula.
+
+Fix an extension of $v_\ell$ to the splitting field, normalized
+by $v_\ell(\ell)=1$. For distinct roots $x,y$ the difference
+$x-y$ has valuation $w_j$ if $x/y$ has order $\ell^j$, and zero
+otherwise. Indeed a nontrivial root of unity of order prime to
+$\ell$ cannot reduce to one, by the geometric sum. For order
+$\ell^j$ all primitive roots give the same valuation of one minus
+the root, by taking powers prime to $\ell$ in both directions,
+and the product of these differences is $\ell$.
+
+Partition $R$ into cosets $C$ of the group of $\ell^j$th roots
+of unity. With $n_C=|C\cap I|$ we obtain
+\[
+ v_\ell(E(I))=\sum_{j=1}^a(w_j-w_{j+1})
+                  \sum_C n_C(\ell^j-n_C)\ \ge\ e_\ell .
+\]
+The equality counts every ordered crossing pair at all scales
+where it lies in a single coset. For the inequality the inner
+sum is minimized by filling as many cosets as possible, leaving
+at most one partially filled. This follows by moving an element
+from a smaller partially filled coset to a larger one, allowing
+equal sizes. The bound is attained simultaneously at all scales
+for this prime by filling the cosets in an order respecting the
+nested partitions.
+
+Now $N_g=\sum_I U(I)E(I)^{g-1}$ by the trace formula, with
+$U$ as in the proof of Corollary~\ref{cor:allpos}. Its summands
+are algebraic integers, constant on each orbit of simultaneous
+multiplication by $r$th roots of unity by the grading. Every orbit
+size is divisible by $p_0$. Thus $N_g/p_0$, an ordinary integer,
+has valuation at least $(g-1)e_\ell$. Finally if
+$u=\min(v_\ell(k),a)<a$, then $b_j(\ell^j-b_j)\ge\ell^j-1$
+for $j>u$. Summing these terms gives
+$e_\ell\ge w_{u+1}(\ell^{u+1}-1)+a-u-1\ge a-u=v_\ell(p_0)$.
+For $u=a$ the same inequality is immediate.
+\end{proof}
+
+\begin{corollary}\label{cor:content}
+Fix $k,r,g$ with $g\ge1$. Let $C_g$ be the gcd of all nonzero
+primary Schubert scalars in Corollary~\ref{cor:allpos}, allowing
+all twists, marked points and saturated degrees. The same gcd
+is obtained using just one insertion and base a point.
+It has no prime factors outside $r$, and for $\ell\mid r$ one has
+\[
+ v_\ell(p_0)+\lceil(g-1)e_\ell\rceil
+       \ \le\ v_\ell(C_g)\ \le\ \lfloor g e_\ell\rfloor .
+\]
+In particular $v_\ell(C_g)/g\to e_\ell$. If $e_\ell<v_\ell(p_0)+1$
+the upper bound is exact for every $g$. This gives, for example,
+$C_g=5^{\lfloor3g/2\rfloor}$ for $\Gr(2,5)$.
+\end{corollary}
+\begin{proof}
+The gcd is the content of $E^{\star g}$ in the Schubert basis.
+Indeed every scalar is obtained by multiplying this class by
+an integral class and integrating. Conversely its coefficient
+at $\sigma_\lambda$ is the integral after multiplication by
+$\sigma_{\lambda^\vee}$. When nonzero, this is the scalar for
+one mark carrying that dual class, over a point, in degree
+$((g-1)f+|\lambda^\vee|)/r$, integral by grading. This proves
+the gcd assertion. Evaluate $E^{\star g}$ at a subset attaining
+the minimum valuation for $\ell$. All Schubert evaluations are
+algebraic integers, so $v_\ell(C_g)\le g e_\ell$. For a prime
+outside $r$ all differences of distinct roots are units and
+the same argument gives valuation zero. The lower bound follows
+from Proposition~\ref{prop:valuation}. If $e_\ell<v_\ell(p_0)+1$
+then the unrounded endpoints are less than one apart.
+\end{proof}
+
+The bounded difference $v_\ell(C_g)-g e_\ell$ is in fact
+eventually periodic. Choose $d>0$ with $d e_\ell$ integral.
+For $g=dn+t$ with $0\le t<d$, the evaluations of
+$\ell^{-nd e_\ell} E^{\star g}$ are
+\[
+ E(I)^t\big(\ell^{-d e_\ell}E(I)^d\big)^n.
+\]
+These sequences are eventually periodic modulo any fixed power
+of $\ell$ in the integer ring of a finite extension of $\QQ_\ell$
+containing the roots, by finiteness of the quotient. The inverse
+of the Schubert evaluation matrix has bounded denominators,
+so the coefficients in the Schubert basis are eventually periodic
+to any fixed precision as well. Their minimum valuation is at most
+$t e_\ell$ by Corollary~\ref{cor:content}, hence is determined by
+any precision strictly greater than $t e_\ell$. This proves the
+claim on each residue class.
+
+\appendix
+\section{A second proof of the reduction count}\label{sec:gpbackup}
+
+We prove Corollary~\ref{cor:gpreductions} directly from the
+genus-zero section calculation. This avoids the comparison of
+higher-genus virtual classes. We use ordinary families of section
+schemes and compactness of stable maps. Add marked points with
+unit conditions if necessary so that $2g-2+n>0$. This does not
+change either the sections or the product in the formula.
+
+\paragraph{A rational normalization.}
+For $g\ge1$ take an irreducible curve $C_0$ with normalization
+$\mathbb P^1$ obtained by identifying $g$ disjoint pairs
+$(x_j,y_j)$, away from the distinct markings. On the normalization
+take the bundle of the dominant minuscule representative $\lambda$,
+allowing zero on simple factors. It is general in its type on
+$\mathbb P^1$. Indeed the adjoint bundle has summand degrees
+$-1,0,1$ and hence no $H^1$. The isomorphism class is open in the
+smooth connected stack of this type. Glue its principal fibers
+by independent general elements of $G$, using chosen frames.
+A section descending to $C_0$ satisfies one translated diagonal
+condition in $F\times F$ per pair.
+
+These incidence conditions on the normalization are transverse
+for general translations, including the independent Schubert
+translations at the markings. In fact the translated graphs are
+exactly the translates of the diagonal under $G\times G$.
+Use the expected-dimension argument in the first paragraph of
+the proof of Corollary~\ref{cor:gpreductions} for the
+normalization. Each pair costs $f$ dimensions, and the remaining
+number of conditions is $D_g$. Bubble trees at distinct prescribed
+images cost at least one further dimension each as in that proof.
+Thus the genus-zero count is reduced, with no bubbles. A graph
+has the class of the diagonal, since $G$ is connected and $F$
+is cellular. Expand this class in dual Schubert bases at each
+pair. The genus-zero section formula evaluated at the prescribed
+$n+2g$ images gives
+\[
+ [\mathbf q^{\mathbf b}]\int_F [\Omega]\star_{\mathbf q}
+ \left(\sum_\alpha \phi_\alpha\star_{\mathbf q}\phi^\alpha\right)^{\star g}
+       \star_{\mathbf q}u_1\star_{\mathbf q}\cdots\star_{\mathbf q}u_n .
+\]
+This computes the honest sections of the glued bundle. There is
+no division by a graph symmetry, since the normalized curve and
+the pairs are fixed.
+
+\paragraph{Limits over a smoothing.}
+Take a one-parameter smoothing with marked sections. The bundle
+extends locally after \'etale base change by smoothness of the
+bundle stack over a flat projective family of curves
+\cite[Proposition 6.0.18]{GPWang}. Its type on the smooth fiber
+is $\xi$. For instance the fundamental cycle specializes to
+the pushforward of the normalization cycle, and the classifying
+map of the extended bundle preserves this identity in
+$H_2(BG,\mathbb Z)$. The chosen frames at the marks also extend
+locally. Work in the projective relative stable-map
+compactification for the associated flag bundle over this
+one-parameter base, with degree one on the curve and the given
+relative degrees. Consider limits of constrained maps on smooth
+fibers, including maps with vertical tails.
+
+In any such limit the projection to $C_0$ is the stabilization
+of the source curve. Indeed, after base change for stable
+reduction, the generic projected map identifies its stabilized
+marked source with the given marked curve. The degree-one
+component is isomorphic to the target and every attached rational
+tree carries at most one mark because the prescribed images are
+distinct. By separatedness of stable
+pointed curves this identification extends on the stabilized
+family. The composite of the stabilization with the identification
+equals the original projection, since they agree generically,
+the source is flat over the trait and the target separated.
+Therefore the normalization of the main component carries a
+section. In addition to trees over smooth points there may be
+rational bridges with branches over the nodes.
+
+For a nontrivial bridge of multidegree $\mathbf v$ the entire
+tree with its two attaching points belongs to
+$\overline M_{0,2}(F,\mathbf v)$. The first evaluation must equal
+the section value at $x_j$, leaving dimension
+$\sum_ic_i v_i-1$ by homogeneity. Equality at the other
+end after the general gluing costs $f$ by transitivity in that
+gluing variable. The main section has already lost
+$\sum_ic_i v_i$ dimensions. Compared with direct gluing,
+which costs $f$, a bridge thus costs one extra dimension.
+No degree-zero bridge with only two external flags can be
+stable. Trees over smooth points also cost at least one dimension
+each, including when the original marking is on such a tree.
+There are only finitely many possible degree splittings by the
+lower bounds for section degrees on the normalization.
+Consequently no bubbled limit occurs for the general choices above.
+
+At an honest solution the normalization exact sequence for the
+vertical tangent along the section has quotient the sum of the
+$g$ tangent fibers at the nodes. The map on global sections to
+that sum is surjective by transversality to the translated
+diagonals, and $H^1$ on the normalization vanishes. Hence $H^1$
+on $C_0$ vanishes. Transversality including the Schubert conditions
+now gives an \'etale constrained section scheme over the smoothing
+at each solution. Every such solution deforms uniquely locally.
+The section locus is open in the relative map space near these
+points, since being an isomorphism on projection is open for
+these proper flat families of curves. Taking the proper closure
+of the smooth-fiber constrained locus therefore shows that the same
+finite reduced count holds on nearby smooth fibers.
+
+\paragraph{Independence of the smooth curve.}
+Over the irreducible space of smooth marked curves, the stack
+of principal bundles of type $\xi$ is smooth with irreducible
+fibers \cite[Theorems 3.0.1 and 3.1.1]{GPFV}. Adding frames at
+the marks preserves irreducibility. The count is locally constant
+on the open where the constrained stable maps are honest sections,
+transverse and unobstructed. Indeed on finite type charts the
+relative map space with the closed incidence constraints is
+proper. At such a fiber its entire support is in the relatively
+\'etale locus, so it is finite \'etale after shrinking.
+For a smooth target curve, a degree-one projected map of genus
+$g$ always consists of the section and rational trees. The
+smoothness and boundary arguments of
+Corollary~\ref{cor:gpreductions} show that this open meets the
+locus of every given smooth marked curve, with general bundle
+and frames. It also meets the smoothing just constructed.
+Irreducibility identifies all these ordinary counts.
+The same argument works in genus zero without a smoothing,
+using the general bundle on the normalization itself.
+
+
+
+
+\begin{thebibliography}{99}
+\bibitem{GPRigid} A.~Weber and J.~A.~Wi\'sniewski, \emph{On rigidity of flag varieties}, arXiv:1606.02670.
+\bibitem{Man} C. Manolache, \emph{Virtual pull-backs}, \arx{0805.2065}.
+\bibitem{ManP} C. Manolache, \emph{Virtual push-forwards}, \arx{1010.2704}.
+\bibitem{Qu} F.~Qu, \emph{A remark on virtual pushforward properties in Gromov--Witten theory}, \arx{1511.09028}.
+\bibitem{Hy} C. Hyvrier, \emph{A product formula for Gromov--Witten invariants}, \arx{0904.1492}.
+\bibitem{CFK} I.~Ciocan-Fontanine and Y.~Koto, \emph{A mirror theorem for partial flag bundles}, \arx{2602.09602}.
+\bibitem{BelShift} P.~Belkale, \emph{Transformation formulas in quantum cohomology}, Compos. Math. \textbf{140} (2004), 778--792, \href{https://doi.org/10.1112/S0010437X03000241}{doi:10.1112/S0010437X03000241}.
+\bibitem{CMPaff} P.-E. Chaput, L. Manivel and N. Perrin, \emph{Affine symmetries of the equivariant quantum cohomology ring of rational homogeneous spaces}, \arx{0712.3131}.
+\bibitem{CPcorr} P.-E. Chaput and N. Perrin, \emph{Affine symmetries in quantum cohomology: corrections and new results}, \arx{2012.04938}.
+\bibitem{BP} A. S. Buch and R. Pandharipande, \emph{Tevelev degrees in Gromov--Witten theory}, \arx{2112.14824}.
+\bibitem{KM} M.~Kontsevich and Yu.~I.~Manin, \emph{Relations between the correlators of the topological sigma-model coupled to gravity}, \arx{alg-geom/9708024}.
+\bibitem{GPMilne} J.~S.~Milne, \emph{Algebraic Groups}, 2022 edition, \url{https://jmilne.org/math/Books/iAG2022.pdf}.
+\bibitem{GPFV} R.~Fringuelli and F.~Viviani, \emph{The Picard group of the universal moduli stack of principal bundles on pointed smooth curves}, arXiv:2002.07494.
+\bibitem{FP} W. Fulton and R. Pandharipande, \emph{Notes on stable maps and quantum cohomology}, \arx{alg-geom/9608011}.
+\bibitem{FW} W. Fulton and C. Woodward, \emph{On the quantum product of Schubert classes}, \arx{math/0112183}.
+\bibitem{Bgw} K.~Behrend, \emph{Gromov--Witten invariants in algebraic geometry}, \arx{alg-geom/9601011}.
+\bibitem{BM} K.~Behrend and Yu.~Manin, \emph{Stacks of stable maps and Gromov--Witten invariants}, \arx{alg-geom/9506023}.
+\bibitem{Giv} A.~B.~Givental, \emph{Symplectic geometry of Frobenius structures}, \arx{math/0305409}.
+\bibitem{GGI} S. Galkin, V. Golyshev and H. Iritani, \emph{Gamma classes and quantum cohomology of Fano manifolds: Gamma conjectures}, \arx{1404.6407}.
+\bibitem{Goller} T. Goller, \emph{A weighted topological quantum field theory for Quot schemes on curves}, \arx{1711.01405}.
+\bibitem{Holla} Y. I. Holla, \emph{Maximal subbundles and Gromov invariants}, \arx{math/0205069}.
+\bibitem{STV} T.~Sch\"urg, B.~To\"en and G.~Vezzosi, \emph{Derived algebraic geometry, determinants of perfect complexes, and applications to obstruction theories for maps and complexes}, \arx{1102.1150}.
+\bibitem{Cost} K.~Costello, \emph{Higher genus Gromov--Witten invariants as genus zero invariants of symmetric products}, \arx{math/0303387}.
+\bibitem{GPDM} P.~Deligne and D.~Mumford, \emph{The irreducibility of the space of curves of given genus}, Publ. Math. IH\'ES \textbf{36} (1969), 75--109.
+\bibitem{GPKnud} F.~F.~Knudsen, \emph{The projectivity of the moduli space of stable curves, II: The stacks $\overline{\mathcal M}_{g,n}$}, Math. Scand. \textbf{52} (1983), 161--199.
+\bibitem{GPTW} C.~Teleman and C.~Woodward, \emph{Parabolic bundles, products of conjugacy classes, and Gromov--Witten invariants}, arXiv:math/0012241.
+\bibitem{GPLag} D.~Cheong, I.~Choe and G.~H.~Hitching, \emph{Counting maximal Lagrangian subbundles over an algebraic curve}, arXiv:1903.04238.
+\bibitem{GPOrth} D.~Cheong, I.~Choe and G.~H.~Hitching, \emph{Counting maximal isotropic subbundles of orthogonal bundles over a curve}, arXiv:2311.06496.
+\bibitem{GPHR} Y.~I.~Holla, \emph{Parabolic reductions of principal bundles}, arXiv:math/0204219.
+\bibitem{GPHZ} G.~H.~Hitching and A.~Zamora, \emph{Segre invariants of principal bundles over a curve}, arXiv:2604.22465.
+\bibitem{CL} D. Cheong and C. Li, \emph{On the conjecture $\mathcal O$ of GGI for $G/P$}, \arx{1412.2475}.
+\bibitem{GPWielandt} A.~L.~Dulmage and N.~S.~Mendelsohn, \emph{The exponent of a primitive matrix}, Canad. Math. Bull. \textbf{5} (1962), \href{https://doi.org/10.4153/CMB-1962-023-2}{doi:10.4153/CMB-1962-023-2}.
+\bibitem{KorProj} C.~Korff, \emph{A combinatorial derivation of the Racah--Speiser algorithm for Gromov--Witten invariants}, \arx{0910.3395}.
+\bibitem{BGMpos} P.~Belkale, A.~Gibney and S.~Mukhopadhyay, \emph{Nonvanishing of conformal blocks divisors on $\overline M_{0,n}$}, \arx{1410.2459}.
+\bibitem{GPWang} J.~Wang, \emph{The moduli stack of $G$-bundles}, \arx{1104.4828}.
+\end{thebibliography}
+\end{document}
+

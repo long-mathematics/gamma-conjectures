@@ -1,0 +1,26 @@
+Base index 5 , rank 6 verified.
+Base index 4 , rank 12 verified.
+Verified tail 0 6 roots per cluster
+Verified tail 1 6 roots per cluster
+Verified tail 2 12 roots per cluster
+Verified tail -2 12 roots per cluster
+leaves 432
+leaves 503
+leaves 547
+leaves 584
+leaves 610
+leaves 615
+leaves 620
+subdivision 0 0 0
+subdivision 100 0 0
+subdivision 200 109 16
+subdivision 300 798 73
+subdivision 400 1418 97
+subdivision 500 1996 116
+subdivision 600 2206 116
+Transversality verified with 2245 local nodes
+braid [-18, -17, -19, -18, -20, -16, -19, -21, 12, -15, -20, 13, 11, -14, 15, -13, 10, -17, -16, -12, 17, 9, 13, -18, -11, 6, -19, 12, -10, -5, -7, 14, 15, -14, -6, -17, 11, 8, -21, -16, -22, 7, -9, 17, -21, -8, -13, 10, 4, -14, 9, -15, 3, 11, -5, 18, -14, 12, 4, -20, -13, 14, 11, -16, -21, -10, 6, -11, -12, -11, -2, -13, 5, -12, 15, -7, 6, -17, -3, 14, -20, -16, 8, 13, 7, -15, -4, -10, 17, -5, -14, 6, -9, 10, -8, 9, -11, 10, 19, 12, 11, -7, 18, -8, -13, -17, -9, -16, 12, -10, -15, -11, -14, 13, -12, 17] nonzero 35
+both endpoint blocks, 12 pullbacks and 12 twisted pullbacks
+Kuznetsov sorted collection verified.
+Q5 restriction constant, OG(2,7) moves {6: [7], 10: [6, 6], 16: [-5], 18: [8], 34: [7], 36: [-9], 57: [-8], 88: [-7]}
+Independent starting collection verified.

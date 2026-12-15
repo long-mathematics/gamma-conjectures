@@ -1,0 +1,488 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+  11pt,
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage[margin=1in]{geometry}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={Two rows and a primitive sign for Gamma II},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\title{Two rows and a primitive sign for Gamma II}
+\usepackage{etoolbox}
+\makeatletter
+\providecommand{\subtitle}[1]{% add subtitle to \maketitle
+  \apptocmd{\@title}{\par {\large #1 \par}}{}{}
+}
+\makeatother
+\subtitle{Even intersections of two quadrics}
+\author{}
+\date{15 December 2026}
+
+\begin{document}
+\maketitle
+
+\subsection{1. Statement}\label{statement}
+
+This is a research supplement to \emph{Gamma II for even intersections
+of two quadrics} {[}R{]}. It uses the exterior identification and the
+categorical lifting argument of that draft. It gives a proposed
+reduction, not a proof of Gamma II. All lattices of flat sections below
+are written in inverse Gamma framing, so the pairing is the complexified
+Euler form \(\chi\).
+
+Let \(X\) be a smooth intersection of two quadrics of even dimension
+\(d\ge4\). Set \[
+ r=d-1,\qquad m=d+3,\qquad l=m+2,\qquad h=m-4.
+\] Near the small point the \(r\) simple exterior eigenvalues stay
+separated from the \(l\) eigenvalues issuing from zero. Choose a phase
+\(\phi=-\pi/r+\epsilon\) with \(\epsilon>0\) sufficiently small, then a
+sufficiently small deformation ball. Use the canonical ordering by
+decreasing \(\operatorname{Im}(e^{-i\phi}u_j)\). The residual span is
+the right orthogonal of \(\mathcal O(1),\ldots,\mathcal O(r)\) in the
+sense \(\chi(\mathcal O(k),v)=0\). Indeed the positive group in {[}R{]}
+ends at index zero, and Serre duality converts its equations to the
+missing rows. Write \(L\) for its true integral lattice. Write \(Y\) for
+the integral span of just the \(l\) residual canonical columns. Let
+\(S\) be their upper unitriangular Gram matrix.
+
+\textbf{Proposed theorem.} In a chamber near a general smooth point of
+the nonsemisimple locus there is a pair of adjacent residual indices
+\(a,b\) with \(S_{ab}=\pm1\). Put \(P=S-S^T\). The following two checks
+together are equivalent to Gamma II, subject to the draft inputs in
+{[}R{]}.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  The \(2(l-2)\) numbers \(P_{aj},P_{bj}\) for \(j\ne a,b\) are
+  integers.
+\item
+  For one residual column \(y\) with odd \(u(y)=\chi(y,\delta)\), we
+  have \(\chi(a_0,y)\in\mathbb Z\). Here \(a_0\) and \(\delta\) denote
+  the structure sheaf and point in the root stack description of
+  {[}R{]}.
+\end{enumerate}
+
+A variant using a Bézout combination in Section 6 dispenses with the
+reflection argument. The first check alone implies \(u(Y)=\mathbb Z\),
+so an odd column exists. It also forces \(Y=A_\eta L\) for one shear
+parameter \(\eta\) modulo \(\mathbb Z\) with
+\(2\operatorname{Re}\eta\in\mathbb Z\). Under check 1, the following
+conditions are equivalent.
+
+\begin{itemize}
+\tightlist
+\item
+  One mixed pairing specified in Section 7 is real.
+\item
+  The full Stokes Gram matrix is integral.
+\item
+  Either \(Y=L\) or \(Y=\iota L\), where \(\iota\) fixes ambient
+  cohomology and negates primitive cohomology.
+\end{itemize}
+
+These two lattices are distinct. In the first case {[}R{]} gives
+categorical Gamma II. In the second case the canonical basis fails the
+required integral comparison in the fixed geometric marking. The two
+possibilities give identical Gram matrices after applying \(\iota\) to
+an entire basis. This is a genuine limitation of arguments based on
+pairings within that basis alone.
+
+For the fourfold there are \textbf{14} entries to check, followed by one
+exact scalar test. The scalar test becomes a binary choice once the
+reality condition holds. The entries are in two rows of the \emph{skew
+part}, with the signs below the diagonal understood. We have not
+evaluated those 14 numbers. No choice of the desired branch is assumed.
+
+\subsection{2. Branching and a unit
+pairing}\label{branching-and-a-unit-pairing}
+
+Here are details of the analytic inputs. Hu {[}Hu, Corollary 5.4 and
+Theorem 6.1{]} gives genus-zero convergence and generic tame
+semisimplicity. The primary genus-one potential is holomorphic near the
+small point by Coates and Iritani {[}CI, Theorem 1.1{]}. To match their
+large-radius convention, write \(q\) for the exponentiated divisor
+variable. The dimension axiom for a primary monomial with nondivisor
+insertions of complex degrees \(p_i\) gives \[
+ r\beta=\sum_i(p_i-1)-(1-g)(d-3)
+\] for curve degree \(\beta\). Thus after choosing a local \(r\)th root
+of \(q\) the positive-degree sum at \(q\) is the sum at 1 with
+insertions rescaled by \(q^{(p_i-1)/r}\) and overall factor
+\(q^{-(1-g)(d-3)/r}\). Divisor insertions are handled by the divisor
+equation. Unit insertions in positive degree drop out by the string
+equation. Degree-zero exceptions are analytic separately. This takes
+Hu's convergence to small nonzero \(q\) and back for genus one. Generic
+semisimplicity transfers by the same change of variables, or by
+homogeneity of the quantum product. Formal semisimplicity follows from
+genus-zero convergence and analytic semisimplicity as in {[}CI{]}. The
+genus-one differential here is the Gromov--Witten one in {[}J, Remark
+3.2.4{]}.
+
+The zero block at the small point is local. The ambient small algebra is
+generated by the hyperplane \(H\), with relation
+\(H^{\star(d+1)}=16H^{\star2}\). Its zero factor is the dual-number
+algebra. Multiplication by \(H\) annihilates primitive classes by
+monodromy and the degree constraint. The product of two primitive
+classes is ambient by the even signed permutation symmetry and is
+annihilated by \(H\). It therefore lies in the socle of that dual-number
+factor. Hence all nonunit directions in the zero factor form a nilpotent
+ideal. These facts also follow from the small product formulas in
+{[}Hu{]}.
+
+At a smooth generic point of the nonsemisimple divisor, Janda {[}J,
+Theorem 2.2.2{]} gives the type \(I_2(3)\times A_1^{N-2}\) since the
+genus-one differential extends. In the transverse coordinate \(s\) the
+two colliding Euler eigenvalues differ by a unit times \(s^{3/2}\).
+Indeed in the two-dimensional normal form the difference of the
+canonical coordinates is proportional to \(s^{3/2}\) and the homogeneous
+Euler eigenvalues coincide at the nonsemisimple point. Other eigenvalues
+can be kept distinct there using the independent simple factors. The
+pair necessarily belongs to the cluster. Choose a generic point on the
+divisor so its projected value is distinct from all other projections,
+varying the phase slightly inside the specified chamber if necessary.
+
+On a small transverse circle this pair crosses three times in the same
+direction. All other columns remain fixed. The final ordered canonical
+basis is the initial one up to signs, by uniqueness and the common flat
+framing on the ball. For a pair \(v,w\) with \(s_0=\chi(v,w)\) the right
+mutation is \((w,v-s_0w)\) and the next coefficient is \(-s_0\). The
+first column after three moves is \[
+ s_0v+(1-s_0^2)w.
+\] Taking the positive or negative circle as appropriate gives
+\(s_0^2=1\) {[}GGI, Section 2.6{]}. This assertion requires no
+integrality hypothesis.
+
+\textbf{Transitivity.} The local permutation group on the \(l\)
+idempotents is transitive. Otherwise sum the idempotents in a proper
+orbit over the tame locus. Along a generic nonsemisimple divisor the two
+colliding idempotents are interchanged, so either both or neither occur.
+Their sum is holomorphic by {[}J{]}. At semisimple coalescences the
+individual idempotents extend locally. Hartogs extension across the
+remaining codimension at least two set gives an idempotent through the
+small point. Its multiplication has constant trace equal to the size of
+the orbit. The holomorphic spectral projector onto the whole zero
+cluster contains it, contradicting locality of that factor. This also
+explains why it would be insufficient simply to count colliding
+eigenvalues without controlling their branching.
+
+\subsection{3. A rank-two calculation}\label{a-rank-two-calculation}
+
+In the root stack coordinates of {[}R{]} write \[
+ y=\sum n_i e_i+u a_0+t\delta,\quad
+ c_i=n_i+u/2,\qquad f(y)=(\sum n_i-2t,u).
+\] Here \(a_0\) is the class of the structure sheaf on the root stack,
+\(\delta\) the class of an ordinary point, and \(e_i\) the negatives of
+the nontrivial point simples. Use \(v_j=f(y_j)\) for canonical residual
+columns. The formulas in {[}R{]} are \[
+ P_{ij}=\det(v_i,v_j),\qquad
+ \chi(y,y)=c\cdot c-hu^2/4,\qquad
+ \chi(y,\delta)=u,\quad \chi(a_0,y)=u+t.
+\] The kernel of \(f\) is the primitive space. It is orthogonal in both
+directions to the ambient two-plane. Primitive projection is given by
+\(c\), and \(L\) meets the kernel in \(D=D_m\), the integral vectors of
+even coordinate sum.
+
+By the two-dimensional determinant identity, \[
+ P_{ij}=(P_{ai}P_{bj}-P_{aj}P_{bi})/P_{ab}.
+\] This proves the two-row test. We now assume it passes. Put
+\(H'=f(Y)\). The unit pair gives an oriented lattice basis of \(H'\)
+with determinant one. In particular the \(v_j\) have integral
+coordinates in this basis.
+
+Along any path through the tame ball at the fixed phase, the exterior
+projections remain separated. Only residual mutations occur. Thus \(Y\)
+is constant in the flat framing. The content of each \(v_j\) in \(H'\)
+travels with its eigenvalue. A mutation replaces a transported vector by
+its image under an integral determinant-one transvection or its inverse,
+up to sign. This also preserves zero, which can be assigned content
+zero. Transitivity and the unit pair now imply that \textbf{every}
+\(v_j\) is primitive.
+
+\subsection{4. Recovering the primitive
+lattice}\label{recovering-the-primitive-lattice}
+
+Write \(K=Y\cap\ker f\). We first have \(\det\chi|_K=4\). In an integral
+basis of \(K\) extended by lifts of the oriented basis of \(H'\),
+subtract the primitive projections of the two lifts over \(\mathbb C\).
+This congruence has determinant one. The ambient form in \((s,u)=f(y)\)
+coordinates is \[
+ \begin{pmatrix}0&1/2\\-1/2&-h/4\end{pmatrix}
+\] of determinant \(1/4\), while \(\det S=1\).
+
+The Weyl group \(W(D_m)\) preserves \(Y\). Indeed the family monodromy
+preserves the calibrated genus-zero theory {[}Hu, Section 2.2{]}.
+Connect a tame parameter to its image under any group element inside the
+small invariant ball. The endpoint residual basis agrees up to signs and
+ordering with the monodromy image, and every mutation along the path
+preserves \(Y\). This reasoning uses only residual integrality.
+
+For clarity we recall the root-line argument of {[}R{]}. For a root
+\(\alpha\) of squared length two the intersection of \(Y\) with its
+complex line has rank one, since \(1-s_\alpha\) has rank one also over
+the rational span of \(Y\). Write its generator as \(z\alpha\).
+Transitivity on roots gives a common \(z\) up to sign. Adjacent root
+pairings show \(z^2\in\mathbb Z\). By unimodularity the primitive vector
+\(z\alpha\) pairs to one with some element of \(Y\). Applying
+\(1-s_\alpha\) to that element gives \(z^{-1}\alpha\in Y\), so
+\(z^{-2}\in\mathbb Z\). Hence \(z^2=\pm1\). Applied first to the true
+lattice, reality and determinant four identify the monodromy root
+lattice with \(D\). For \(Y\) this gives \(D\) or \(iD\) inside \(K\).
+The latter has negative determinant because \(m\) is odd, whereas \(K\)
+has positive determinant four. Thus \(K=D\).
+
+Consequently \(c(Y)\subset D^*\), with every class modulo \(D\)
+attained. Indeed \(K\) is saturated, so every integral functional on it
+extends to \(Y\) and is represented by the unimodular pairing. In
+particular some \(c(y_j)\) has all coordinates half-odd-integral, since
+\(D^*=\mathbb Z^m\cup(\mathbb Z+1/2)^m\).
+
+\subsection{5. Fixing the rank scale}\label{fixing-the-rank-scale}
+
+For \(T_v(w)=w+\det(v,w)v\) and \(U=T_{(1,0)}\) the reversed product is
+\(-U^h\) in the original coordinates. In fact with
+\(F=(v_1,\ldots,v_l)\) and \(J\) the determinant form, the product is
+\(I+FS^{-T}F^TJ\), invariant under simultaneous change of basis.
+Evaluate it on the standard root stack collection as in {[}R{]}.
+
+The unique eigenline of the product is rational in \(H'\) coordinates.
+Take a positively oriented basis of \(H'\) of the form
+\((1/g,0),(b,g)\). In this basis the product is \(-U^k\) where
+\(k=hg^2\) is a nonzero integer. Since the half-odd-integral column of
+Section 4 has \(c^2\ge m/4>1\), the equation \(1=c^2-hu^2/4\) shows that
+\(u^2>0\) for this column. As \(u\) is a multiple of \(g\), we get
+\(k>0\).
+
+The normal factorization theorem {[}CV, Table 1 and Theorem 20{]}
+applies to the primitive transvections in \(H'\). Their number is \[
+ l=k+6+12s,\qquad s\ge0.
+\] The symmetrized Gram matrix has negative index one. Indeed the real
+span has real \(c,u\), and \((c,u)\) has full real rank \(m+1\) since
+its complex rank is \(m+1\). If \(s>0\) the normal form contains an
+alternating block of twelve factors. Hurwitz moves preserve congruence
+of the symmetrization by the mutation formula in Section 3. On this
+block its characteristic polynomial is \[
+ (X^2-4X+2)^2(X^4-8X^3+8X^2+32X-32)^2.
+\] The quartic changes sign between negative infinity and zero, giving
+at least two negative directions. Thus \(s=0\), \(k=l-6=h\), and
+\(g^2=1\). This proves \(u(Y)=\mathbb Z\) using only residual
+integrality.
+
+\subsection{6. A shear and its
+reflection}\label{a-shear-and-its-reflection}
+
+For each \(y\in Y\) the norm equation gives \(c^2\equiv hu^2/4\pmod1\).
+Since \(m\) is odd and \(h=m-4\), this forces integral \(c\) for even
+\(u\) and half-odd-integral \(c\) for odd \(u\). Thus all \(n_i\) are
+integral. Choose \(x\in Y\) with \(u(x)=1\) and let \(\eta=t(x)\).
+Subtracting the pairing of \(x-\eta\delta\) and \(y-t(y)\delta\) from
+\(\chi(x,y)\) gives \(t(y)-\eta u(y)\in\mathbb Z\). The shear \[
+ A_\eta y=y+\eta\chi(y,\delta)\delta
+\] is an isometry since \(\chi(\delta,y)=-\chi(y,\delta)\). We have
+\(A_{-\eta}Y\subset L\) and unimodularity gives equality. At this stage
+\(\eta\) is a complex number modulo integers.
+
+\textbf{Extracting a rank-one class directly.} The exact test can be
+implemented without using phase reflection or establishing reality. Put
+\(T=S^{-T}S\) in the canonical residual basis and let
+\(U_0=(u(y_1),\ldots,u(y_l))\). The intrinsic identity
+\((T^2-I)y=-hu(y)\delta\) from {[}R{]} gives \[
+ \boxed{\frac{S(I-T^2)}{h}=U_0^T U_0.}
+\] Thus the rank row is recovered up to simultaneous sign from \(S\)
+alone. Its entries have greatest common divisor one by Section 5. Choose
+a Bézout column \(b\) with \(U_0 b=\pm1\) and set \(x_b=\sum b_j y_j\).
+Now \[
+ \chi(a_0,x_b)\equiv\pm\eta\pmod{\mathbb Z}.
+\] Consequently \textbf{the two rows and the integrality of this one
+explicit linear combination suffice}. This version is independent of the
+rest of Section 6 and all of Section 7. The following additional
+argument allows any single odd column instead.
+
+\textbf{Reflection of the phase.} Use the antilinear operation in
+complexified numerical coordinates \[
+ D(y)=\mathcal O(1)\otimes(\overline y)^\vee .
+\] It is an anti-isometry up to complex conjugation of values. It
+preserves \(L\) since duality reverses orthogonality and Serre duality
+takes the row indices \(1,\ldots,r\) back to the same set under
+\(j\mapsto r+1-j\). We explain carefully why it takes the canonical
+residual lattice back to itself.
+
+Conjugating flat sections in the real cohomology frame, with \(z\) and
+the deformation parameter also conjugated, sends phase \(\phi\) to
+\(-\phi\). It acts on inverse Gamma coordinates as
+\(y\mapsto(\overline y)^\vee\) because the Gamma class is real and
+conjugation reverses the signs in the modified Chern character. Follow
+this by the index rotation through \(\alpha=2\pi/r\). This acts by
+tensoring with \(\mathcal O(1)\) and takes the phase to
+\(-\phi-\alpha\). Explicitly the action on sections is
+\(s(z)\mapsto e^{i\alpha\mu}s(e^{i\alpha}z)\) with the parameter of
+complex degree \(p\) transformed by \(e^{i\alpha(p-1)}\). The
+calibration identity at the small point is given in {[}R, Section 6{]}.
+For the extension, the dimension constraint gives \[
+ e^{i\alpha\mu} C_v(t)e^{-i\alpha\mu}=e^{i\alpha} C_{Av}(At),
+ \qquad A|_{H^{2p}}=e^{i\alpha(p-1)},
+\] where \(C\) denotes quantum multiplication. This intertwines the
+parameter equations and the Euler equation. Normalized idempotents are
+taken to normalized idempotents up to signs. Thus \(D\) takes our
+lattice at \(\phi_+=-\pi/r+\epsilon\) to the residual lattice at
+\(\phi_-=-\pi/r-\epsilon\) at a possibly different small tame point.
+
+To compare the two phases, decrease the phase at fixed generic small
+parameter. Exactly one exterior eigenvalue crosses the cluster, namely
+the one opposite the central direction at the small point. Its
+projection goes from positive to negative. There are no other exterior
+collisions in this interval for sufficiently small \(\epsilon\) and
+sufficiently small deformation, since \(r\) is odd. The crossing
+exterior column moves from left to right by \textbf{right mutations}
+{[}GGI, Section 2.6{]}. These keep the crossed residual columns
+unchanged. Internal residual mutations preserve their lattice. For the
+final phase we may again vary the parameter in the tame ball using only
+internal mutations. Paths can be taken generic to separate crossings.
+This proves \(DY=Y\) without assuming integrality of the mixed Stokes
+entries.
+
+Since \(D\) preserves \(L\) and its symmetric radical,
+\(D\delta=\pm\delta\). Reversing the pairing yields
+\(DA_\eta D^{-1}=A_{-\overline\eta}\). Consequently
+\(\eta+\overline\eta\in\mathbb Z\). \textbf{This alone does not force a
+half-integer.} We still have to establish reality.
+
+\subsection{7. Reality from a mixed pairing, and the precise
+scope}\label{reality-from-a-mixed-pairing-and-the-precise-scope}
+
+If the full Stokes matrix is integral then \(Y\) is rational by Section
+10 of {[}R{]}, hence \(\eta\) is real. More economically one real mixed
+pairing suffices. Choose an exterior line \(E\) with
+\(\chi(E,\delta)\ne0\) or \(\chi(\delta,E)\ne0\) and use that order.
+Such a line exists. Otherwise \(\delta\) would be in the radical of the
+full symmetrized Euler pairing, which is nondegenerate since the Serre
+operator is unipotent in even dimension. Take any residual column of
+nonzero rank. The corresponding mixed pairing equals an integer plus
+\(\eta\) times a nonzero integer. Its reality therefore implies
+\(\eta\in\mathbb R\).
+
+\textbf{Control example.} For \(\eta=i\) the lattice \(A_iL\) has the
+same residual Gram matrix in the transported basis, is stable under the
+Weyl group, and satisfies \(D A_iL=A_iL\). Yet \(A_i a_0=a_0+i\delta\)
+has \(\chi(a_0,A_i a_0)=1+i\). This is a counterexample to deducing
+reality from those lattice symmetries alone. It does not claim that this
+lattice occurs in quantum cohomology.
+
+With reality established, \(2\eta\in\mathbb Z\). The two alternatives
+are precisely \(L\) and \(\iota L\). Indeed \(\iota\) fixes \(f\) and
+negates \(c\), so \[
+ n'_i=-n_i-u,\qquad t'=t-\sum n_i-mu/2.
+\] Since \(m\) is odd this takes \(L\) to \(A_{1/2}L\). The two are
+distinct since \(u\) is onto on \(L\). The map \(\iota\) fixes the
+exterior classes and preserves the full Euler pairing. Thus either
+alternative implies full Stokes integrality. For any odd-rank column the
+number \(\chi(a_0,y)\) is integral in the first case and strictly
+half-integral in the second. A certified absolute error less than
+\(1/4\) separates them, once the hypotheses hold.
+
+\subsection{8. What remains}\label{what-remains}
+
+One may use a single odd-rank column directly after the two-row test.
+The congruence \(t(y)\equiv\eta u(y)\pmod{\mathbb Z}\) and
+\(2\operatorname{Re}\eta\in\mathbb Z\) imply that
+\(\chi(a_0,y)\in\mathbb Z\) is equivalent to \(\eta\in\mathbb Z\) for
+such a column. This exact test needs no additional reality assumption.
+Without control of the imaginary part, finite precision by itself cannot
+certify exact integrality. No Stokes entries beyond the local unit pair
+have been evaluated here.
+
+\textbf{Method note.} The
+\href{https://github.com/long-mathematics/research-radar/blob/main/notes/methods/anthropic.md\#anthropic-01}{research-radar
+dual lattice discussion} and
+\href{https://github.com/long-mathematics/research-radar/blob/main/notes/scholze-tensor-tests.md}{integral
+tests} suggested keeping track of the lattice in each projection. The
+argument here uses the unimodular nonsymmetric Euler pairing on the full
+residual module and positive definiteness only on the real primitive
+summand. It does not invoke a positive definite lattice theorem on the
+full Euler form.
+
+\begingroup
+\small
+\setlength{\parskip}{0pt}
+
+\subsection{References}\label{references}
+
+\begin{itemize}
+\tightlist
+\item
+  {[}R{]} \emph{Gamma II for even intersections of two quadrics},
+  preceding research note, Sections 2--7 and 10. The geometric exterior
+  identification and categorical lifting are draft inputs for this
+  supplement.
+\item
+  {[}GGI{]} S. Galkin, V. Golyshev and H. Iritani,
+  \href{https://arxiv.org/abs/1404.6407}{Gamma classes and quantum
+  cohomology of Fano manifolds}, Sections 2.6, 4.3 and 4.6.
+\item
+  {[}Hu{]} X. Hu, \href{https://arxiv.org/abs/2109.11469}{Big quantum
+  cohomology of even dimensional intersections of two quadrics},
+  Sections 2, 5 and 6.
+\item
+  {[}CI{]} T. Coates and H. Iritani,
+  \href{https://arxiv.org/abs/1203.4193}{On the convergence of
+  Gromov--Witten potentials and Givental's formula}, Theorem 1.1.
+\item
+  {[}J{]} F. Janda, \href{https://arxiv.org/abs/1505.03419}{Frobenius
+  manifolds near the discriminant and relations in the tautological
+  ring}, Theorem 2.2.2 and Remark 3.2.4.
+\item
+  {[}CV{]} C. A. Cadavid and J. D. Vélez,
+  \href{https://arxiv.org/abs/0802.0005}{Normal factorization in SL(2,Z)
+  and the confluence of singular fibers in elliptic fibrations}, Table 1
+  and Theorem 20.
+\end{itemize}
+
+\endgroup
+
+\end{document}

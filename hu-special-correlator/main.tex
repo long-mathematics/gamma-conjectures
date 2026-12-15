@@ -1,0 +1,397 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{upquote,lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!50!black]{hyperref}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\hypersetup{pdftitle={Hu's special correlator for even-dimensional intersections of two quadrics},pdfauthor={Christopher D. Long}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\M}{\overline{\mathcal M}}
+\newcommand{\ev}{\operatorname{ev}}
+\newcommand{\vir}{\mathrm{vir}}
+\newcommand{\prim}{\mathrm{prim}}
+\newcommand{\pt}{\mathrm{pt}}
+\newcommand{\Bl}{\operatorname{Bl}}
+\newcommand{\JJ}{\mathcal J}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{\texttt{arXiv:#1}}}
+\title{Hu's special correlator for even-dimensional\\intersections of two quadrics}
+\author{Christopher D. Long}
+\date{15 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let $X$ be a smooth intersection of two quadrics of dimension $2n$ over the complex numbers. We prove that the genus-zero, degree-$n$ Gromov--Witten invariant with one insertion of each of Hu's $2n+3$ primitive coordinate classes is $(-1)^n/2$. The proof gives a recursion that changes the sign when the dimension increases by two. We repeat a ruling difference in a degeneration to two quadrics and use an integral class of degree one to fix the sign of the specialization. A second degeneration and torus localization reduce the calculation to a single exceptional fiber and a descendant integral in dimension $2n-2$.
+\end{abstract}
+
+\section{The invariant}
+
+Let $X_n\subset\PP^{2n+2}$ be a smooth complete intersection of two quadrics over $\mathbb C$, with hyperplane class $H$. Put $m=2n+3$. We use the primitive coordinates $\varepsilon_1,\ldots,\varepsilon_m$ of Hu \cite[\S7.1]{Hu}. In particular, if $S$ is the chosen $n$-plane, then
+\begin{equation}\label{mark}
+ [S]=\frac{H^n}{4}+\frac12\sum_{i=1}^m\varepsilon_i,\qquad
+ \int_{X_n}\varepsilon_i\varepsilon_j=(-1)^n\delta_{ij}.
+\end{equation}
+These are the real classes before the phase adjustment in \cite[(15)]{Hu}. Brackets denote connected genus-zero Gromov--Witten invariants. Degrees on complete intersections are hyperplane degrees. We sum over classes of the given degree in the surface case.
+
+\begin{theorem}[Hu's Conjecture 1.5 {\cite{Hu}}]\label{main}
+For $n\ge 1$ we have
+\begin{equation}\label{answer}
+ C_n:=\langle \varepsilon_1,\ldots,\varepsilon_{2n+3}\rangle^{X_n}_{0,2n+3,n}
+       =\frac{(-1)^n}{2}.
+\end{equation}
+\end{theorem}
+
+Hu calculated $C_2$ and identified the special correlator as the remaining input in a reconstruction of genus-zero invariants \cite[Theorems 1.6 and 4.6]{Hu}. Arg\"uz, Bousseau, Pandharipande and Zvonkine give a general reconstruction procedure for complete intersections, including the small monodromy cases \cite[Theorem 5.3 and its proof]{ABPZ}. Our aim is a direct recursion for the signed value in \eqref{answer}.
+
+We use the degeneration of Maulik and Pandharipande \cite[\S0.5.4]{MP} studied for this question by Gubarevich \cite[\S\S2--6]{Gu}. Gubarevich proves vanishing for a different orthogonal basis. As explained in \cite[Theorem 1.1, Remark 1.2 and (1.3)]{Gu}, the change of basis multiplies $C_n$ by a permanent which vanishes in that example. We instead use the \emph{same} ruling difference twice. The permanent is then twice a sign. Determining this sign requires keeping track of the integral middle lattice through the degeneration. Gubarevich also announces joint work with D.~Zvonkine on the conjecture, listed as in preparation in the version of 29 November 2026 \cite[pp.~2--3 and reference {[GZ]}]{Gu}. We use no result from that announced work.
+
+For $n\ge3$ we will show
+\begin{equation}\label{plan}
+ 2C_n=A_nJ_n,\qquad A_n=2(-1)^{n-1},\qquad J_n=(-1)^n C_{n-1}.
+\end{equation}
+The factor $A_n$ counts lines on a quadric with cohomological constraints. The relative invariant $J_n$ has all its ordinary insertions on a blowup. After a further degeneration, the symmetry of the insertions forces them into a single twisted invariant on $X_{n-1}$. One additional marking records the contribution of an exceptional fiber. Its cotangent term and divisor term give the last identity in \eqref{plan}.
+
+We use rational cohomology except where integrality is specified. Dimensions and codimensions are complex. In the inductive step the Lefschetz hyperplane theorem identifies curve classes on both $X_n$ and $X_{n-1}$ by degree.
+
+\section{Primitive coordinates and specialization}
+
+\subsection{The sign convention}
+
+Use a simultaneous diagonalization of the pencil. Let $g_i$ reverse homogeneous coordinate $i-1$, put $S_i=g_i S$, and set $v=[S]-H^n/4$. In Hu's notation \cite[Notation 7.3 and Lemmas 7.5--7.6]{Hu}, $\varepsilon_i=v+g_i v$ and \eqref{mark} holds. Write $(\, ,\, )_+$ for $(-1)^n$ times the primitive intersection form.
+
+\begin{lemma}\label{lattice}
+The integral primitive lattice in these coordinates is
+\[
+ D_m=\{(a_i)\in\ZZ^m:\ \textstyle\sum_i a_i\text{ is even}\}.
+\]
+The $g_i$ generate all even sign changes on the primitive coordinates. A change between plane markings, allowing parallel transport in a family of smooth intersections, is a signed permutation with an even number of sign reversals.
+\end{lemma}
+
+\begin{proof}
+The vectors $\varepsilon_i-\varepsilon_j=[S_i]-[S_j]$ and
+$\varepsilon_i+\varepsilon_j=[S_i]+[S_j]+2[S]-H^n$ are integral and generate $D_m$.
+The middle lattice modulo torsion is unimodular. Since $H^n$ pairs to one with $[S]$ and has square four, its integral orthogonal complement has absolute determinant four. Indeed, the sum of the complement and $\ZZ H^n$ has index four in the middle lattice, by pairing with $H^n$. This gives equality with $D_m$, which also has determinant four.
+
+We have $g_i\varepsilon_i=\varepsilon_i$. Commutativity gives, for $i\ne j$,
+\[
+ g_i\varepsilon_j=\varepsilon_i+g_j\varepsilon_i-\varepsilon_j .
+\]
+Pairing with $\varepsilon_i$ gives $(\varepsilon_i,g_j\varepsilon_i)_+=-1$. Both vectors have norm one, so $g_j\varepsilon_i=-\varepsilon_i$. The products $g_i g_j$ give all pairwise sign changes.
+
+Parallel transport preserves $H^n$ and the integral lattice. The dual of $D_m$ consists of the integral vectors and the vectors all of whose coordinates are half-odd-integers. For $m\ge5$ its shortest nonzero vectors are precisely the signed coordinate vectors. Thus the two frames differ by a signed permutation. Both plane classes have degree one, so the difference of their primitive projections lies in $D_m$. By \eqref{mark} this forces an even number of sign changes.
+\end{proof}
+
+The smooth parameter space is connected, being a nonempty open subset of the Grassmannian of pencils. Deformation invariance and Lemma~\ref{lattice} therefore allow a general degeneration. Moreover, a nonzero entry of the symmetric primitive tensor of length $m$ must have all multiplicities of the same parity, by the pairwise sign changes. Since $m$ is odd, each coordinate occurs once. In particular the tensor on $m$ linear combinations is $C_n$ times the permanent of their coefficient matrix.
+
+For $n=1$, the same prescription reads $\varepsilon_i=[S]+[S_i]-H/2$. Here $S^2=S_i^2=-1$ by adjunction, and $S\cdot S_i=1$, $S_i\cdot S_j=0$ for $i\ne j$ by \cite[Lemma 7.4]{Hu}. These give the orthogonality in \eqref{mark} and $v\cdot\varepsilon_i=-1/2$, verifying the prescription in primitive rank five. The lines are the orbit of $S$ \cite[Notation 7.3]{Hu}. Their primitive parts are the sixteen even sign changes of $v$. Indeed the group of homogeneous sign changes modulo scalars has order sixteen, and the sixteen primitive parts are distinct. Each line has normal bundle $\OO(-1)$ by adjunction, so its unmarked degree-one invariant is one. The divisor equation gives $C_1=16(-1/2)^5=-1/2$. We use $C_2=1/2$ from \cite[Theorem 1.6]{Hu} as the starting point for the recursion.
+
+\subsection{An integral comparison across the double locus}
+
+Assume henceforth $n\ge3$. For general quadrics $q,g$ and linear forms $x,y$, consider
+\[
+ q=0,\qquad xy=\lambda g
+\]
+over a disk with parameter $\lambda$. Resolve on the side $y=0$ as in \cite[\S2]{Gu}. With $Q_1,Q_2$ the hyperplane sections $x=0,y=0$ of $q=0$, the central fiber is
+\begin{equation}\label{first}
+ Q_1\ \cup_D\ Y,\qquad D=Q_1\cap Q_2,\qquad
+ Y=\Bl_Z Q_2,\qquad Z=D\cap\{g=0\}\cong X_{n-1}.
+\end{equation}
+For instance, blowing up $(y,\lambda)$ gives the chart $y=\lambda h$, $g=xh$ and the chart $\lambda=yu$, $x=ug$. The double locus on $Y$ is the strict transform $D'\cong D$, with normal bundle $\OO_D(-1)$ since $Z$ has class $2H$ on $D$. Denote the exceptional divisor by $j:E\hookrightarrow Y$ and its projection by $p:E\to Z$. We use $H$ also for the hyperplane class and its pullbacks on these spaces.
+
+Choose a difference $R_i$ of the two maximal ruling classes of $Q_i$, using its pullback on $Y$ for $i=2$. We use the following classes on the central fiber, specified by their two restrictions.
+\begin{equation}\label{lifts}
+ \alpha=(R_1,0),\qquad \eta=(0,R_2),\qquad
+ L(w)=(0,j_*p^*w)\quad (w\in H^{2n-2}_{\prim}(Z)).
+\end{equation}
+Indeed the rulings restrict equally on the odd quadric $D$. The restriction of the exceptional term is the pushforward of $w$ to $D$, which vanishes by testing against $H^{n-1}$. These assertions hold integrally for integral inputs since the cohomology of $D$ is torsion free. Mayer--Vietoris gives the lifts, unique since $H^{2n-1}(D)=0$. After shrinking the disk, retraction to the central fiber gives classes on the total space, as in \cite[\S5]{Gu}. We use the same letters on a nearby fiber.
+
+Pairings of lifts are sums of pairings on the two components by specialization of the fundamental class. In particular the lifts are primitive, $\alpha,\eta$ are orthogonal roots of squared norm two for $(\, ,\, )_+$, and both are orthogonal to $L$. Here the ordinary square of a ruling difference is $2(-1)^n$, by the middle intersection matrix of a smooth quadric. The exceptional divisor formula gives
+\[
+ \int_Y j_*p^*w\, j_*p^*w'=-\int_Z ww',
+\]
+so $L$ preserves the positive forms. Compare the rational support and pairing calculations of \cite[Corollary 5.5, Proposition 5.6 and Corollary 5.7]{Gu}.
+
+\begin{lemma}\label{sign}
+Put $s=m-2=2n+1$ and $f_i=L(\varepsilon_i^Z)$ for $i\le s$, using a plane marking on $Z$. Then
+\begin{equation}\label{twice}
+ \langle\alpha,\alpha,f_1,\ldots,f_s\rangle^{X_n}_{0,m,n}=2C_n.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Two orthogonal roots of $D_m$ have either disjoint supports or the same support. In the disjoint case the roots orthogonal to both form $A_1\oplus A_1\oplus D_{m-4}$, which cannot contain the irreducible system $L(D_{m-2})$ of rank $m-2$. Hence the supports coincide. The integral orthogonal complement on the remaining coordinates is $D_{m-2}$, and $L(D_{m-2})$ fills it by equality of determinants. The shortest vectors of its dual identify the $f_i$ with signed coordinate vectors. Choose the last two signed coordinates so that $\alpha=f_{m-1}+f_m$.
+
+To determine the parity of this frame, let $T$ be the marked $(n-1)$-plane on $Z$. Glue the class of a ruling plane on $Q_1$ to $j_*p^*[T]$ on $Y$. Both restrict integrally to the class of an $(n-1)$-plane on $D$. The lift on the smoothing has degree one, since the exceptional term pairs to zero with $H^n$. Its primitive part is
+\[
+ \frac12\sum_{i=1}^s f_i\ \pm\ \frac12\alpha .
+\]
+Indeed the exceptional pairing gives the displayed first $s$ coordinates by \eqref{mark} on $Z$, the pairing with $\eta$ is zero, and the ruling plane pairs with $R_1$ by $\pm1$. Subtracting $[S]$ from the lifted degree-one class gives an integral primitive class. Thus the half-sum differs from that in \eqref{mark} by a vector in $D_m$. The ambiguous sign affects two coordinates together, so the frame has even parity. Upon expanding the two copies of $\alpha$, only the two terms with all labels distinct survive, each with value $C_n$.
+\end{proof}
+
+\section{The quadric contribution}
+
+We apply the cohomological degeneration formula of Li \cite[\S3.2, Theorem 3.15 and Corollary 3.16]{Li}. We use relative brackets with ordinary insertions before the bar and contact insertions after it. Contact orders will be one whenever a bracket is displayed. We keep track of degrees by pairing with divisors on the total family, as in \cite[\S2.1, Definition 2.2 and (2.5)]{ABPZ}. In \eqref{first} one can also use the relatively ample class $rH-Y$ for $r$ sufficiently large. Its restrictions are $(r-1)H$ and $rH+D'$, ample since $D'=H-E$ on $Y$. The two contact terms cancel, so the sum of the hyperplane degrees is $n$.
+
+\begin{proposition}\label{quad}
+Let
+\[
+ \begin{aligned}
+ A_n&=\langle R_1,R_1\mid[\pt]_D\rangle^{(Q_1,D)}_{1},\\
+ J_n&=\langle j_*p^*\varepsilon_1^Z,\ldots,j_*p^*\varepsilon_s^Z\mid 1
+             \rangle^{(Y,D')}_{\beta_Y},
+       \qquad (H,D')\cdot\beta_Y=(n-1,1).
+ \end{aligned}
+\]
+Then $2C_n=A_n J_n$ and $A_n=2(-1)^{n-1}$.
+\end{proposition}
+
+\begin{proof}
+The supports in \eqref{lifts} force both sides to occur in \eqref{twice}. Suppose the $Q_1$ side has $k$ connected components, total degree $a$, $\ell$ contacts and $p$ ordinary markings with insertions of codimension $n$. Here $p=2$, and we will also use the estimate for $p=0$. Connectedness and the hyperplane divisor give $a\ge\ell\ge k\ge1$. All components have genus zero. The relative virtual dimension is
+\[
+ k(2n-3)+(2n-1)a+\ell+p.
+\]
+After the ordinary insertions the excess over $\dim D^\ell$ is
+\begin{equation}\label{bound}
+ k(2n-3)-(n-1)p+(2n-1)(a-\ell)+\ell .
+\end{equation}
+A positive excess kills the relative evaluation pushforward. Compare \cite[\S6, (6.2)--(6.7)]{Gu}. For $p=2$ this expression is
+\[
+ (k-1)(2n-3)+(2n-1)(a-\ell)+(\ell-1).
+\]
+Thus $k=a=\ell=1$, and the required insertion on the quadric side is a point of $D$. Its dual on the other side is the unit. There is just one connected piece on each side. The curve class on $Y$ is determined by $H$ and $E=H-D'$ by the blowup formula. The contact has order one, the markings are labeled, and the graph has trivial automorphism group. This proves the first identity.
+
+We next show
+\begin{equation}\label{line}
+ A_n=\langle R_1,R_1,[\pt]_{Q_1}\rangle^{Q_1}_{0,3,1}.
+\end{equation}
+Put $Q=Q_1$, let $B$ be its variety of lines, and let $U\to B$ be the universal line with evaluation $U\to Q$. This evaluation is smooth with fibers the quadrics of directions of dimension $2n-2$, by homogeneity. The spaces
+\[
+ I=U\times_B U\times_B U,\qquad
+ I_D=U\times_B U\times_B (U\times_Q D)
+\]
+are smooth and irreducible of dimensions $4n$ and $4n-1$. Their last evaluations to $Q$ and $D$ are smooth. The absolute and relative stable map spaces map properly to $I$ and $I_D$, respectively, by recording the image line and the three evaluated points. For the relative space, contract the expansion and stabilize first. Forgetting the points gives the line since the degree is one.
+
+In each case the virtual dimension equals the dimension of the incidence space. Over the dense open of transverse lines with distinct points the map has degree one. In the relative case the last point is the unique intersection with $D$. Any extra expanded level over this locus would carry just a degree-one fiber with two ends and would have a scaling automorphism. The generic maps are unobstructed. Indeed $T_Q$ is globally generated, and requiring the third marking to land on $D$ at a transverse intersection takes the kernel of a surjection onto the normal fiber at one point, surjective also on global sections. Thus each virtual class pushes to the fundamental class of the corresponding incidence space. The last point constraint gives the same fiber over a point of $D$ in both spaces. The other evaluations agree there, proving \eqref{line}.
+
+Beauville's primitive product formula \cite[(2.2) and (4.1)]{Bea} has index $2n$ and $\ell_0=2$ for $Q$. Since the ordinary power $H^{2n}$ equals $2[\pt]_Q$, \eqref{line} gives
+\[
+ A_n=-\int_Q R_1^2=2(-1)^{n-1}.\qedhere
+\]
+\end{proof}
+
+\section{Passing to an absolute invariant with a torus action}
+
+\begin{lemma}\label{cap}
+Let $D$ be a smooth odd quadric of dimension $2n-1$ in a smooth projective $2n$-fold $V$, with $N_{D/V}=\OO_D(-1)$. Suppose there is at least one ordinary insertion, all insertions are primary and restrict to zero on $D$, and the class has intersection $c\in\{0,1\}$ with $D$. The absolute invariant equals the relative invariant in the same class with empty profile if $c=0$, and with one simple contact carrying the unit if $c=1$.
+\end{lemma}
+
+\begin{proof}
+Degenerate to the normal cone of $D$. Lift the insertions by pullback, so they all lie on the $V$ side. The other side, called the cap, compactifies $\OO_D(-1)$ by a section $S$ of normal bundle $\OO_D(1)$. Write $H$ for the pullback of the hyperplane class from $D$. If the cap has total base degree $b$ and total contact $a$, then $c=a-b$ because the original divisor pulls back to $-H$ on the cap. The first Chern class of the cap is $(2n-2)H+2S$, by the relative tangent sequence.
+
+For a nonempty cap with $k$ connected components and $\ell$ contact markings we have $a\ge\ell\ge k\ge1$. The excess of its virtual dimension over $\dim D^\ell$ is
+\[
+ \begin{aligned}
+ &k(2n-3)+(2n-2)b+a-(2n-2)\ell\\
+ &\hspace{15mm}=(k-c)(2n-3)+b+(2n-2)(a-\ell).
+ \end{aligned}
+\]
+As in \eqref{bound}, a nonzero contribution requires nonpositive excess. Li explicitly allows an empty side \cite[p.~35, footnote 15]{Li}. For $c=0$ the cap must be empty. For $c=1$ it must occur, and we get $b=0$, $k=a=\ell=1$. The map is a degree-one fiber with the contact marked. Its relative evaluation has degree one over $D$. There are no stable extra levels, and the tangent bundle with logarithmic condition along $S$ on this fiber is an extension of trivial directions by $\OO(1)$, so the map is unobstructed. The cap contributes the fundamental class of $D$. In both cases its pushforward curve class under contraction is zero, leaving the prescribed class on $V$.
+\end{proof}
+
+Apply Lemma~\ref{cap} at $D'\subset Y$ to express $J_n$ as an absolute invariant. We now use the construction in \cite[\S3.1, proof of Lemma 1]{MP}, specifying the sections by their normal bundles. Degenerate $Q_2$ to the normal cone of $D$, then blow up the strict transform of $Z$ times the parameter line. The center is smooth and meets the projective bundle component along $Z$ in the section away from the double locus. The general fiber is $Y$ and the special fiber is
+\begin{equation}\label{second}
+ Q_2\ \cup_{D_\infty}\ W,\qquad
+ W=\Bl_{Z\subset D_0}\PP_D(\OO\oplus\OO(1)).
+\end{equation}
+Before the blowup $D_0$ has normal bundle $\OO(1)$ and $D_\infty$ has normal bundle $\OO(-1)$. After the blowup both the strict transform $D'_0$ and $D_\infty$ have normal bundle $\OO(-1)$. On $W$ write $H$ for the class from $D$ and let $j_W:E_W\hookrightarrow W$ and $p_W:E_W\to Z$ denote the exceptional inclusion and projection. The horizontal exceptional divisor gives lifts supported on $W$, with restrictions
+\[
+ \xi_i=(j_W)_*p_W^*\varepsilon_i^Z.
+\]
+
+Any nonempty $Q_2$ side is excluded by \eqref{bound} with $p=0$. The remaining relative invariant on $W$ has empty contact profile. The hyperplane and horizontal exceptional divisors give degrees $n-1$ and $n-2$, respectively, from $\beta_Y$. The gluing divisor has degree zero. Equivalently, the first blowup's exceptional divisor restricts to $D$ on $Q_2$, to $-D_\infty$ on $W$ and to zero on the general fiber. These divisor tests determine the class by the projective bundle and blowup formulas. Using $D'_0=D_\infty+H-E_W$ and applying Lemma~\ref{cap} at $D_\infty$ yields
+\begin{equation}\label{absolute}
+ J_n=\langle \xi_1,\ldots,\xi_s\rangle^W_{0,s,\beta},\qquad
+ (H,D'_0,D_\infty)\cdot\beta=(d,1,0),\qquad d=n-1 .
+\end{equation}
+
+\section{Concentrating the primitive insertions}
+
+Scale the normal coordinate of $D_0$ by the torus $\mathbb T=\mathbb C^\times$ and let $t$ be the first Chern class of the weight-one character. The action lifts to $W$. Besides $D'_0$ and $D_\infty$, the fixed locus has a component $\iota:F\hookrightarrow W$ isomorphic to $Z$. Indeed, let $x$ be the fiber coordinate and $y$ a local equation of $Z$ in $D$. The blowup chart $(x,y/x)$ has $F$ at $x=y/x=0$. Since $x$ is a coordinate in $\OO(1)$ and $y$ is given by a section of $\OO(2)$, for $L=\OO_Z(1)$ we obtain
+\begin{equation}\label{norm}
+ N:=N_{F/W}=L_t\oplus L_{-t},\qquad
+ \iota^*\xi_i=(t+H)\varepsilon_i^Z=t\varepsilon_i^Z .
+\end{equation}
+Subscripts give the equivariant weights in Chern class notation. We use the equivariant exceptional pushforwards for $\xi_i$. The exceptional normal is the $x$-direction and $H\varepsilon_i^Z=0$ by primitivity. The restriction of $\xi_i$ to $D_\infty$ vanishes by disjointness. At $D'_0$ the intersection with $E_W$ is transverse, so the restriction is the pushforward of $\varepsilon_i^Z$ to $D$, again zero.
+
+We need a localization argument that permits nodes between two orbits to smooth equivariantly. We use virtual localization \cite{GP} in the form of Fan and Lee's recursion for a torus action on a smooth projective variety \cite[Theorem 3.5]{FL}. We spell out the input and the pairing since both affect the calculation.
+
+\subsection{The restricted series}
+
+Introduce commuting variables $x_2,\ldots,x_s$ with $x_i^2=0$, and let $u=\sum_{i=2}^s x_i\xi_i$. Use the Novikov symbols $Q^\gamma$ for effective classes of $W$, with multiplication by addition of classes. Over $\QQ(t)$ consider
+\begin{equation}\label{series}
+ \JJ_W(-z,u)=-z+u+
+ \sum_{\gamma,k}\frac{Q^\gamma}{k!}(\ev_1)_*
+ \left(\frac{\prod_{i=2}^{k+1}\ev_i^*u}{-z-\psi_1}
+ \cap[\M_{0,k+1}(W,\gamma)]^\vir\right).
+\end{equation}
+Here and below only stable terms occur in moduli sums, and $\psi_i$ is the cotangent class at the indicated marking. Write $\JJ_P$ for the restriction to a fixed component $P$, and put
+\[
+ (a,b)_P=\int_P\frac{ab}{e_{\mathbb T}(N_{P/W})}.
+\]
+By localization on the target and \eqref{norm}, the invariant \eqref{absolute} is
+\begin{equation}\label{extract}
+ J_n=[Q^\beta x_2\cdots x_s(-z)^{-1}]\,
+       (\iota^*\xi_1,\JJ_F(-z,u))_F ,
+\end{equation}
+where the expansion is at infinity. Indeed the factorial cancels the orderings of the distinct inputs. The equivariant integral has degree zero since
+$c_1(W)=(2n)H+2D_\infty-E_W$ and
+$2n-3+c_1(W)\cdot\beta+s=ns$.
+
+Decompose the rational functions in $z$ coefficientwise into their polynomial parts and principal parts at finite poles. We write
+\begin{equation}\label{parts}
+ \JJ_F(-z,u)=-z+U(z)+B(z),
+\end{equation}
+where $B$ is the principal part at zero and $U$ is $\iota^*u$ plus the principal parts at all finite nonzero poles. The polynomial part in \eqref{series} is $-z+u$. In particular $U$ is regular at zero. This is the polarization of \cite[Convention 3.1 and Remarks 3.3--3.4]{FL} in the variable of \eqref{series}.
+
+By \cite[Theorem 3.5(1)]{FL}, the restriction belongs to the genus-zero cone of $F$ twisted by the inverse Euler class of $N$. In explicit terms, for $a\in H^*_{\mathbb T}(F)$,
+\begin{equation}\label{vertex}
+ (a,B(z))_F=
+ \sum_{\delta,k}\frac{Q^{\iota_*\delta}}{k!}
+ \int_{[\M_{0,k+1}(F,\delta)]^\vir}
+ \frac{\ev_1^*a\ \prod_{i=2}^{k+1}\ev_i^*(U(\psi_i))}
+ {(-z-\psi_1)\, e_{\mathbb T}(R\pi_* f^*N)} .
+\end{equation}
+Here $\pi$ and $f$ are the universal curve projection and map. In each insertion the coefficients are pulled back by evaluation and the argument is expanded at zero in the cotangent class. This formula follows from the twisted dual-basis expression in \cite[\S1.2 and Theorem 3.5(1)]{FL}. Pairing with $a$ using $(\, ,\, )_F$ cancels the output Euler factor. The twist in \eqref{vertex} is defined because both summands in \eqref{norm} have nonzero weight.
+
+\begin{lemma}\label{concentrate}
+The input in \eqref{vertex} has the form
+\[
+ U(z)=t\sum_{i=2}^s x_i\varepsilon_i^Z+\tau(z,Q),
+\]
+where $\tau$ is independent of the $x_i$ and supported on nonzero effective classes of $W$.
+\end{lemma}
+
+\begin{proof}
+Simultaneously diagonalize the two quadrics defining $Z$ in the ambient space of $D$. Their coordinate involutions act on $D$, preserve $Z$ and lift to $W$ by the linearization of $\OO(1)$. They commute with $\mathbb T$ and preserve curve classes, as they preserve $H,D'_0,D_\infty$. They act trivially on the rational cohomology of either fixed copy of $D$, which is generated by the hyperplane class.
+
+Consider any nonempty monomial in the $x_i$ and choose a label $i$ present in it. By Lemma~\ref{lattice} on $Z$, the product $g_i g_1$ negates just $\varepsilon_i^Z$ and $\varepsilon_1^Z$ among the primitive coordinates. Label $1$ is absent from $u$. Functoriality of \eqref{series} therefore negates the coefficient of that monomial while leaving its restriction to either copy of $D$ unchanged. Both restricted series are independent of all the $x_i$.
+
+For clarity, an unbroken edge in the recursion can contain several orbit covers joined at nodes with opposite tangent weights, including the division by the covering degrees \cite[Proposition 2.10, Definition 2.12 and \S3.2]{FL}. Every orbit projects to a point of $D$. Off $Z$ a moving orbit joins the two outer sections. Over $Z$ the fiber splits into two lines, each joining $F$ to an outer section. At either outer section all incident orbit tangents have the same strict sign of weight. Thus an unbroken edge starting at $F$ must end on $D'_0$ or $D_\infty$. Opposite weights can occur at $F$ inside an edge between the outer sections.
+
+By \cite[Theorem 3.5(2) and \S3.2, (3)--(5)]{FL}, each nonzero finite principal part at $F$ is a sum of operators applied to the opposite endpoint series. These operators use the values and derivatives after subtracting the relevant principal part at the opposite endpoint. They are linear and their coefficients are independent of $u$. By the preceding two paragraphs the result is independent of every $x_i$. Every such term includes a positive degree edge. Together with \eqref{norm} and \eqref{parts}, this proves the lemma.
+\end{proof}
+
+\subsection{The remaining curve class}
+
+\begin{proposition}\label{degree}
+In \eqref{extract} only \eqref{vertex} contributes. Its contributing terms have degree $d$ on $F$ and exactly one additional insertion from $\tau$, of class $e$ equal to an exceptional fiber of $E_W\to Z$.
+\end{proposition}
+
+\begin{proof}
+We have $s-1>1$, so the monomial in \eqref{extract} cannot come from $-z+U(z)$. Lemma~\ref{concentrate} places all $s$ primitive insertions in the single integral \eqref{vertex}. Write $b=H\cdot\delta$ there. Since $H$ is nef on $W$, $b\le d$. With only the $s$ given markings the virtual dimension on $F\cong Z$ is
+\[
+ 2n-5+(2n-3)b+s.
+\]
+The primary product has codimension $(n-1)s$, equal to this dimension at $b=d$. If $b<d$, capping the virtual class with the primary product gives zero. The same holds with any number of extra markings. Indeed the forgetful morphisms are universal curves and the virtual classes pull back flatly \cite[proof of Axiom IV]{Beh}. The primary evaluations pull back as well. One may perform this vanishing in Chow groups using the plane representatives for the primitive classes after \eqref{norm}, and then pass to cohomology. The other factors in \eqref{vertex} multiply this zero class. Hence $b=d$.
+
+The image of $F$ misses both outer sections. Thus the remaining degrees, in the order $(H,D'_0,D_\infty)$, are $(0,1,0)$. A curve of $H$-degree zero is vertical. Over $Z$ the exceptional fiber $e$ and the strict transform of the old fiber have degrees $(0,1,0)$ and $(0,0,1)$ respectively, by transverse intersection with the sections. A general fiber is their sum in curve class. This lists all irreducible vertical possibilities. Consequently the residual class is $e$, indecomposable as a sum of nonzero effective classes. It must come from one $\tau$ insertion.
+\end{proof}
+
+\clearpage
+\section{The exceptional fiber and the recursion}
+
+We compute $[Q^e]\tau$ directly. With $u=0$ the degree-$e$ term of \eqref{series} is obtained from $\M_{0,1}(W,e)=E_W$. Indeed every such map is an isomorphism to an exceptional fiber with one marked point, and stability excludes any contracted trees. On the fiber the tangent sequences have graded pieces $\OO(2)$, trivial directions along $Z$, and $\OO(-1)$. Hence the space is unobstructed, and evaluation is $j_W$. The cotangent line is the relative cotangent of $E_W/Z$ at the point. At $F$ it has class $t-H$ by the $y/x$ direction in the chart of \eqref{norm}. The normal Euler class of $j_W$ there is $t+H$. By self-intersection,
+\begin{equation}\label{edge}
+ [Q^e]\JJ_F(-z,0)=\frac{t+H}{-z-t+H}=[Q^e]\tau(z,Q).
+\end{equation}
+The last equality holds because the fraction is entirely a principal part at $z=-t$, on expanding in the nilpotent class $H$.
+
+Now take the coefficient in \eqref{extract}. The output supplies the leading term $(-z)^{-1}$ of $1/(-z-\psi_1)$. The $s-1$ distinct input labels and the single extra insertion in Proposition~\ref{degree} can be ordered in $s!$ ways, canceling the factorial in \eqref{vertex}. Write $*$ for the extra marking on $\M_{0,s+1}(Z,d)$, $\psi=\psi_*$ and $H_*=\ev_*^*H$. The result is
+\begin{equation}\label{integral}
+ J_n=\int_{[\M_{0,s+1}(Z,d)]^\vir}
+ \frac{t^s}{e_{\mathbb T}(R\pi_* f^*N)}
+ \frac{t+H_*}{-t+H_*-\psi}
+ \prod_{i=1}^s\ev_i^*\varepsilon_i^Z .
+\end{equation}
+Each summand of $R\pi_* f^*N$ has rank $d+1=n$. The underlying nonequivariant bundles agree and the weights are opposite, so the first correction to the product cancels. Explicitly,
+\[
+ \begin{aligned}
+ e_{\mathbb T}(R\pi_* f^*N)^{-1}
+     &=(-1)^n t^{-2n}\bigl(1+O(t^{-2})\bigr),\\
+ \frac{t+H_*}{-t+H_*-\psi}
+     &=-1+\frac{\psi-2H_*}{t}+O(t^{-2}).
+ \end{aligned}
+\]
+Since $s=2n+1$, extracting the constant term in $t$ gives
+\begin{equation}\label{final}
+ \begin{aligned}
+ J_n
+ &=(-1)^n\int_{[\M_{0,s+1}(Z,d)]^\vir}
+       (\psi-2H_*)\prod_{i=1}^s \ev_i^*\varepsilon_i^Z \\
+ &=(-1)^n(s-2-2d) C_{n-1}=(-1)^n C_{n-1}.
+ \end{aligned}
+\end{equation}
+Indeed, under the universal curve forgetting $*$, the cotangent class at the moving marking is the first Chern class of the relative dualizing sheaf with the $s$ marked sections added. It has fiber degree $s-2$, while $H_*$ has degree $d$. These are the dilaton and divisor equations with primary insertions.
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+By Proposition~\ref{quad} and \eqref{final},
+\[
+ 2C_n=2(-1)^{n-1}(-1)^n C_{n-1}=-2C_{n-1}\qquad(n\ge3).
+\]
+The values in Section~2 give \eqref{answer}.
+\end{proof}
+
+
+\paragraph{AI disclosure.}
+OpenAI's ChatGPT was used to develop the argument, draft the manuscript and perform automated checks of the proof and references. No human verification is claimed.
+
+\clearpage
+\begin{thebibliography}{10}
+\small\raggedright
+\bibitem{ABPZ}
+H.~Arg\"uz, P.~Bousseau, R.~Pandharipande and D.~Zvonkine,
+\emph{Gromov--Witten theory of complete intersections via nodal invariants},
+\arx{2109.13323v3}, 11 January 2023.
+
+\bibitem{Bea}
+A.~Beauville, \emph{Quantum cohomology of complete intersections},
+\arx{alg-geom/9501008}, 17 January 1995.
+
+\bibitem{Beh}
+K.~Behrend, \emph{Gromov--Witten invariants in algebraic geometry},
+\arx{alg-geom/9601011}, 15 January 1996.
+
+\bibitem{FL}
+H.~Fan and Y.-P.~Lee, \emph{On Gromov--Witten theory of projective bundles},
+\arx{1607.00740v3}, 7 October 2018.
+
+\bibitem{GP}
+T.~Graber and R.~Pandharipande, \emph{Localization of virtual classes},
+\arx{alg-geom/9708001v2}, 4 September 1997.
+
+\bibitem{Gu}
+D.~Gubarevich, \emph{Towards genus 0 Gromov--Witten theory of complete intersection of two quadrics via degeneration},
+\arx{2512.18875v2}, 29 November 2026.
+
+\bibitem{Hu}
+X.~Hu, \emph{Big quantum cohomology of even dimensional intersections of two quadrics},
+\arx{2109.11469v2}, 11 April 2022.
+
+\bibitem{Li}
+J.~Li, \emph{A degeneration formula of GW-invariants},
+\arx{math/0110113}, 10 October 2001.
+
+\bibitem{MP}
+D.~Maulik and R.~Pandharipande, \emph{A topological view of Gromov--Witten theory},
+\arx{math/0412503v2}, 12 May 2005.
+\end{thebibliography}
+\end{document}
+

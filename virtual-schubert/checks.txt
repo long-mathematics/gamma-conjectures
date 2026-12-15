@@ -1,0 +1,35 @@
+Gr(1,2) first four contents: [2, 4, 8, 16]
+Gr(1,3) first four contents: [3, 9, 27, 81]
+Gr(1,4) first four contents: [4, 16, 64, 256]
+Gr(2,4) first four contents: [2, 8, 32, 128]
+Gr(1,5) first four contents: [5, 25, 125, 625]
+Gr(2,5) first four contents: [5, 125, 625, 15625]
+Gr(1,6) first four contents: [6, 36, 216, 1296]
+Gr(2,6) first four contents: [3, 9, 27, 81]
+Gr(3,6) first four contents: [2, 4, 8, 16]
+Gr(1,7) first four contents: [7, 49, 343, 2401]
+Gr(2,7) first four contents: [7, 343, 16807, 117649]
+Gr(3,7) first four contents: [7, 343, 117649, 823543]
+Gr(1,8) first four contents: [8, 64, 512, 4096]
+Gr(2,8) first four contents: [4, 64, 1024, 16384]
+Gr(3,8) first four contents: [8, 256, 8192, 262144]
+Gr(4,8) first four contents: [2, 32, 512, 8192]
+Gr(1,9) first four contents: [9, 81, 729, 6561]
+Gr(2,9) first four contents: [9, 243, 6561, 177147]
+Gr(3,9) first four contents: [3, 81, 2187, 59049]
+Gr(4,9) first four contents: [9, 729, 59049, 4782969]
+Gr(1,10) first four contents: [10, 100, 1000, 10000]
+Gr(2,10) first four contents: [5, 125, 625, 15625]
+Gr(3,10) first four contents: [10, 500, 5000, 250000]
+Gr(4,10) first four contents: [5, 25, 125, 625]
+Gr(5,10) first four contents: [2, 4, 8, 16]
+300 exact Euler-power contents through r=10 and g=12 passed.
+183646 flag intersection strata verified.
+308 projective two-point coefficients against inverse factorial series.
+240 cyclic counts, 135 fusion witnesses and 7988 diagonal entries verified by alternants.
+41650 rectangular classes and 562275 excess-degree estimates passed.
+196428 signed determinant shifts on Schubert classes passed.
+Four hyperplane conditions on Gr(2,4) in vertical degree zero give 2.
+Fl(3) multiplication identities and 297 Segre corrections through genus 100 passed.
+2587 explicit diagonal witnesses through r=14 passed.
+777 exact Schubert traces through r=12 passed.

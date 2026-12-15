@@ -1,0 +1,79 @@
+\begin{proposition}\label{sp:clean}
+For $N$ a power of two, and also for $N=6$, the elementary
+distance between the extreme flags is $(N-2)(n+1)(N-1)$, even
+without prescribing any intermediate row boundaries.
+\end{proposition}
+\begin{proof}
+Let $M_i$ be the initial span through complete row $i$, with
+$M_0=0$. Colour each jump label by its initial row. For each
+colour $i$ let $m_i$ count the inversion-creating exchanges of
+different colours involving $i$. The final colour order equals
+the initial one, so exactly $\sum_i m_i$ exchanges of different
+colours occur, in addition to the within-row reversal cost.
+For each $i$ keep a list of $N$ tokens indexed initially by the
+exponents modulo $N$, carried by the occurrences of colour $i$.
+Exchange the tokens at every move involving two occurrences of
+colour $i$, including stationary moves. At exchanges of different
+colours each token follows its colour. At stationary moves of
+different colours leave both tokens in place.
+
+Call an occurrence of colour $i$ \emph{clean} if all smaller
+colours precede it and all larger colours follow it. Its adapted
+column lies in $M_i$ and is left orthogonal to $M_{i-1}$.
+Indeed the jump criterion says that the prefix through this
+position is contained in $M_i$ and the strictly preceding prefix
+contains $M_{i-1}$. On the indicated complement in $M_i$ the
+form is the projective-space pairing computed above.
+The clean occurrences form a consecutive segment. Two adjacent
+occurrences of the same colour are either both clean or both
+unclean. A stationary move of different colours involves two
+unclean occurrences, since they are inverted. A token can cease
+to be clean only on an inversion-creating exchange of different
+colours, so for colour $i$ this happens at most $m_i$ times.
+No step can affect cleanliness at any position away from the
+moving pair.
+
+First let $N$ be a power of two. The projective-space pairing
+modulo two is the identity in the monomial basis. The clean
+columns are therefore orthonormal, and a move on two such
+columns just exchanges their reductions. Start with singleton
+components of the tokens of colour $i$. Whenever a token ceases
+to be clean, join its component to the one containing all
+currently unclean tokens if any. This uses at most $m_i$ unions.
+At every stage each clean column modulo two is supported on the
+initial monomials belonging to the component of its current token.
+This holds initially and is preserved by the swaps and unions.
+When a token becomes clean, its column is orthogonal to all
+other clean columns of that colour. In every component with no
+unclean tokens just before the step, those columns already span
+the entire coordinate subspace by orthonormality. The new
+column is therefore supported in the required component.
+
+At the end all columns are clean and their reductions are the
+corresponding monomials. Thus the token permutation differs from
+the prescribed monomial matching by permutations within the
+components, a product of at most $m_i$ transpositions in all.
+Deleting stationary moves on two occurrences of colour $i$
+from the token word gives the reversal. Since the monomial
+matching differs from reversal by an $N$-cycle, at least
+$N-1-m_i$ stationary moves on two occurrences of colour $i$
+are necessary. Summing and adding the $\sum_i m_i$ exchanges
+of different colours proves the result.
+
+Finally suppose $N=6$. For a colour with $m_i\le1$ at most
+one token is ever unclean. Modulo each prime dividing $N$, every
+clean column retains its prescribed residue degree. Indeed when
+a token returns to the clean segment it enters at one end.
+The other clean columns span every degree space except possibly
+the returning degree, by dimension and semiorthonormality.
+The returning column pairs to zero with them in one direction,
+and these degree spaces are nondegenerate and mutually orthogonal.
+Hence the returning degree is forced. The Chinese remainder
+argument gives $N-1=5$ stationary moves within this colour.
+For the remaining colours use the pivot bound of three stationary
+moves per colour in aggregate, since all six pivot values change.
+None of the stationary steps already counted within the former
+colours contributes to these changes. Each remaining colour has
+$m_i\ge2$, so adding the exchanges of different colours again
+gives the required total.
+\end{proof}

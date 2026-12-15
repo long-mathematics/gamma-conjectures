@@ -1,2 +1,80 @@
-# gamma-conjecture-ii
-Gamma Conjecture II for Fano varieties. Manuscripts, proof audits and exact computations for intersections of quadrics, Schubert pushforwards and parabolic mutation paths.
+# Gamma conjectures
+
+Research on **Gamma Conjecture II for Fano varieties** by Christopher D. Long. The central question is when the asymptotic basis of the quantum connection comes from a full exceptional collection via the Gamma class. The general conjecture remains open in this program.
+
+**Start with [Which logarithmic lifts connect on a symplectic flag?](marked-paths/marked-paths.pdf)** for the latest result, or [Virtual pushforwards for flag bundles](virtual-schubert/virtual-schubert.pdf) for the geometric input to several transfer arguments.
+
+This private collection includes submitted manuscripts, working drafts, automated proof audits and reproducible calculations. The manuscripts were developed with AI assistance. The proofs require independent mathematical review. Submission records establish deposit only.
+
+## Submitted manuscripts
+
+| Manuscript | Hexagon ID | Role in the argument |
+| --- | --- | --- |
+| [Hu’s special correlator for even-dimensional intersections of two quadrics](hu-special-correlator/hu-special-correlator.pdf) · [Audit](hu-special-correlator/hu-special-correlator-audit.md) | 2612.02387 | Proposed proof of the signed special correlator in Hu’s real plane marking. |
+| [Gamma Conjecture II for even-dimensional intersections of two quadrics](gamma-ii-quadrics/gamma-ii-quadrics.pdf) · [Audit](gamma-ii-quadrics/gamma-ii-quadrics-audit.md) | 2612.02391 | Identifies the asymptotic classes assuming the marked correlator. In dimensions at least six the application depends on that separate input. |
+
+Both submissions were deposited on 15 December 2026 under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Their declarations record primarily AI-generated text and no human verification. The submission directories preserve the source and the locally compiled PDF of each paper.
+
+## Working papers
+
+| Manuscript | Focus | Supporting material |
+| --- | --- | --- |
+| [Which logarithmic lifts connect on a symplectic flag?](marked-paths/marked-paths.pdf) | Exact interval of admissible twists, elementary paths, two-plane realization and finite reference comparisons through type $C_7$. | [Proof guide](marked-paths/) · [Signed words and checks](marked-paths/checks/) |
+| [Connecting Gamma flags on parabolic quotients](parabolic-paths/parabolic-paths.pdf) | Extension from a quotient, compatible collections in type $A$, symplectic obstructions and paths for selected markings. | [Dependencies](parabolic-paths/) · [Calculations](parabolic-paths/checks/) |
+| [Virtual pushforwards for flag bundles](virtual-schubert/virtual-schubert.pdf) | The genus-zero virtual Schubert pushforward in rational Chow, an independently reviewable all-genus extension and incidence bounds. | [Review guide](virtual-schubert/) |
+| [Changing the parabolic in type G₂](g2/gamma-g2.pdf) | The adjoint fivefold, a restricted mutation criterion and a relative transfer with additional hypotheses. | [Restriction algorithm](g2/restrict_flags.py) · [Example](g2/g2-input.json) |
+| [Gamma Conjecture II for flag fibrations](flag-fibrations/gamma-flags-revised.pdf) | First asymptotic blocks, numerical and categorical transfer, convergence, and ordinary and isotropic flag constructions. | [Revision audit](flag-fibrations/gamma-flags-audit.md) |
+| [Gamma Conjecture II, pair traces and spectral clusters](seven/gamma-seven.pdf) | Threefolds, Grassmannians, coalescing blocks, trace calculations and remaining cases. | [Review guide](seven/) |
+
+The [archive](archive/) preserves earlier reductions, the growth and residual-flag criteria and superseded drafts. See the [historical review](archive/gamma-ii-publication-review.md) for corrections. The [separate note on extreme windings](notes/) is an unreviewed proposed strengthening outside the main draft.
+
+## Symplectic flags
+
+For $Y=\operatorname{IFl}(1,2;2n)$, consider the ordered line-bundle flag $V(m)$ of the marked-paths draft. The two proper projections are to $\mathbb P^{2n-1}$ and $\operatorname{IG}(2,2n)$. The draft obtains the following interval for all saturated prefix Euler determinants on both projections to equal $+1$.
+
+$$
+-\left\lfloor\frac n2\right\rfloor-1 \le m \le \left\lceil\frac n2\right\rceil .
+$$
+
+There are $n+2$ such twists. The draft constructs elementary paths between them and gives the distance $(2n-2)(2n-1)$ between consecutive twists. It gives a categorical realization in every rank by replacing a generating block.
+
+A stronger question asks for a mutation word from a **fixed Samokhin–van der Kallen reference** preserving all parabolic restrictions. The certificates cover $2\le n\le7$. The fixed-reference construction in unbounded rank and the independent analytic comparison on smaller quotients remain open.
+
+- [Rank 2–6 words](marked-paths/checks/paths.log) and [rank 7 words](marked-paths/checks/seven.log) include the return moves and restriction counts.
+- [Twist sweep](marked-paths/checks/twist.log) records the first failed determinant or a pass for 84 rank-and-winding pairs.
+- [Triangular comparison](marked-paths/checks/plane.log) tests the proposed two-plane ordering through rank eight.
+
+## Reproduce the computations
+
+Use Python 3.12 with assertions enabled. The pinned versions match the recorded runs.
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+python verify.py
+```
+
+The default command checks eight groups, including the signed-correlator calculations, virtual Schubert tests, a type G₂ restriction, and the symplectic twist sweep. It compares each available transcript exactly. For detailed commands, see each manuscript directory.
+
+```sh
+python verify.py --only marked-paths/checks/seven.log
+python verify.py --full
+```
+
+The longer computations can take several minutes. Floating-point results may vary in their last digits across platforms. The programs check finite identities and certificates. The analytic, virtual-cycle and categorical arguments require review of the proofs.
+
+To rebuild a current paper, run the following inside its directory with a recent TeX Live installation.
+
+```sh
+for pass in 1 2 3; do
+    pdflatex -no-shell-escape -halt-on-error main.tex || exit 1
+done
+```
+
+## Related projects
+
+- [Fano mirror symmetry](https://github.com/long-mathematics/fano-mirror-symmetry) studies the symplectic side, including signed disk counts and generation.
+- [Research radar](https://github.com/long-mathematics/research-radar) tracks related literature and possible transfers of methods.
+
+**Keywords** · Gamma Conjecture II · Fano varieties · algebraic geometry · quantum cohomology · Gromov–Witten theory · Stokes matrices · derived categories · exceptional collections · mutations · flag varieties · Grassmannians · Schubert calculus · mirror symmetry

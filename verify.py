@@ -24,6 +24,7 @@ quick = [
     (M, "twist.log", ["twist.py 7 2 3 4 5 6"]),
 ]
 extended = [
+    ("quotient-flags", "check.log", ["check.py"]),
     ("graded-paths", "matching.log", ["matching.py"]),
     ("graded-paths", "audit_matching.log", ["audit_matching.py"]),
     ("graded-paths", "compare.log", ["layers.py --compare 2 3 4 5 6"]),

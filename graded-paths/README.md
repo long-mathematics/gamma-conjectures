@@ -4,7 +4,7 @@
 
 Theorem 3 gives a computer-assisted proof of unique perfect matching in every degree on the two-step symplectic flag for every rank $n\ge 2$. Section 6 gives explicit rows for the inverse of the reference matrix up to signs. Each uses at most four coordinates. The rows make the dual Joseph and Levi-induced relative Schubert matrices triangular in opposite directions. This identifies the inverse without Euler elimination.
 
-Together with Theorem 2 and the [earlier winding argument](../marked-paths/main.tex), this gives the fixed-reference construction in every rank, conditional on the stated inputs. The analytic comparison on smaller quotients remains open. The draft and proof code need independent review.
+Together with Theorem 2 and the [earlier winding argument](../marked-paths/main.tex), this gives the fixed-reference construction in every rank, conditional on the stated inputs. The [subsequent analytic comparison](../quotient-flags/) proves a local discrepancy on the plane quotient in ranks at least three and explains the realization by continuation. The draft and proof code need independent review.
 
 ## All-rank proof and construction
 

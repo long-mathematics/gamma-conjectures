@@ -2,7 +2,7 @@
 
 Research on **Gamma Conjecture II for Fano varieties** by Christopher D. Long. The central question is when the asymptotic basis of the quantum connection comes from a full exceptional collection via the Gamma class. The general conjecture remains open in this program.
 
-**Start with [Unique matchings for symplectic Gamma flags](graded-paths/graded-paths.pdf)** for the latest draft, or [Virtual pushforwards for flag bundles](virtual-schubert/virtual-schubert.pdf) for the geometric input to several transfer arguments.
+**Start with [Asymptotic flags on the line and two-plane quotients](quotient-flags/quotient-flags.pdf)** for the latest draft, or [Virtual pushforwards for flag bundles](virtual-schubert/virtual-schubert.pdf) for the geometric input to several transfer arguments.
 
 This private collection includes submitted manuscripts, working drafts, automated proof audits and reproducible calculations. The manuscripts were developed with AI assistance. The proofs require independent mathematical review. Submission records establish deposit only.
 
@@ -19,6 +19,7 @@ Both submissions were deposited on 15 December 2026 under [CC BY 4.0](https://cr
 
 | Manuscript | Focus | Supporting material |
 | --- | --- | --- |
+| [Asymptotic flags on the line and two-plane quotients](quotient-flags/quotient-flags.pdf) | Local comparison, a rank-three discrepancy, the central order and realization by separate analytic continuations. | [Proof guide and checks](quotient-flags/) |
 | [Unique matchings for symplectic Gamma flags](graded-paths/graded-paths.pdf) | A sparse inverse and computer-assisted proof of unique matching in every rank, giving the fixed-reference path. | [Proof guide and computations](graded-paths/) |
 | [Which logarithmic lifts connect on a symplectic flag?](marked-paths/marked-paths.pdf) | Exact interval of admissible twists, elementary paths, two-plane realization and finite reference comparisons through type $C_7$. | [Proof guide](marked-paths/) · [Signed words and checks](marked-paths/checks/) |
 | [Connecting Gamma flags on parabolic quotients](parabolic-paths/parabolic-paths.pdf) | Extension from a quotient, compatible collections in type $A$, symplectic obstructions and paths for selected markings. | [Dependencies](parabolic-paths/) · [Calculations](parabolic-paths/checks/) |
@@ -39,7 +40,7 @@ $$
 
 There are $n+2$ such twists. The draft constructs elementary paths between them and gives the distance $(2n-2)(2n-1)$ between consecutive twists. It gives a categorical realization in every rank by replacing a generating block.
 
-A stronger question asks for a mutation word from a **fixed Samokhin–van der Kallen reference** preserving all parabolic restrictions. The original signed words cover $2\le n\le7$. The [matching draft](graded-paths/) gives an all-rank proof of the matching criterion and hence a construction from the fixed reference, subject to the geometric and winding inputs. The analytic comparison on smaller quotients remains open. The proof awaits independent review.
+A stronger question asks for a mutation word from a **fixed Samokhin–van der Kallen reference** preserving all parabolic restrictions. The original signed words cover $2\le n\le7$. The [matching draft](graded-paths/) gives an all-rank proof of the matching criterion and hence a construction from the fixed reference, subject to the geometric and winding inputs. The [quotient comparison](quotient-flags/) identifies the projective flag and gives the actual local two-plane flag. In ranks at least three the third plane prefix differs from direct intersection near the positive small point at small positive inverse angle. The prescribed plane flags are attainable by separate big quantum continuation for admissible twists. These arguments await independent review.
 
 - [All-rank proof checker](graded-paths/matching.py) and [pair generator](graded-paths/pairs.py) use the Python standard library. The [full-character audit](graded-paths/audit_matching.log) verifies the sparse inverse through rank seven.
 - [Leading matrices](graded-paths/compare.log) agree with full character calculations through rank six. [Matching orders](graded-paths/ranks.log) are certified through rank twenty.

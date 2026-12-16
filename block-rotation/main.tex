@@ -1,0 +1,488 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{upquote,lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!50!black]{hyperref}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newtheorem{theorem}{Proposed theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{\texttt{arXiv:#1}}}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\Db}{D^{\mathrm b}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\im}{\operatorname{Im}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\LG}{\operatorname{LG}}
+\newcommand{\Ch}{\operatorname{Ch}}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\Sp}{\operatorname{Sp}}
+\newcommand{\IG}{\operatorname{IG}}
+\newcommand{\RHom}{\operatorname{RHom}}
+\newcommand{\cA}{\mathcal A}
+\newcommand{\cB}{\mathcal B}
+\newcommand{\cD}{\mathcal D}
+\title{Block rotation and descent on symplectic incidence flags\\[3pt]
+\large A categorical criterion for arbitrary projective rank}
+\author{Research draft for Christopher D. Long}
+\date{15 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We prove rigidity of a rectangular decomposition on a projective
+bundle when the polarization differs from the relative generator
+by a base twist and the anticanonical bundle has a positive
+remaining base factor. The first block descends up to a single
+line twist. On consecutive symplectic Grassmannians this turns
+categorical descent into a comparison of two actions on an exceptional
+collection. The comparison holds on classes under the analytic
+transfer input. We give the starting categorical twist for two-planes
+and prove a linking obstruction to identifying the two braids
+literally. Equality of the actions on objects remains open.
+\end{abstract}
+
+\section{Rectangular decompositions}
+Use bounded derived categories of coherent sheaves over $\CC$.
+Brackets denote semiorthogonal decompositions, with morphisms
+from right to left zero in every degree. Subcategories generated
+by lists are thick. Tensor products and restrictions are derived.
+We write $T\cA$ for the twist of a subcategory by a line bundle.
+
+\begin{theorem}\label{rigidity}
+Let $p:X=\PP_Y(V)\to Y$ be a projective bundle of lines of rank
+$r\ge2$ over a smooth connected projective variety. Suppose $T$
+has relative degree one and
+\[
+               K_X^{-1}=T^r p^*H
+\]
+for an ample $H$ on $Y$. Suppose there is a full decomposition
+into admissible subcategories
+\[
+         \Db(X)=\langle\cA,T\cA,\ldots,T^{r-1}\cA\rangle .
+\]
+Then $\cA=T^a p^*\Db(Y)$ for a single integer $a$.
+If its classes contain the unit in their integral span, $a=0$.
+\end{theorem}
+
+\begin{proof}
+Rotate the first block to the end using the inverse Serre functor.
+The last component is $K_X^{-1}\cA$ since shifts preserve a
+subcategory. Twisting the original decomposition by $T$ gives
+the same first $r-1$ components, so uniqueness of the remaining
+orthogonal gives $K_X^{-1}\cA=T^r\cA$. Hence
+\[
+                      p^*H\,\cA=\cA .
+\]
+For $E,F\in\cA$ and $1\le j<r$ we obtain
+\[
+    Rp_*(E^\vee\otimes F\otimes T^{-j})=0 .
+\]
+Indeed after twisting by every power of $H$ the derived global
+sections vanish by semiorthogonality. For large powers Serre
+vanishing and generation of the cohomology sheaves imply the claim.
+
+On a fiber $P=\PP^{r-1}$ this gives
+$E_y^\vee\otimes F_y\in\langle\OO_P\rangle$ by base change
+and the collection $\OO,\ldots,\OO(r-1)$. Recall that this
+collection is full by the Koszul resolution of the diagonal,
+the zero scheme of the map from the first tautological line
+to the second universal quotient, followed by an overall twist.
+In particular the endomorphism complex of $E_y$ is a direct sum
+of shifts of $\OO_P$.
+
+Here is the object-level implication of the last assertion. For
+any point $z$ of $P$ the evaluation map
+\[
+ \operatorname{Hom}^*(E_y,E_y)
+    \longrightarrow \operatorname{End}^*((E_y)_z)
+\]
+is an isomorphism of graded algebras. Indeed it is obtained by
+evaluating the derived global sections of the endomorphism
+complex at $z$, an isomorphism on cohomology for every shift
+of $\OO_P$. If $E_y$ is nonzero, choose projections onto the
+individual homogeneous basis vectors at one point. Their
+degree-zero lifts split by idempotent completeness. At every
+other point they are still primitive idempotents in the degree-zero
+endomorphism algebra, a product of matrix rings. Their images
+have total dimension one. Thus each summand is a shift of a
+line bundle, by the local minimal free complex criterion and
+connectedness. The Hom complexes between summands are themselves
+in $\langle\OO_P\rangle$, so the line bundles have the same degree.
+Applying the argument to $E\oplus F$ shows the degree is common
+to all nonzero restrictions at $y$.
+
+At every $y$ there is some nonzero restriction by fullness.
+To see that the degree $a$ is independent of $y$, one can take
+a single $E\in\cA$ of nonzero virtual rank. Such an object exists
+by additivity of rank in the decomposition and the rank of
+$\OO_X$. Its relative first Chern number divided by its rank
+is $a$ on every fiber. Twist throughout by $T^{-a}$. The adjunction
+counit for each first-block object is an isomorphism on every
+fiber since its restriction is a sum of shifts of $\OO_P$.
+Consequently the first block lies in $p^*\Db(Y)$. All later
+blocks are now left orthogonal to $p^*\Db(Y)$ by relative line
+cohomology. Fullness gives equality. Finally the relative degree
+of every class of the original block equals $a$ times its rank,
+which proves the assertion about the unit.
+\end{proof}
+
+The rectangular assumption is on the subcategories. A list of
+classes with the same numerical pattern does not supply the Hom
+vanishings in this proof. The argument uses the whole decomposition
+and requires no classification of subcategories of projective space.
+
+\section{The action to be compared}
+Set $Y_i=\IG(i,2n)$, let $U_i$ be the tautological bundle and
+$H_i=\det U_i^\vee$. For $2\le k\le n$ put
+\[
+ X=\operatorname{IFl}(k-1,k;2n),\quad
+ q:X\to Y_{k-1},\quad p:X\to Y_k,\quad s=2(n-k+1).
+\]
+Let $D=U_k/U_{k-1}$ and write $T=q^*H_{k-1}$, $H=p^*H_k$.
+Then
+\begin{equation}\label{canon}
+ X=\PP_{Y_k}(U_k^\vee),\quad \OO_p(1)=D,\quad
+ T=DH,\quad K_X^{-1}=T^k H^s .
+\end{equation}
+Indeed $p$ chooses a hyperplane and $q$ chooses a line in
+$U_{k-1}^\perp/U_{k-1}$ with $\OO_q(1)=D^{-1}$.
+The tangent bundle of $Y_k$ is the kernel of the map from the
+ordinary Grassmannian tangent bundle to $\bigwedge^2 U_k^\vee$,
+so $K_{Y_k}^{-1}=H_k^{s+1}$. The projective formula gives
+\eqref{canon}.
+
+Use lists of exceptional objects up to separate shifts and
+isomorphisms. Words act on the right in order of execution.
+A positive generator takes $(E,F)$ to $(F,R_F E)$, where
+$R_F E$ is the shifted cone of the coevaluation. In classes
+this takes $(e,f)$ to $(f,e-\chi(e,f)f)$. Negative generators
+act inversely. All mutations commute with tensoring by a line
+bundle. For equal consecutive groups of size $b$ let $\delta$
+move the first object to the end by positive crossings, repeated
+$b$ times. Thus $\delta=(\sigma_1\cdots\sigma_{kb-1})^b$. If the list is full,
+\begin{equation}\label{rotation}
+ (A_0,\ldots,A_{k-1})\delta
+       \simeq(A_1,\ldots,A_{k-1},K_X^{-1} A_0).
+\end{equation}
+This follows by moving the first object to the end $b$ times.
+For one object the resulting right orthogonality condition
+identifies the new last object up to shift with its inverse
+Serre image. Indeed the complementary category has one exceptional
+generator by Serre duality.
+
+Call a list twist-compatible if tensoring by its Pl\"ucker
+line bundle is realized on its objects by a mutation word, up to
+individual shifts. Let $C_i$ denote a Gamma marking on $Y_i$,
+meaning the ordered classes in the large-radius Gamma framing
+at a tame point. We use the following explicit input from
+\cite[Theorem 1 and Corollary 4]{Eq}, after taking dimensions.
+\begin{itemize}
+\item The lists are integral bases. There is a word $\beta$ taking
+the consecutive list of $s$ copies $D^{-a}q^*C_{k-1}$ to $k$
+copies $D^a p^*C_k$ on $X$, with increasing consecutive exponents
+in the respective projective windows.
+\item Tensoring $C_k$ by $H_k$ is realized on classes by a word.
+Indeed the logarithm changes by $2\pi i c_1(H_k)$ and the
+calibration factor changes by the inverse modified Chern character.
+A path connecting the two lifts off the complex discriminant
+gives mutations by \cite[Sections 2 and 4]{GGI}.
+\end{itemize}
+The first input is a proposed transfer theorem. The categorical
+arguments below can also be read for arbitrary class lists
+satisfying these two hypotheses.
+
+Let $L$ be the first list realized on objects via the projective
+formula from a twist-compatible full realization on $Y_{k-1}$.
+Let $\alpha$ be its base twist word repeated separately in the
+$s$ copies, so $L\alpha\simeq TL$. Write
+$L\beta=(A_0,\ldots,A_{k-1})$ with
+$b=2^k\binom nk$ objects per group. Their classes are
+$D^{a_0+i}p^*C_k$ for a common initial exponent $a_0$.
+
+\begin{theorem}\label{criterion}
+Suppose there are words $w_i$ internal to the $k$ groups, with
+product $w$, for which the following holds on objects up to shifts:
+\begin{equation}\label{eqaction}
+                   L\alpha\beta w\simeq L\beta\delta .
+\end{equation}
+Then $C_k$ is realized by a twist-compatible full exceptional
+collection on $Y_k$. Equality \eqref{eqaction} always holds
+on classes for a choice of internal words under the stated inputs.
+\end{theorem}
+\begin{proof}
+The first $k-1$ group equations say $T A_i w_i\simeq A_{i+1}$.
+Thus the generated subcategories are rectangular with twist $T$.
+Theorem~\ref{rigidity} after untwisting by $D^{a_0}$ gives
+$A_0\simeq D^{a_0}p^*C$ for a full exceptional list $C$ downstairs,
+whose classes are $C_k$ by pushforward. This part alone needs
+only equality of the first $k-1$ generated subcategories.
+
+The final equation says $T A_{k-1} w_{k-1}\simeq K_X^{-1}A_0$.
+Identify the positions of each $w_i$ with $1,\ldots,b$.
+Iterating the equations gives, for $v=w_0 w_1\cdots w_{k-1}$
+on $b$ letters,
+\[
+                 T^k A_0 v\simeq K_X^{-1} A_0,\qquad
+                         C v\simeq H_k^s C .
+\]
+Pullback commutes with mutations by full faithfulness. Rotating
+the entire list $C$ one object at a time back to its initial order
+gives $H_k^{s+1} C$ up to shifts. Preceding this full rotation
+by $v^{-1}$ therefore realizes $H_k C$. This supplies the twist
+word for the next step.
+
+On classes the first $k-1$ equations need the action of $H_k^{-1}$
+in each group since $T=DH$. The last needs $H_k^{s+k-1}$ since
+$K_X^{-1}=D^k H^{s+k}$. These are powers of the given twist
+action, proving the class assertion.
+\end{proof}
+
+\subsection{A one-sided test in every rank}
+For the current quotient one can avoid identifying objects after
+the rotation. Let $\cA_i=\langle A_i\rangle$, and extend
+periodically by $\cA_{i+k}=K_X^{-1}\cA_i$. Every $k$ consecutive
+terms give a full decomposition by Serre rotation.
+
+\begin{corollary}\label{one}
+It suffices for descent of $A_0$ to verify, for $0\le i<k$,
+\[
+       \RHom_X(\cA_{i+j},T\cA_i)=0\qquad(2\le j\le k).
+\]
+One can test just the listed generators.
+\end{corollary}
+\begin{proof}
+The test says $T\cA_i\subseteq\cA_{i+1}$ by taking the
+full decomposition starting at $\cA_{i+1}$. These inclusions
+give $H^{-s}\cA_0\subseteq\cA_0$ by \eqref{canon}.
+Choose $l$ so $H_k^{sl}$ is globally generated. The Koszul
+complex of finitely many generating sections of $H^{sl}$ is
+exact. Twisting by $H^{sl}$ and an object of $\cA_0$ expresses
+its $H^{sl}$ twist in terms of nonpositive powers of $H^{sl}$.
+Thus $H^s\cA_0\subseteq\cA_0$ as well, by applying $l-1$ negative
+steps. Consequently $T^k\cA_0=\cA_k$, so every intermediate
+inclusion is equality. Apply Theorem~\ref{rigidity} as before.
+\end{proof}
+
+These tests are on complexes. All the Euler numbers already vanish
+by the prescribed classes, the relative projective formula and
+Serre duality. The $k=3$ test of \cite[Proposition 5]{Eq}
+requires fewer conditions if one seeks only the first block.
+The advantage here is that the same test covers all $k$ and
+certifies the successive subcategories as well.
+
+\section{The initial twist for three-plane descent}
+The following categorical construction is independent of the
+quantum calculation. It works for $n\ge2$. Put $d=n-1$, $m=2n-1$,
+$U=U_2$ and use parentheses for twists by $H_2$. Write
+\[
+ B_i=(\OO,U^\vee,\ldots,\operatorname{Sym}^{d-1}U^\vee)(i),
+ \qquad F_i=\operatorname{Sym}^{d}U^\vee(i).
+\]
+Here $B_i$ has $d$ entries, just $\OO(i)$ if $d=1$.
+Kuznetsov's full list \cite[Appendix, (9.10)]{CMP} inserts
+$F_i$ immediately after $B_i$ for $0\le i<d$ in the sequence
+$B_0,\ldots,B_{m-1}$. Move the extra objects to the front in
+increasing order by left mutations through the preceding $B$'s,
+obtaining
+\[
+  L_2=(R_0,\ldots,R_{d-1}, B_0,\ldots,B_{m-1}),\qquad
+  R_i=\mathbb L_{\langle B_0,\ldots,B_i\rangle}F_i .
+\]
+\begin{proposition}\label{initial}
+There is a positive word of length $2d^3+3d^2-1$ taking $L_2$
+to $L_2(1)$ up to shifts. The same twist action, with conjugated
+word, exists for every mutation of this list and every common
+line twist.
+\end{proposition}
+\begin{proof}
+First move $B_0$ to the front by $d^2$ positive crossings.
+This right mutates the residual entries through $B_0$.
+For $i\ge1$ the new $i$th residual entry (starting at zero)
+is $R_{i-1}(1)$, and the first is $F_0$. Indeed in the formula
+for $R_i$ the last left projection is through $B_0$. The
+input to that projection is in the left orthogonal of $B_0$
+by semiorthogonality of the original list. The right mutation
+undoes precisely this last projection.
+
+Move the leading $B_0$ to the end by full rotations of its $d$
+objects. This costs $d((m+1)d-1)$ crossings and gives
+$B_m$ by the inverse Serre functor. Keeping the internal crossings
+in this rotation is essential for the assertion on objects.
+Finally move $F_0$ to the end of the residual group by $d-1$
+positive letters. The resulting list agrees with $L_2(1)$
+everywhere except possibly at the last residual position.
+Both lists are full, so the missing terms generate the same
+one-object category by projection away from the common prefix
+and suffix. They therefore agree up to shift.
+\end{proof}
+
+The length is
+$d^2+d((m+1)d-1)+d-1=2d^3+3d^2-1$.
+Conjugation works since tensoring commutes with mutation.
+For $k=3$ the incoming categorical twist in Theorem~\ref{criterion}
+is therefore available if the base marking belongs on classes to
+the orbit in \cite[Section 4]{Plane}. One chooses the realizing
+objects by applying that word to $L_2$ with the prescribed common
+twist. No assertion about all other realizations of the same
+classes is required.
+
+\section{The vertical loop and the obstruction}
+We explain why block rotation is the relevant operation in the
+analytic picture. This interpretation is supplementary to
+Theorem~\ref{criterion}. Write $r$ for the projective rank and
+use the projective comparison of \cite[Proposition 2]{Eq}.
+For a small positive inverse angle $\theta$ the consecutive raw
+exponents in increasing order form
+\[
+          I_r=\{a:|\theta-2\pi a/r|<\pi\}.
+\]
+A group of exponent $a$ has center $r e^{-2\pi i a/r}$
+at the boundary. Sorting by decreasing height
+$\re(e^{i\theta}u)$ puts the exponents in the order
+$0,1,-1,2,-2,\ldots$ truncated to $I_r$. Denote by $S$ the
+positive reduced permutation braid from increasing order to
+this order, on $r$ strands. Write $B$ for the positive product
+of odd generators in increasing order followed by the even
+ones in increasing order. Write $c=\sigma_1\cdots\sigma_{r-1}$.
+
+\begin{lemma}\label{sort}
+One has $SB=cS$. If each strand is replaced by a group of $b$
+parallel strands, the sorting, followed by a positive turn of the
+centers by $2\pi/r$ and then inverse sorting, agrees with
+$\delta$ up to internal braids.
+\end{lemma}
+\begin{proof}
+In a counterclockwise turn the height ties occur when the effective
+angle reaches $\pi/r$ and $2\pi/r$. At the first event the pairs
+are in odd positions, at the second in even positions. This
+follows by reflection in the height axis. For $r=2$ the second
+event has no pairs. Each is a positive crossing since the earlier
+point has greater rotated imaginary part. Equivalently, in the
+phase convention $-\pi/2-\theta$, the earlier column mutates
+through the later one as in \cite[Corollary 2.6.6]{GGI}.
+At the end the old label of a point in any given height position
+has increased by one cyclically in $I_r$. Thus $SB$ and $cS$
+have the same permutation.
+
+For odd $r$ the minimum exponent ends last under $S$.
+Therefore one may start a reduced word for $S$ by $c$.
+For even $r$ the minimum ends penultimate and the last exponent
+remains fixed. Commute the last odd generator $\sigma_{r-1}$
+to the start of $B$. Then $S\sigma_{r-1}$ is reduced, with
+the minimum last, so again one can start by $c$.
+These assertions use only that reduced words of a permutation
+are related by braid relations. Removing this initial $c$
+leaves a positive word for the permutation of $S$ of length
+$\ell(S)$, hence $S$ itself as a braid.
+
+Replacement by parallel strands preserves braid relations.
+The parallel version of $c$ moves the first group past the
+others without internal crossings. The braid $\delta$ in
+\eqref{rotation} moves the same group with an additional internal
+full twist. Indeed in moving each initial strand to the end,
+its crossings through earlier moved strands occur at the right
+end. These internal crossings can be collected using the braid
+relations, or by rotating the small disk containing the moving
+group once while passing the other disks. The difference can
+therefore be absorbed into an internal word.
+\end{proof}
+
+At the scaled point a positive circle in the vertical Novikov
+variable has just this motion of centers. At zero horizontal
+variables the vertical relation is $p_{\rm rel}^r=q_v$ on the
+ordinary fiber, with $p_{\rm rel}=c_1(\OO_p(1))$. The estimates
+of the leading product are uniform on $|q_v|=1$ by the same
+absolute majorant, so the actual groups stay in disjoint moving
+disks for small horizontal scale. The loop may be perturbed
+in the full chart off the complex discriminant fixing the endpoints.
+After shrinking each moving disk the difference from parallel
+transport of its strands is an internal braid. The same holds
+for internal words used to align the translated base lists.
+On the incidence space the vertical logarithm for $p$ corresponds
+to $T$, the Pl\"ucker divisor of degree one on its fibers in the
+simple curve coordinates. Thus the transported loop has the
+required rotation on groups. Its effect on classes follows from
+the calibration. Identifying it with the geometric twist on the
+chosen objects would give \eqref{eqaction}.
+
+\begin{proposition}\label{link}
+If $s,k\ge2$, for every $\beta$ and every internal $w$ one has
+\[
+                       \alpha\beta w\ne\beta\delta
+\]
+in the ordinary braid group. This applies to every incoming
+$\alpha$ supported separately on the $s$ groups.
+\end{proposition}
+\begin{proof}
+Otherwise $\beta^{-1}\alpha\beta=\delta w^{-1}$.
+Take a common positive power $M$ divisible by $k$ making
+both braids pure. On the left the linking number between two
+strands in different incoming groups is zero after relabeling
+by the conjugator. Indeed in a conjugate of a pure braid the
+initial and final paths cancel in the signed crossing count.
+On the right every pair from distinct outgoing groups has
+linking number $M/k$. Each turn moves the first group to the
+end, crossing each other group positively. In $k$ turns each
+pair in different groups crosses twice and the internal letters
+cannot affect these crossings. Here linking is half the signed
+crossing count for a pure braid.
+
+There are always two labels separated by both partitions.
+Otherwise fixing labels in two different incoming parts forces
+all elements of both parts into one outgoing part, and comparison
+with any other part forces every label into it. This contradicts
+$k\ge2$ and proves the obstruction.
+\end{proof}
+
+\paragraph{The remaining question.}
+For the powers of the class twist in Theorem~\ref{criterion},
+the word $\alpha\beta w\delta^{-1}\beta^{-1}$ stabilizes the
+ordered classes up to signs. The obstruction shows it is
+nonidentity as a braid. For the inductive proof one must find
+choices making this word stabilize the objects up to shifts.
+Even a proof that the two lists in \eqref{eqaction} generate
+the same respective first $k-1$ subcategories would suffice
+for the current quotient. Neither follows just by narrowing
+the choice of internal words using class calculations.
+
+\paragraph{Checks and limits.}
+The accompanying code replays Proposition~\ref{initial}
+for $2\le n\le12$ against an independent Euler computation.
+For labels $(x,y)$ representing
+$\operatorname{Sym}^{y-x-1}U^\vee(x)$ set
+$h(t)=\chi(\PP^{2n-1},\OO(t))$.
+For target $(u,v)$ the ambient Euler number on $\operatorname{Gr}(2,2n)$
+is $h(u-x)h(v-y)-h(v-x)h(u-y)$ by the two-variable alternant
+formula. Equivalently expand the determinant of the two projective
+fixed-point sums and group ordered pairs of distinct indices.
+The two alternants cancel the internal tangent factors and give
+the two Schur characters. Subtract the number with $(u-1,v-1)$
+by the isotropic hyperplane sequence. We conjugate the positive
+word back to the original list and check all its columns against
+these pairings with the Pl\"ucker twist. We also check the reduced
+factors of Lemma~\ref{sort} through rank $100$.
+The calculations do not test categorical equality in
+\eqref{eqaction}. This AI-assisted draft awaits independent review.
+
+\begin{thebibliography}{9}
+\small\raggedright
+\bibitem{CMP} J. A. Cruz Morales, A. Mellit, N. Perrin and M. Smirnov,
+\emph{On quantum cohomology of Grassmannians of isotropic lines,
+unfoldings of $A_n$-singularities, and Lefschetz exceptional
+collections}, appendix by A. Kuznetsov, \arx{1705.01819v1}.
+\bibitem{GGI} S. Galkin, V. Golyshev and H. Iritani, \emph{Gamma
+classes and quantum cohomology of Fano manifolds: Gamma conjectures},
+\arx{1404.6407v4}.
+\bibitem{Eq} \emph{Equivariant Gamma indices on symplectic flags},
+\texttt{equivariant-flags/main.tex}, revision \texttt{759164c}.
+\bibitem{Plane} \emph{Asymptotic flags on the line and two-plane
+quotients}, \texttt{quotient-flags/main.tex}, revision \texttt{ede5752}.
+\end{thebibliography}
+\end{document}

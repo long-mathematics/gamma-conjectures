@@ -25,6 +25,7 @@ The earlier drafts below preserve alternative constructions and intermediate res
 
 | Manuscript | Focus | Supporting material |
 | --- | --- | --- |
+| [Gamma Conjecture II for symplectic flags of rank six](rank-six/rank-six.pdf) | Sector rotation, central mutation orbits and a proposed proof for all 63 nonempty flag types in C₆. | [Proof guide, certificates and verifiers](rank-six/) |
 | [Gamma indices on the rank-six Lagrangian Grassmannian](lg6/lg6.pdf) | A 215-mutation certificate on LG(6,12) and a proposed transfer to all 32 rank-six types containing dimension six. | [Verification and direct zero-column check](lg6/) |
 | [Local Stokes comparison at a smooth spectral cover](local-stokes/local-stokes.pdf) | Proposed exterior-power description of the origin block for all even-dimensional isotropic planes and a single integral mutation orbit through the semidefinite boundary. | [Review guide and exact checks](local-stokes/) |
 | [Block rotation and descent on symplectic incidence flags](block-rotation/block-rotation.pdf) | Rectangular decompositions in every projective rank, the two-plane Plücker action and a linking obstruction to braid equality. | [Review guide and checks](block-rotation/) |
@@ -47,7 +48,7 @@ The [archive](archive/) preserves earlier reductions, the growth and residual-fl
 
 ## Symplectic flags
 
-[Rank-six integer comparisons](rank-six/) give exact mutation replays for candidate bases on $\operatorname{IG}(2,12)$ and $\operatorname{IG}(3,12)$. The identification with a common asymptotic basis remains under review.
+[The rank-six working draft](rank-six/) extends the proposed comparison to all 63 nonempty dimension sets in type $C_6$. It combines 71 sector columns on the intermediate quotients, a separate Lagrangian computation and a relative Grassmannian argument. The [integer replay](rank-six/replay.py) and [analytic verification](rank-six/analytic.py) check different parts of the result. The general case in higher ranks remains open.
 
 For $Y=\operatorname{IFl}(1,2;2n)$, consider the ordered line-bundle flag $V(m)$ of the marked-paths draft. The two proper projections are to $\mathbb P^{2n-1}$ and $\operatorname{IG}(2,2n)$. The draft obtains the following interval for all saturated prefix Euler determinants on both projections to equal $+1$.
 
@@ -83,6 +84,7 @@ The default command checks eight groups, including the signed-correlator calcula
 ```sh
 python verify.py --only anc/flags45.log
 python verify.py --only local-stokes/
+python verify.py --only rank-six/
 python verify.py --only lg6/
 python verify.py --only marked-paths/checks/seven.log
 python verify.py --full

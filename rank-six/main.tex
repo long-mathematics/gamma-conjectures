@@ -1,0 +1,598 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{upquote,lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!50!black]{hyperref}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\hypersetup{pdftitle={Gamma Conjecture II for symplectic flags of rank six},
+pdfauthor={Research notes on Gamma Conjecture II}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{\texttt{arXiv:#1}}}
+\newcommand{\IG}{\operatorname{IG}}
+\newcommand{\LG}{\operatorname{LG}}
+\newcommand{\Gr}{\operatorname{Gr}}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\Ch}{\operatorname{Ch}}
+\newcommand{\im}{\operatorname{Im}}
+\title{Gamma Conjecture II for symplectic flags of rank six}
+\author{Research notes on Gamma Conjecture II}
+\date{16 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We give a computer-assisted argument for all 63 nonempty types of
+complex symplectic flags in rank six. On the four intermediate
+maximal quotients a sector of opening $2\pi/r$, where $r$ is the
+Fano index, reduces 641 exterior columns to 71 outgoing solutions.
+A rotation argument allows odd index and a cluster at the origin.
+We compare the resulting classes with explicit mutations of a full
+exceptional collection. We also give the Lagrangian calculation
+and a transfer argument for inserting a subspace of arbitrary
+dimension into the smallest retained space.
+\end{abstract}
+\noindent\emph{AI-generated working draft. The argument uses the
+integrality and comparison results of the submitted manuscript
+\cite{L}. It awaits independent mathematical review.}
+
+\section{Statement and inputs}\label{inputs}
+For a nonempty subset $D\subseteq\{1,\dots,6\}$ let $X_D$ parametrize
+nested isotropic subspaces of dimensions $D$ in a complex symplectic
+vector space of dimension twelve. Put $\IG(k,12)=X_{\{k\}}$, so
+$\IG(6,12)=\LG(6,12)$.
+\begin{theorem}\label{main}
+Gamma Conjecture II of \cite[Conjecture 4.6.1]{GGI} holds on every
+$X_D$. At a tame marking of the connected large-radius germ the
+asymptotic classes, in decreasing height for any admissible lifted
+phase, are $\widehat\Gamma(TX_D)\Ch(E_i)$ for a full exceptional
+collection $(E_i)$ in $D^b(\mathrm{Coh}\,X_D)$.
+\end{theorem}
+
+We use the conventions of \cite[\S2]{L}. A tame marking has simple
+Euler spectrum, and height at phase $\phi$ is
+$\im(e^{-i\phi}u)$ for an Euler value $u$. Admissibility requires
+distinct heights. A normalized index is the class $v$ in the
+calibration with initial vector
+\[
+ g_v=(2\pi)^{-f/2}\widehat\Gamma(TX)\Ch(v),\qquad
+ \Ch(v)=\sum_j(2\pi i)^j\operatorname{ch}_j(v)
+\]
+in complex dimension $f$. Normalized eigenvectors admit a sign
+choice, which can be changed by a shift. The Poincar\'e pairing of
+half-turned solutions is the Euler form $\chi$ on the indices
+\cite[Lemma 3.4.6]{GGI}. In height order they are
+semiorthonormal, meaning that their Euler matrix is upper
+unitriangular. A signed adjacent move acts up to signs by
+\begin{equation}\label{move}
+    (v,w)\longmapsto(w,v-\chi(v,w)w)
+\end{equation}
+or its inverse. Such moves are realized by mutations on objects.
+They preserve the existence of the desired collection in both
+directions. It suffices to work at one tame marking by
+\cite[\S2.6 and Remark 4.6.3]{GGI} and \cite[\S2]{L}.
+
+Two inputs from \cite{L} are important here. Its Corollary~5
+applies in arbitrary symplectic rank and gives integrality of
+normalized indices by projective refinements. The argument uses
+the convergent generically semisimple germs of
+\cite[Theorem 1.2]{LLYZ}. Its Lemma~6 identifies the outgoing
+section at a simple nonzero value with the corresponding index at
+nearby tame markings, provided that its ray avoids all other
+values. Indeed the local power series at a simple pole varies
+continuously, as does the outgoing integral by uniform polynomial
+growth at infinity. Discreteness of the integral indices then gives
+local constancy after choosing the sign. The proof applies equally
+here and does not require a section starting at a multiple value.
+
+\section{A sector of outgoing solutions}\label{sector}
+At $q=1$ with zero logarithm write $H=c_1(\det U^\vee)$ for the
+Pl\"ucker class of the tautological subbundle $U$, $r=13-k$,
+$A=rH\star$, $R=rH\cup$, and $\mu|_{H^{2d}}=d-f/2$.
+Put $a=2\pi/r$. By the grading, the nonzero spectrum is invariant
+under rotation through $a$. Assume all its values are simple. Allow
+a multiple value at the origin. Choose a sector with lifted angular
+interval $(c-a/2,c+a/2)$ whose boundaries avoid the nonzero values,
+and a phase $\delta$ strictly inside with distinct exterior heights
+different from zero. Let $D_0$ be the outgoing indices of the poles
+in this sector, in decreasing height at $\delta$. Let $L$ denote
+tensor product with $\det U^\vee$.
+
+\begin{proposition}\label{fan}
+For every integer $p$ the list
+\begin{equation}\label{window}
+ M=(L^pD_0,L^{p+1}D_0,\ldots,L^{p+r-1}D_0)
+\end{equation}
+occurs, up to signs, after mutations of a nearby tame asymptotic
+basis, with the remaining indices inserted as one consecutive
+block at any prescribed cut in $M$.
+\end{proposition}
+\begin{proof}
+At $t=1/z$ the calibrated solution has the form
+$s_v(t)=t^\mu F(t^r)t^{-R}g_v$ with $F(0)=I$. Thus on lifted rays
+\[
+             s_{L^jv}(t)=e^{ija\mu}s_v(e^{-ija}t)
+\]
+since $g_{L^jv}=e^{ijaR}g_v$. The grading rotation preserves the
+metric and rotates the corresponding normalized eigenline, with
+pole multiplied by $e^{-ija}$. Rotating the outgoing contour gives
+the same statement for the Laplace section. So each group in
+\eqref{window} is a list at its own phase $\delta-ja$.
+
+Write $\beta=c+a/2-pa$ and $\phi=\beta-\pi$. The sectors tile the
+lifted interval $(\beta-2\pi,\beta)$ in decreasing angle. Perturb
+$c$ slightly, keeping all memberships and the seed phase fixed,
+so no exterior pole lies on the middle ray $\phi$ and all boundary
+and middle phases have distinct exterior heights different from
+zero. Pass to a single sufficiently close tame marking. The
+exterior indices at each of the finitely many seed phases agree
+with the small ones by the continuity just recalled. Choose the
+marking generically to separate crossings and make all end phases
+admissible, using local canonical coordinates. The poles coming
+from zero lie in an arbitrarily small disk.
+
+We describe rotations on partial lists. If a pole moves earlier
+or later in height order as the phase turns, its outgoing column
+can change only when its own forward ray meets another pole.
+This follows by deforming the outgoing contour. At a simple
+crossing of two active poles the move in the restricted ordered
+list is \eqref{move} or its inverse by
+\cite[Corollary 2.6.6]{GGI}. The two poles are adjacent there,
+and the coefficient is the Euler pairing of their two current
+indices. Thus the rotation acts by internal mutations whenever no
+active forward ray hits an inactive pole. A ray from an inactive
+pole meeting an active pole leaves the active column unchanged.
+
+First, if $\phi$ cuts a sector, rotate its whole group to $\phi$
+internally. This is possible since the cone of the sector is
+convex of width $a<\pi$. The group now splits in height order
+into its poles in $(\phi,\beta)$ followed by those in
+$(\beta-2\pi,\phi)$. These two portions will be treated as
+separate pieces. All other pieces are whole sectors. Rotate
+each upper piece to its upper angular boundary and each lower
+piece to its lower angular boundary. These rotations are internal
+by the same cone argument, including for a split piece initially
+at $\phi$.
+
+Start at $\beta$ with the first upper piece. Turn clockwise to
+its lower boundary and append the next upper piece there. Repeat
+until reaching $\phi$. At a join the earlier poles have positive
+heights and the incoming poles negative heights. At every step
+the active poles and their forward rays lie in the cone from the
+lower boundary of the last active piece to $\beta$. The cone has
+width at most $\pi$ and excludes the inactive exterior poles.
+Even at width $\pi$ all active poles are strictly inside, so no
+forward ray reaches zero. Uniform separation from zero follows
+by compactness of the angle intervals and boundedness of the
+poles, first truncating the rays outside a large disk. Thus the
+same exclusions hold for a sufficiently small perturbation.
+Starting at $\beta-2\pi$ and turning counterclockwise gives the
+lower list by prepending pieces, with the height signs reversed.
+Empty pieces cause no change.
+
+At $\phi$ the actual basis has the upper list, the central block
+and the lower list in this order. Reverse the two sweeps and the
+preparatory rotations within their respective halves. Slide the
+central block to the end by \eqref{move}, leaving each lower
+exterior column fixed. The split pieces are now adjacent and
+their initial whole-group rotation can be undone. This gives
+\eqref{window} followed by the central block. Inverse moves slide
+that block to any cut without changing the exterior columns.
+\end{proof}
+
+\section{The four intermediate quotients}\label{intermediate}
+We give the data needed to reproduce the calculation in
+\texttt{analytic.py}. The common routines are those of
+\texttt{anc/flags45.py} from \cite{L}. All parameters in the table
+are exact. The angles are in radians. Here $N$ is the rank of
+$K_0$, $m$ is the multiplicity of zero and $s$ counts seeds.
+\begin{center}
+\begin{tabular}{rrrrrrrr}
+\toprule
+$k$&$f$&$N$&$r$&$m$&$s$&$10^4c$&$10^4\delta$\\
+\midrule
+2&19&60&11&5&5&1428&1917\\
+3&24&160&10&0&16&0&2635\\
+4&26&240&9&6&26&3364&4920\\
+5&25&192&8&0&24&2717&5546\\
+\bottomrule
+\end{tabular}
+\end{center}
+The signed Weyl conventions and the quantum Chevalley formula
+\cite[Theorem 8.1]{BM} are as in \cite[\S4]{L}. For $A$ check
+the multiplicity of zero and the degree of the gcd of the
+characteristic polynomial with its derivative. All other values
+are simple. The kernel has dimension $m$, so $A$ is diagonalizable
+even at zero. This does not assert semisimplicity of the small
+quantum algebra there. All moduli are below 36. At $\delta$ the
+exterior heights, together with zero, have successive gaps above
+$10^{-4}$. Each open sector has exactly $s=(N-m)/r$ exterior poles
+by a strict argument test. Since there can be at most one pole of
+each orbit in it, this also rules out boundary poles.
+
+\subsection{The reference and the twist}
+Use the full exceptional collection $B$ of Samokhin and van der
+Kallen \cite[Theorems 14.5 and 14.7]{SVK}. For clarity we describe
+the change in the computation of its Euler matrix. Use minimal
+parabolic representatives in increasing length, breaking ties by
+lexicographically first reduced word. Before triangular elimination
+the characters $T_w$ have dual
+\[
+ T_w^*=D_{w^{-1}w_0}e^{\lambda_w},\qquad
+ \lambda_w=\sum_{s_iw<w}\omega_i,\qquad
+ D_i p=\frac{p-e^{-\alpha_i}s_i p}{1-e^{-\alpha_i}}.
+\]
+Here $w_0=-1$. The descent and triangular comparison of
+\cite[\S4.1]{L} apply unchanged. Compute the raw Gamma frame $g_0$
+by the divided differences there, through degree $f$. Let $J$ be
+the Poincar\'e matrix and set
+\[
+ K=(e^{\pi i\mu}e^{-\pi iR}g_0)^{\mathsf T}J,\qquad G_0=Kg_0.
+\]
+By the half-turn identity this is the Euler matrix on the $T_w$,
+hence integral. Eliminate earlier terms of each $T_w$ to make it
+right orthogonal to the preceding terms in the sense
+$\chi(T_{\rm earlier},T_{\rm new})=0$, then reverse the order.
+Write $P$ for this column operation. In the resulting basis
+\[
+ g=g_0P,\qquad G=P^{\mathsf T}G_0P,\qquad
+ GL=P^{\mathsf T}K e^{2\pi iH\cup}g .
+\]
+Indeed the last expression pairs the reference with its
+Pl\"ucker twist. Both $G_0$ and $GL$ are determined by unique
+integer enclosures within $10^{-40}$. We check $L^{\mathsf T}GL=G$.
+
+\paragraph{An exact check on the reference.}
+The independent pairing calculation in \texttt{characters.py}
+checks both Euler matrices by Weyl alternation. Set $t=1+x$
+and specialize at the regular cocharacter $(1,\ldots,6)$.
+Write $A_+$ for the multiset of absolute values of the positive
+roots there. It consists of $2i$ and $i\pm j$ for $1\le j<i\le6$,
+with the doubles taken for all $i$. At a coset representative
+$w$ write $B_w$ for the signed values of the tangent weights,
+$w_i+w_j$ for $i\le j\le k$ and $w_i\pm w_j$ for $i\le k<j$,
+using signed one-line notation. For a character $P$, let
+$P_w(t)$ denote specialization with weights $w_i$.
+The desired Euler character for $P$ against $Q$ with twist
+$l=0,1$ is the specialization at $t=1$ of
+\[
+ \sum_w \frac{P_w(t^{-1})Q_w(t)t^{l\sum_{i\le k}w_i}}
+                   {\prod_{b\in B_w}(1-t^{-b})}.
+\]
+Indeed group the full Weyl alternation by Levi cosets. The
+characters and determinant twist are Levi invariant, and the
+sum over the Levi cancels its denominator by the Levi Weyl
+denominator identity. The resulting character is regular at one.
+Multiply by $\prod_{a\in A_+}(1-t^{-a})$. The ratio of denominators
+in each term is
+\[
+ (-1)^{\#\{b<0\}}t^{\sum_{b<0} b}
+ \prod_{a\in A_+\setminus |B_w|}(1-t^{-a}),
+\]
+with multiset subtraction. Divide out $x^{36-f}$ from the product,
+take the coefficient of $x^f$ in the sum and divide by
+$\prod_{a\in A_+}a$. All these operations use integer binomial
+expansions and exact division. This tests the half-turn calculation
+independently of the analytic Gamma factors. The two checks share
+the underlying character conventions.
+
+
+\subsection{Outgoing columns}
+For each seed use the endpoint calculation of \cite[\S4.2]{L}.
+Write $b=\lceil f/2\rceil$, $\eta=b-f/2$, $d=e^{i\delta}$ and
+$\Lambda=256d$. The $b$-fold primitive $B_u$ of the outgoing
+section with unit eigenvector $\psi_u$ satisfies
+\[
+ (\lambda-A)B'_u=(b-\mu)B_u,\qquad
+ B_u(u+x)=x^b(\psi_u+O(x))/b!.
+\]
+Continue along the segments through $u+80d$ to $\Lambda$. The
+second segment and the deformation of the remaining tail have
+projection along $d$ at least $80-36=44$, beyond all poles.
+In reference coordinates the index is
+\begin{equation}\label{pair}
+ G^{-1}(p(\Lambda)g)^{\mathsf T}J(\Lambda-A)B_u(\Lambda),
+ \qquad
+ p(\Lambda)g_v=\int_0^{\infty/d}
+    e^{-\Lambda t}t^b s_v(e^{\pi i}t)\,dt .
+\end{equation}
+This is the integrated pairing of \cite[\S4.2]{L}, with
+$\log\Lambda=\log256+i\delta$ and $|\delta|<\pi$. The endpoint at
+infinity gives no remainder since $\|A\|_\infty\le63<256$.
+
+Here are the bounds for this computation.
+\begin{enumerate}
+\item In the series for $p$ keep scaled terms through $m'=200$.
+The initial rows use Taylor degree 26 in the shifted Gamma factor
+and logarithmic exponential since $R^{27}=0$. For $m'\ge201$ the
+maximum entry norm of a term is at most the previous norm times
+\[
+     \frac{63(m'+63.5)}{255(m'-89)}<\frac35 .
+\]
+In fact $\|R\|_1\le63$, and inversion on a row of degree $j$
+costs at most $1/(m'-j-63)$ by the geometric sum. The numerator
+bounds left multiplication by $A$ and right multiplication by
+$R-(m'+\eta)I$. The norm at 200 is below $10^{-100}$. Twice this
+norm bounds the remaining tail. The factor two matters for the
+four-plane estimate.
+
+\item Let $Q$ be the squarefree part of the characteristic
+polynomial. Apply $(Q(x)/(x-u))(A)$ to the unit by polynomial
+division, and divide by a square root of its nonzero $J$-norm.
+In this notation we first form the polynomial in $x$, then
+evaluate at $A$. Append a rational nullspace basis to obtain
+$V$. Use the exact central metric in
+$C=(V^{\mathsf T}JV)^{-1}V^{\mathsf T}J\mu V$.
+The exterior diagonal vanishes by skewness, and
+$\|C\|_\infty<85$. In the Taylor recurrence for $B_u$ all step
+ratios with nonexcluded poles are below $0.37$. For order $j>420$
+the contraction bound is $0.37(1+85/j)<1/2$. At the initial pole
+factor out $x^b/b!$ and solve the pole row last, at cost at most
+$85/j$ times the maximum of the other rows. Consequently one last
+term in maximum norm bounds the omitted tail. Retain 500 terms
+per step for $k=4$ and 420 otherwise.
+\end{enumerate}
+
+We use Arb balls \cite{Arb,Flint}, with 1100 bits for the reference
+calculation, 930 for outgoing transport and 920 for the endpoint
+series and pairing. Subdivisions and orders proposed by floating
+point are certified by ball inequalities. Decimal conversion of
+transported columns checks containment. Each coordinate in
+\eqref{pair} encloses a unique integer and differs from it by
+less than $10^{-16}$. Integrality and continuity from Section~\ref{inputs}
+are what turn these enclosures into exact classes. Choose each
+sign by making the first nonzero entry positive.
+
+\subsection{Completion and replay}\label{completion}
+In \eqref{window} choose $p$ as specified below and split $M$
+after $b_*$ columns into $M_+,M_-$. Proposition~\ref{fan}
+places the remaining columns in
+\[
+ \mathcal L=\{x\in\mathbb Z^N:x^{\mathsf T}GM_+=0,\
+                                  M_-^{\mathsf T}Gx=0\}.
+\]
+Each certificate supplies $m$ central columns $Z$. We check that
+$T=(M_+,Z,M_-)$ is unimodular and $T^{\mathsf T}GT$ is upper
+unitriangular. Thus $Z$ is an integral basis of $\mathcal L$.
+Indeed, expanding in $T$, the first condition kills the
+coefficients of $M_+$ and the second kills those of $M_-$.
+The actual central columns likewise form a semiorthonormal
+basis of this lattice.
+
+For $m>0$ let $E=Z^{\mathsf T}GZ$. The checker verifies positivity
+by rational triangular factorization $E+E^{\mathsf T}=BDB^{\mathsf T}$
+with $B$ lower unitriangular and $D$ positive diagonal.
+To enumerate roots up to signs, solve
+$\sum_i D_{ii}((B^{\mathsf T}x)_i)^2=2$ backwards in integers.
+For fixed later coordinates, test integers on either side of the
+minimum until the partial sum exceeds two. Retain the sign with
+first nonzero entry positive. Extend lists one root at a time
+subject to vanishing against earlier entries on the right.
+These lists of length $m$ are precisely the semiorthonormal bases
+up to signs, by determinants. Starting at the coordinate list,
+breadth-first application of \eqref{move} reaches every list.
+In particular we may mutate the actual central columns to the
+chosen ones without affecting $M$.
+
+
+\begin{center}
+\begin{tabular}{rrrrrr}
+\toprule
+$k$&$p$&$b_*$&roots up to sign&lists&moves\\
+\midrule
+2&$-5$&47&15&1296&748\\
+3&$-4$&160&\multicolumn{2}{c}{empty block}&5125\\
+4&$-4$&226&30&31250&11975\\
+5&$-3$&192&\multicolumn{2}{c}{empty block}&6273\\
+\bottomrule
+\end{tabular}
+\end{center}
+The files \texttt{ig2.json} through \texttt{ig5.json} record the
+matrices in sparse column form and the signed words. Starting
+from the identity, \texttt{replay.py} applies \eqref{move} at
+positions $i,i+1$ for a positive letter $i$, and the inverse
+at those positions for a letter $-i$. The result agrees with
+$T$ up to column signs in every case. This realizes $T$ by a
+full exceptional collection. Reversing the central moves and
+the comparison in Proposition~\ref{fan} proves the desired
+realization at the common phase.
+
+\section{The Lagrangian quotient}\label{lagrangian}
+For completeness we include the separate calculation for
+$\LG(6,12)$. Here $f=21$, $N=64$ and $r=7$. The verifier
+\texttt{lg6/verify\_lg.py} works at $\delta=123/1000$ using
+all nonzero poles at once. There are 64 simple values including
+zero. The moduli are below 29, consecutive heights differ by
+more than $10^{-4}$, and 30 heights are positive. Thus the
+small point itself is tame.
+
+The reference ordering is unchanged. Here the Euler calculation
+uses the Weyl polynomial in arbitrary precision, as follows.
+Decompose the second character into irreducible Levi characters
+and verify the expansion using the longest Levi Demazure operator.
+Writing $a_x$ for the monomial coefficients of the first character
+and $b_y$ for the highest-weight coefficients of the second, use
+\[
+ \sum_y b_y\sum_x a_x\,
+ \frac{D(y-x+\rho)}{D(\rho)},\qquad
+ D(z)=\prod_i z_i\prod_{i<j}(z_i^2-z_j^2),\qquad
+ \rho=(6,5,4,3,2,1)
+\]
+by \cite[\S4.1]{L}. The half-turn check on the resulting $G$
+and $g$ has entrywise error below $10^{-100}$.
+
+For \eqref{pair} use $b=11$, $\eta=1/2$, $\|A\|_\infty=42$
+and $\|R\|_1=42$. Taylor degree 21 suffices in the shifted
+Gamma factor and logarithmic exponential. For $m'\ge141$ the
+term ratio bound is
+\[
+ \frac{42(m'+42.5)}{255(m'-63)}<\frac12 .
+\]
+The last retained term at 140 bounds the tail and has norm below
+$10^{-100}$. In the eigenframe $\|C\|_\infty<24$. Thus the same
+outgoing estimate holds after 400 terms. Use 920 bits, increasing
+to 1408 bits with 680 terms for the twelve paths taking over 70
+steps. Again every coordinate is within $10^{-16}$ of the unique
+integer enclosed.
+
+There is a single missing column at position 31. The certificate
+in \texttt{lg6/certificate.json} inserts the 32nd coordinate
+vector up to sign. The completed matrix is unimodular with upper
+unitriangular Gram matrix. As in Section~\ref{completion} the
+orthogonality equations leave just this one line and normalization
+fixes the column up to sign. A separate direct calculation in
+\texttt{lg6/check\_zero.py} agrees. Replay of 191 positive and
+24 negative letters from the reference verifies the whole matrix.
+This proves the Lagrangian case.
+
+\section{Insertion of a subspace in arbitrary rank}
+Here is a direct extension of \cite[Proposition 2]{L} in the
+homogeneous case. It explains why the computation on the maximal
+quotient suffices even for an insertion of three dimensions in six.
+We give the changes to the proof there, with the same asymptotic
+filtrations, lifted rays and grading conventions.
+
+\begin{lemma}\label{lem:transfer}
+Let $Y$ be a symplectic partial flag variety with smallest retained
+dimension $r$ and tautological $r$-bundle $V$. For every $0<k<r$,
+Gamma Conjecture II on $Y$ implies Gamma Conjecture II on
+$X=\Gr_Y(k,V)$.
+\end{lemma}
+\begin{proof}
+All spaces here, including $\mathbb P_Y(V)$, are homogeneous.
+Use the ordinary Schur lifts of the fiber basis as in
+\cite[\S3]{L}. For this section $r$ denotes the bundle rank,
+$f=k(r-k)$ the fiber dimension, and $S$ the new tautological
+$k$-bundle. Write $p_i$ for the roots of $S^\vee$. For a small
+generic inverse angle $\theta$, take the $r$ consecutive indices
+with $|\theta+\alpha_j|<\pi$, where
+$\alpha_j=(\pi(k-1)+2\pi j)/r$, and set
+$\lambda_j=e^{i\alpha_j}$. For a $k$-subset $J$ of this window,
+the vertical Gamma solution uses the Schur weight
+$(-j_b-k+b)_{b=1}^k$ with $j_1<\dots<j_k$. Its leading
+coefficient on the base is the normalized fiber vector times
+$\exp(i\sum_{j\in J}\alpha_j c_1(V))$, by the same argument
+as in \cite[Lemma 3]{L}.
+The vertical exterior-power identity there is valid for arbitrary
+$k$ by equivariant Satake \cite[(7.19), Proposition 7.14 and
+Theorem 7.16]{CV}. The factor $(2\pi i)^{-\binom{k}{2}}$ and the
+logarithm correction follow from the same alternant identity.
+For identification of the idempotent lines use the first $k$
+power sums in \cite[Remark 6.2.6]{GGI}. By Newton identities they
+distinguish the $k$-subsets $J$ of the roots of
+$\lambda^r=(-1)^{k-1}$. As in \cite[Lemma 3]{L}, evaluation of the
+alternant on a subset then identifies every Schur character, also
+when some sums of roots coincide.
+
+\paragraph{Horizontal leading product.}
+In the scaling of \cite[Lemma 4]{L}, keep first the pure base bulk.
+The base dimension bound there only uses the base codimensions
+of the two inputs, the output and the additional base insertions.
+Thus it gives the same leading calculation in every rank. Over a
+general smooth map to $Y$ in a contributing component, twist the
+pullback of $V$ to $\OO(1)^h\oplus\OO^{r-h}$ with $0\le h<r$.
+The balanced splitting argument applies verbatim because the highest
+line lifts to the homogeneous $\mathbb P_Y(V)$. In particular
+$h\equiv c_1(V)\cdot\beta\bmod r$ for base degree $\beta$.
+
+Write $s=\min(k,h)$, $t=\max(k,h)$, $f=k(r-k)$. For a smooth lift
+the rank $k$ subbundle of the twisted bundle has degree $s-l$ for
+some $l\ge0$. The relative dimension over the general base map is
+\[
+ f+kh-r(s-l)= f-s(r-t)+rl .
+\]
+If $l=0$ evaluation at the output identifies the lifts with the
+$k$-planes inside the high space when $h\ge k$, or with those
+containing it when $h<k$. Indeed the degree-one summands exhaust
+the smaller dimension, and any remaining quotient in the trivial
+part is constant. These are regular lifts since all relative tangent
+summands have degrees at least $-1$.
+
+If $l>0$ and the displayed dimension is at most $f$, then
+$rl\le s(r-t)$, hence $l<s$ and $l<r-t$. At least $s-l$ summands
+have degree one, since every summand has degree at most one.
+Evaluation therefore meets the fixed high space in dimension at
+least $s-l$. The resulting Schubert locus has codimension
+$(s-l)(r-t-l)$. This exceeds $s(r-t)-rl$ by
+$l(t-s+l)>0$. Thus the image has strictly smaller dimension than
+the relative cycle. When the relative dimension exceeds $f$ the
+pushforward is already zero. Boundary strata have smaller dimension
+over the general base map by convexity as in \cite[\S3.2]{L}.
+Consequently only the highest-degree lifts contribute.
+
+The class
+for $h\ge k$ is $(\prod p_i)^{r-h}$. For $h<k$ the class is the
+Schur polynomial of shape $((r-k)^h)$. Both evaluate on $J$ to
+$(\prod_{j\in J}\lambda_j)^{-h}$. In the second case subtract $r$
+from the first $h$ exponents of the numerator alternant and move
+these rows to the bottom. The sign is
+$(-1)^{h(k-1)+h(k-h)}=1$. This gives exactly the translated
+logarithm in \cite[Lemma 4]{L}.
+
+\paragraph{Separation and transfer.}
+In the horizontal scaling the Novikov monomial
+of base degree $\beta$ acquires $\varepsilon^{c_1(Y)\cdot\beta}$,
+a base bulk of codimension $d$ acquires $\varepsilon^{1-d}$,
+and we transport the product by $\varepsilon^{K_Y}$, with
+$K_Y$ counting only base codimension. Use the additional bulk $\varepsilon a\widetilde h$, with
+$\widetilde h$ a generic linear combination of the elementary
+symmetric polynomials of degrees two through $k$ in $p$.
+For $k=1$ take zero. In the absolute convergence argument each
+homogeneous term can be scaled separately by its total degree.
+The base dimension bound still supplies at least one power of
+$\varepsilon$ for each additional vertical mark, irrespective of
+its fiber degree, by forgetting these marks on the base.
+Thus the new bulk leaves the leading product unchanged.
+
+Write $U_J=r\sum_{j\in J}\lambda_j$ and
+$h_J=\widetilde h(\lambda_j:j\in J)$. Within each equal-$U_J$
+group all $h_J$ are distinct by generic choice and the elementary
+symmetric coordinates. For $x=\varepsilon/z$ the equation for
+variation in $a$ has limiting coefficient $-x h_J$ on this line.
+Hence the limiting solution of \cite[\S3.3]{L} acquires the scalar
+$\exp(-x a h_J)$. The other equations and the compact convergence
+with one $x$-derivative are unchanged. In particular the compression
+of the first-order Euler term to each equal-sum group is the direct
+sum of the translated base Euler operators shifted by $a h_J$.
+This uses vanishing of the compressed fiber grading
+\cite[Lemma 2.4.4]{GGI}. Generic base data and small $a$ separate
+all the shifted heights. The uniform growth argument of
+\cite[\S3.3]{L} now applies with these gaps. It requires only
+finitely many groups, a bounded diagonalization after first-order
+separation, and the uniform $O(1/|x|)$ remainder, all supplied by
+the same scaled equations. Thus each prefix is the specified sum
+of translated base prefixes in the fiber blocks.
+
+Finally the window of $r$ consecutive indices gives the partitions
+of the $k$ by $r-k$ rectangle after a common determinant twist.
+The relative Kapranov blocks and the selection by right mutations
+of \cite[\S3.3]{L} work in every rectangle. They realize those
+prefixes by a full collection. Semiorthogonality and normalization
+then identify the individual classes up to signs.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+For $k=1$ the quotient is $\mathbb P^{11}$, covered by
+\cite[Theorem 1.3.1]{GGI}. The other five cases follow from
+Sections~\ref{intermediate} and \ref{lagrangian}. For any nonempty
+$D$, begin with the quotient with dimension parameter $\max D$ and
+insert the other dimensions in strictly decreasing order by
+Lemma~\ref{lem:transfer}. This gives $2^{k-1}$ types with largest
+dimension $k$, hence $1+2+4+8+16+32=63$ in all.
+\end{proof}
+
+\begin{thebibliography}{9}
+\small\raggedright
+\bibitem{BM} A.~S. Buch and L.~C. Mihalcea, \emph{Curve neighborhoods of Schubert varieties}, \arx{1303.6013v1}.
+\bibitem{CV} G. Cotti and A. Varchenko, \emph{On the Satake correspondence for the equivariant quantum differential equations and $q$KZ difference equations of Grassmannians}, \arx{2409.09657v1}.
+\bibitem{GGI} S. Galkin, V. Golyshev and H. Iritani, \emph{Gamma classes and quantum cohomology of Fano manifolds: Gamma conjectures}, \arx{1404.6407v4}.
+\bibitem{Arb} F. Johansson, \emph{Arb: efficient arbitrary-precision midpoint-radius interval arithmetic}, \arx{1611.02831v1}.
+\bibitem{LLYZ} C. Li, Z. Liu, T.~Y. Yu and C. Zhang, \emph{Convergence and semisimplicity of big quantum cohomology of flag varieties}, \arx{2610.28418v1}.
+\bibitem{L} C.~D. Long, \href{https://hexagonmath.org/abs/2612.02741}{\emph{Gamma Conjecture II for symplectic flags of ranks four and five}}, Hexagon \texttt{2612.02741v1} (2026), submitted manuscript.
+\bibitem{SVK} A. Samokhin and W. van der Kallen, \emph{Highest weight category structures on $\operatorname{rep}(B)$ and full exceptional collections on generalized flag varieties over $\mathbb Z$}, \arx{2407.13653v5}.
+\bibitem{Flint} The python-flint developers, \href{https://pypi.org/project/python-flint/0.8.0/}{\emph{python-flint}, version 0.8.0}, Python interface to FLINT.
+\end{thebibliography}
+\end{document}

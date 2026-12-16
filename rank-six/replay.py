@@ -1,12 +1,32 @@
 """Check rank-six integer comparisons, taking G, L and the seeds as inputs."""
+
 import json
 import sys
 from pathlib import Path
+
 from flint import fmpz_mat
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "anc"))
 import flags45 as f
+from orbit import verify_orbit
+
+
+def mutate(g, n, word):
+    """Columns of the current basis and of its product on the left by G."""
+    columns = f.intlist(f.S.eye(n))
+    paired = f.intlist(g)
+    for letter in word:
+        j = abs(letter)
+        i = j - 1
+        coefficient = sum(a * b for a, b in zip(columns[i], paired[j]))
+        for matrix in (columns, paired):
+            v, w = matrix[i], matrix[j]
+            if letter > 0:
+                matrix[i], matrix[j] = w, [x - coefficient * y for x, y in zip(v, w)]
+            else:
+                matrix[i], matrix[j] = [y - coefficient * x for x, y in zip(v, w)], v
+    return f.S.Matrix(columns).T
 
 
 def check(k, n, m, first, cut, length):
@@ -46,13 +66,17 @@ def check(k, n, m, first, cut, length):
     gram = target.T * g * target
     assert gram.is_upper and all(x == 1 for x in gram.diagonal())
     assert abs(fmpz_mat(f.intlist(target)).det()) == 1
+    if m:
+        verify_orbit(center.T * g * center)
     word = data["word"]
     assert len(word) == length and all(type(x) is int and 1 <= abs(x) < n for x in word)
-    result = f.replay(g, f.S.eye(n), word)
+    result = mutate(g, n, word)
     for j in range(n):
         assert result[:, j] in (target[:, j], -target[:, j])
-    print(f"IG({k},12)  seeds {seed.cols}  exterior {n-m}  central {m}  "
-          f"moves {length}  matched {n}")
+    print(
+        f"IG({k},12)  seeds {seed.cols}  exterior {n - m}  central {m}  "
+        f"moves {length}  matched {n}"
+    )
 
 
 if __name__ == "__main__":
@@ -60,3 +84,5 @@ if __name__ == "__main__":
         raise SystemExit("Run without -O or -OO")
     check(2, 60, 5, -5, 47, 748)
     check(3, 160, 0, -4, 160, 5125)
+    check(4, 240, 6, -4, 226, 11975)
+    check(5, 192, 0, -3, 192, 6273)

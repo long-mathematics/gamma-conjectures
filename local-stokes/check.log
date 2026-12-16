@@ -1,0 +1,8 @@
+IG(4,10) N=80 nullity=3 repeated nonzero excess=0 rectangle=3 range=-1/4,1/4 extra=1
+IG(4,12) N=240 nullity=6 repeated nonzero excess=0 rectangle=6 range=-2/5,2/5 extra=1
+  resonance input residue 1 obstruction 0
+IG(4,14) N=560 nullity=10 repeated nonzero excess=0 rectangle=10 range=-1/2,1/2 extra=1
+IG(6,14) N=448 nullity=7 repeated nonzero excess=0 rectangle=4 range=-3/10,3/10 extra=x^3
+IG(4,16) N=1120 nullity=15 repeated nonzero excess=0 rectangle=15 range=-4/7,4/7 extra=1
+  resonance input residue 1 obstruction 0
+IG(6,16) N=1792 nullity=10 repeated nonzero excess=0 rectangle=10 range=-1/2,1/2 extra=1

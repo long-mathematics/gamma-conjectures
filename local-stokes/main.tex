@@ -1,0 +1,526 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{\texttt{arXiv:#1}}}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\IG}{\operatorname{IG}}
+\newcommand{\id}{\operatorname{id}}
+\newcommand{\diag}{\operatorname{diag}}
+\title{Local Stokes comparison at a smooth spectral cover}
+\author{Research notes on Gamma Conjecture II}
+\date{Working draft \textbullet\ automated reasoning, awaiting independent review}
+\begin{document}
+\maketitle
+\begin{abstract}
+We give an argument for uniqueness of primitive meromorphic connections
+with fixed regular singular exponent over an irreducible $F$-manifold
+germ with smooth analytic spectrum. We also compare the Stokes block of
+one factor of a Frobenius manifold with a separate Frobenius model.
+We use this to compute the mutation orbit of the origin block of
+$\IG(2d,2n)$ as the $d$th exterior power of a type $A_{n-d}$ path
+matrix. Independently of smoothness, a compressed grading determines the
+characteristic polynomial of the monodromy of a coalescing block when
+the Euler operator is scalar on that generalized eigenspace.
+For $\IG(4,14)$ and $\IG(6,16)$ this rules out positive definiteness of
+the symmetrized central pairing. These conclusions concern local
+analytic data. They leave the construction of exceptional objects open.
+\end{abstract}
+
+\section{Comparing primitive connections}
+Let $(M,o,\circ,e,E)$ be a generically semisimple analytic $F$-manifold
+germ with Euler field. Suppose the tangent algebra at $o$ is local and
+\[
+ L=\operatorname{Spec}_M(T_M,\circ)\ \subset T^*M
+\]
+is smooth. Thus $L$ is a single smooth germ over $o$. Consider flat
+connections in holomorphic frames of the form
+\begin{equation}\label{eq:TE}
+ \nabla_i=\partial_{t_i}+z^{-1} C_i(z,t),\qquad
+ \nabla_z=\partial_z+z^{-2} B(z,t),
+\end{equation}
+where the matrices are holomorphic at $(0,o)$.
+At $z=0$ require the Higgs module $V$ to be the regular module of
+$(T_M,\circ)$, with $C_i(0)$ multiplication by $\partial_{t_i}$ and
+$B_0=B(0)$ multiplication by $-E$. These are the primitive $(TE)$
+structures of \cite[Definitions 6.1 and 6.5]{DH}. At a point where
+$B_0$ has distinct eigenvalues the diagonal entries of $B_1=[z]B$
+in its eigenlines give the regular singular exponents
+\cite[Remark 7.1]{DH}.
+
+\begin{theorem}\label{th:unique}
+Two such connections with equal regular singular exponents are
+holomorphically isomorphic over the identity of the base, uniquely up
+to a nonzero constant. In particular they have the same Stokes
+structure under this identification.
+\end{theorem}
+This concerns the smooth-spectrum uniqueness question in
+\cite[Conjecture 7.2(b) and Remark 7.5(ii)]{DH}. The argument does
+not treat a singular spectral cover. A common shift of all exponents is
+obtained by adding a scalar multiple of $dz/z$.
+
+We first allow a target $\widetilde\nabla$ with a larger Higgs module
+$\widetilde V=V\oplus W$, where the $C_i(0)$ on $W$ are zero and
+$\widetilde B_0$ preserves this splitting and restricts to $B_0$ on $V$.
+Require generically that the spectrum on $W$ avoid that on $V$, and
+compare exponents only on the matched lines. This includes restricting
+a product of $F$-manifold germs to a slice in one factor. We impose no
+splitting for $z\ne 0$.
+
+\begin{lemma}\label{lem:formal}
+There is a formal horizontal morphism $T=\sum_{m\ge0}T_m(t)z^m$
+with coefficients in analytic germs at $o$ whose constant term
+identifies the source with the indicated summand. It is unique up
+to a nonzero constant.
+\end{lemma}
+\begin{proof}
+On the complex of base forms with values in $\Hom(V,\widetilde V)$ put
+$D=z\nabla_M^{\Hom}=d_0+zd_1+\cdots$. Thus
+\[
+ d_0 X=\sum_i dt_i\wedge(\widetilde C_i(0)X-X C_i(0)),\qquad D^2=0 .
+\]
+We claim that the cohomology of $d_0$ in degree $q$ is
+$\pi_*\Omega^q_L$, where $\pi:L\to M$. Choose cyclic generators on both
+copies of $V$. The extra summand is contractible by contraction with
+$-e$. Write $A=\OO_{M,o}$ and $R=A[p_1,\ldots,p_s]$ with
+$s=\dim M$. The Koszul complex of the commuting operators $p_i-C_i(0)$
+on $R\otimes_A V$ resolves $V$ as an $R$-module. Indeed each step
+eliminates one polynomial variable by division by a monic matrix
+polynomial, leaving a free module over the remaining variables.
+Applying $\Hom_R(-,V)$ gives precisely our complex on the main summand.
+
+This computes the self-Ext of $\OO_L$ in the cotangent bundle.
+To pass to analytic germs one can localize at the unique point over
+$o$ and extend to the analytic local ring. The two local rings have the
+same completion, faithfully flat over each, so this extension is flat.
+The finite quotient defining $L$ is unchanged, as is seen by taking
+completions of the finite $A$-modules. The same applies to the Ext
+modules, which are modules over this quotient. Resolving instead by
+local defining coordinates of the smooth submanifold gives the exterior
+algebra of its normal bundle. On the semisimple open set the sheets
+are the graphs of the differentials of the canonical coordinates.
+Thus $L$ is Lagrangian by density, and contraction with
+$\sum_i dp_i\wedge dt_i$ identifies its normal bundle with $\Omega_L^1$.
+On each unramified sheet the resulting map takes the diagonal
+components of forms, as one sees using $p_i-\partial_i u$ as equations
+for the sheet with coordinate $u$.
+
+The map induced by $d_1$ on this cohomology is a flat holomorphic line
+connection extended to forms. Indeed on the unramified open set choose
+identical leading eigenframes in the two matched summands, using the
+cyclic generators. Projection to the diagonal gives $d+\omega\wedge$,
+where $\omega$ is the difference of diagonal connection forms in
+these frames. On all of $L$, $\omega$ extends as the class of
+$d_1(1)$, with $1$ denoting the matched inclusion. For every germ of
+a form the formula then extends by density. The coefficients of $D^2$
+give $d_0d_1+d_1d_0=0$ and $d_1^2=-d_0d_2-d_2d_0$.
+Consequently $d\omega=0$. On the smooth germ an integrating factor and
+the holomorphic Poincar\'e lemma give exactness in positive degree and
+a one-dimensional kernel in degree zero generated by a unit.
+
+Take this generator as $T_0$. The coefficient of $z$ in $DT_0$ is
+$d_0$-exact. Inductively let $z^m R$ be the first possible residual
+term after the coefficients through $T_{m-1}$ have been chosen.
+By $D^2=0$, $d_0 R=0$ and $[R]$ is closed under the induced $d_1$.
+For $m>1$ subtract from $T_{m-1}$ a $d_0$-closed lift of a primitive
+of $[R]$. Now choose $T_m$ to cancel the exact residual. This constructs
+a base-horizontal $T$. Subtraction of leading multiples of $T$ and
+division by $z$ show that all base-horizontal morphisms form
+$\CC[[z]]T$.
+
+The morphism $z\nabla_z^{\Hom}T$ has no negative power by the leading
+Euler condition, and is base-horizontal by flatness. Write it as
+$f(z)T$. At a generic base point projection to any matched diagonal
+entry kills $\widetilde B_0T_1-T_1B_0$, so $f(0)$ is the difference
+of the two exponents, hence zero. Multiplication by
+$\exp(-\int_0^z f(w)\,dw/w)$ gives full horizontality and leaves
+only the constant scalar freedom.
+\end{proof}
+
+
+\begin{lemma}\label{lem:gevrey}
+On a fixed neighbourhood of $o$ the coefficients of the formal
+morphism are holomorphic and satisfy
+$\|T_m\|\le C K^m m!$ for constants $C,K>0$.
+\end{lemma}
+\begin{proof}
+Write $D_j X=\widetilde B_jX-XB_j$ for the coefficients in
+$z^2\partial_z T+D(z)T=0$, here using $D(z)$ for the vertical
+endomorphism. Generically $D_0$ has a semisimple zero eigenvalue
+of multiplicity $s$, with kernel the matched diagonal, even if the
+additional target block has Jordan blocks. Write its characteristic
+polynomial as $x^s Q(x)$, $h=Q(0)$. On $h\ne0$ the kernel projector
+$P=Q(D_0)/h$ and partial inverse $J$ on the complement are meromorphic
+expressions with denominators powers of $h$. For example,
+$J=(D_0+P)^{-1}(1-P)$. These identities extend from generic points
+by holomorphicity there. Equality of the exponents gives $PD_1P=0$.
+For $m\ge1$ two successive coefficients give
+\begin{align*}
+ (1-P)T_m&=-J\left((m-1)T_{m-1}+\sum_{j=1}^m D_jT_{m-j}\right),\\
+ mPT_m&=-PD_1(1-P)T_m-\sum_{j=2}^{m+1}PD_jT_{m+1-j}.
+\end{align*}
+Thus all coefficients have representatives on one neighbourhood
+meromorphic only along $h=0$, and by Lemma~\ref{lem:formal} each is
+holomorphic as a germ at $o$.
+
+Choose coordinates $(t',v)$ at $o$ with $h(0,v)$ nonzero for
+$0<|v|\le r$, and shrink the $t'$-disc so $h$ has no zeros on the
+closed side $|v|=r$. Each coefficient extends to the full polydisc
+by the Cauchy integral from that side. Indeed for $t'$ sufficiently
+small, depending on the coefficient, all zeros inside lie in its
+original holomorphic neighbourhood of $o$. Thus the integral agrees
+as a germ, which suffices by the identity theorem.
+
+On the compact side the norms of $P,J,T_0$ are bounded and
+$\|D_j\|\le A R^j$ with $R\ge1$. For $a_m$ the supremum norm there,
+the recursions imply, for a fixed $H$,
+\[
+ a_m\le H\left(m a_{m-1}+\sum_{j=1}^m R^j a_{m-j}\right).
+\]
+After division by $K^m m!$ the sum of the weights is bounded by
+$H(1/K+R/(K-R))<1$ for sufficiently large $K$. Induction and the
+maximum principle finish the proof.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{th:unique}]
+Take $W=0$. At $o$, multiplication by $E$ has only one eigenvalue
+since the algebra is local. Hence $D_0(o)$ is nilpotent. We need no
+semisimplicity at the centre. At this fixed point set
+\[
+ F(\xi)=\sum_{m\ge0} T_m(o)\xi^m/m!,\qquad
+ H(\xi)=\id-\sum_{j\ge1}D_j(o)\xi^{j-1}/(j-1)! .
+\]
+The first series converges near zero and the second is entire of
+exponential type. The vertical equation becomes
+\[
+ (\xi+D_0(o)) F(\xi)=\int_0^\xi H(\xi-s) F(s)\,ds .
+\]
+Indeed the transform of $z^2\partial_z T$ is $\xi F-\int_0^\xi F$.
+The inverse on the left exists away from zero. Along every path
+avoiding zero the equation continues the germ by Volterra iteration.
+More explicitly, keep the integral up to the previous endpoint as a
+known holomorphic function and iterate on a small disc about the
+endpoint. The $j$th iterated integral is bounded by a constant times
+$A^j l^j/j!$ on segments of length $l$ with bounded kernel and
+inverse. This suffices on compact path segments. The germ is already
+regular at zero, so continuation is single-valued and entire.
+Outside a fixed small disc the inverse is uniformly bounded.
+Along all radial lines the integral inequality for
+$e^{-a|\xi|}\|F(\xi)\|$, with $\|H(\xi)\|\le C e^{a|\xi|}$,
+gives at most exponential growth by Gronwall's inequality, using the
+uniform bound on the small disc. Cauchy's estimate at radius $m$
+and $m!\le m^m$ give $\|T_m(o)\|\le C' (K')^m$.
+
+For joint convergence one can now apply \cite[Theorem 5.6]{DH}.
+Explicitly, transport the convergent initial matrix in the base on
+a polydisc with $0<|z|<\epsilon$. Every base derivative at $o$ is a
+finite expression in the initial matrix and derivatives of the
+connection with only finite poles in $z$. Its Laurent expansion
+agrees with the corresponding derivative of the formal solution, by
+the base equations. Each negative Laurent coefficient of the transported
+matrix is holomorphic in $t$ and has zero Taylor series at $o$.
+All vanish, giving the asserted holomorphic extension. The same
+argument identifies the nonnegative coefficients. The leading matrix
+is invertible, and uniqueness follows from Lemma~\ref{lem:formal}.
+\end{proof}
+
+
+\section{Blocks and their local monodromy}
+Use the Frobenius convention with $A=E\circ$ self-adjoint and grading
+$\mu$ skew-adjoint for the complex bilinear metric in a flat frame.
+At fixed parameters the two equations are
+\begin{equation}\label{eq:lap}
+ z^2 \partial_z y=(A-z\mu)y,\qquad
+ (\lambda-A)\partial_\lambda b=-\mu b .
+\end{equation}
+At a tame point let the eigenvalues $u_i$ of $A$ have strictly
+decreasing heights perpendicular to the outgoing ray, taken as
+rightward in a rotated picture. Let $b_i$ be the analytic germ at
+$u_i$ with value the normalized eigenvector $\psi_i$. Its Laplace
+integral $z^{-1}\int_{u_i}^\infty e^{-\lambda/z}b_i(\lambda)d\lambda$
+along the ray gives the column $y_i$. Write $S$ for the upper
+unitriangular Stokes matrix as in \cite[Proposition 2.5.1,
+Lemma 2.5.4, (2.5.6) and Proposition 2.6.4]{GGI}.
+
+\begin{lemma}\label{lem:cuts}
+Transport all $b_i$ to a common point to the right along their rays,
+joining them beyond the poles. The positive meridians based by these
+paths act by $M_j=1-b_j\ell_j$ with
+\[
+ \ell_j(b_i)= S_{ij}-S_{ji}.
+\]
+For a consecutive group in a disc separated in height from all other
+poles one can do the comparison entirely inside the disc, provided
+the joining paths there run to the right of all poles in the group.
+\end{lemma}
+\begin{proof}
+The form of $M_j$ follows from \cite[Lemma 2.5.4]{GGI}, and
+$\ell_j(b_j)=0$. We give the contour argument to keep track of
+nonadjacent entries. Sliding the moving path $i$ positively around
+$j$ changes its germ to $M_j b_i$ and subtracts
+$\ell_j(b_i)y_j$ from its column, by \cite[(2.6.1)]{GGI}.
+Indeed the outgoing and returning integrals give the difference of
+branches and the small circle vanishes by logarithmic growth.
+The negative slide adds the corresponding multiple.
+
+For the clockwise half-turn the opposite column $i$ on the lower
+overlap has coefficients $(S^{-1})_{ij}$ in columns $j\ge i$ by
+\cite[Definition 2.6.3 and Proposition 2.6.4]{GGI}.
+The opposite ray, brought back at infinity through the lower
+half-plane, crosses the later cuts in order $i+1,\ldots,N$.
+Equivalently deform that contour by pushing the lower arc successively
+past the parallel rays, starting with the one immediately below $i$.
+This is the successive slide construction of \cite[(2.6.2)]{GGI}
+with all stationary paths unchanged. The moving germ before $j$
+has picked up the earlier coefficients, hence
+\[
+ (S^{-1})_{ij}=-\ell_j(b_i)-
+ \sum_{i<k<j}(S^{-1})_{ik}\ell_j(b_k) \qquad(i<j).
+\]
+Comparison with $S^{-1}S=1$ proves the upper formula by induction.
+For the upper half-turn the cuts come in order $i-1,\ldots,1$
+with inverse meridians and the coefficients are $(S^{-1})_{ji}$.
+The corresponding recursion is
+$(S^{-1})_{ji}=\ell_j(b_i)+\sum_{j<k<i}(S^{-1})_{ki}\ell_j(b_k)$,
+which gives the lower formula. Finally, common tails just conjugate
+all meridians. In the height strip of the indicated group there are
+no other poles, so the joins can be shortened as claimed.
+\end{proof}
+
+\begin{theorem}\label{th:block}
+Suppose a germ of a generically semisimple Frobenius manifold splits
+as an $F$-manifold with Euler field into a factor $M$ as above and
+other factors. Suppose a second Frobenius manifold realizes $M$ alone
+with the same multiplication and Euler field. Fix nearby tame values
+of the other factors, disjoint in height from the central value of $M$.
+At sufficiently close tame parameters of $M$ and for the given
+admissible direction the internal Stokes block equals the Stokes
+matrix of the separate model up to simultaneous row and column signs.
+\end{theorem}
+\begin{proof}
+Restrict the ambient connection to the slice. In the product
+decomposition multiplication by a tangent field of $M$ kills the other
+summands. The matched exponents are zero since the skew grading has
+zero diagonal in an orthonormal eigenframe. Apply
+Lemmas~\ref{lem:formal} and \ref{lem:gevrey} from the model to the
+ambient system. The formal adjoint composite $T(-z)^*T(z)$ is
+horizontal by the metric identities. It is a constant scalar by the
+square case of the formal argument, nonzero because the summands
+are orthogonal and nondegenerate. After scalar normalization $T_0$
+is isometric. Choose signs so $\widetilde\psi_i=T_0\psi_i$.
+
+Let $F(\xi,t)=\sum_m T_m(t)\xi^m/m!$, holomorphic in a uniform disc
+$|\xi|<\delta$. Near each $u_i$ of the group the target germ satisfies
+\begin{equation}\label{eq:conv}
+ \widetilde b_i(\lambda)=T_0 b_i(\lambda)
+   +\int_{u_i}^{\lambda}\partial_\xi F(\lambda-s,t)b_i(s)\,ds .
+\end{equation}
+Indeed at a simple eigenvalue the formal column after removing
+$e^{-u_i/z}$ is unique with prescribed leading vector. The order-zero
+diagonal of $\mu$ vanishes and each higher diagonal is fixed by the
+next coefficient, as in Lemma~\ref{lem:gevrey}. The Taylor transform
+sending $z^m$ to $(\lambda-u_i)^m/m!$ gives the germ in
+\eqref{eq:lap}. Multiplication by $T$ gives exactly \eqref{eq:conv}
+by integrating monomials.
+
+Shrink the parameters of $M$ so its poles lie well inside a disc of
+diameter less than $\delta$ separated in height from the exterior.
+Formula \eqref{eq:conv} continues along paths there, using the
+continued branch along the integration path. Take the paths of
+Lemma~\ref{lem:cuts} and compare the values before and after a positive
+meridian about $u_j$. The common initial segment cancels in the
+difference of integrals, the circle tends to zero, and on the return
+leg from $u_j$ the difference of branches is $-\ell_j(b_i)b_j$.
+Thus the difference on the target is
+$-\ell_j(b_i)\widetilde b_j$ by the same formula starting at $u_j$.
+The lemma now identifies the entries. This step uses only the
+convergent transform of the rectangular gauge. There is no assumption
+that the ambient connection splits holomorphically at $z=0$.
+\end{proof}
+
+
+\section{A test at the undeformed point}
+The next argument needs neither a smooth spectral cover nor a separate
+model. In a generically semisimple Frobenius manifold suppose $a$ is
+an eigenvalue of $A$ at the centre, scalar on its full generalized
+eigenspace $K$ of dimension $m$. Let $P$ project onto $K$ along the
+other generalized eigenspaces and put $D=P\mu|_K$. Choose an outgoing
+direction separating $a$ in height from all other values. After a
+small tame deformation let $S_0$ denote the consecutive block
+corresponding to $a$.
+
+\begin{theorem}\label{th:mono}
+The characteristic polynomial of $S_0^{-{\mathsf T}}S_0$ equals that
+of $\exp(-2\pi i D)$. Moreover, the nullity of
+$S_0+S_0^{\mathsf T}$ is the geometric multiplicity of $-1$ in the
+local monodromy of the second equation of \eqref{eq:lap} at $a$ before
+deformation.
+\end{theorem}
+\begin{proof}
+The monodromy around a small fixed circle enclosing the whole group
+is conjugate throughout a sufficiently small deformation. Indeed, in
+flat coordinates the $\lambda$ equation extends away from the spectral
+divisor by $\partial_i b=-C_i\partial_\lambda b$, with $C_i$ the
+multiplication matrices. Substituting into the $\lambda$ equation
+gives compatibility by $\partial_i A=C_i+[C_i,\mu]$ and $[A,C_i]=0$.
+The base equations commute by potentiality and commutativity. These
+identities follow also by flatness of \eqref{eq:TE} in a Frobenius
+frame. They apply on the circle even at parameters on the caustic.
+
+Number the group from top to bottom. At a tame point let $U$ send
+formal symbols $e_i$ to the continued $b_i$ in the full solution
+space. Lemma~\ref{lem:cuts} gives lifts
+$R_j=1-e_j\ell_j U=1+e_je_j^{\mathsf T}(S_0-S_0^{\mathsf T})$
+with $UR_j=M_j U$. A positive enclosing loop based on the right
+visits the meridians from top to bottom, by cutting the disc along
+the parallel access paths. The product $R_m\cdots R_1$ sends $x$ to
+$y$ with
+\[
+ y_j=x_j-\sum_{k<j}(S_0)_{kj}y_k+\sum_{k>j}(S_0)_{jk}x_k .
+\]
+Thus it is $S_0^{-{\mathsf T}}S_0$. The product acts trivially on
+$\ker U$ and the actual monodromy acts trivially modulo
+$\operatorname{im} U$. The two therefore have identical generalized
+eigenspaces with action for all eigenvalues different from one, via
+$U$. This avoids a linear independence assumption on the $b_i$.
+
+At the centre the equation has simple pole with residue $R=-P\mu$.
+Its monodromy has the characteristic polynomial of $\exp(2\pi i R)$,
+as seen by shrinking the circle and taking the limit of the equation
+in the angular variable. The image of $R$ lies in $K$ and its
+restriction there is $-D$. Comparing dimensions gives the polynomial
+identity including the multiplicity of one. Finally
+$S_0+S_0^{\mathsf T}=S_0^{\mathsf T}(1+S_0^{-{\mathsf T}}S_0)$.
+\end{proof}
+
+\begin{corollary}\label{cor:res}
+Suppose all eigenvalues of $D$ are real in $[-1/2,1/2]$, with both
+endpoints simple. Write $G$ for $(A-a)^{-1}$ on the complementary
+subspace and zero on $K$. If $Dx=x/2$, $x\ne0$, and
+\[
+                   (\mu x,G\mu x)=0 ,
+\]
+then $S_0+S_0^{\mathsf T}$ has nullity two.
+\end{corollary}
+\begin{proof}
+Put $w=\lambda-a$. The system is
+$\partial_w b=(R/w+G\mu+O(w))b$. Seek a series
+$w^{-1/2}(x+w x_1+\cdots)$. The only possible obstruction is
+$(1/2-R)x_1=G\mu x$. Since $P$ is self-adjoint and $\mu$ skew,
+$v\mapsto(\mu x,v)$ is a nonzero left eigenvector of $R$ at $1/2$.
+Indeed $P\mu x=x/2$ and $(\mu x,-P\mu v)=-(x,\mu v)/2$.
+Thus the given test suffices. The series starting at exponent $1/2$
+has no obstruction. Both converge by the regular singular recursion
+(the inverse at step $j$ is $O(1/j)$ for large $j$, so a geometric
+majorant for the analytic coefficients gives a geometric majorant for
+the solution by induction). They give independent $-1$ eigenvectors
+by their distinct leading powers. Theorem~\ref{th:mono} bounds their
+number by two.
+\end{proof}
+
+
+\section{Even symplectic planes}
+\begin{corollary}\label{cor:ig}
+For $\IG(4,14)$ and $\IG(6,16)$ at the small point $q=1$, the block
+at zero has size ten. In every sufficiently nearby tame deformation
+as in Theorem~\ref{th:mono}, its symmetrized Stokes matrix has corank
+two.
+\end{corollary}
+\begin{proof}
+Convergence and generic semisimplicity near large radius follow from
+\cite[Theorem 1.2]{LLYZ}. In Picard rank one the grading action
+rescales any sufficiently small nonzero $q$ to one, rescaling a
+parameter of codimension $j$ with weight $1-j$ and $q$ with weight
+the index $r$. This transports the germs and their semisimple open
+sets. Canonical coordinates give tame points there.
+
+Here are the details of the exact calculation in \texttt{kernels.py}.
+Put $k=2d$, $h=n-k$, $r=2n+1-k$, and
+$f=k(2n-k)-\binom{k}{2}$ for $\IG(k,2n)$.
+Use signed permutations with the first $k$ entries sorted in
+$1<\cdots<n<-n<\cdots<-1$ and the rest positive increasing.
+The length $\ell$ is computed by removing simple reflections reducing
+length, using adjacent interchanges and sign change at the last
+position. The pairing takes each representative to the representative
+of its negative. In this basis $\mu$ has entries $\ell-f/2$.
+For $B=A/r$, use the quantum Chevalley formula
+\cite[Theorem 8.1]{BM}. In column $w$ use each positive non-Levi root
+$\alpha$ and add $\langle\omega_k,\alpha^\vee\rangle=c$ in row
+$v=\min(ws_\alpha W_P)$ when $\ell(v)-\ell(w)$ equals $1$ or $1-rc$.
+In type $C$ these reflections negate one of the first $k$ entries,
+interchange one of those with an outside entry with or without negating
+both, or interchange two inside entries negating both.
+Only the last case has $c=2$, all others have $c=1$.
+
+Group the matrix by $\ell\bmod r$. The product of the $r$ successive
+maps starting at residue zero gives the nonzero characteristic
+polynomial after stripping powers of the variable and substituting
+$x^r$. Indeed cyclic elimination in $1-tB$ leaves the identity
+minus $t^r$ times that product. The computed nonzero degree plus
+the sum of the kernel dimensions equals the total dimension, proving
+semisimplicity at the eigenvalue zero. For a matrix $Z$ of kernel
+columns and metric $J$, compute
+\[
+               D=(Z^{\mathsf T}JZ)^{-1}Z^{\mathsf T}J\mu Z .
+\]
+This is done by pairing complementary residues. For clarity define
+$Q_{d,h}$ by taking one root
+\[
+ \frac{2|\nu|-dh}{2(n-d+1)}
+\]
+per partition $\nu$ in a $d$ by $h$ rectangle, with multiplicities.
+This is only a compact encoding of the output. No assertion about the
+local algebra is required.
+\begin{center}
+\begin{tabular}{lrrcc}
+\toprule
+Space & Total rank & $\dim K$ & $\det(x-D)$ & Largest root\\
+\midrule
+$\IG(4,10)$ & 80 & 3 & $Q_{2,1}$ & $1/4$\\
+$\IG(4,12)$ & 240 & 6 & $Q_{2,2}$ & $2/5$\\
+$\IG(4,14)$ & 560 & 10 & $Q_{2,3}$ & $1/2$\\
+$\IG(6,14)$ & 448 & 7 & $x^3 Q_{3,1}$ & $3/10$\\
+$\IG(4,16)$ & 1120 & 15 & $Q_{2,4}$ & $4/7$\\
+$\IG(6,16)$ & 1792 & 10 & $Q_{3,2}$ & $1/2$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For each row with endpoint $1/2$, the script finds a generator $x$
+of the corresponding eigenspace in $K$, in residue one, and solves
+\[
+ By=(2\mu-1)x,\qquad y\perp K.
+\]
+Here $y=2rG\mu x$, so the exact check $(2\mu x,y)=0$ proves the
+resonance condition of Corollary~\ref{cor:res}. This proves the claim.
+\end{proof}
+
+If the block is realized on an integral lattice with an upper
+unitriangular Euler matrix, the radical contains a nonzero integral
+vector. Translating a unit vector by its multiples gives infinitely
+many vectors of the same norm. This precludes a finite enumeration of
+all unit vectors as in a positive definite lattice. It does not decide
+transitivity under mutations or give a counterexample to Gamma
+Conjecture II. The block comparison also leaves open the embedding
+of a local basis into the global Gamma lattice.
+
+\input{origin}
+\begin{thebibliography}{9}
+\bibitem{BKT} A.~S. Buch, A. Kresch and H. Tamvakis, \emph{Quantum Pieri rules for isotropic Grassmannians}, \arx{0809.4966v1}.
+\bibitem{BM} A.~S. Buch and L.~C. Mihalcea, \emph{Curve neighborhoods of Schubert varieties}, \arx{1303.6013v1}.
+\bibitem{DH} L. David and C. Hertling, \emph{Meromorphic connections over $F$-manifolds}, \arx{1912.03331v1}.
+\bibitem{GGI} S. Galkin, V. Golyshev and H. Iritani, \emph{Gamma classes and quantum cohomology of Fano manifolds: Gamma conjectures}, \arx{1404.6407v4}.
+\bibitem{He} C. Hertling, \emph{$tt^*$ geometry, Frobenius manifolds, their connections, and the construction for singularities}, \arx{math/0203054v2}.
+\bibitem{HMT} C. Hertling, Y.~I. Manin and C. Teleman, \emph{An update on semisimple quantum cohomology and $F$-manifolds}, \arx{0803.2769v1}.
+\bibitem{KS} B. Kim and C. Sabbah, \href{https://doi.org/10.1112/S0010437X07003120}{\emph{Quantum cohomology of the Grassmannian and alternate Thom--Sebastiani}}, Compos. Math. \textbf{144} (2008), 221--246.
+\bibitem{PS} N. Perrin and M.~N. Smirnov, \emph{On the big quantum cohomology of coadjoint varieties}, \arx{2112.12436v2}.
+\bibitem{LLYZ} C. Li, Z. Liu, T.~Y. Yu and C. Zhang, \emph{Convergence and semisimplicity of big quantum cohomology of flag varieties}, \arx{2610.28418v1}.
+\end{thebibliography}
+\end{document}

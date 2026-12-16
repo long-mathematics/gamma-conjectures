@@ -24,6 +24,7 @@ quick = [
     (M, "twist.log", ["twist.py 7 2 3 4 5 6"]),
 ]
 extended = [
+    ("four-ten", "check.log", ["verify_four.py"]),
     ("three-ten", "check.log", ["verify_ig.py"]),
     ("three-ten", "spectra.log", ["spectra.py"]),
     ("rank-four", "check.log", ["certify.py", "bundles.py"]),

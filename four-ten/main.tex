@@ -1,0 +1,559 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!45!black]{hyperref}
+\raggedbottom
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\C}{\mathbb C}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\Ch}{\operatorname{Ch}}
+\newcommand{\IG}{\operatorname{IG}}
+\newcommand{\LG}{\operatorname{LG}}
+\newcommand{\Sp}{\operatorname{Sp}}
+\newcommand{\IFl}{\operatorname{IFl}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\title{Gamma markings on $\IG(4,10)$ and $\LG(5,10)$\\[3pt]
+\large Recovering a central block from the exterior columns}
+\author{Research draft for Christopher D. Long}
+\date{15 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We give conditional computer-assisted proofs of Gamma Conjecture II
+for the two remaining maximal parabolic quotients of type $C_5$.
+On the four-plane space the small quantum algebra contains a
+length-three local factor. On the Lagrangian space the repeated
+Euler value belongs to a semisimple algebra. In each case we
+compute the exterior Gamma indices from one sector, recover the
+central lattice by Euler orthogonality and give a mutation word
+to an actual marking. The lengths are 302 and 116. The proofs
+use a proposed integrality theorem and await independent review.
+\end{abstract}
+
+\section{The comparisons}
+Let $X_k=\IG(k,10)$ with $k=4,5$, so $X_5=\LG(5,10)$.
+Use the reference $B$ of Samokhin--van der Kallen \cite{SVK}
+in the order of \cite{Complete,Three}. Write $e_i$ for its
+$i$th class and $G$ for its Euler matrix. All coordinates and
+adjacent positions in the paper are one-based. Take column
+signs freely. We use the right move
+$(v,w)\mapsto(w,v-\chi(v,w)w)$ and its inverse, the left move.
+
+\begin{theorem}\label{main}
+Assume the integrality of tame Gamma indices in
+\cite[Proposed theorem 6]{Tower} on $X_k$. On $X_4$ use also
+the local splitting and central pairing of
+\cite[Theorems 8 and 9]{Three}. Use the flat framing from the small
+point $q=1$ with logarithm zero. There is a Gamma marking at the
+indicated phase obtained from $B$ by the following moves.
+\begin{center}
+\begin{tabular}{lrrrrr}
+\toprule
+Space & phase & rank & right & left & total\\
+\midrule
+$X_4$ & $1549/5000$ & 80 & 187 & 115 & 302\\
+$X_5$ & $-56/125$ & 32 & 116 & 0 & 116\\
+\bottomrule
+\end{tabular}
+\end{center}
+On $X_4$ the marking occurs on the small punctured disk of
+the splitting, in a chamber specified up to cyclic choice below.
+On $X_5$ it occurs at the small point with a choice of order
+over zero. Thus Gamma Conjecture II holds in the sense of
+classes of a full exceptional collection on the generically
+semisimple big germ in both cases.
+\end{theorem}
+
+The signed words and their target matrices are in
+\texttt{ig410.json} and \texttt{ig510.json}. The last section
+explains the consequence for general flags of rank five and
+the distinction between inheritance and a fixed reference.
+
+\section{Which columns can be computed at the small point?}
+Put $f=\dim_\C X_k$, $r=11-k$, $H=c_1(\det U^\vee)$ for the
+tautological bundle $U$, and set
+\[
+      A=rH\star,\qquad R=rH\cup,\qquad
+      \mu|_{H^{2d}}=d-f/2.
+\]
+Use decreasing height $\operatorname{Im}(u e^{-i\theta})$ for
+the Euler values $u$ at a phase $\theta$. We call the nonzero
+small values and their columns exterior. The following data
+use exact characteristic polynomials and ranks.
+\begin{center}
+\begin{tabular}{lrrrrr}
+\toprule
+Space & $f$ & $r$ & simple nonzero & zero multiplicity & nullity\\
+\midrule
+$X_4$ &18&7&77&3&3\\
+$X_5$ &15&6&30&2&2\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For clarity we specify the matrix construction. Enumerate the
+signed permutations with right descents contained in $\{k\}$
+by increasing length and then first reduced word. The simple
+generators interchange adjacent entries and the last generator
+negates the last entry. Use $1<\cdots<5<-5<\cdots<-1$.
+The length is the Schubert codimension. The metric $J$ pairs
+$w$ with the minimal representative of $-wW_P$.
+Use the positive non-Levi roots
+\[
+  2e'_i\ (i\le k),\quad e'_i+e'_j\ (i<j\le k),\quad
+  e'_i\pm e'_j\ (i\le k<j),
+\]
+where primes denote weight coordinates. For a root $\alpha$
+put $d_\alpha=\langle\omega_k,\alpha^\vee\rangle$. Add $rd_\alpha$
+in column $w$ and row $v=\min(ws_\alpha W_P)$ of $A$ when
+$\ell(v)-\ell(w)$ is $1$ or $1-rd_\alpha$, and of $R$ only for
+the first difference \cite[Theorem 8.1]{BM}. After removing
+the indicated zero power the polynomial of $A/r$ is square-free
+and nonzero at zero. The grading gives rotation by $2\pi/r$.
+
+\paragraph{The four-plane space.}
+By \cite[Sections 8--10]{Three} the kernel is a direct factor
+$\C[x]/(x^3)$, with compressed grading $-1/4,0,1/4$. The
+local big arc has constant exterior values and three central
+values
+\[
+              \tfrac34 h\lambda,\qquad \lambda^3=h.
+\]
+We use $h$ here for the parameter on the disk. The exterior
+outgoing sections at a phase separating the exterior heights
+from each other and zero are limits of the corresponding
+tame sections. Indeed the simple-pole recursion uses a bounded
+complementary resolvent locally. Away from the initial point
+the contours remain clear of the central group. Ordinary
+transport and the uniformly regular singular tail therefore
+give convergence, as in \cite[Section 10]{Three}. The same
+applies to any other phase used for the exterior calculation.
+The framing extends over the disk, so the limiting indices
+are the chamber indices. No splitting of the small kernel into
+three idempotent lines is used.
+
+\paragraph{The Lagrangian space.}
+The relations of \cite[Theorem 1]{KT} at $q=1$ are the
+intermediate even coefficients in
+\[
+ p(z)p(-z)=1+z^{12}/4,\qquad
+ p(z)=1+\sum_{i=1}^5\sigma_i z^i+z^6/2 .
+\]
+The right side has six opposite pairs of simple roots.
+Choose one from each pair and impose constant coefficient one.
+The leading coefficient is then $\pm1/2$ and changes sign
+upon exchanging one choice. Thus 32 choices have the specified
+leading coefficient. They give distinct characters exhausting
+the dimension, proving semisimplicity. The two columns at zero
+are Euler orthogonal by \cite[Proposition 2.6.4]{GGI}.
+Holomorphic continuation through the semisimple coincidence
+allows either order after a small tame perturbation
+\cite[Section 2.5]{GGI}. In particular tame integrality applies.
+For convergence and the big germ we use \cite[Theorem 1.2]{LLYZ}
+and homogeneous rescaling as in \cite[Section 4]{Tower}.
+
+\section{Finite transport in either dimension}
+We describe the implementation and the changes to the pairing of
+\cite[Lemma 3]{Four} and \cite[Section 3]{Three}.
+For a class $v$ write $g_v=(2\pi)^{-f/2}\widehat\Gamma_X\Ch(v)$
+with $\Ch_d=(2\pi i)^d\operatorname{ch}_d$, and put the $g_{B_i}$
+in the columns of $g$. The calibrated solution at $t=1/z$ satisfies
+\[
+ s'_v=(-A+\mu/t)s_v,\qquad
+ s_v=t^\mu F(t^r)t^{-R}g_v,\qquad F(0)=I ,
+\]
+by the grading and divisor equation \cite[Section 4.5]{GGI},
+\cite[Section 6]{Seven}.
+
+\paragraph{Reference data.}
+Use the dual Joseph characters $T_w$ of \cite[formula (2), Lemma 3
+and Proposition 8]{Complete}. Take the sum of fundamental weights
+at the left descents, act on its monomial by $D_{w^{-1}w_0}$
+and dualize. Eliminate earlier characters so that each predecessor
+pairs to zero against its successors, then reverse to obtain $B$.
+For the Euler form use the Weyl dimension polynomial on differences
+of weights. Decompose the second factor into Levi irreducibles,
+checking the full character by the longest Levi Demazure operator.
+Replace each irreducible by its highest monomial under relative
+pushforward, since the other factors descend. As in
+\cite[Section 2]{Three}, before signed 64-bit multiplication
+bound the partial sums by the largest absolute Weyl entry times
+the square of the maximum character coefficient one-norm.
+The verifier checks the decomposition norms and the bound $<2^{63}$.
+Write $L=G^{-1}\chi(B,B(1))$ for the Pl\"ucker twist.
+
+For $g$ multiply the weight exponentials by the product of
+$\Gamma(1+\alpha)$ for the listed tangent weights and the
+normalizing scalar. On degree $\ell(w)$ apply the divided difference
+$\partial_w$, evaluating at signed permutations of $(1,2,3,4,5)$.
+This extracts the Schubert coefficient by parabolic push-pull.
+The verifier also checks the half-turn identity
+$(e^{\pi i\mu}e^{-\pi iR}g)^{\mathsf T}Jg=G$ by enclosure.
+
+\paragraph{Endpoint formula.}
+Let $b=\lceil f/2\rceil$, $\epsilon=b-f/2$, $\delta=e^{i\theta}$
+and $\Lambda=256\delta$. For a simple exterior value $u$ and
+its normalized idempotent $\psi_u$, take the $b$-fold primitive
+of the outgoing Laplace section with zero integration constants.
+It satisfies
+\[
+ (\lambda-A)B'_u=(b-\mu)B_u,\qquad
+ B_u(u+s)=s^b(\psi_u+O(s))/b!.
+\]
+The normalization follows by integration from the holomorphic
+section of \cite[Lemma 2.5.4]{GGI}. The Laplace solution is
+$t^{b+1}\int_u^\infty e^{-t\lambda}B_u(\lambda)\,d\lambda$.
+Go first to $u+80\delta$, then to $\Lambda$, then along $\delta$.
+The tail deformation lies in $\operatorname{Re}(\lambda/\delta)>55$
+since all values have modulus less than 25. Define
+\[
+ p(\Lambda)g_v=\int_0^{\infty e^{-i\theta}} e^{-\Lambda t}
+               t^b s_v(e^{\pi i}t)\,dt.
+\]
+The coordinate column is
+\begin{equation}\label{index}
+ G^{-1}(p(\Lambda)g)^{\mathsf T}J(\Lambda-A)B_u(\Lambda).
+\end{equation}
+Indeed the derivative of the pairing of the half-turned solution
+with the tail from $\Lambda$ leaves only the boundary term
+$-t^b e^{-\Lambda t}(s_v(e^{\pi i}t),(\Lambda-A)B_u(\Lambda))_J$.
+The pairing vanishes at infinity since $\|A\|_\infty\le42$.
+The omitted finite segment contributes
+$O(|t|^{1+\epsilon}(1+|\log t|)^f)$ after pairing at zero,
+so the limit there is the full Euler pairing
+\cite[Lemma 3.4.6]{GGI}. Integrating gives \eqref{index}.
+
+\paragraph{The half-integer correction.}
+Write $p(\lambda)=\sum_{m\ge0}\lambda^{-m-1-\epsilon}
+P_m(\log\lambda)$. In output degree $d$ only $m=d+rn$,
+$n\ge0$, occurs. Integrating the calibrated term at $n=0$
+with logarithm $\log t+\pi i$ gives
+\[
+ [P_d(\ell)]_d=\left[e^{\pi i(d-f/2)}
+       \Gamma(d+1+\epsilon-R)e^{(\ell-\pi i)R}\right]_d.
+\]
+Here $\ell=\log\lambda$ and brackets select rows.
+Integration by parts gives $(\lambda-A)p'=(-b-1-\mu)p$,
+so for $m>d$ the recursion is
+\[
+ (d-m)[P_m]_d+[P_mR]_d=
+       [AP_{m-1}(R-(m+\epsilon)I)]_d .
+\]
+As in \cite{Three}, differentiation in $\ell$ is right multiplication
+by $R$. This holds on the initial rows and is preserved by
+the polynomial inverse of $d-m+\partial_\ell$. Evaluation only
+at the desired logarithm suffices, using $R^{f+1}=0$.
+In particular on $X_5$ the exponent shift $\epsilon=1/2$
+enters both the initial rows and the recurrence.
+
+The row sums of $A$ and column sums of $R$ are at most 42.
+For $m\ge121$ the scaled maximum entry norm has ratio bound
+\[
+           \frac{42(m+42.5)}{255(m-60)}<\tfrac12
+                \qquad(|\lambda|>255).
+\]
+The series converges there locally on the chosen log sheet.
+Its asymptotic expansion follows by integrating near $t=0$,
+with the rest exponentially small on the ray. A difference
+flat to all orders vanishes by polynomial growth of inverse
+transport at a regular singularity. The scaled term at 120
+bounds the omitted tail and has maximum absolute entry below
+$10^{-100}$ at $\Lambda$.
+
+\paragraph{Outgoing error bounds.}
+Construct $V$ by polynomial projection of the unit onto the seed
+eigenlines, normalize for $J$ and rotate by $e^{2\pi i j\mu/r}$.
+Append a rational nullspace basis with denominators cleared.
+Only the exterior columns are normalized. In particular we use
+\[
+    C=(V^{\mathsf T}JV)^{-1}V^{\mathsf T}J\mu V
+\]
+with the exact central metric. The exterior diagonal entries vanish
+by skewness. The verifier checks $\|C\|_\infty<60$.
+For a Taylor step $h$ from $\lambda_0$, including $h^j$ in
+the coefficient $X_j$, use
+\[
+ (X_j)_l=\frac{h}{\lambda_0-u_l}
+           \frac{[(b+1-j-C)X_{j-1}]_l}{j}.
+\]
+At the initial pole $u_i$ factor out $s^b/b!$, start at the
+$i$th coordinate vector, and use $j+b$ for $j$ on the right
+off row $i$. In that row use $(X_j)_i=-(CX_j)_i/j$.
+Restore the initial scalar after the step. All nonexcluded
+step ratios are less than $0.37$. For $j>260$ the recurrence
+contracts in maximum norm by at most $0.37(1+60/j)<1/2$,
+also on the initial step since the extra row costs at most
+$60/j$ times the other maximum. Enlarge real and imaginary
+parts by $\|X_{260}\|_\infty$ at every step.
+
+The verifier uses complex balls at 680 bits, checks containment
+on serialization, and uses floating point only to propose
+subdivisions and orders certified by ball inequalities.
+Every entry of \eqref{index} contains a unique integer and is
+within $10^{-16}$ of it. Integrality is essential here.
+
+\section{Rotating without meeting the central pole}
+At seed angle $\theta$ use the following lists $D$ in decreasing
+height. The program obtains them from \eqref{index}.
+\begin{align*}
+ X_4:\quad &\theta=1549/5000,\quad
+ (e_{26},e_{24},e_{38},e_{45},e_{48}-e_{52},e_{44},
+             e_{48},e_{64},e_{68},e_{73},e_{80}),\\
+ X_5:\quad &\theta=1237/10000,\quad
+ (e_{12},e_{17},e_{25},e_{32},e_{27}-44e_{32}).
+\end{align*}
+For $X_4$ the first three poles have arguments within $0.001$
+of $\pi/7$ and the other eight within $0.066$ of zero.
+For $X_5$ all five are within $0.262$ of zero. The rotated
+poles exhaust the exterior values by distinctness and count.
+At both the seed and target directions all distinct heights,
+including zero, are separated by more than $0.032$.
+
+\begin{lemma}\label{sweep}
+The lists of exterior columns at the target phases of
+Theorem~\ref{main} are obtained by the signed words
+\texttt{sweep} on the twists of $D$, in order $-3$ through $3$
+for $X_4$ and $-2$ through $3$ for $X_5$.
+\end{lemma}
+\begin{proof}
+The calibration gives
+$s_{v(j)}(t)=e^{2\pi i j\mu/r}s_v(e^{-2\pi i j/r}t)$.
+Thus the groups of $L^j D$ start at lifted angles
+$\theta-2\pi j/r$. A clockwise simple crossing gives a right
+mutation, and a counterclockwise one gives a left mutation,
+by \cite[Corollary 2.6.6]{GGI}. It suffices to follow rays from
+the selected poles. A crossing with a pole behind a selected
+pole does not change its outgoing ray. Equivalently, the column
+of the forward pole is unchanged in the corresponding mutation.
+
+Use centers $ma$ in the following decreasing order. The last
+two columns specify the upper and lower groups.
+\begin{center}
+\begin{tabular}{lcccc}
+\toprule
+ & $a$ & $c$ & upper $m$ & lower $m$\\
+\midrule
+$X_4$ & $\pi/7$ & $0.10$ & $7,\ldots,1$ & $0,\ldots,-6$\\
+$X_5$ & $\pi/3$ & $0.32$ & $2,1,0$ & $-1,-2,-3$\\
+\bottomrule
+\end{tabular}
+\end{center}
+On $X_4$ the twist $j$ has an odd group $m=1-2j$ of three
+and an even group $m=-2j$ of eight. On $X_5$ it has just
+$m=-j$. First move each group to $\eta_m=ma+c$ above
+and $ma-c$ below. On $X_4$ this is counterclockwise for the
+odd groups and clockwise for the even ones, since the initial
+offsets are $\theta-a$ and $\theta$. On $X_5$ the senses
+are counterclockwise above and clockwise below. These moves
+are internal. For example on $X_4$ all rays during each move
+lie in the cone of offsets $[-0.14,0.31]$ from its center,
+which excludes the nearest other groups. On $X_5$ the offsets
+are in $[-0.32,0.32]$.
+
+Starting at the highest center, sweep clockwise to the next
+upper $\eta_m$, appending the new group there, until reaching
+the last upper group. Proceed to the target phase $\phi$.
+Starting at the lowest center, sweep counterclockwise, prepending
+each next lower group, and finish at $\phi$.
+For the upper sweep all poles already included and their rays
+lie in the closed cone from the next direction to the largest
+$\eta_m$. For the lower sweep use the cone from the smallest
+$\eta_m$ to the next direction. Their maximum widths are
+\[
+ \begin{array}{c|cc}
+   &\text{upper}&\text{lower}\\ \hline
+ X_4 &\pi+0.10-\phi &6\pi/7+0.10+\phi\\
+ X_5 &2\pi/3+0.32-\phi&\pi+0.32+\phi
+ \end{array}
+\]
+and are strictly less than $\pi$. Thus sums of a pole and
+a nonnegative multiple of the direction stay in the cone
+and never reach zero. The angular bounds above exclude the
+inactive groups, also across the cut at $\pi$. This gives
+positive separation from the small central triangle on $X_4$
+by compactness after discarding the unbounded tails. At each
+upper join the old heights are positive and the new ones
+negative. The lower joins reverse these signs.
+
+Each monotone rotation through less than $\pi$ crosses any pair
+at most once. Thus a reduced adjacent sort between the endpoint
+orders, with the prescribed common sense, gives the path by
+the braid relations. Multiple alignments can be separated
+by a small generic perturbation at a nearby tame point, preserving
+all endpoint inequalities for the active groups, then specialized
+back. This justifies the separate sorts in the verifier. The
+two sweeps give 891 and 135 moves respectively. The numbers
+of exterior columns above and below zero are $(36,41)$ and
+$(15,15)$. Additional direct transports at exterior positions
+$1,10,71,76$ and $1,11,17,30$ respectively agree up to signs.
+\end{proof}
+
+\section{Recovering the center and the collection}
+Write $U_+,U_-$ for the upper and lower exterior matrices.
+For any matrix $W$ put $G_W=W^{\mathsf T}GW$. Form
+\[
+ P=I-U_+G_{U_+}^{-\mathsf T}U_+^{\mathsf T}G^{\mathsf T}
+      -U_-G_{U_-}^{-1}U_-^{\mathsf T}G.
+\]
+The two subtracted projections annihilate one another since
+$\chi(U_-,U_+)=0$. Their common kernel consists of $x$ with
+$\chi(x,U_+)=\chi(U_-,x)=0$. The actual central columns span
+this lattice integrally, by expanding in the full integral
+semiorthonormal basis. The verifier checks $P^2=P$ and, for
+the completions below, the determinant of the full list.
+
+\paragraph{The four-plane triple.}
+Exact multiplication gives
+\[
+      (P e_{35},P e_{41},P e_{42})=(e_{35}-e_{37},e_{41},e_{42}).
+\]
+Take the ordered central triple
+\begin{equation}\label{triple}
+      T=(e_{41},e_{35}-e_{37}-e_{41},e_{42}),\qquad
+      G_T=\begin{pmatrix}1&-1&0\\0&1&1\\0&0&1\end{pmatrix}.
+\end{equation}
+We show that this very triple occurs up to signs. Start the
+circle of \cite[Theorem 9]{Three} just before an upper crossing.
+The triangle rotates by $8\pi/3$, so its eight right mutations
+alternate between upper and lower. At the start the Euler
+matrix is a chain up to signs. The same holds after each pair
+of moves.
+
+In coordinates of $T$, twice the self-pairing is the sum of
+squares of the four consecutive differences along
+$(0,x_1,x_2,-x_3,0)$. A vector of norm one therefore has two
+opposite unit jumps, giving six possibilities up to sign.
+Among triples of these six vectors, exactly four have upper
+unitriangular pairing with zero $(1,3)$ entry and adjacent
+entries of absolute value one. The verifier enumerates all
+$6^3$ choices and checks that the move at 1 followed by the
+move at 2 cycles through those four starting from $T$.
+Thus the four upper-crossing chambers encountered on the
+circle exhaust the choices. This locates \eqref{triple}
+existentially, without identifying a flat coordinate for the
+starting argument.
+
+\paragraph{The Lagrangian pair.}
+Here take
+\[
+ \begin{split}
+       P e_{15}&=e_{15}-10e_{17}-110e_{25}+44e_{27}-836e_{32},\\
+       P e_{20}&=e_{20}-132e_{32}.
+ \end{split}
+\]
+Their Euler matrix is the identity. Since they form a basis
+of the central lattice, the orthonormal integral pair is unique
+up to signs and permutation. This determines the actual pair.
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Insert the displayed central columns between $U_+$ and $U_-$
+and call the result $Y$. In the two cases the matrices have
+229 and 103 nonzero entries, with largest absolute entries
+21780 and 415998. Check $|\det Y|=1$ and upper unitriangularity
+of $G_Y$. Repeatedly take the first remaining column with
+a single nonzero entry on remaining rows, of value $\pm1$,
+and remove the pivot row and column. This succeeds to the
+end in both cases. In the recorded orders of rows and columns
+the matrix is upper triangular with diagonal $\pm1$.
+
+For each order select the next desired label by moving it left
+with right mutations. Unselected vectors are unchanged modulo
+the selected span. Thus the sorted flags coincide integrally by
+triangularity. A semiorthonormal basis of such a flag is unique
+up to signs by left orthogonality to predecessors. Sort the
+reference and undo the target sort. Exact replay of these words
+gives every column of $Y$ up to signs. The analytic identification
+follows from Lemma~\ref{sweep} and the central comparisons.
+Categorical mutations and shifts of the full reference realize
+these classes.
+\end{proof}
+
+\section{Implications for rank five}
+\begin{proposition}
+Assume the inputs of Theorem~\ref{main}, the comparisons
+for the line and two-plane quotients in \cite{Orbits}, the
+three-plane comparison in \cite{Three}, and Grassmann bundle
+inheritance in \cite{Tower}. Then Gamma Conjecture II holds
+for every partial symplectic flag in ten dimensions.
+\end{proposition}
+\begin{proof}
+For a nonempty set of dimensions $J$, first choose the
+$\max J$-plane. The five maximal cases are exactly the
+comparisons just listed. In decreasing order, each further
+choice is an ordinary Grassmann bundle of the previous
+tautological subbundle. All spaces are Fano flag manifolds,
+and convergence and generic big semisimplicity hold by
+\cite[Theorem 1.2]{LLYZ}. Apply the Grassmann bundle
+inheritance theorem of \cite{Tower} successively. The empty
+set gives a point.
+\end{proof}
+
+The same reduction from Gamma II on the maximal quotients to
+Gamma II on arbitrary flags applies in any symplectic rank.
+It does not by itself compare the inherited collections with
+the fixed references on the intermediate spaces.
+
+For the two explicit words there is also a lift to the flags
+of dimensions $1,\ldots,s$ with $s\ge k$. Extract the retained
+labels in their old order by right mutations, then perform the
+word in that first block. The parabolic pullback statement
+\cite[Theorem 14.7]{SVK} and the argument of \cite[Section 6]{Three}
+give elementary restrictions throughout. The extraction cost is
+$\sum_j(p_j-j)$ for the original retained positions $p_j$.
+\begin{center}
+\begin{tabular}{ccrrr}
+\toprule
+$k$ & $s$ & extraction & internal & total\\
+\midrule
+4&4&102590&302&102892\\
+4&5&217246&302&217548\\
+5&5&97554&116&97670\\
+\bottomrule
+\end{tabular}
+\end{center}
+Preparation and synchronized continuation on the systems with
+known reference comparisons use \cite[Lemma 9]{Complete}.
+There is no claim of common Novikov parameters. The integrality,
+local splitting and inheritance inputs are separate mathematical
+obligations. Enclosure and word replay do not audit those proofs.
+\newpage
+\begin{thebibliography}{99}
+\small\raggedright\setlength{\itemsep}{2pt}
+\bibitem{BM} A. S. Buch and L. C. Mihalcea,
+\emph{Curve neighborhoods of Schubert varieties}, \arx{1303.6013v1}.
+\bibitem{GGI} S. Galkin, V. Golyshev and H. Iritani,
+\emph{Gamma classes and quantum cohomology of Fano manifolds:
+Gamma conjectures}, \arx{1404.6407v4}.
+\bibitem{LLYZ} C. Li, Z. Liu, T. Y. Yu and C. Zhang,
+\emph{Convergence and semisimplicity of big quantum cohomology
+of flag varieties}, \arx{2610.28418v1}.
+\bibitem{SVK} A. Samokhin and W. van der Kallen,
+\emph{Highest weight category structures on $\operatorname{rep}(B)$
+and full exceptional collections on generalized flag varieties
+over $\Z$}, \arx{2407.13653v5}.
+\bibitem{Tower} \emph{Gamma Conjecture II for flag fibrations},
+\texttt{flag-fibrations/main.tex}, revision \texttt{0ce5a2f}.
+\bibitem{Seven} \emph{Gamma Conjecture II, pair traces and spectral
+clusters}, \texttt{seven/main.tex}, revision \texttt{0ce5a2f}.
+\bibitem{Complete} \emph{An analytic mutation path on the complete
+symplectic flag}, \texttt{complete-deformation/main.tex},
+revision \texttt{a54e081}.
+\bibitem{Paths} \emph{Connecting Gamma flags on parabolic quotients},
+\texttt{parabolic-paths/main.tex}, revision \texttt{0ce5a2f}.
+\bibitem{Four} \emph{Gamma markings on $\IG(3,8)$ and $\LG(4,8)$},
+\texttt{rank-four/main.tex}, revision \texttt{0c1ef0f}.
+\bibitem{KT} A. Kresch and H. Tamvakis, \emph{Quantum cohomology
+of the Lagrangian Grassmannian}, \arx{math/0306337v1}.
+\bibitem{Three} \emph{A Gamma marking on $\IG(3,10)$},
+\texttt{three-ten/main.tex}, revision \texttt{72f1639}.
+\bibitem{Orbits} \emph{Parabolic Gamma markings in type $C$},
+\texttt{parabolic-orbits/main.tex}, revision \texttt{428ee4d}.
+\end{thebibliography}
+\end{document}

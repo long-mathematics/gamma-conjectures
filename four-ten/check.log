@@ -1,0 +1,18 @@
+k 4 rank 80 index 7 Euler and half-turn verified
+sector 11 columns 12 nonzero coordinates
+sweep 36 41 891
+direct exterior checks 1 10 71 76
+completed nonzeros 229 max abs 21780
+chain chambers 4 cyclic shifts verified
+pivots 80 right 187 left 115 total 302
+lift 4 extraction 102590 total 102892
+lift 5 extraction 217246 total 217548
+Verified enclosures, conditional integer identification and exact mutation replay.
+k 5 rank 32 index 6 Euler and half-turn verified
+sector 5 columns 6 nonzero coordinates
+sweep 15 15 135
+direct exterior checks 1 11 17 30
+completed nonzeros 103 max abs 415998
+pivots 32 right 116 left 0 total 116
+lift 5 extraction 97554 total 97670
+Verified enclosures, conditional integer identification and exact mutation replay.

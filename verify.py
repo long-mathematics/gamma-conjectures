@@ -24,6 +24,7 @@ quick = [
     (M, "twist.log", ["twist.py 7 2 3 4 5 6"]),
 ]
 extended = [
+    ("anc", "flags45.log", ["flags45.py --replay certificates.json"]),
     ("block-rotation", "check.log", ["check.py"]),
     ("four-ten", "check.log", ["verify_four.py"]),
     ("three-ten", "check.log", ["verify_ig.py"]),

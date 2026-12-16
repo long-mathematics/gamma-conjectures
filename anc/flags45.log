@@ -1,0 +1,29 @@
+Integer replay only. The exterior identification is not tested in this mode.
+Case 4 2
+central roots modulo sign 6 lists 16
+selected 24 of 24
+pivots 24 right 72 left 0 total 72
+Case 4 3
+central roots modulo sign 2 lists 2
+selected 32 of 32
+pivots 32 right 371 left 1 total 372
+Case 4 4
+central roots modulo sign 1 lists 1
+selected 16 of 16
+pivots 16 right 91 left 0 total 91
+Case 5 2
+central roots modulo sign 10 lists 125
+selected 40 of 40
+pivots 40 right 200 left 5 total 205
+Case 5 3
+selected 80 of 80
+pivots 80 right 735 left 32 total 767
+Case 5 4
+central roots modulo sign 6 lists 16
+selected 80 of 80
+pivots 80 right 189 left 115 total 304
+Case 5 5
+central roots modulo sign 2 lists 2
+selected 32 of 32
+pivots 32 right 117 left 0 total 117
+All selected comparisons verified.

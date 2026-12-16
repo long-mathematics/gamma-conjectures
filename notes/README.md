@@ -1,4 +1,10 @@
-# Unreviewed extension on the extreme lifts
+# Research notes
+
+## Local quantum factors
+
+[The even-plane factor](local-factors.md) is an unreviewed derivation from the integral presentation, with a proposed Jacobian test. It is independent of the submitted papers.
+
+## Unreviewed extension on the extreme lifts
 
 [clean.tex](clean.tex) is a proposed refinement of the bounds in Section 3 of [Which logarithmic lifts connect on a symplectic flag?](../marked-paths/marked-paths.pdf). It is a LaTeX fragment. To review it with the notation and macros in place, insert it into a copy of [the source](../marked-paths/main.tex) immediately before Section 4.
 

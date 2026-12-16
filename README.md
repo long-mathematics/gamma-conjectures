@@ -2,7 +2,9 @@
 
 Research on **Gamma Conjecture II for Fano varieties** by Christopher D. Long. The central question is when the asymptotic basis of the quantum connection comes from a full exceptional collection via the Gamma class. The general conjecture remains open in this program.
 
-**Start with [Equivariant Gamma indices on symplectic flags](equivariant-flags/equivariant-flags.pdf)** for the proposed all-rank theorem on classes. [Block rotation and descent](block-rotation/block-rotation.pdf) gives a criterion for lifting the induction to exceptional collections. Its main compatibility condition remains open.
+**Start with the two symplectic flag papers.** [Complete flags in all ranks](symplectic-flags/) treats complete flags and consecutive dimensions starting at one. [All flag types in ranks four and five](ranks-four-five/) gives a computer-assisted argument for all 46 nonempty dimension sets in the two ranks. The [integer certificates](anc/certificates.json) and [verifier](anc/flags45.py) accompany the second paper.
+
+The main open step is to realize the asymptotic classes by exceptional objects on arbitrary symplectic Grassmannians. [Block rotation and descent](block-rotation/) describes a sufficient categorical compatibility condition and an obstruction to proving it by braid relations alone.
 
 This private collection includes submitted manuscripts, working drafts, automated proof audits and reproducible calculations. The manuscripts were developed with AI assistance. The proofs require independent mathematical review. Submission records establish deposit only.
 
@@ -12,10 +14,14 @@ This private collection includes submitted manuscripts, working drafts, automate
 | --- | --- | --- |
 | [Hu’s special correlator for even-dimensional intersections of two quadrics](hu-special-correlator/hu-special-correlator.pdf) · [Audit](hu-special-correlator/hu-special-correlator-audit.md) | 2612.02387 | Proposed proof of the signed special correlator in Hu’s real plane marking. |
 | [Gamma Conjecture II for even-dimensional intersections of two quadrics](gamma-ii-quadrics/gamma-ii-quadrics.pdf) · [Audit](gamma-ii-quadrics/gamma-ii-quadrics-audit.md) | 2612.02391 | Identifies the asymptotic classes assuming the marked correlator. In dimensions at least six the application depends on that separate input. |
+| [Gamma Conjecture II for complete symplectic flags](symplectic-flags/symplectic-flags.pdf) · [Audit](symplectic-flags/symplectic-flags-audit.md) | [2612.02702v1](https://hexagonmath.org/abs/2612.02702) | Complete and consecutive flags in all ranks. Gives a basis of equivariant classes for every symplectic parabolic. |
+| [Gamma Conjecture II for symplectic flags of ranks four and five](ranks-four-five/ranks-four-five.pdf) · [Audit](ranks-four-five/ranks-four-five-audit.md) | [2612.02741v1](https://hexagonmath.org/abs/2612.02741) | Seven maximal quotient computations, integral descent and transfer to every partial flag in types C₄ and C₅. |
 
-Both submissions were deposited on 15 December 2026 under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Their declarations record primarily AI-generated text and no human verification. The submission directories preserve the source and the locally compiled PDF of each paper.
+All four submissions were deposited on 15 December 2026 in New York under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Their declarations record primarily AI-generated text and no human verification. The submission directories preserve the source and the locally compiled PDF of each paper.
 
 ## Working papers
+
+The earlier drafts below preserve alternative constructions and intermediate results. For the current proofs and hypotheses in ranks four and five, use the submitted versions above. An [exploratory note](notes/local-factors.md) studies the small quantum algebra at the origin for even-dimensional isotropic subspaces. It is separate from the submissions.
 
 | Manuscript | Focus | Supporting material |
 | --- | --- | --- |
@@ -35,7 +41,7 @@ Both submissions were deposited on 15 December 2026 under [CC BY 4.0](https://cr
 | [Gamma Conjecture II for flag fibrations](flag-fibrations/gamma-flags-revised.pdf) | First asymptotic blocks, numerical and categorical transfer, convergence, and ordinary and isotropic flag constructions. | [Revision audit](flag-fibrations/gamma-flags-audit.md) |
 | [Gamma Conjecture II, pair traces and spectral clusters](seven/gamma-seven.pdf) | Threefolds, Grassmannians, coalescing blocks, trace calculations and remaining cases. | [Review guide](seven/) |
 
-The [archive](archive/) preserves earlier reductions, the growth and residual-flag criteria and superseded drafts. See the [historical review](archive/gamma-ii-publication-review.md) for corrections. The [separate note on extreme windings](notes/) is an unreviewed proposed strengthening outside the main draft.
+The [archive](archive/) preserves earlier reductions, the growth and residual-flag criteria and superseded drafts. See the [historical review](archive/gamma-ii-publication-review.md) for corrections. The [separate note on extreme windings](notes/clean.tex) is an unreviewed proposed strengthening outside the main draft.
 
 ## Symplectic flags
 
@@ -49,9 +55,7 @@ There are $n+2$ such twists. The draft constructs elementary paths between them 
 
 A stronger question asks for a mutation word from a **fixed Samokhin–van der Kallen reference** preserving all parabolic restrictions. The original signed words cover $2\le n\le7$. The [matching draft](graded-paths/) gives an all-rank proof of the matching criterion and hence a construction from the fixed reference, subject to the geometric and winding inputs. The [quotient comparison](quotient-flags/) identifies the projective flag and gives the actual local two-plane flag. In ranks at least three the third plane prefix differs from direct intersection near the positive small point at small positive inverse angle. The prescribed plane flags are attainable by separate big quantum continuation for admissible twists. The [complete flag draft](complete-deformation/) compares the fixed reference to the tower by equivariant mutations. With the tower and quotient inputs, it realizes the walk from the reference on the continued big quantum manifold and synchronizes the consecutive quotients and two-plane Grassmannian. The [parabolic comparison](parabolic-orbits/) proposes an extension to all sequences of dimension jumps of one or two, counted from zero. For larger jumps it gives a comparison after adjoining ordinary flag fibers. The descent to arbitrary quotients remains open.
 
-The [rank-four draft](rank-four/) computes the asymptotic bases of IG(3,8) and LG(4,8) directly. Under the numerical integrality assertion in the flag fibrations draft the enclosures determine all 48 columns. The signed words have lengths 372 and 91. Together with projective comparisons and the earlier interval and quadric arguments this covers all parabolic quotients in type C₄. These arguments await independent review.
-
-The [IG(3,10) draft](three-ten/) uses the same integrality input. All 80 Euler values are distinct. At one admissible phase the direct calculation agrees with a reconstruction from ten columns by Plücker twists and rotations. The resulting word lifts to the consecutive flags in type C₅ containing dimension three. A grading trace rules out small semisimplicity on every IG(k,2n) with even $k<n$. In particular the zero factor on IG(4,10) is $\mathbb C[x]/(x^3)$. The draft splits this factor on the big germ and determines the central triple up to mutations. The [four-plane and Lagrangian draft](four-ten/) recovers the 77 exterior indices, reaches an actual central chamber and gives a word of length 302. The Lagrangian comparison takes 116 moves. With the earlier maximal cases and the proposed Grassmann bundle inheritance theorem, this gives Gamma II for every parabolic quotient in rank five. Comparing all inherited bases with the fixed references remains open.
+The [ranks four and five submission](ranks-four-five/) includes an ordinary integrality proof, computes all 289 exterior columns directly and handles each central block up to mutation. The [earlier rank-four](rank-four/), [IG(3,10)](three-ten/) and [IG(4,10) and LG(5,10)](four-ten/) drafts retain the rotation and chamber calculations. The submitted verifier chooses its central basis deterministically. Its words for IG(4,10) and LG(5,10) have lengths 304 and 117, compared with 302 and 116 in the earlier draft. The constructions need not select the same central list.
 
 - [All-rank proof checker](graded-paths/matching.py) and [pair generator](graded-paths/pairs.py) use the Python standard library. The [full-character audit](graded-paths/audit_matching.log) verifies the sparse inverse through rank seven.
 - [Leading matrices](graded-paths/compare.log) agree with full character calculations through rank six. [Matching orders](graded-paths/ranks.log) are certified through rank twenty.
@@ -73,11 +77,12 @@ python verify.py
 The default command checks eight groups, including the signed-correlator calculations, virtual Schubert tests, a type G₂ restriction, and the symplectic twist sweep. It compares each available transcript exactly. For detailed commands, see each manuscript directory.
 
 ```sh
+python verify.py --only anc/flags45.log
 python verify.py --only marked-paths/checks/seven.log
 python verify.py --full
 ```
 
-The longer computations can take several minutes. Floating-point results may vary in their last digits across platforms. The programs check finite identities and certificates. The analytic, virtual-cycle and categorical arguments require review of the proofs.
+The first of these commands checks the integer calculation on all seven submitted certificates. The extended suite includes that replay. For a fresh computation of the analytic enclosures, follow the [full transport instructions](ranks-four-five/). This can take substantially longer than the integer checks. Floating-point results may vary in their last digits across platforms. The programs check finite identities and certificates. The analytic, virtual-cycle and categorical arguments require review of the proofs.
 
 To rebuild a current paper, run the following inside its directory with a recent TeX Live installation.
 

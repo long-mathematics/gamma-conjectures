@@ -48,7 +48,9 @@ The [archive](archive/) preserves earlier reductions, the growth and residual-fl
 
 ## Symplectic flags
 
-[The rank-six working draft](rank-six/) extends the proposed comparison to all 63 nonempty dimension sets in type $C_6$. It combines 71 sector columns on the intermediate quotients, a separate Lagrangian computation and a relative Grassmannian argument. The [integer replay](rank-six/replay.py) and [analytic verification](rank-six/analytic.py) check different parts of the result. The general case in higher ranks remains open.
+[The rank-six manuscript](rank-six/) extends the proposed comparison to all 63 nonempty dimension sets in type $C_6$. It combines 71 sector columns on the intermediate quotients, a separate Lagrangian computation and a relative Grassmannian argument. The [integer replay](rank-six/replay.py) and [analytic verification](rank-six/analytic.py) check different parts of the result. Corollary 3 includes all ranks through six. See the [audit](rank-six/rank-six-audit.md).
+
+The next objective is a uniform proof for every symplectic partial flag. Theorem 2 of the rank-six manuscript reduces this to realizing the asymptotic lists on the maximal quotients in all ranks. The [rotation note](sector-blocks/) allows collisions away from zero and gives a criterion in terms of ordered subspaces for Lagrangian Grassmannians. The criterion still requires construction of an exceptional collection. [Exact spectral checks](sector-blocks/check.log) include the double values on LG(8,16).
 
 For $Y=\operatorname{IFl}(1,2;2n)$, consider the ordered line-bundle flag $V(m)$ of the marked-paths draft. The two proper projections are to $\mathbb P^{2n-1}$ and $\operatorname{IG}(2,2n)$. The draft obtains the following interval for all saturated prefix Euler determinants on both projections to equal $+1$.
 

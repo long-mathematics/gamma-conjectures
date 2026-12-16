@@ -61,3 +61,32 @@ All 58 citation commands resolve to 20 entries. All 46 internal references resol
 | [20. Tarasov and Varchenko](https://arxiv.org/abs/1901.02990v1) | Section 4 gives the equivariant projective-space solutions and Gamma normalization for comparison. |
 
 The clean three-pass pdfLaTeX build gave 16 US Letter pages with one-inch margins, matching author and title metadata and no undefined references, missing glyphs or box warnings. All pages were rendered and inspected. The audit does not replace independent review of the analytic and categorical arguments.
+
+## Submission record
+
+Hexagon received [2612.02777v1](https://hexagonmath.org/abs/2612.02777) on 16 December 2026 at 06:15:41 UTC. [Submitted commit](https://github.com/long-mathematics/gamma-conjectures/tree/1b879ae27d9b80bdf5d92a2d2e898da7649b9451/rank-six). The submission lists Christopher D. Long as sole contributor, math.AG, MSC 14N35 and 14F08, CC BY 4.0, primarily AI-generated, with no human verification claimed. The server returned a blank contributor ORCID field. The status after processing on 16 December was under review. The submission receipt establishes deposit only.
+
+The client and server agreed on the archive and all 15 expanded files. The local build and the server preview gave identical extracted text and identical page rasters at 100 dpi, with a clean final pass. From the extracted ZIP the integer replay matched the stored transcript, the three small interval calculations matched their records and the Lagrangian replay passed. The full interval calculations were performed on the corresponding project programs before packaging.
+
+| Item | SHA-256 |
+|---|---|
+| Bundle | 9343861f1dbaa28f5e285766558336adbc3d916de7b08740987676f56a359bcd |
+| Source archive | c7eba49f22bb65e8c01a05f19dbc1f730f72a39c6b06c293749d0bb2c3d00838 |
+| Server source tree | 24c872af846b3160c9fc030ace1351c5d80bad73a0b0dd644fccb65a2233307d |
+| Local manuscript PDF | 4ba52ae9bcd9d34231f1f2488b31bfd852395eb23576bff74d2d93558283a13a |
+| Server preview | 6ddb72325c77e718ca109db602dad2a5bc8cd292a1127cf1e037f072cc61d488 |
+| anc/flags45.py | 8f996a8f878423142c7efa2f33381f6651ade60ed927c213ed00ef456aa520a9 |
+| anc/rank-six/analytic.py | a8f8b8b5959ed811b09a3f248d03d2cb0129a14cc4aebd8a2928df42d5c5a37e |
+| anc/rank-six/certificate.json | e8ba86d86d8dd6e013a05a4d38481315a980a27627387a6f3963f1706d4cf7db |
+| anc/rank-six/characters.py | 7ac19cabf267a074178cf6bdc54143a8e189cb6f6fb8bd5ca1433cedca100f17 |
+| anc/rank-six/check_zero.py | 3091110390e90077c6e2177d0c47366219147756f726752e0e847b06cfb7c2ab |
+| anc/rank-six/ig2.json | c686c21a46e4ecd29070820f07a91dbca5542b37dbc507cfcfe8a38bfceca91c |
+| anc/rank-six/ig3.json | a05f35ec2ea48d871f52f125b191afe6eadba05287e1709f167924b246a0521f |
+| anc/rank-six/ig4.json | d3ef8b1d71e36006c2da6b44520841b85402c3df14aaa4026b70d8fab5d80113 |
+| anc/rank-six/ig5.json | a71ed5478d29ab71b933ae4f809f123ad409254daf5eb4c10fb1b9b22f359080 |
+| anc/rank-six/low.py | 5fed43613aa3b7cfa0e3442ec3ec0d9973d0e2929afac68a36f719e68b4a3eeb |
+| anc/rank-six/orbit.py | c0638d34d579293de270a1805c66bcfd807d14d00c4323ae291d1a374b27b3e6 |
+| anc/rank-six/replay.py | 5e29586977966721d42a0b5de1744367c0e1bcffa3bfdede6e151d26e6c7f9a5 |
+| anc/rank-six/small.json | 65a819071d19c45fc395103e62ba2539fdc9b84fce2931c335a21f0d37354cf2 |
+| anc/rank-six/verify_lg.py | 607f22ea16bd7042f9e2139d25f5691bec5998f695ec963fd14c80bf14d5f926 |
+| rank-six/main.tex | f4b34eced6d0dd1b985778da7938f2063fe7ce83bd04c3973128d3dad0e70178 |

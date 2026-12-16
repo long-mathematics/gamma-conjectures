@@ -1,6 +1,6 @@
 # Gamma Conjecture II for symplectic flags of rank six
 
-[Manuscript](rank-six.pdf) · [Audit](rank-six-audit.md) · [Source](main.tex) · [Integer replay](replay.py) · [Analytic verification](analytic.py) · [Character check](characters.py)
+[Hexagon 2612.02777v1](https://hexagonmath.org/abs/2612.02777) · [Manuscript](rank-six.pdf) · [Audit](rank-six-audit.md) · [Source](main.tex) · [Integer replay](replay.py) · [Analytic verification](analytic.py) · [Character check](characters.py)
 
 The proposed proof covers all 63 nonempty dimension sets in type $C_6$. Corollary 3 combines this with [ranks four and five](../ranks-four-five/), projective spaces and [three small direct checks](../anc/rank-six/low.py) to cover all 120 nonempty types in ranks one through six. Theorem 2 reduces the general flag problem to the maximal quotients in arbitrary rank. Construction of the required collections on those quotients remains open. The manuscript is primarily AI-generated and awaits independent review.
 

@@ -47,6 +47,8 @@ The [archive](archive/) preserves earlier reductions, the growth and residual-fl
 
 ## Symplectic flags
 
+[Rank-six integer comparisons](rank-six/) give exact mutation replays for candidate bases on $\operatorname{IG}(2,12)$ and $\operatorname{IG}(3,12)$. The identification with a common asymptotic basis remains under review.
+
 For $Y=\operatorname{IFl}(1,2;2n)$, consider the ordered line-bundle flag $V(m)$ of the marked-paths draft. The two proper projections are to $\mathbb P^{2n-1}$ and $\operatorname{IG}(2,2n)$. The draft obtains the following interval for all saturated prefix Euler determinants on both projections to equal $+1$.
 
 $$

@@ -2,7 +2,7 @@
 
 Research on **Gamma Conjecture II for Fano varieties** by Christopher D. Long. The central question is when the asymptotic basis of the quantum connection comes from a full exceptional collection via the Gamma class. The general conjecture remains open in this program.
 
-**Start with [Gamma markings on IG(3,8) and LG(4,8)](rank-four/rank-four.pdf)** for the latest draft, or [Virtual pushforwards for flag bundles](virtual-schubert/virtual-schubert.pdf) for the geometric input to several transfer arguments.
+**Start with [A Gamma marking on IG(3,10)](three-ten/ig310.pdf)** for the latest draft, or [Virtual pushforwards for flag bundles](virtual-schubert/virtual-schubert.pdf) for the geometric input to several transfer arguments.
 
 This private collection includes submitted manuscripts, working drafts, automated proof audits and reproducible calculations. The manuscripts were developed with AI assistance. The proofs require independent mathematical review. Submission records establish deposit only.
 
@@ -19,6 +19,7 @@ Both submissions were deposited on 15 December 2026 under [CC BY 4.0](https://cr
 
 | Manuscript | Focus | Supporting material |
 | --- | --- | --- |
+| [A Gamma marking on IG(3,10)](three-ten/ig310.pdf) | Eightfold symmetry, direct transport of all 80 columns and a conditional 767-mutation comparison on the quotient. | [Proof guide and checks](three-ten/) |
 | [Gamma markings on IG(3,8) and LG(4,8)](rank-four/rank-four.pdf) | Finite Laplace transport, integer mutation certificates and a conditional comparison on every type C₄ quotient. | [Proof guide and checks](rank-four/) |
 | [Parabolic Gamma markings in type C](parabolic-orbits/parabolic-orbits.pdf) | Equivariant two-plane mutations, successive jumps of one or two and the remaining problem of descent. | [Proof guide and checks](parabolic-orbits/) |
 | [An analytic mutation path on the complete symplectic flag](complete-deformation/complete-deformation.pdf) | Equivariant comparison with the projective tower and a continued analytic path from the fixed reference. | [Proof guide and checks](complete-deformation/) |
@@ -46,6 +47,8 @@ There are $n+2$ such twists. The draft constructs elementary paths between them 
 A stronger question asks for a mutation word from a **fixed Samokhin–van der Kallen reference** preserving all parabolic restrictions. The original signed words cover $2\le n\le7$. The [matching draft](graded-paths/) gives an all-rank proof of the matching criterion and hence a construction from the fixed reference, subject to the geometric and winding inputs. The [quotient comparison](quotient-flags/) identifies the projective flag and gives the actual local two-plane flag. In ranks at least three the third plane prefix differs from direct intersection near the positive small point at small positive inverse angle. The prescribed plane flags are attainable by separate big quantum continuation for admissible twists. The [complete flag draft](complete-deformation/) compares the fixed reference to the tower by equivariant mutations. With the tower and quotient inputs, it realizes the walk from the reference on the continued big quantum manifold and synchronizes the consecutive quotients and two-plane Grassmannian. The [parabolic comparison](parabolic-orbits/) proposes an extension to all sequences of dimension jumps of one or two, counted from zero. For larger jumps it gives a comparison after adjoining ordinary flag fibers. The descent to arbitrary quotients remains open.
 
 The [rank-four draft](rank-four/) computes the asymptotic bases of IG(3,8) and LG(4,8) directly. Under the numerical integrality assertion in the flag fibrations draft the enclosures determine all 48 columns. The signed words have lengths 372 and 91. Together with projective comparisons and the earlier interval and quadric arguments this covers all parabolic quotients in type C₄. These arguments await independent review.
+
+The [IG(3,10) draft](three-ten/) uses the same integrality input. All 80 Euler values are distinct. At one admissible phase the direct calculation agrees with a reconstruction from ten columns by Plücker twists and rotations. The resulting word lifts to the consecutive flags in type C₅ containing dimension three. A grading trace rules out small semisimplicity on every IG(k,2n) with even $k<n$. In particular the zero factor on IG(4,10) is $\mathbb C[x]/(x^3)$. The draft splits this factor on the big germ and determines the central triple up to mutations. The 77 exterior indices and the all-quotient comparison in rank five remain open.
 
 - [All-rank proof checker](graded-paths/matching.py) and [pair generator](graded-paths/pairs.py) use the Python standard library. The [full-character audit](graded-paths/audit_matching.log) verifies the sparse inverse through rank seven.
 - [Leading matrices](graded-paths/compare.log) agree with full character calculations through rank six. [Matching orders](graded-paths/ranks.log) are certified through rank twenty.

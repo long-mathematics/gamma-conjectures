@@ -1,0 +1,12 @@
+IG(3,10) simple spectrum, 80 roots, 10 orbits
+outgoing Taylor steps verified
+sector columns 16 nonzero coordinates, 8 blocks
+block pivots 76 after left move 78 80
+sweep 924 moves, target phase -1879/5000
+direct checks at final phase 80
+straight basis nonzeros 599 max abs 2310870
+pivots 80 right 735 left 32 total 767
+lift 3 rank 480 extraction 19789 total 20556
+lift 4 rank 1920 extraction 102702 total 103469
+lift 5 rank 3840 extraction 217549 total 218316
+Verified integer enclosures under integrality and exact mutation replay.

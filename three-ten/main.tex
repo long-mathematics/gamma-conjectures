@@ -1,0 +1,852 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!45!black]{hyperref}
+\raggedbottom
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\C}{\mathbb C}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\Ch}{\operatorname{Ch}}
+\newcommand{\IG}{\operatorname{IG}}
+\newcommand{\LG}{\operatorname{LG}}
+\newcommand{\Sp}{\operatorname{Sp}}
+\newcommand{\IFl}{\operatorname{IFl}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\title{A Gamma marking on $\IG(3,10)$\\[3pt]
+\large Eight rotations and a word of length 767 on the quotient}
+\author{Research draft for Christopher D. Long}
+\date{15 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We compare the asymptotic basis on the symplectic Grassmannian of
+three-planes in ten dimensions to a fixed full exceptional collection.
+All eighty Euler values are simple. We enclose the coordinates at
+one admissible phase by finite Laplace transport. Assuming numerical
+integrality, the resulting basis is obtained from the reference by
+735 right and 32 left mutations, up to shifts. A second computation
+recovers the same list from ten columns with just sixteen nonzero
+coordinates. This gives a conditional solution of another instance
+of the descent problem. A grading trace also rules out small
+semisimplicity on every $\IG(k,2n)$ with $k$ even and $k<n$.
+For $\IG(4,10)$ we split the central factor and determine the
+Euler pairing of the resulting triple.
+The argument is computer-assisted and
+awaits independent review.
+\end{abstract}
+
+\section{Statement and conventions}
+Let $X=\IG(3,10)$, let $B=(B_1,\ldots,B_{80})$ be the
+Samokhin--van der Kallen reference \cite{SVK,Complete} specified
+below, and let $G=(\chi(B_i,B_j))$ be its Euler matrix. Work up to
+independent column signs. A positive letter $i$ acts at positions
+$i,i+1$ by $(a,b)\mapsto(b,a-\chi(a,b)b)$. A negative letter
+$-i$ acts by the inverse.
+
+\begin{theorem}\label{main}
+Assume the numerical integrality assertion of
+\cite[Proposed theorem 6]{Tower} for $X$. At zero bulk and small
+Novikov parameter one with logarithm zero, take the lifted phase
+\[
+                    \phi=-1879/5000 .
+\]
+In decreasing order of $\operatorname{Im}(e^{-i\phi}u)$ for Euler
+values $u$, the Gamma-framed asymptotic basis is the result of the
+word \texttt{word} in \texttt{ig310.json} applied to $B$.
+Consequently Gamma Conjecture II holds on $X$ in the sense of
+classes of a full exceptional collection.
+\end{theorem}
+
+The integrality input concerns the lattice of tame asymptotic
+indices. The new assertion concerns the mutation orbit in that
+lattice. The proof uses the small quantum system on $X$ directly.
+In particular it requires no cancellation of the ordinary flag
+fiber introduced by refining the three-plane. Sections 2--4 give
+the direct proof. Section 5 presents the shorter computation of the
+indices by rotation. The two calculations use the same framing.
+
+\section{The matrices on the quotient}
+Put $H=c_1(\det U^\vee)$ for the tautological subbundle $U$.
+The dimension is 18, the index is 8 and the rank is
+$2^3\binom53=80$. Set
+\[
+ R=8H\cup,\qquad A=8H\star,\qquad \mu|_{H^{2d}}=d-9.
+\]
+Use the signed permutations with right descents contained in
+$\{3\}$, ordered by increasing length and then lexicographically
+first reduced word. The simple generators interchange adjacent
+entries, with the last generator changing the last sign. The
+alphabet is $1<\cdots<5<-5<\cdots<-1$. The length gives the
+codimension. The Poincar\'e form $J$ pairs $w$ with the minimal
+representative of $-wW_P$.
+
+For each positive root outside the Levi use
+$d_\alpha=\langle\omega_3,\alpha^\vee\rangle$ and take $v$ minimal
+in $ws_\alpha W_P$. The list is
+\[
+  2e_i\ (i\le3),\qquad e_i+e_j\ (i<j\le3),\qquad
+  e_i\pm e_j\ (i\le3<j).
+\]
+Add $8d_\alpha$ to $A_{vw}$ for
+$\ell(v)-\ell(w)\in\{1,1-8d_\alpha\}$, and to $R_{vw}$ only
+for the first difference, by \cite[Theorem 8.1]{BM}.
+
+\begin{lemma}\label{spec}
+The point is tame. Under multiplication by $\omega=e^{-\pi i/4}$
+the spectrum of $A$ consists of ten free orbits, each with one
+representative in $|\arg u|<1/4$.
+\end{lemma}
+\begin{proof}
+Exact computation gives $\det(xI-A/8)=P(x^4)P(-x^4)$, where
+\begin{align*}
+ P(y)={}& y^{10}-50y^9-1864y^8-41074y^7+538035y^6-2243094y^5\\
+        &+2771579y^4+22403552y^3+26379223y^2+9608438y+279841 .
+\end{align*}
+The characteristic polynomial is coprime to its derivative and
+has nonzero constant term. Its simple eigenspaces are one-dimensional
+ideals, proving semisimplicity. Isolate the roots, multiply by
+eight and select the ten in $|\arg u|<\pi/8$. Complex balls
+certify the smaller angular bound, the disjointness of their
+eighty rotations and $|u|<24$ throughout. At $\phi$ consecutive
+heights differ by more than $0.043$.
+\end{proof}
+
+Use convergence as in \cite[Theorem 1.2]{LLYZ} and the homogeneous
+rescaling of \cite[Section 4]{Tower}. For the canonical solutions
+and the order use \cite[Proposition 2.5.1 and (2.5.6)]{GGI}.
+
+\paragraph{The fixed reference.}
+Take the dual Joseph characters $T_w$ in enumeration order,
+as in \cite[formula (2), Lemma 3 and Proposition 8]{Complete}.
+Apply the Demazure operator $D_{w^{-1}w_0}$ to the monomial
+whose weight sums the fundamental weights of the left descents,
+then dualize. Subtract combinations of predecessors to obtain
+$X_i$ with $\chi(X_i,X_j)=0$ for $i<j$. Reverse the resulting
+list to get $B$, using \cite[Theorems 14.5 and 14.7]{SVK}.
+
+Compute Euler characteristics upstairs on the complete flag
+by the Weyl dimension polynomial on weight differences.
+For efficiency decompose the second character into irreducible
+Levi characters, verifying the decomposition by the longest
+Levi Demazure operator. Replace each such character by its
+highest monomial in the Euler sum. Indeed the relative pushforward
+of this monomial is precisely the character, and both the dual
+first factor and the twist descend. Simply identifying weights
+in a Levi orbit in the Weyl dimension polynomial would be invalid
+because of the $\rho$ shift. For the signed 64-bit matrix products
+the program bounds every partial sum by the maximum absolute Weyl
+entry times the square of the maximum character coefficient
+one-norm, checking the decomposition norms and the bound $<2^{63}$.
+Subsequent lattice operations use arbitrary precision.
+
+\paragraph{Gamma framing.}
+Set $g_v=(2\pi)^{-9}\widehat\Gamma_X\Ch(v)$ with
+$\Ch_j=(2\pi i)^j\operatorname{ch}_j$ and $g=(g_{B_i})_i$ in
+columns. Multiply the character exponentials $e^{2\pi i\lambda}$
+by the product of $\Gamma(1+\alpha)$ over the tangent weights
+listed above. As in \cite[Section 2]{Four}, apply
+$\partial_w$ to the part of degree $\ell(w)$, using
+$\partial_i=(1-s_i)/\alpha_i$. The minimal parabolic push-pull
+removes a right descent or gives zero, so the answer is the
+constant Schubert coefficient. Evaluate at signed permutations of
+$(1,2,3,4,5)$, grouping evaluation points modulo the Levi since
+the whole input is invariant. The half-turn check is
+\[
+      (e^{\pi i\mu}e^{-\pi iR}g)^{\mathsf T}Jg=G .
+\]
+
+\section{Enclosing a column at a prescribed phase}
+Write $t=1/z$. The calibration in the chosen lift gives
+\[
+ s'_v=(-A+\mu/t)s_v,\qquad
+ s_v=t^\mu F(t^8)t^{-R}g_v,\qquad F(0)=I ,
+\]
+by the grading and divisor equation
+\cite[Section 4.5]{GGI}, \cite[Section 6]{Seven}.
+Take $\delta=e^{i\theta}$ at either of the two phases used below
+and put $\Lambda=256\delta$. For the normalized idempotent
+$\psi_u$ define the integrated section by
+\[
+  (\lambda-A)B'_u=(9-\mu)B_u,\qquad
+  B_u(u+s)=\frac{s^9}{9!}(\psi_u+O(s)).
+\]
+It is the ninefold primitive with zero constants of the outgoing
+section in \cite[Lemma 2.5.4]{GGI}. Indeed differentiation lowers
+the integer in the equation by one, with the first integration
+constant fixed by $(u-A)\psi_u=0$. Thus
+\[
+ s_{v_u}(t)=t^{10}\int_u^\infty e^{-t\lambda}B_u(\lambda)\,d\lambda .
+\]
+Go to $u+80\delta$, then to $\Lambda$, then along the ray in
+direction $\delta$. The change of tail stays in the pole-free
+half-plane $\operatorname{Re}(\lambda/\delta)>56$.
+
+\begin{lemma}\label{pair}
+Define the matrix $p$ by
+\[
+ p(\Lambda)g_v=\int_{0}^{\infty e^{-i\theta}}
+                  e^{-\Lambda t}t^9s_v(e^{\pi i}t)\,dt
+\]
+with the lifted logarithm $\log t+\pi i$ in the rotated solution.
+The coordinate column of $v_u$ in $B$ is
+\begin{equation}\label{value}
+       G^{-1}(p(\Lambda)g)^{\mathsf T}J(\Lambda-A)B_u(\Lambda).
+\end{equation}
+\end{lemma}
+\begin{proof}
+Apply the finite pairing of \cite[Lemma 3]{Four}. Explicitly,
+the tail $Y$ of $s_{v_u}$ beginning at $\Lambda$ satisfies
+\[
+ Y'=(-A+\mu/t)Y-t^9e^{-t\Lambda}(\Lambda-A)B_u(\Lambda).
+\]
+Pair with $s_v(e^{\pi i}t)$ for $J$. The homogeneous terms cancel.
+At infinity the pairing vanishes since $\|A\|_\infty=40$,
+the endpoint radius is 256 and $B_u$ has at most polynomial
+growth there by regular singularity. At zero the omitted finite
+integral contributes $O(|t|^{10})$ before pairing, while the
+rotated solution grows at most as $|t|^{-9}(1+|\log t|)^{18}$.
+The limiting pairing is therefore $\chi(v,v_u)$ by
+\cite[Lemma 3.4.6]{GGI}. Integrate and take $v=B_i$.
+\end{proof}
+
+\paragraph{A shorter dual recurrence.}
+Integration by parts gives $(\lambda-A)p'=(-10-\mu)p$.
+Write $p(\lambda)=\sum_{m\ge0}\lambda^{-m-1}P_m(\log\lambda)$.
+The expansion at $t=0$ gives only $m=d+8n$, $n\ge0$, in output
+degree $d$. Integrating the term of degree zero in $t^8$ gives
+\[
+ [P_d(L)]_d=\big[(-1)^{d+9}\Gamma(d+1-R)e^{(L-\pi i)R}\big]_d,
+ \qquad L=\log\lambda .
+\]
+Brackets select rows. For $m>d$ the differential equation gives
+\[
+ (d-m+\partial_L)[P_m]_d=[A(\partial_L-m)P_{m-1}]_d .
+\]
+In fact $\partial_L P_m=P_mR$. This holds on the initial rows,
+and persists by induction since the inverse of
+$d-m+\partial_L$ on polynomials commutes with differentiation
+and right multiplication. Thus it suffices to evaluate at one
+$L$, solving
+\[
+ (d-m)[P_m]_d+[P_mR]_d=[AP_{m-1}(R-mI)]_d
+\]
+by the finite geometric series in $R/(m-d)$, since $R^{19}=0$.
+
+In the maximum absolute entry norm, left multiplication by $A$
+and right multiplication by $R$ cost at most 40 by the respective
+row and column sums. For $m\ge121$, including the powers of
+$\lambda$ for $|\lambda|>255$, the ratio bound is
+\[
+           \frac{40(m+40)}{255(m-58)}<\frac12 .
+\]
+This proves local uniform convergence there on the chosen log
+sheet. Termwise integration of the convergent regular singular
+expansion on a short initial segment gives the stated asymptotic
+series, since the remainder of the integral decays exponentially
+for large radius on the ray. A difference flat to every order
+is zero by polynomial growth of inverse transport at a regular
+singularity. At $\Lambda$ the maximum absolute entry of the
+scaled term at $m=120$ is below $10^{-100}$ and bounds the
+entire omitted tail.
+
+\paragraph{Outgoing transport.}
+Obtain $V$ by Lagrange projection of the unit onto each of ten
+simple eigenlines and normalization for $J$, then rotate by
+$e^{j\pi i\mu/4}$ to the eigenvalues $\omega^j u$. This follows
+from the degree of $A$ modulo eight and skewness of $\mu$.
+Thus $V^{\mathsf T}JV=I$ and $C=V^{-1}\mu V$ has zero diagonal.
+The program checks $\|C\|_\infty<32$.
+
+In this basis use a Taylor step $h$ from $\lambda_0$. Including
+the powers of $h$ in the coefficients, use
+\[
+ (X_j)_l=\frac{h}{\lambda_0-u_l}
+             \frac{[(10-j-C)X_{j-1}]_l}{j}.
+\]
+For the first step at $u_i$ take out $s^9/9!$, start with $e_i$
+and replace $j$ on the right by $j+9$ off row $i$. In row $i$
+use $(X_j)_i=-(CX_j)_i/j$, which is explicit since $C_{ii}=0$.
+Restore $h^9/9!$ at the end. Every ratio in use satisfies
+$|h/(\lambda_0-u_l)|<0.37$. For $j>340$ the ordinary recurrence
+and the first off-row recurrence contract in maximum norm by
+at most $0.37(1+32/j)<1/2$. The additional row costs at most
+$32/j$ times the off-row maximum. Inflate both real and imaginary
+parts at every step by $\|X_{340}\|_\infty$.
+
+The computation uses 840-bit complex balls with outward rounding.
+For 31 long final contours listed in \texttt{LONG} it uses 1344
+bits and truncates at 660, inflating by the last term as above.
+Floating point proposes subdivisions and orders. Ball comparisons
+certify the ratios, endpoint gaps and normalizations. Each segment
+ends with its full remaining difference. Serialization between
+processes is checked by containment.
+
+\section{The word from the reference}
+\begin{proof}[Proof of Theorem~\ref{main}]
+Evaluate \eqref{value} for each of the eighty outgoing rays at
+$\theta=\phi$. Every coordinate ball contains a unique integer
+and lies within $10^{-16}$ of it. By the assumed integrality
+these are the exact coordinates. Allowing independent signs, let
+$Q$ be the resulting matrix stored as \texttt{columns}. It has
+599 nonzero entries with largest absolute value 2310870.
+The program checks $|\det Q|=1$ and upper unitriangularity of
+$Q^{\mathsf T}GQ$.
+
+Among remaining columns take the first with a single nonzero
+entry on the remaining rows, of value $\pm1$. Record the row
+and column and remove both. All 80 steps succeed. The recorded
+orders $r,c$ satisfy $Q[r,c]$ upper triangular with unit diagonal
+up to signs. To sort a basis into a prescribed order of labels,
+bring each next desired label left into place by right mutations.
+The unselected vectors still represent their original classes
+modulo the selected span. Thus the new prefixes are exactly the
+integral spans of the original vectors taken in the prescribed
+order.
+
+Sort $B$ by $r$ and $Q$ by $c$. Triangularity identifies the
+resulting flags. A semiorthonormal basis of such a flag is
+unique up to signs, since the next vector pairs to zero on
+the left against all predecessors and generates the rank-one
+quotient. Use the first sort and undo the second. This takes
+735 right and 32 left moves. Exact replay from the identity
+checks all eighty columns against $Q$ up to signs. Mutations
+and shifts of the full exceptional collection $B$ realize the
+classes, as claimed.
+\end{proof}
+
+\section{Ten columns suffice}
+This calculation explains how the word was found and gives a
+smaller set of analytic inputs for the same conclusion. At
+$\theta_0=81/400$ all heights are distinct. Select the ten
+values in $|\arg u|<\pi/8$ in decreasing height, with gaps
+greater than $0.4$ within this list. Evaluating \eqref{value}
+and using integrality as before gives the columns $D$ below,
+where $e_i$ now denotes the $i$th reference class.
+\[
+\begin{array}{c|l@{\qquad}c|l}
+1&10e_{58}-e_{61}&6&e_{65}\\
+2&e_{58}&7&e_{48}-e_{61}\\
+3&e_{38}-e_{52}&8&e_{80}\\
+4&e_{38}&9&e_{62}-45e_{80}\\
+5&e_{44}-45e_{58}&10&e_{76}-10e_{80}
+\end{array}
+\]
+Let $L=G^{-1}\chi(B,B(1))$ be the matrix for the Pl\"ucker
+twist. With $\beta_j=-j\pi/4$, form
+\[
+         M=(L^{-3}D,L^{-2}D,\ldots,L^4D).
+\]
+The calibration gives
+\[
+ s_{v(j)}(t)=e^{ij\pi\mu/4}s_v(e^{-ij\pi/4}t),
+\]
+since $g_{v(j)}=e^{2\pi i j H\cup}g_v$. Thus each group consists
+of actual columns for the rotated poles at the lifted direction
+$\theta_0+\beta_j$. One must still transport these groups to
+a common phase.
+
+\begin{proposition}\label{rotate}
+The 924 signed letters in \texttt{sweep} take $M$ to $Q$.
+They can be computed using only the height orders at the ends
+of the rotations described below.
+\end{proposition}
+\begin{proof}
+For a clockwise rotation through a simple alignment the earlier
+pole in decreasing height is the one behind the other on the
+outgoing ray. Its column changes by right mutation. For a
+counterclockwise rotation use left mutation, by
+\cite[Corollary 2.6.6 and Lemma 3.4.6]{GGI}. A column whose ray
+meets no pole is unchanged, even if a ray from a pole behind it
+passes through its origin. This follows by deforming its own
+outgoing contour.
+
+First rotate group $j$ to $\eta_j=\beta_j+0.3$ for $j\le0$,
+and to $\eta_j=\beta_j-0.3$ for $j\ge1$. These motions stay
+inside the individual cones of half-angle $\pi/8$. For the
+upper half begin with $j=-3$, moving clockwise to $\eta_{-2}$
+and appending group $-2$ there. Continue to $\eta_{-1}$ and
+$\eta_0$, appending the new group each time, then go to $\phi$.
+For the lower half begin with $j=4$ and move counterclockwise
+through $\eta_3,\eta_2,\eta_1$, prepending each new group at
+its angle. Finish at $\phi$.
+
+Here is why the partial lists suffice. In each upper step all
+active poles and all their outgoing rays lie in the closed cone
+from the next angle to $\eta_{-3}$. Its width is at most
+$3\pi/4+0.3-\phi<\pi$, so it is convex. The next group lies
+strictly below this cone since its angular deviations are
+less than $1/4$, and the other inactive poles also lie outside.
+In the lower steps the corresponding cone runs from $\eta_4$
+to the next angle, of width at most $\pi+0.3+\phi<\pi$.
+The same exclusion holds, including across the angular cut.
+Thus an active ray never hits an inactive pole. At each upper
+join the previous group of active poles has positive heights
+and the new one negative, with signs reversed at the lower
+joins. At $\phi$ the upper half precedes the lower half.
+The checker verifies the strict orders at all joins.
+
+On each monotone interval each pair aligns at most once, so the
+adjacent exchanges form a reduced expression for the endpoint
+permutation. All letters have the same sense on that interval,
+hence the braid relations permit any reduced sort. Multiple
+alignments may be separated by a small generic perturbation
+in canonical coordinates, preserving endpoint orders and cone
+exclusions, and then specialized back by local constancy in the
+endpoint chambers. This gives the stated word. Its replay
+agrees up to signs with all the direct enclosures at $\phi$.
+\end{proof}
+
+\paragraph{An obstruction in the initial order.}
+The auxiliary matrix $M$ is unimodular and Euler
+semiorthonormal. The pivot procedure nevertheless stops at 76,
+leaving rows $21,25,29,30$ and columns $77$ through $80$ with
+\[
+ \begin{pmatrix}
+ 0&0&0&-1\\0&-1&45&10\\1&0&1&10\\-1&45&-2025&-450
+ \end{pmatrix}.
+\]
+The Euler coefficient at $78,79$ is $-45$. A left mutation at
+78 adds 45 copies of the second remaining column to the third
+and exchanges their places, exposing a singleton. The procedure
+then succeeds. Thus this failure in the initial order does not
+obstruct mutation equivalence. At the common phase no preliminary
+mutation is needed.
+
+\section{An elementary lift}
+Let $F_s=\IFl(1,\ldots,s;10)$ for $3\le s\le5$.
+There is a concrete lift of the word to the fixed reference on
+$F_s$. First extract the labels retained on $X$, preserving their
+relative order, by right mutations moving each next label left.
+These labels are exactly the pullbacks of $B$ by
+\cite[Theorem 14.7]{SVK}. Then apply the 767 letters inside
+this first block, leaving the suffix fixed.
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+$s$ & rank on $F_s$ & extraction & internal & total\\
+\midrule
+3 & 480 & 19789 & 767 & 20556\\
+4 & 1920 & 102702 & 767 & 103469\\
+5 & 3840 & 217549 & 767 & 218316\\
+\bottomrule
+\end{tabular}
+\end{center}
+The extraction length is $\sum_j(p_j-j)$ for the original
+positions $p_j$ in the reversed enumeration on $F_s$.
+
+During extraction the prefixes remain spans of subsets of
+original labels, so the restrictions are elementary by
+\cite[Section 2]{Paths}. During the internal word each restriction
+retaining dimension three sees the entire moving block.
+Every other restriction intersects that block only in the point
+lattice, by the common parabolic subcollections. Its restricted
+flag there is therefore constant after repetitions are removed.
+This proves elementary compatibility with every parabolic
+restriction of $F_s$. It prescribes the first block and leaves
+open comparison with a specified complementary list.
+
+With the regular continuation argument of
+\cite[Lemma 9]{Complete}, reversing the word of Theorem~\ref{main}
+prepares $B$ from the small point. The induced path on $X$ can
+therefore be synchronized with this lift on a separately prepared
+$F_s$. This conclusion concerns separate continuations with
+common exchange times. It supplies neither a common Novikov
+deformation nor a preparation theorem for every other quotient
+in rank five.
+
+\newpage
+\section{When the rotation argument applies}
+\begin{proposition}
+Let $X=\IG(k,2n)$ have even index $r=2n+1-k$ and simple,
+nonzero small Euler spectrum at $q=1$. With the same calibration
+and ordering conventions, one can recover a full asymptotic
+basis at a single admissible phase from the columns over one
+sector of angle $2\pi/r$ at a suitable initial phase. This uses
+only Pl\"ucker twists and signed mutations.
+\end{proposition}
+\begin{proof}
+Set $a=2\pi/r$ and $m=r/2$. Choose a sector centered at
+$\alpha$ with no pole on its boundary. The grading and calibration
+give the rotation formula of Section 5 with $a$ in place of
+$\pi/4$. Hence every orbit has size $r$ and contributes one
+representative. Write angles relative to $\alpha$. The maximum
+absolute angular deviation $b$ in the sector is less than $a/2$.
+Choose a generic $c$ with $b<c<a/2$ and an admissible initial
+direction close to zero, of absolute value less than $c$.
+Take the groups with centers $-ja$ for $1-m\le j\le m$.
+
+As in Proposition~\ref{rotate}, first prepare groups $j\le0$
+at $-ja+c$ and groups $j>0$ at $-ja-c$. Each of these rotations
+is internal to its sector. Sweep from the two extremes to
+a generic final direction $-a/2+\epsilon$ with
+$|\epsilon|<a/2-c$. The two largest cone widths are
+$\pi-a/2+c-\epsilon$ and $\pi-a/2+c+\epsilon$, both less
+than $\pi$. At intermediate joins the new sector lies beyond
+the moving boundary because $c>b$. At the fixed extreme boundary
+the next excluded sector is at least $a-b-c$ away. Thus the same
+cone and height argument gives a full list at the final phase.
+\end{proof}
+
+The script \texttt{spectra.py} computes the following data using
+the same quantum Chevalley rule with $k,n,r$ in place of $3,5,8$.
+The last column gives both the order of the root zero and the
+nullity. In each case all nonzero roots are simple by the
+polynomial gcd test.
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+Space & rank & index & zero multiplicity\\
+\midrule
+$\IG(3,10)$ & 80 & 8 & 0\\
+$\IG(3,12)$ & 160 & 10 & 0\\
+$\IG(3,14)$ & 280 & 12 & 4\\
+$\IG(4,10)$ & 80 & 7 & 3\\
+$\LG(5,10)$ & 32 & 6 & 2\\
+\bottomrule
+\end{tabular}
+\end{center}
+Thus sixteen columns suffice for the analytic reconstruction
+on $\IG(3,12)$. The mutation comparison there remains open.
+More generally, for $\IG(3,2n)$ with $n\equiv1\bmod 3$,
+\[
+ \frac{\operatorname{rk} K_0}{r}
+       =\frac{8\binom n3}{2n-2}=\frac{2n(n-2)}3
+       \equiv\frac13\pmod{\Z}.
+\]
+Every nonzero orbit has $r$ elements counted with constant
+multiplicity by the grading. Hence zero has multiplicity at
+least $r/3$, with equality in the two examples $n=4,7$
+by \cite[Lemma 2]{Four} and the table. This obstruction grows
+with rank. Equality of multiplicity and nullity for
+Euler multiplication alone does not determine the algebra
+on a repeated eigenspace.
+
+\paragraph{Scope of verification.}
+The script \texttt{verify\_ig.py} computes the enclosures,
+compares the two lists, and replays the integer words. Its
+integer tests do not prove the integrality hypothesis.
+The principal mathematical checks are that input, the calibrated
+logarithm in Lemma~\ref{pair}, the identification of the
+reference, and the two tail estimates. The direct proof is
+independent of Proposition~\ref{rotate}.
+\newpage
+\section{An obstruction on every proper even-plane quotient}
+The repeated value on $\IG(4,10)$ has a different explanation
+from that on $\IG(3,8)$. We first give a test requiring no
+quantum multiplication matrices. We make no priority claim.
+
+\begin{theorem}\label{even}
+If $k$ is even and $2\le k<n$, the small quantum algebra of
+$\IG(k,2n)$ is not semisimple at any complex value of $q$.
+\end{theorem}
+\begin{proof}
+Put $k=2m$, $r=2n+1-k$ and $\zeta=e^{2\pi i/r}$. Multiplication
+by $\zeta^d$ in codimension $d$ defines an algebra automorphism
+because quantum corrections shift codimension by multiples of
+$r$. On a semisimple commutative complex algebra it would permute
+the primitive idempotents, so its trace would be a nonnegative
+integer.
+
+The trace is the length polynomial of the minimal coset
+representatives evaluated at $\zeta$. Length additivity for
+parabolic factorization gives this polynomial as
+\[
+    P(t)=\frac{\prod_{i=n-k+1}^{n}(1-t^{2i})}
+                    {\prod_{j=1}^k(1-t^j)} .
+\]
+Indeed the type $C_n$ length polynomial is the product of
+$1+\cdots+t^{2i-1}$ over $1\le i\le n$, by successively
+choosing the signed first entry. Divide by the analogous product
+for $C_{n-k}$ and the ordinary permutation polynomial for $S_k$.
+
+Here $r$ is odd and $r>k+1$. The numerator exponents modulo
+$r$ are $\pm1,\pm3,\ldots,\pm(k-1)$. Cancelling in absolute
+value gives
+\[
+ |P(\zeta)|=\prod_{j=1}^m
+       \frac{\sin((2j-1)\pi/r)}{\sin(2j\pi/r)} .
+\]
+The factors strictly increase for $1\le j\le(r-1)/2$, since
+they equal $\cos(\pi/r)-\cot(2j\pi/r)\sin(\pi/r)$.
+The product over this entire range is one by reflection
+$a\mapsto r-a$. Thus every nonempty proper initial product lies
+strictly between zero and one, contradicting the trace condition.
+\end{proof}
+
+\begin{proposition}
+At $q=1$ the zero ideal on $\IG(4,10)$ is isomorphic to
+$\C[x]/(x^3)$ with $x$ in codimension two modulo seven.
+\end{proposition}
+\begin{proof}
+By Section 7 the kernel is a three-dimensional direct factor.
+The codimension residue dimensions are $(12,11,12,11,12,11,11)$
+by the length polynomial. The other 77 eigenlines form eleven
+free orbits under the grading automorphism, each contributing
+once in every residue. Thus the kernel has one dimension in
+each of $0,2,4$. Its unit is fixed. The restricted Frobenius
+pairing is nondegenerate by orthogonality of the distinct
+eigenspaces. Since the complex dimension is $18\equiv4\bmod7$,
+a generator $x$ of residue two pairs nontrivially with itself.
+Consequently $x^2$ pairs nontrivially with the unit, while
+$x^3=0$ by degree. This proves the assertion.
+\end{proof}
+
+The small system therefore cannot supply a tame starting point
+in Theorem~\ref{even}. The next section splits the length-three factor in the four-plane
+example by a local big deformation.
+
+\newpage
+\section{Splitting the three central values on IG(4,10)}
+We give a local analytic consequence of the preceding calculation.
+The deformation parameter below is a coordinate on a germ. Its
+normalization need not agree with any single flat Schubert coordinate.
+
+\begin{theorem}\label{split}
+On the big germ at $q=1$ there is a holomorphic arc along which
+the 77 simple Euler values are constant and the other three
+are, as a multiset,
+\[
+          \left\{\tfrac34 t\,\lambda:\ \lambda^3=t\right\}.
+\]
+It is tame for sufficiently small $t\ne0$. The initial tangent
+spans the degree-two residue line of the zero factor.
+\end{theorem}
+\begin{proof}
+Write $P$ for the projector onto that factor and $D=P\mu P$
+on it. The exact calculation in \texttt{spectra.py} gives
+\[
+       D=\operatorname{diag}(-1/4,0,1/4)
+            \quad\text{in residues }0,2,4 .
+\]
+Indeed take the three homogeneous kernel columns $V$ and compute
+$(V^{\mathsf T}JV)^{-1}V^{\mathsf T}J\mu V$ with
+$\mu_{ww}=\ell(w)-9$. This step uses no Gamma integrality.
+
+We explain the local product argument. Use convergence and generic
+semisimplicity from \cite[Theorem 1.2]{LLYZ} with the homogeneous
+rescaling of \cite[Section 4]{Tower}. The 77 simple spectral
+projectors and the projector onto the remaining cluster are
+holomorphic by separated spectral contours. They give ideals
+since Euler multiplication commutes with the product. Project
+the unit onto each simple line to get its idempotent field.
+On the dense tame locus these fields are canonical coordinate
+derivatives and the central distribution is the common kernel
+of the differentials of the 77 simple values. These identities
+extend holomorphically, as do commutation, preservation of the
+product by the simple fields and their differentiation of
+the simple values by the identity matrix. Here tameness is
+dense since at a semisimple point the canonical coordinates
+can be separated locally.
+
+Take the slice fixing the 77 values and use the simple flows
+as complementary coordinates. The product on the slice is
+independent of the complementary coordinates. Subtract the
+77 simple components of the Euler field to get the central
+Euler field $E$, zero at the origin of the slice. Its unit
+$e$ is the central projection of the full unit. The identities
+$[e,E]=e$, $\mathcal L_e(\circ)=0$ and
+$\mathcal L_E(\circ)={\circ}$ follow in canonical coordinates
+and extend to the slice. The sliced product is generically
+semisimple by the local product description.
+
+For a central tangent vector $v$ let $C_v$ denote multiplication
+by it. In full flat coordinates the derivative of Euler
+multiplication is
+\[
+            \nabla_v A=C_v+[C_v,\mu] .
+\]
+Indeed symmetry of the derivative of the product and its Euler
+homogeneity give $C_v+[\nabla E_{\rm full},C_v]$, and
+$\nabla E_{\rm full}$ is a scalar minus $\mu$.
+On compression at the origin the differentiated projectors
+contribute zero because $AP=PA=0$. Acting on $e$ therefore gives
+\[
+               dE(v)=v+C_vDe-Dv=(3/4-D)v.
+\]
+The three weights are $1,3/4,1/2$.
+
+Use $u=\operatorname{tr}(C_E)/3$ on the slice. Then $eu=1$
+and $Eu=u$. Extend coordinates on $u=0$ constantly along $e$.
+The induced field there has linear part $B=\operatorname{diag}
+(3/4,1/2)$ in eigenvector coordinates. It can be linearized
+holomorphically. In fact, for the flow $z(\tau)$ of its negative
+take $\lim_{\tau\to\infty}e^{\tau B}z(\tau)$. On a small ball
+$\|z(\tau)\|\le e^{-(1/2-\epsilon)\tau}\|z(0)\|$ for
+$0<\epsilon<1/8$, by the quadratic error bound. The derivative
+of the rescaled flow is bounded by a constant times
+$e^{(3/4-1+2\epsilon)\tau}\|z(0)\|^2$. The limit is holomorphic
+with identity differential and conjugates the flows. Thus in
+coordinates $u,t,s$ we have
+\[
+ e=\partial_u,\qquad E=u e+\tfrac34t\,T+\tfrac12s\,S,
+          \qquad T=\partial_t,\quad S=\partial_s.
+\]
+Normalize $S$ at zero to be $T^2$. Independence of $u$ and Euler
+homogeneity force, for constants $a,b,c$,
+\[
+              T^2=S+a s e,\qquad TS=b s T+c t e.
+\]
+For instance the coefficient of $e$ in $TS$ has weight $3/4$,
+and that of $S$ has weight $1/4$, which is absent.
+
+For $P_Z=\mathcal L_Z(\circ)$ we have
+$P_{T^2}=2T\circ P_T$. This follows immediately by differentiating
+the diagonal product in canonical coordinates and then extending.
+Evaluation on $(T,S)$ gives $(b+a)T=2cT$. Hence
+\[
+                     T^3=2c s T+c t e.
+\]
+The vectors $e,T,T^2$ are a frame. If $c=0$ the algebra would
+be nonreduced on the whole slice, which contradicts generic
+semisimplicity. Rescaling $T$ by $\gamma$ and $S$ by $\gamma^2$
+with inverse rescaling of coordinates multiplies $c$ by
+$\gamma^4$. Normalize it to one. The arc $u=s=0$ now gives
+the stated eigenvalues by $C_E=\tfrac34 t C_T$.
+\end{proof}
+
+This gives an arc on which to study the three central markings.
+
+\section{The central mutation orbit on IG(4,10)}
+Although the arc does not give the individual indices directly,
+it determines their Euler matrix in a suitable chamber.
+
+\begin{theorem}\label{chain}
+For a suitable initial argument of $t$ at small nonzero radius
+and a fixed generic phase, the three central columns are consecutive
+and, up to signs, have Euler matrix
+\[
+             G_0=\begin{pmatrix}1&-1&0\\0&1&-1\\0&0&1\end{pmatrix}.
+\]
+This pairing assertion does not require integrality.
+\end{theorem}
+\begin{proof}
+Choose a phase separating the 77 exterior heights from each
+other and from zero. Take the circle in Theorem~\ref{split}
+small enough that no central height reaches an exterior height.
+As $t$ travels once counterclockwise, the central triangle
+rotates counterclockwise by $8\pi/3$. Its equal-height events
+are spaced by $\pi/3$, alternating between the upper and lower
+pair. Indeed at alignment the third vertex is on the vertical
+axis in the rotated plane, alternating above and below the pair.
+Choose a starting argument so the upper pair crosses first.
+
+At each event the higher of the crossing pair just before
+alignment is the left-hand point, since the derivative of height
+with respect to angle is the horizontal coordinate. Thus the
+eight crossings give the right mutations $(1,2)$ repeated
+four times within this block, in the convention of Section 1.
+Here we use the simple crossing rule of
+\cite[Sections 2.6--2.7]{GGI} with the calibration continued
+along the circle. At the end the ordered list returns up to
+signs. Indeed the flat framing extends across the disk including
+its center, and the normalized asymptotic columns at the endpoint
+are fixed by the point and direction up to signs. This return
+concerns the actual transported vectors, beyond equality of their
+pairings.
+
+Write the initial triple as $(v_1,v_2,v_3)$. Each pair of moves
+shifts $(v_i,v_{i+1},v_{i+2})$ to
+$(v_{i+1},v_{i+2},v_{i+3})$, with
+\[
+ \chi(v_{i+3},v_i)=1,\qquad
+ \chi(v_{i+3},v_{i+1})=\chi(v_{i+3},v_{i+2})=0 .
+\]
+The first equality holds since we subtract only successors,
+which pair to zero against $v_i$. After four shifts
+$v_5=\pm v_1$ and $v_6=\pm v_2$. Taking $i=2,3$ yields
+$\chi(v_1,v_3)=0$ and $\chi(v_1,v_2),\chi(v_2,v_3)\in\{1,-1\}$.
+Choose signs along the chain.
+\end{proof}
+
+\begin{proposition}\label{reduction}
+Assume numerical integrality as in Theorem~\ref{main} for
+$\IG(4,10)$. In the chamber of Theorem~\ref{chain}, knowledge
+of the ordered 77 exterior columns determines the mutation
+orbit of the entire basis.
+\end{proposition}
+\begin{proof}
+Let $L$ be the exterior list before the central block and $R'$
+the list after it. Compute in integral $K$-theory the lattice
+\[
+       K=\{x:\chi(x,L)=0,\quad \chi(R',x)=0\}.
+\]
+The whole integral semiorthonormal list is a basis by
+unimodularity. Expanding in it and using the unitriangular
+diagonal blocks shows that $K$ is precisely the integral
+span of the central triple. Its Euler form is therefore
+isometric to $G_0$.
+
+In chain coordinates, twice the self-pairing is
+\[
+         x_1^2+(x_2-x_1)^2+(x_3-x_2)^2+x_3^2 .
+\]
+For self-pairing one, two differences along $(0,x_1,x_2,x_3,0)$
+are nonzero, one $+1$ and one $-1$. Up to sign the vectors are
+exactly the six indicators of nonempty intervals in $\{1,2,3\}$.
+Enumerate the $6^3$ triples, keeping those whose three entries
+below the diagonal of the Euler matrix vanish. The resulting
+16 triples are all reached from the coordinate basis by right
+mutations at positions 1 and 2 and sign normalization. This
+finite calculation is function \texttt{central} in
+\texttt{spectra.py}. Thus any semiorthonormal completion in $K$
+suffices for the orbit question.
+\end{proof}
+
+The exterior columns themselves specialize to the outgoing
+solutions for the 77 simple poles at the small point. To see
+this, choose the phase as above and fix any one such pole.
+The normalized eigenvector and the holomorphic Laplace section
+at the pole vary holomorphically there by the simple isolated
+eigenvalue recursion. In that recursion the complementary
+resolvent stays bounded near the pole and the scalar compatibility
+row uses skewness of $\mu$. The outgoing ray remains separated
+from every other pole away from its start. Transport on compact
+segments is continuous and the regular singular estimate on
+the tail is uniform since the matrices stay bounded. The
+Laplace integral at fixed positive radial distance therefore
+converges to the corresponding small-point integral. In the flat
+framing the indices are constant along the short radial path.
+This argument uses no canonical basis at the nonsimple pole.
+
+Consequently the remaining computation can work on the small
+system for the exterior columns alone. It must still find their
+coordinates, complete the resulting lattice and compare that list
+to the fixed reference. Theorem~\ref{chain} and
+Proposition~\ref{reduction} do not yet establish Gamma Conjecture II
+on the four-plane quotient.
+
+\newpage
+\begin{thebibliography}{99}
+\small\raggedright\setlength{\itemsep}{2pt}
+\bibitem{BM} A. S. Buch and L. C. Mihalcea,
+\emph{Curve neighborhoods of Schubert varieties}, \arx{1303.6013v1}.
+\bibitem{GGI} S. Galkin, V. Golyshev and H. Iritani,
+\emph{Gamma classes and quantum cohomology of Fano manifolds:
+Gamma conjectures}, \arx{1404.6407v4}.
+\bibitem{LLYZ} C. Li, Z. Liu, T. Y. Yu and C. Zhang,
+\emph{Convergence and semisimplicity of big quantum cohomology
+of flag varieties}, \arx{2610.28418v1}.
+\bibitem{SVK} A. Samokhin and W. van der Kallen,
+\emph{Highest weight category structures on $\operatorname{rep}(B)$
+and full exceptional collections on generalized flag varieties
+over $\Z$}, \arx{2407.13653v5}.
+\bibitem{Tower} \emph{Gamma Conjecture II for flag fibrations},
+\texttt{flag-fibrations/main.tex}, revision \texttt{0ce5a2f}.
+\bibitem{Seven} \emph{Gamma Conjecture II, pair traces and spectral
+clusters}, \texttt{seven/main.tex}, revision \texttt{0ce5a2f}.
+\bibitem{Complete} \emph{An analytic mutation path on the complete
+symplectic flag}, \texttt{complete-deformation/main.tex},
+revision \texttt{a54e081}.
+\bibitem{Paths} \emph{Connecting Gamma flags on parabolic quotients},
+\texttt{parabolic-paths/main.tex}, revision \texttt{0ce5a2f}.
+\bibitem{Four} \emph{Gamma markings on $\IG(3,8)$ and $\LG(4,8)$},
+\texttt{rank-four/main.tex}, revision \texttt{0c1ef0f}.
+\end{thebibliography}
+\end{document}

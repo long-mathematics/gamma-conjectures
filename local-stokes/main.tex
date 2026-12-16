@@ -1,8 +1,11 @@
 \documentclass[11pt,letterpaper]{article}
 \usepackage[T1]{fontenc}
-\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage{upquote,lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
 \usepackage[margin=1in]{geometry}
-\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!50!black]{hyperref}
+\hypersetup{pdftitle={Local Stokes comparison at a smooth spectral cover},
+ pdfauthor={Research notes on Gamma Conjecture II}}
 \setlength{\emergencystretch}{2em}
 \raggedbottom
 \newtheorem{theorem}{Theorem}
@@ -17,7 +20,7 @@
 \newcommand{\diag}{\operatorname{diag}}
 \title{Local Stokes comparison at a smooth spectral cover}
 \author{Research notes on Gamma Conjecture II}
-\date{Working draft \textbullet\ automated reasoning, awaiting independent review}
+\date{16 December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -31,9 +34,13 @@ matrix. Independently of smoothness, a compressed grading determines the
 characteristic polynomial of the monodromy of a coalescing block when
 the Euler operator is scalar on that generalized eigenspace.
 For $\IG(4,14)$ and $\IG(6,16)$ this rules out positive definiteness of
-the symmetrized central pairing. These conclusions concern local
-analytic data. They leave the construction of exceptional objects open.
+the symmetrized central pairing. When this pairing on the origin
+block is positive semidefinite, the Hurwitz action gives a single
+signed mutation orbit of integral semiorthonormal bases. Construction
+of the surrounding exceptional objects remains open.
 \end{abstract}
+\noindent\emph{AI-generated working draft. The proofs and computations
+await independent review.}
 
 \section{Comparing primitive connections}
 Let $(M,o,\circ,e,E)$ be a generically semisimple analytic $F$-manifold
@@ -512,7 +519,10 @@ Conjecture II. The block comparison also leaves open the embedding
 of a local basis into the global Gamma lattice.
 
 \input{origin}
-\begin{thebibliography}{9}
+\input{orbit}
+\begin{thebibliography}{99}
+\bibitem{BDSW} B. Baumeister, M. Dyer, C. Stump and P. Wegener, \emph{A note on the transitive Hurwitz action on decompositions of parabolic Coxeter elements}, \arx{1402.2500v1}.
+\bibitem{BWY} B. Baumeister, P. Wegener and S. Yahiatene, \emph{Extended Weyl groups, Hurwitz transitivity and weighted projective lines I: Generalities and the tubular case}, \arx{1808.05083v5}.
 \bibitem{BKT} A.~S. Buch, A. Kresch and H. Tamvakis, \emph{Quantum Pieri rules for isotropic Grassmannians}, \arx{0809.4966v1}.
 \bibitem{BM} A.~S. Buch and L.~C. Mihalcea, \emph{Curve neighborhoods of Schubert varieties}, \arx{1303.6013v1}.
 \bibitem{DH} L. David and C. Hertling, \emph{Meromorphic connections over $F$-manifolds}, \arx{1912.03331v1}.

@@ -25,7 +25,8 @@ The earlier drafts below preserve alternative constructions and intermediate res
 
 | Manuscript | Focus | Supporting material |
 | --- | --- | --- |
-| [Local Stokes comparison at a smooth spectral cover](local-stokes/local-stokes.pdf) | Proposed exterior-power description of the origin block for all even-dimensional isotropic planes and a corank-two obstruction to positive definite enumeration. | [Review guide and exact checks](local-stokes/) |
+| [Gamma indices on the rank-six Lagrangian Grassmannian](lg6/lg6.pdf) | A 215-mutation certificate on LG(6,12) and a proposed transfer to all 32 rank-six types containing dimension six. | [Verification and direct zero-column check](lg6/) |
+| [Local Stokes comparison at a smooth spectral cover](local-stokes/local-stokes.pdf) | Proposed exterior-power description of the origin block for all even-dimensional isotropic planes and a single integral mutation orbit through the semidefinite boundary. | [Review guide and exact checks](local-stokes/) |
 | [Block rotation and descent on symplectic incidence flags](block-rotation/block-rotation.pdf) | Rectangular decompositions in every projective rank, the two-plane Plücker action and a linking obstruction to braid equality. | [Review guide and checks](block-rotation/) |
 | [Equivariant Gamma indices on symplectic flags](equivariant-flags/equivariant-flags.pdf) | A proposed representation-ring basis in every rank, a projective induction and the one-twist descent test for three-planes. | [Review guide](equivariant-flags/) |
 | [Gamma markings on IG(4,10) and LG(5,10)](four-ten/four-ten.pdf) | Exterior rotations, central completions and conditional Gamma II for all type C₅ partial flags. | [Proof guide and checks](four-ten/) |
@@ -80,6 +81,7 @@ The default command checks eight groups, including the signed-correlator calcula
 ```sh
 python verify.py --only anc/flags45.log
 python verify.py --only local-stokes/
+python verify.py --only lg6/
 python verify.py --only marked-paths/checks/seven.log
 python verify.py --full
 ```

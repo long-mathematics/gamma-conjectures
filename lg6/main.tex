@@ -1,0 +1,295 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{upquote,lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!50!black]{hyperref}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\hypersetup{pdftitle={Gamma indices on the rank-six Lagrangian Grassmannian},
+pdfauthor={Research notes on Gamma Conjecture II}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{\texttt{arXiv:#1}}}
+\newcommand{\LG}{\operatorname{LG}}
+\newcommand{\Gr}{\operatorname{Gr}}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\Ch}{\operatorname{Ch}}
+\title{Gamma indices on the rank-six Lagrangian Grassmannian}
+\author{Research notes on Gamma Conjecture II}
+\date{16 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Using the projective integrality and finite Laplace comparison
+arguments of the rank-four and rank-five manuscript, we give a
+computer-assisted argument for Gamma Conjecture II on $\LG(6,12)$.
+At the small point the spectrum is simple. An integral certificate
+uses 215 adjacent mutations from the Samokhin--van der Kallen
+collection. We give a uniform extension of the relative comparison
+to an ordinary Grassmannian inside a tautological bundle, yielding
+the 32 symplectic flag types in rank six that include dimension six.
+\end{abstract}
+\noindent\emph{AI-generated working draft. The proof depends on the
+submitted manuscript \cite{L} and awaits independent review.}
+
+\section{A rank-six computation}
+We use the conventions and proof of \cite[\S\S2--5]{L}, including its
+Corollary~5 on integrality in arbitrary rank. We specify the changes
+needed outside the ranks computed there. Write $U$ for the
+tautological bundle, $H=c_1(\det U^\vee)$, $A=7H\star$,
+$R=7H\cup$, $J$ for the Poincar\'e pairing and
+$\mu|_{H^{2j}}=j-21/2$.
+\begin{theorem}\label{th:lg}
+At $q=1$, with logarithm zero and outgoing phase $\phi=123/1000$
+in radians, the normalized asymptotic classes of $\LG(6,12)$ form,
+up to signs, the Gamma image of the collection obtained by the
+word in \texttt{certificate.json}. In particular Gamma Conjecture II
+holds for this space.
+\end{theorem}
+\begin{proof}
+The normalized index is the $K$-class in the calibrated solution with
+initial vector $(2\pi)^{-21/2}\widehat\Gamma_X\Ch(v)$, where
+$\Ch_j=(2\pi i)^j\operatorname{ch}_j$. The columns are ordered by
+decreasing $\operatorname{Im}(e^{-i\phi}u)$ for Euler values $u$.
+The assertions below about finite calculations are checked in
+\texttt{verify\_lg.py} with the routines of \texttt{anc/flags45.py}
+from \cite{L}.
+
+The minimal signed permutations for the parabolic give 64 classes.
+The quantum Chevalley formula \cite[Theorem 8.1]{BM}, in the
+coordinates of \cite[\S4]{L}, gives $\|A\|_\infty=42$ and
+$\|R\|_1=42$. The characteristic polynomial has 64 simple roots,
+one zero. All moduli are less than 29 and all heights are separated
+by more than $10^{-4}$. Thirty heights are strictly positive. Thus
+this point is tame. In particular we need no specialization from a
+multiple eigenvalue. Integrality at this marking follows from
+\cite[Corollary 5]{L}, which uses the line-bundle comparison on flag
+refinements and the convergent quantum germs of
+\cite[Theorem 1.2]{LLYZ}. By \cite[Proposition 2.6.4 and
+Lemma 3.4.6]{GGI} the Euler matrix of these indices is upper
+unitriangular.
+
+Use the full exceptional collection of \cite[Theorems 14.5 and
+14.7]{SVK} with the reverse of increasing length and then first
+reduced word, as in \cite[\S4.1]{L}. Its initial character calculation
+works in type $C_6$ by the same parabolic descent and triangularity.
+We changed the Euler computation to arbitrary precision. Specifically
+if the first character has monomial coefficients $a_x$ and the
+second has Levi irreducible coefficients $b_y$ indexed by highest
+weights, the entry before triangular elimination is
+\[
+ \sum_y b_y\sum_x a_x\,
+ \frac{D(y-x+\rho)}{D(\rho)},\quad
+ D(z)=\prod_i z_i\prod_{i<j}(z_i^2-z_j^2),\quad
+ \rho=(6,5,4,3,2,1).
+\]
+The longest Levi Demazure operator checks the character decompositions.
+The resulting reference Euler matrix $G$ and Gamma frame $g$ satisfy
+$(e^{\pi i\mu}e^{-\pi iR}g)^{\mathsf T}Jg=G$ by the pairing formula.
+The interval check encloses the identity with maximum entry error
+below $10^{-100}$.
+
+Put $\delta=e^{i\phi}$, $\Lambda=256\delta$, $b=11$ and
+$\epsilon=b-21/2=1/2$. At a nonzero pole $u$ use the $b$-fold
+primitive $B_u$ of the outgoing holomorphic section, initialized with
+$s^b\psi_u/b!$ at $u+s$, where $\psi_u$ is a unit eigenvector. The
+two segments from $u$ through $u+80\delta$ to $\Lambda$ are
+admissible. The second segment and the tail deformation have real
+projection along $\delta$ at least $80-29=51$, beyond every pole.
+By the integrated pairing in \cite[\S4.2]{L} the reference coordinates
+of this column are
+\[
+      G^{-1}(p(\Lambda)g)^{\mathsf T}J(\Lambda-A)B_u(\Lambda),
+ \quad
+ p(\Lambda)g_v=\int_0^{\infty/\delta}
+ e^{-\Lambda t}t^b s_v(e^{\pi i}t)\,dt ,
+\]
+where $s_v$ is the calibrated flat section in the variable $t=1/z$.
+The endpoint term at infinity vanishes since $256>42$.
+For clarity we record the bounds for this dimension.
+
+
+\begin{itemize}
+\item In the series for $p(\Lambda)$ use $R^{22}=0$, retaining
+terms through degree 21 in the Taylor expansion of the shifted Gamma
+factor and logarithmic exponential. For $m\ge141$ the scaled terms
+are bounded in maximum entry norm by the preceding norm times
+\[
+ \frac{42(m+42.5)}{255(m-63)}<\frac12.
+\]
+Indeed the inverse on each row of degree $j$ costs at most
+$1/(m-j-42)$ by the geometric bound for right multiplication by
+$R/(m-j)$. The numerator comes from left multiplication by $A$
+and right multiplication by $R-(m+1/2)I$. The term at $m=140$
+has norm below $10^{-100}$ and bounds the entire omitted tail.
+\item In the eigenframe with normalized exterior columns and a
+rational zero column the conjugated grading $C$ has row norm less
+than 24. All step ratios in the outgoing series are below $0.37$.
+For Taylor index $j>400$ the bound $0.37(1+24/j)<1/2$ applies.
+The extra row on the initial step costs at most $24/j$ times the
+other maximum by the initial pole recursion in \cite[\S4.2]{L}.
+Thus the last term again bounds the omitted tail.
+Use 920 bits and 400 terms, with 1408 bits and 680 terms for the
+12 paths requiring more than 70 steps. All step ratios and tail
+tests are checked by interval arithmetic.
+\end{itemize}
+Each coordinate enclosure contains a unique integer and lies within
+$10^{-16}$ of it. The integrality input identifies these integers
+with the actual coordinates. This proves the identification of 63
+columns up to signs.
+
+The zero column is in position 31. It is cut out up to scalar by
+orthogonality against the earlier columns on its right and the later
+columns on its left in the Euler pairing. The 63 columns have
+upper unitriangular Euler matrix. Hence these equations have rank
+63, by elimination first against the earlier and then the later
+diagonal blocks. The completed matrix in the certificate has
+determinant of absolute value one and upper unitriangular Euler
+matrix. Its column 31 is reference vector 32 up to sign, so
+normalization fixes the missing column up to sign.
+
+Finally start with the identity in the reference basis, apply the
+191 right and 24 left moves in the certificate, and compare all
+64 columns up to sign. The moves are indexed from one, with positive
+$i$ replacing the pair in positions $i,i+1$ by
+$(w,v-\chi(v,w)w)$ for input $(v,w)$, and negative signs denoting
+inverse moves. The exact replay checks this equality. Performing
+the word on the full exceptional collection and adjusting shifts
+therefore realizes the asymptotic indices by objects.
+\end{proof}
+
+\section{Insertion of a subspace in arbitrary rank}
+Here is a direct extension of \cite[Proposition 2]{L} in the
+homogeneous case. It explains why the computation on the maximal
+quotient suffices even for an insertion of three dimensions in six.
+We give the changes to the proof there, with the same asymptotic
+filtrations, lifted rays and grading conventions.
+
+\begin{lemma}\label{lem:transfer}
+Let $Y$ be a symplectic partial flag variety with smallest retained
+dimension $r$ and tautological $r$-bundle $V$. For every $0<k<r$,
+Gamma Conjecture II on $Y$ implies Gamma Conjecture II on
+$X=\Gr_Y(k,V)$.
+\end{lemma}
+\begin{proof}
+All spaces here, including $\mathbb P_Y(V)$, are homogeneous.
+Use the Schur lifts of the fiber basis as in \cite[\S3]{L}.
+The vertical exterior-power identity there is valid for arbitrary
+$k$ by equivariant Satake \cite[(7.19), Proposition 7.14 and
+Theorem 7.16]{CV}. The factor $(2\pi i)^{-\binom{k}{2}}$ and the
+logarithm correction follow from the same alternant identity.
+For identification of the idempotent lines use the first $k$
+power sums in \cite[Remark 6.2.6]{GGI}. By Newton identities they
+distinguish the $k$-subsets $J$ of the roots of
+$\lambda^r=(-1)^{k-1}$. As in \cite[Lemma 3]{L}, evaluation of the
+alternant on a subset then identifies every Schur character, also
+when some sums of roots coincide.
+
+\paragraph{Horizontal leading product.}
+In the scaling of \cite[Lemma 4]{L}, keep first the pure base bulk.
+The base dimension bound there only uses the base codimensions
+of the two inputs, the output and the additional base insertions.
+Thus it gives the same leading calculation in every rank. Over a
+general smooth map to $Y$ in a contributing component, twist the
+pullback of $V$ to $\OO(1)^h\oplus\OO^{r-h}$ with $0\le h<r$.
+The balanced splitting argument applies verbatim because the highest
+line lifts to the homogeneous $\mathbb P_Y(V)$. In particular
+$h\equiv c_1(V)\cdot\beta\bmod r$ for base degree $\beta$.
+
+Write $s=\min(k,h)$, $t=\max(k,h)$, $f=k(r-k)$. For a smooth lift
+the rank $k$ subbundle of the twisted bundle has degree $s-l$ for
+some $l\ge0$. The relative dimension over the general base map is
+\[
+ f+kh-r(s-l)= f-s(r-t)+rl .
+\]
+If $l=0$ evaluation at the output identifies the lifts with the
+$k$-planes inside the high space when $h\ge k$, or with those
+containing it when $h<k$. Indeed the degree-one summands exhaust
+the smaller dimension, and any remaining quotient in the trivial
+part is constant. These are regular lifts since all relative tangent
+summands have degrees at least $-1$.
+
+If $l>0$ and the displayed dimension is at most $f$, then
+$rl\le s(r-t)$, hence $l<s$ and $l<r-t$. At least $s-l$ summands
+have degree one, since every summand has degree at most one.
+Evaluation therefore meets the fixed high space in dimension at
+least $s-l$. The resulting Schubert locus has codimension
+$(s-l)(r-t-l)$. This exceeds $s(r-t)-rl$ by
+$l(t-s+l)>0$. Thus the image has strictly smaller dimension than
+the relative cycle. When the relative dimension exceeds $f$ the
+pushforward is already zero. Boundary strata have smaller dimension
+over the general base map by convexity as in \cite[\S3.2]{L}.
+Consequently only the highest-degree lifts contribute.
+
+With $p$ the roots of the dual tautological $k$-bundle, the class
+for $h\ge k$ is $(\prod p_i)^{r-h}$. For $h<k$ the class is the
+Schur polynomial of shape $((r-k)^h)$. Both evaluate on $J$ to
+$(\prod_{j\in J}\lambda_j)^{-h}$. In the second case subtract $r$
+from the first $h$ exponents of the numerator alternant and move
+these rows to the bottom. The sign is
+$(-1)^{h(k-1)+h(k-h)}=1$. This gives exactly the translated
+logarithm in \cite[Lemma 4]{L}.
+
+\paragraph{Separation and transfer.}
+Use the additional bulk $\varepsilon a\widetilde h$, with
+$\widetilde h$ a generic linear combination of the elementary
+symmetric polynomials of degrees two through $k$ in $p$.
+For $k=1$ take zero. In the absolute convergence argument each
+homogeneous term can be scaled separately by its total degree.
+The base dimension bound still supplies at least one power of
+$\varepsilon$ for each additional vertical mark, irrespective of
+its fiber degree, by forgetting these marks on the base.
+Thus the new bulk leaves the leading product unchanged.
+
+Write $U_J=r\sum_{j\in J}\lambda_j$ and
+$h_J=\widetilde h(\lambda_j:j\in J)$. Within each equal-$U_J$
+group all $h_J$ are distinct by generic choice and the elementary
+symmetric coordinates. For $x=\varepsilon/z$ the equation for
+variation in $a$ has limiting coefficient $-x h_J$ on this line.
+Hence the limiting solution of \cite[\S3.3]{L} acquires the scalar
+$\exp(-x a h_J)$. The other equations and the compact convergence
+with one $x$-derivative are unchanged. In particular the compression
+of the first-order Euler term to each equal-sum group is the direct
+sum of the translated base Euler operators shifted by $a h_J$.
+This uses vanishing of the compressed fiber grading
+\cite[Lemma 2.4.4]{GGI}. Generic base data and small $a$ separate
+all the shifted heights. The uniform growth argument of
+\cite[\S3.3]{L} now applies with these gaps. It requires only
+finitely many groups, a bounded diagonalization after first-order
+separation, and the uniform $O(1/|x|)$ remainder, all supplied by
+the same scaled equations. Thus each prefix is the specified sum
+of translated base prefixes in the fiber blocks.
+
+Finally the window of $r$ consecutive indices gives the partitions
+of the $k$ by $r-k$ rectangle after a common determinant twist.
+The relative Kapranov blocks and the selection by right mutations
+of \cite[\S3.3]{L} work in every rectangle. They realize those
+prefixes by a full collection. Semiorthogonality and normalization
+then identify the individual classes up to signs.
+\end{proof}
+
+\begin{corollary}
+For any complex symplectic partial flag, Gamma Conjecture II on the
+maximal quotient given by its largest dimension suffices. In
+particular it holds for the 32 flag types in rank six containing
+dimension six.
+\end{corollary}
+\begin{proof}
+Insert dimensions in decreasing order by Lemma~\ref{lem:transfer}.
+For the second assertion apply Theorem~\ref{th:lg} and choose any
+subset of $\{1,2,3,4,5\}$.
+\end{proof}
+The comparison in this note supplies no new maximal quotient in
+rank six of dimensions three, four or five.
+
+\begin{thebibliography}{9}
+\bibitem{BM} A.~S. Buch and L.~C. Mihalcea, \emph{Curve neighborhoods of Schubert varieties}, \arx{1303.6013v1}.
+\bibitem{CV} G. Cotti and A. Varchenko, \emph{On the Satake correspondence for the equivariant quantum differential equations and $q$KZ difference equations of Grassmannians}, \arx{2409.09657v1}.
+\bibitem{GGI} S. Galkin, V. Golyshev and H. Iritani, \emph{Gamma classes and quantum cohomology of Fano manifolds: Gamma conjectures}, \arx{1404.6407v4}.
+\bibitem{LLYZ} C. Li, Z. Liu, T.~Y. Yu and C. Zhang, \emph{Convergence and semisimplicity of big quantum cohomology of flag varieties}, \arx{2610.28418v1}.
+\bibitem{L} C.~D. Long, \href{https://hexagonmath.org/abs/2612.02741}{\emph{Gamma Conjecture II for symplectic flags of ranks four and five}}, Hexagon \texttt{2612.02741v1} (2026), submitted manuscript.
+\bibitem{SVK} A. Samokhin and W. van der Kallen, \emph{Highest weight category structures on $\operatorname{rep}(B)$ and full exceptional collections on generalized flag varieties over $\mathbb Z$}, \arx{2407.13653v5}.
+\end{thebibliography}
+\end{document}

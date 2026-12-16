@@ -7,7 +7,7 @@
 \setlength{\emergencystretch}{2em}
 \raggedbottom
 \hypersetup{pdftitle={Gamma Conjecture II for symplectic flags of rank six},
-pdfauthor={Research notes on Gamma Conjecture II}}
+pdfauthor={Christopher D. Long}}
 \newtheorem{theorem}{Theorem}
 \newtheorem{proposition}[theorem]{Proposition}
 \newtheorem{lemma}[theorem]{Lemma}
@@ -20,79 +20,627 @@ pdfauthor={Research notes on Gamma Conjecture II}}
 \newcommand{\Ch}{\operatorname{Ch}}
 \newcommand{\im}{\operatorname{Im}}
 \title{Gamma Conjecture II for symplectic flags of rank six}
-\author{Research notes on Gamma Conjecture II}
+\author{Christopher D. Long}
 \date{16 December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-We give a computer-assisted argument for all 63 nonempty types of
-complex symplectic flags in rank six. On the four intermediate
-maximal quotients a sector of opening $2\pi/r$, where $r$ is the
-Fano index, reduces 641 exterior columns to 71 outgoing solutions.
-A rotation argument allows odd index and a cluster at the origin.
-We compare the resulting classes with explicit mutations of a full
-exceptional collection. We also give the Lagrangian calculation
-and a transfer argument for inserting a subspace of arbitrary
-dimension into the smallest retained space.
+We give a computer-assisted proof of Gamma Conjecture II for all
+63 nonempty types of symplectic partial flags in rank six. In
+arbitrary rank we reduce the conjecture for a flag to the
+symplectic Grassmannian of its largest subspace. The proof compares
+asymptotic filtrations for relative Grassmannians, including fibers
+with repeated Euler values. On the four intermediate maximal
+quotients in rank six, rotation reduces 641 nonzero columns to
+71 outgoing solutions. We give integer certificates identifying
+the resulting classes with mutations of full exceptional collections.
+Together with earlier results and three small computations this
+gives the conjecture for symplectic flags of rank at most six.
 \end{abstract}
-\noindent\emph{AI-generated working draft. The argument uses the
-integrality and comparison results of the submitted manuscript
-\cite{L}. It awaits independent mathematical review.}
 
-\section{Statement and inputs}\label{inputs}
-For a nonempty subset $D\subseteq\{1,\dots,6\}$ let $X_D$ parametrize
-nested isotropic subspaces of dimensions $D$ in a complex symplectic
-vector space of dimension twelve. Put $\IG(k,12)=X_{\{k\}}$, so
-$\IG(6,12)=\LG(6,12)$.
+\section{Results and method}\label{inputs}
+Let $X_D^{(n)}$ be the variety of isotropic flags of dimensions
+$D\subseteq\{1,\dots,n\}$ in a complex symplectic vector space of
+dimension $2n$. Write $\IG(k,2n)=X_{\{k\}}^{(n)}$, including
+$\LG(n,2n)$ for $k=n$. We study the following two assertions.
+
 \begin{theorem}\label{main}
-Gamma Conjecture II of \cite[Conjecture 4.6.1]{GGI} holds on every
-$X_D$. At a tame marking of the connected large-radius germ the
-asymptotic classes, in decreasing height for any admissible lifted
-phase, are $\widehat\Gamma(TX_D)\Ch(E_i)$ for a full exceptional
-collection $(E_i)$ in $D^b(\mathrm{Coh}\,X_D)$.
+For every nonempty $D\subseteq\{1,\dots,6\}$, Gamma Conjecture II
+of Galkin, Golyshev and Iritani \cite[Conjecture 4.6.1]{GGI} holds
+on $X=X_D^{(6)}$. At a tame point of the connected large-radius
+big quantum germ, with lifted divisor logarithms and an admissible
+phase, the ordered asymptotic classes are
+$\widehat\Gamma(TX)\Ch(E_i)$ for a full exceptional collection
+$(E_i)$ in $D^b(\mathrm{Coh}\,X)$.
 \end{theorem}
 
-We use the conventions of \cite[\S2]{L}. A tame marking has simple
-Euler spectrum, and height at phase $\phi$ is
-$\im(e^{-i\phi}u)$ for an Euler value $u$. Admissibility requires
-distinct heights. A normalized index is the class $v$ in the
-calibration with initial vector
-\[
- g_v=(2\pi)^{-f/2}\widehat\Gamma(TX)\Ch(v),\qquad
- \Ch(v)=\sum_j(2\pi i)^j\operatorname{ch}_j(v)
-\]
-in complex dimension $f$. Normalized eigenvectors admit a sign
-choice, which can be changed by a shift. The Poincar\'e pairing of
-half-turned solutions is the Euler form $\chi$ on the indices
-\cite[Lemma 3.4.6]{GGI}. In height order they are
-semiorthonormal, meaning that their Euler matrix is upper
-unitriangular. A signed adjacent move acts up to signs by
-\begin{equation}\label{move}
-    (v,w)\longmapsto(w,v-\chi(v,w)w)
-\end{equation}
-or its inverse. Such moves are realized by mutations on objects.
-They preserve the existence of the desired collection in both
-directions. It suffices to work at one tame marking by
-\cite[\S2.6 and Remark 4.6.3]{GGI} and \cite[\S2]{L}.
+\begin{theorem}\label{transfer}
+Let $Y=X_D^{(n)}$ in arbitrary rank, let $r=\min D$ and let $V$
+be its tautological $r$-bundle. If Gamma Conjecture II holds for
+$Y$, it holds for $\Gr_Y(k,V)=X_{D\cup\{k\}}^{(n)}$ for every
+$0<k<r$. In particular the conjecture for $\IG(\max D,2n)$
+suffices for $X_D^{(n)}$.
+\end{theorem}
 
-Two inputs from \cite{L} are important here. Its Corollary~5
-applies in arbitrary symplectic rank and gives integrality of
-normalized indices by projective refinements. The argument uses
-the convergent generically semisimple germs of
-\cite[Theorem 1.2]{LLYZ}. Its Lemma~6 identifies the outgoing
-section at a simple nonzero value with the corresponding index at
-nearby tame markings, provided that its ray avoids all other
-values. Indeed the local power series at a simple pole varies
-continuously, as does the outgoing integral by uniform polynomial
-growth at infinity. Discreteness of the integral indices then gives
-local constancy after choosing the sign. The proof applies equally
-here and does not require a section starting at a multiple value.
+\begin{corollary}\label{low}
+Gamma Conjecture II holds for every symplectic partial flag in
+ranks one through six.
+\end{corollary}
+
+\paragraph{The reduction.}
+To apply Theorem~\ref{transfer}, insert the other dimensions in
+decreasing order. The theorem concerns the passage from a base to
+a flag over it. The hard remaining problem in general is to
+construct the collections on the maximal quotients themselves.
+The projective refinement of $\IG(k,2n)$ to flags of dimensions
+$1,\dots,k$ gives $k!$ twisted copies of the base list
+\cite[Theorem 2]{C}. A mutation of the refined collection can mix
+the copies. We do not cancel them. We compare ordered classes
+directly on each maximal quotient, checking every column of a
+word in adjacent mutations.
+
+The case $k=3$, $r=6$ illustrates the extra issue for the relative
+comparison. In the fiber $\Gr(3,6)$ consider the two triples of
+sixth roots of unity cut out by $x^3=1$ and $x^3=-1$. Both have
+sum and second elementary symmetric function zero. The third
+elementary symmetric function takes the values $1$ and $-1$.
+Thus the parameter used to separate pairs in \cite[\S3]{L} no
+longer suffices. We use higher elementary symmetric functions and
+a dimension estimate for lifts of every degree.
+
+\paragraph{Previous work.}
+Gamma Conjecture II for projective spaces and ordinary
+Grassmannians is due to Galkin, Golyshev and Iritani
+\cite[Theorems 1.3.1--1.3.2]{GGI}. Chow proves Gamma Conjecture I
+for flag varieties \cite[Theorem 1.3]{Chow}. For a different approach
+to Gamma II via global Gamma-I see Hu, Ke, Li and Su
+\cite[Theorems 1.1 and 1.4]{HKLS}. On the categorical side
+Kuznetsov and Polishchuk construct exceptional collections of
+the expected length \cite[Theorem 1.2]{KP}. Guseva and Novikov
+prove fullness and the vector bundle property in the symplectic
+case \cite[Theorem 1.2]{GN}. The collections used below are those
+of Samokhin and van der Kallen \cite[Theorem 14.5]{SVK}.
+We do not assume transitivity on full exceptional collections.
+
+The earlier manuscripts \cite[Theorems 1--2]{C} and
+\cite[Theorem 1]{L} treat consecutive dimensions starting at
+one in all ranks and every flag in ranks four and five,
+respectively. We use the ordinary comparison of \cite[\S\S2--4]{L}
+and give the arguments needed for arbitrary subspace insertions,
+sector rotation and the new finite calculations. Theorem~\ref{main}
+does not require the lists computed in ranks four and five.
+Corollary~\ref{low} uses that result for those two ranks.
+
+\paragraph{Normalization.}
+For a variety $X$ of complex dimension $f$, put
+$\mu|_{H^{2j}}=j-f/2$, $A=E\star$ for the Euler field, and
+$R=c_1(X)\cup$. The modified character is
+$\Ch(v)=\sum_j(2\pi i)^j\operatorname{ch}_j(v)$, and
+$\widehat\Gamma$ is the product of $\Gamma(1+\alpha)$ over
+Chern roots. Use $t=1/z$. The calibrated solution of index
+$v\in K_0(X)_{\mathbb C}$ is
+\begin{equation}\label{cal}
+ s_v(t)=S(q,\tau,1/t)t^\mu e^{-R\log t-L}g_v,\qquad
+ g_v=(2\pi)^{-f/2}\widehat\Gamma(TX)\Ch(v),
+\end{equation}
+where $L$ here denotes cup product by the sum of fundamental
+divisors times their lifted Novikov logarithms. The remaining bulk
+is $\tau$. We use the large-radius normalization of
+\cite[\S2]{L}. In particular $S e^{-tL}$ solves the parameter
+equations with matrices $-t(h\star)$ in flat directions $h$ and
+has log-free constant term $I$ at zero Novikov variables and zero
+bulk. The cellular decomposition identifies the complexified
+Grothendieck group with cohomology. In the conventions of
+\cite[Definition 2.9 and Proposition 2.10]{IInt} and
+\cite[Proposition 2.3.1, Lemma 3.4.6 and \S4.5]{GGI},
+\[
+ s_v'=(-A+\mu/t)s_v,\qquad
+ (s_v(e^{\pi i}t),s_w(t))_X=\chi(v,w),
+\]
+where $(\ ,\ )_X$ is the Poincar\'e form.
+
+At a tame point $A$ has distinct eigenvalues $u$. An admissible
+phase $\phi$ gives distinct heights $\im(e^{-i\phi}u)$, ordered
+decreasingly. On the lifted inverse ray $\arg t=\theta$ with
+$\phi=-\theta-\pi/2$ these are $\operatorname{Re}(e^{i\theta}u)$.
+The normalized asymptotic indices have upper unitriangular Euler
+matrix \cite[Propositions 2.5.1 and 2.6.4]{GGI}. We call such a
+list semiorthonormal. The indices are unique up to signs given
+their successive spans, called prefixes. Indeed in each new span
+the left orthogonal to the previous span is a line, and the
+diagonal entry one fixes its generator up to sign. The elementary
+change at a simple wall is, up to signs,
+\begin{equation}\label{move}
+               (v,w)\longmapsto(w,v-\chi(v,w)w)
+\end{equation}
+or its inverse. These operations lift to mutations and shifts
+of a full collection. Hence one tame marking suffices
+\cite[\S\S4.3--4.5 and Remark 4.6.3]{GGI}.
+
+\paragraph{Specialization.}
+We use large-radius convergence and generic semisimplicity from
+Li, Liu, Yu and Zhang \cite[Theorem 1.2]{LLYZ}. Homogeneity gives
+the small points used below, and tameness is dense by the local
+canonical coordinates on the semisimple locus. The indices are
+integral at tame markings by \cite[Corollary 5]{L}. This ordinary
+statement in arbitrary rank uses successive line refinements to
+obtain integrality. It does not descend objects. We review the
+estimate for this step in Section~\ref{insertion}.
+
+We also use the specialization argument of \cite[Lemma 6]{L}.
+For a simple eigenvalue $u$ separated in height from every other
+value, choose a metric unit eigenvector $\psi_u$ locally. The
+holomorphic outgoing section solves
+$(\lambda-A)y'=-\mu y$, $y(u)=\psi_u$
+\cite[Lemma 2.5.4 and (2.5.6)]{GGI}. The recursion in powers of
+$\lambda-u$ first solves on the complement using the bounded
+inverse of $u-A$ there. At order $j>0$ the line component is minus
+the projection of $\mu$ on the new complementary coefficient,
+divided by $j$, since $\mu$ is skew. The resulting geometric
+bound is locally uniform. The outgoing ray avoids all other poles
+and the system at infinity is uniformly $O(1/|\lambda|)$, so the
+Laplace solution varies continuously by polynomial growth on the
+tail. The inverse calibration varies continuously as well.
+Integrality on the dense tame locus makes this index constant up
+to sign nearby. This argument does not require the other
+eigenvalues to stay distinct.
+
+\section{Insertion of a subspace in arbitrary rank}\label{insertion}
+
+We prove Theorem~\ref{transfer}. We give the comparison in ordinary
+cohomology, indicating precisely where the rank restrictions in
+\cite[Proposition 2]{L} can be removed. The line case also works
+for a gap bundle or the remaining symplectic bundle in a partial
+flag. In each of these cases both $X=\Gr_Y(k,V)$ and
+$\mathbb P_Y(V)$, parametrizing lines in $V$, are homogeneous.
+For formal decomposition in the projective case see
+\cite[Theorem 1.7]{IK}.
+
+\subsection{The vertical asymptotic estimate}
+Write $\pi:X\to Y$, $b=\dim Y$, $c_Y=c_1(Y)$, $c=c_1(V)$,
+$f=k(r-k)$ and $N=\binom{k}{2}$. Use $p_i$ for the roots of the
+dual of the new tautological subbundle $S$ and $H=\sum_i p_i$.
+The relative first Chern class is $rH+kc$. In the ordinary Schur
+lifts $s_\rho(p)$ for the $k$ by $r-k$ rectangle, let $K_Y$
+count base codimension and $K_F$ fiber codimension. Write
+$\mu_Y=K_Y-b/2$, $\mu_F=K_F-f/2$, so
+$\mu_X=\mu_Y+\mu_F$. Let $L$ be a base divisor logarithm.
+Take a small generic inverse angle $\theta$ and put
+\[
+ \alpha_j=\frac{\pi(k-1)+2\pi j}{r},\qquad
+ \lambda_j=e^{i\alpha_j},\qquad
+ W=\{j\in\mathbb Z:|\theta+\alpha_j|<\pi\}.
+\]
+For a $k$-subset $J=(j_1<\cdots<j_k)$ of this interval of $r$
+integers use
+\[
+ E_J=\Sigma_{(-j_a-k+a)_{a=1}^k}S^\vee,\qquad
+ U_J=r\sum_{j\in J}\lambda_j,\qquad
+ L_J=L-i\Big(\sum_{j\in J}\alpha_j\Big)c .
+\]
+A negative last part in a Schur weight means a determinant twist.
+
+Let $F_J(t)$ solve the vertical equation with parameters in the
+cohomology of the base,
+\[
+ t\partial_t F_J=-r(H\star_{t^r})F_J,\qquad
+ F_J\big|_{\rm initial}=t^{-rH}\widehat\Gamma(T_{X/Y})\Ch(E_J),
+\]
+where the initial term specifies the entire logarithmic polynomial
+at order zero. Vertical maps are maps to the fibers in the
+associated Grassmannian bundle, so this is the equivariant fiber
+product specialized to $V$ as in \cite[\S3.1]{L}. Set
+$W_J(t)=(2\pi)^{-f/2}t^{\mu_F}(t^{-kc}F_J(t))$. We need the
+following estimate in the base coefficient algebra, on an open
+sector about the inverse ray, in the form
+\begin{equation}\label{vertical}
+ e^{U_Jt}W_J(t)=
+   \exp\Big(i\sum_{j\in J}\alpha_j c\Big)
+                \big(\psi_J+O(|t|^{-1})\big).
+\end{equation}
+The vectors $\psi_J$ are orthonormal, on the lines whose fiber
+characters are evaluation at the indicated $k$-subsets.
+
+Here are details of the uniformity in \eqref{vertical}. We use
+the projective estimate of \cite[Lemma 3]{L}, also used in
+\cite[Proposition 4]{C}. Compare the integral representations and
+equivariant Gamma normalization of \cite[\S4]{TV}. With roots $u_i$
+of $V$, $d=r-1$, let $P(T)=\sum_{a=0}^d P_a(T)p^a$ be the
+projective solution for the structure sheaf, before removing $T^c$,
+with $p=c_1(\mathcal O(1))$. The relation
+$\prod_i(p+u_i)=T^r$ in the projective quantum product and the
+divisor equation give the projective pushforward
+\[
+ \frac1{2\pi i}\int_{\operatorname{Re}s=1/2}
+                 T^{-rs}\prod_{i=1}^r\Gamma(s+u_i)\,ds .
+\]
+Indeed, for $D=-T\partial_T/r$, a contour shift gives
+$\prod_i(D+u_i)g=T^r g$ for this integral $g$. The residues near
+$s=0$ give the pushforward of
+$T^{-rp}\prod_i\Gamma(1+p+u_i)$ by interpolation at $-u_i$.
+The first $d$ derivatives by $D$, together with $g$, recover
+$P$ triangularly since the powers through $d$ are classical.
+These assertions can first be checked at distinct small roots,
+then by Taylor expansion in the roots on fixed contours.
+
+On the positive axis Mellin convolution after removing $T^c$
+has phase $\sum_i y_i$ on $y_i>0$, $\prod_i y_i=1$, with
+amplitude $\prod_i y_i^{u_i}$ in logarithmic volume. The minimum
+at $y_i=1$ has Hessian determinant $r$ in the first $d$ logarithms.
+Laplace expansion and triangular inversion give
+\[
+ (2\pi)^{-d/2}T^{a-d/2-c}e^{rT}P_a(T)
+          =r^{-1/2}+O(|T|^{-1}).
+\]
+The estimates for $D^a g$ are uniform for small complex roots
+after extracting $T^c$ because of exponential growth of the
+phase in logarithmic coordinates. Cauchy estimates therefore
+give the same bound on the finitely many coefficients used here.
+
+For the continuation, the cyclic leading matrix of the normalized
+projective equation is diagonalized by Fourier transformation.
+The coefficient of $1/T$ before that transformation is
+$\operatorname{diag}(a-d/2-c)+rc\,e_d e_d^{\mathsf T}$.
+Its Fourier diagonal is zero. Conjugating by $I+K/T$ removes
+the off-diagonal entries since the leading eigenvalues are
+distinct. After centering by $e^{rT}$ the system is
+$v'=(B+R(T))v$, where $B$ has entries $r(1-\zeta)$ for
+$\zeta^r=1$ on the diagonal and $R(T)=O(T^{-2})$.
+For $|\eta|<\pi/r$ all nonzero entries of $e^{i\eta}B$ have
+positive real part. With $v_0$ the limit in the zero line, solve
+\[
+ v(T)=v_0-\int_T^{T+e^{i\eta}\infty}
+               e^{B(T-w)}R(w)v(w)\,dw .
+\]
+On $|\arg T-\eta|\le\pi-\delta$ the kernel is bounded and the
+integral of $\|R\|$ along that ray is $O_\delta(|T|^{-1})$.
+The successive integrals have the corresponding factorial bound.
+For $\eta=0$ uniqueness on the positive axis gives the original
+solution. That solution already has limit $v_0$ on the $\eta$ ray,
+so uniqueness identifies the continuations on overlaps. This
+proves the estimate on closed subsectors of
+$|\arg T|<\pi+\pi/r$, also over the finite coefficient algebra.
+
+Now put $T_j=\lambda_j t$ with logarithm $\log t+i\alpha_j$.
+With $\Delta(p)=\prod_{i<j}(p_i-p_j)$, equivariant Satake
+\cite[(7.19), Proposition 7.14 and Theorem 7.16]{CV} gives
+\[
+ F_J(t)=(2\pi i)^{-N}
+           \frac{\det(P(T_{j_a})(p_i))_{i,a=1}^k}{\Delta(p)} .
+\]
+Use projective representatives of degree below $r$. The sign in
+the quantum parameter is $T_j^r=(-1)^{k-1}t^r$. Passing from
+tautological to dual roots negates both divisor operators.
+To check the constant, put $y_i=e^{2\pi i p_i}$. The Schur
+character is $\det(y_i^{-j_a})/\Delta(y)$, and
+\[
+ \frac{\Delta(y)e^{-\pi i(k-1)H}}{(2\pi i)^N\Delta(p)}
+      =\prod_{i<j}\frac{\sin\pi(p_i-p_j)}{\pi(p_i-p_j)}
+      =\Big(\prod_{i,j}\Gamma(1+p_i-p_j)\Big)^{-1}.
+\]
+This is exactly the relative tangent correction. The alternant
+lowers degree by $N$ and $kd-f=2N$. The projective estimates
+therefore give \eqref{vertical} with $\psi_J$ equal to $i^{-N}$
+times the Satake image of the wedge of
+$r^{-1/2}\sum_{a=0}^d e^{i\alpha_j(d/2-a)}p^a$.
+The pairing sign $(-1)^N$ cancels the square of $i^{-N}$.
+The first $k$ power sums act on these lines by their values
+on the subset by \cite[Remark 6.2.6]{GGI}. They separate the
+subsets by Newton identities. All multiplications preserve
+these lines, and evaluating the alternant on a subset annihilates
+the other wedges by geometric summation. Evaluating the unit
+then identifies the characters even when $U_J$ repeats.
+
+\subsection{The leading product on the base}\label{horizontal}
+Set the vertical Novikov variable to one with logarithm zero.
+For the scaling below, $Q$ has logarithm $L$, $\tau_d$
+has base codimension $d$ and $\widetilde h$ is a generic linear
+combination of the elementary symmetric polynomials in $p$ of
+degrees two through $k$ (zero if $k=1$). Put
+\begin{equation}\label{scale}
+ q_h=\varepsilon^{c_Y} Q,\qquad
+ \tau_X=\sum_d\varepsilon^{1-d}\pi^*\tau_d+
+                       \varepsilon a\widetilde h,\qquad
+ D=\varepsilon^{K_Y}.
+\end{equation}
+The first expression multiplies the monomial of base degree
+$\beta$ by $\varepsilon^{c_Y\cdot\beta}$. Transport the product
+by $D$, that is, use $D(D^{-1}{-}\star D^{-1}{-})$.
+Its limit at zero is a direct sum indexed by $J$ of the base
+products at $(L_J,\tau)$, with the fiber action by the characters
+in \eqref{vertical}. We prove this assertion, extending
+\cite[Lemma 4]{L}.
+
+For two inputs of base codimensions $d_1,d_2$, output of base
+codimension $o$, $l$ additional base marks of codimensions $d'_i$
+and $m$ additional vertical marks, the exponent of $\varepsilon$
+is
+\[
+   c_Y\cdot\beta+l-\sum d'_i+o-d_1-d_2+m.
+\]
+The base insertions factor through the projection of stable maps
+to $\overline M_{0,3+l}(Y,\beta)$ forgetting the vertical marks.
+Their degree including the dual output is at least
+$d_1+d_2+\sum d'_i+b-o$, since inversion of the Schur pairing
+only adds base degree to its leading fiber dual. Convexity gives
+dimension $b+c_Y\cdot\beta+l$ and the expected boundary dimensions
+\cite[Theorems 2--3]{FP}. Thus the exponent is at least $m$.
+This bound is independent of the degrees occurring in
+$\widetilde h$. For convergence, first set $\varepsilon=1$ and
+scale by a fixed small $\rho>0$, multiplying curve monomials
+by $\rho^{c_1(X)\cdot\alpha}$ and each bulk component of total
+codimension $d'$ by $\rho^{1-d'}$. This puts the vertical variable
+and sufficiently small $Q,\tau,a$ in the convergence domain
+of \cite[Theorem 1.2]{LLYZ}. The dimension equation gives a fixed
+overall power of $\rho$ for each input and output. The resulting
+absolute majorant therefore works also before this scaling and
+uniformly for $|\varepsilon|\le1$. For $\varepsilon\ne0$ the same
+argument permits small independent perturbations, scaling each
+extra insertion by its base degree. These charts connect to
+large radius by the grading and variation of the bulk.
+
+In exponent zero only the fiber dual contributes. For a pure
+fiber input, forgetting its mark on the base excludes equality by
+one dimension if $\beta\ne0$ or $l>0$. The remaining product is
+ordinary fiber quantum multiplication extended by the base
+coefficients. By associativity it remains to multiply two base
+classes. For $\beta=0$ the fiber unit axiom gives the classical
+base contribution. For $\beta\ne0$ we have a single fiber
+condition, at the output. Its pushforward is a scalar on each
+component of the base moduli space since its codimension equals
+the relative dimension $f+c_1(T_{X/Y})\cdot\alpha$. Compute it over
+a general smooth marked map $g:\mathbb P^1\to Y$ there.
+
+The splitting of $g^*V$ is balanced. To see this, restrict to
+a dense open of constant splitting type and lift by a highest
+degree line to $\mathbb P_Y(V)$. For the resulting fixed degree,
+the Hom schemes of source and target of the projection are smooth
+by global generation of the tangent bundles. Generic smoothness
+in characteristic zero gives a surjective differential over
+general $g$ on dominating components, and other components miss
+$g$. If the splitting degrees are $a_1\ge\cdots\ge a_r$, the
+tangent sequence gives
+$H^1(\bigoplus_{j>1}\mathcal O(a_j-a_1))=0$.
+After twisting, the splitting is
+$\mathcal O(1)^h\oplus\mathcal O^{r-h}$, with
+$0\le h<r$ and $h\equiv c\cdot\beta\bmod r$.
+
+Put $s=\min(k,h)$ and $t_0=\max(k,h)$. The degree of a rank $k$
+subbundle after twisting has the form $s-e$ with $e\ge0$, by
+the splitting of the exterior power. The relative dimension is
+\[
+             f+kh-r(s-e)=f-s(r-t_0)+re .
+\]
+For $e=0$ and $h\ge k$, the subbundle is a constant $k$-plane
+in the high summands after untwisting by $\mathcal O(1)$. For
+$h<k$ it contains the high summands and has constant quotient
+in the trivial part. Indeed at least $s$ summands have degree
+one and their images lie in the high part. In both cases the
+relative tangent summands have degrees at least $-1$.
+Thus evaluation at the marked point identifies the smooth lifts
+with the stated Grassmannian, with multiplicity one. Three marks
+rigidify the source.
+
+For $e>0$ we can discard relative dimension greater than $f$
+immediately. Otherwise $re\le s(r-t_0)$, hence $e<s$ and
+$e<r-t_0$. At least $s-e$ summands of the subbundle must have
+degree one. Its value meets the fixed high space in dimension
+at least $s-e$. This Schubert condition has codimension
+$(s-e)(r-t_0-e)$, as follows by choosing an $(s-e)$-plane in
+the high space and then a $k$-plane containing it. The difference
+\[
+ (s-e)(r-t_0-e)-\big(s(r-t_0)-re\big)=e(t_0-s+e)>0
+\]
+shows that evaluation has smaller image dimension than the
+relative cycle. Boundary strata have strictly smaller dimension
+over the general base map by \cite[Theorem 3]{FP}. Thus only the
+highest lifts have nonzero pushforward.
+
+Their class is $(\prod p_i)^{r-h}$ for $h\ge k$, the top Chern
+class for inclusion in the high space. For $h<k$ it is the
+Schur polynomial of shape $((r-k)^h)$, the top Chern class for
+the fixed high space to map to zero in the quotient.
+At the character $J$ both give $(\prod_{j\in J}\lambda_j)^{-h}$.
+In the second case subtract $r$ from the first $h$ numerator
+exponents in the Schur alternant and move those rows to the
+bottom. The sign is $(-1)^{h(k-1)+h(k-h)}=1$. As the product of
+the $k$ roots has $r$th power one, this gives precisely the
+change of base monomial from $L$ to $L_J$. This proves the
+assertion about the leading product.
+
+\subsection{Recovering the ordered filtration}\label{recover}
+\begin{proof}[Proof of Theorem~\ref{transfer}]
+The comparison now follows the growth argument of \cite[\S3.3]{L}.
+We include the estimates because convergence on compact sets does
+not by itself give an asymptotic filtration.
+
+\paragraph{Growth cuts and whole groups.}
+For a real cut $a_0$ in a height gap on $t=e^{i\theta}s$, use
+the subspace of solutions $O(e^{-a_0 s})$. Its dimension is the
+number of heights above the cut with multiplicity, even for a
+nondiagonalizable constant matrix. In fact multiply the equation
+by the centering factor $e^{a_0s}$ and split into stable and
+unstable spectral subspaces. Prescribe the stable projection at
+$s_0$, integrating its equation forward and the other equation
+backward from infinity. The propagators have bounds
+$C e^{-\gamma |s-w|}$ in the corresponding directions locally
+uniformly in a strict gap. The term involving the grading is
+$O(1/s_0)$, so the integral operator is a contraction on bounded
+functions for $s_0$ large. This gives the dimension and holomorphic
+dependence of the space in fixed-time data. Moving the cut within
+the gap preserves it by inclusion and dimension. Short parameter
+transport costs at most $\exp(Cs\,\mathrm{length})$ by the flat
+equations. Using a margin within the gap in both directions
+therefore gives local constancy in index coordinates. At tame
+points these spaces are exactly the prefixes by
+\cite[Proposition 2.5.1]{GGI}.
+
+Group the $J$ with equal $U_J$ and separate distinct groups
+by the generic ray. First take zero bulk and
+$q_h=\delta^{c_Y}$ for small positive $\delta$. At $\delta=0$
+the Euler operator is triangular in base degree with the fiber
+Euler operator on the diagonal. Whole-group cuts thus persist.
+At fixed $t$ the calibration is polynomial in $\log\delta$ with
+analytic coefficients. Indeed the radial divisor equation has
+nilpotent residue $-t c_Y\cup$, and the log-free matrix at the
+boundary is the vertical calibration by the vertical divisor
+equation. A base divisor added to $H$ when choosing a fundamental
+divisor acts by cup product in the vertical theory, so cancels
+with its classical logarithm. Applying a holomorphic annihilator
+of a growth space to each index in its constant interior prefix
+gives zero for all $\delta>0$ small. Successive lowest Taylor
+orders force every logarithmic coefficient to vanish separately.
+Hence the log-free specialization lies in the boundary growth space.
+
+For $E_J\otimes\pi^*v$ this specialization is
+\[
+ (2\pi)^{-b/2} t^{\mu_Y}
+ \left(e^{-c_Y\log t}\widehat\Gamma(TY)\Ch(v)W_J(t)\right)
+\]
+by \eqref{cal} and homogeneity. The base grading acts on all the
+coefficients of $W_J$. By \eqref{vertical} the copies above the cut
+belong to the boundary growth space. They fill it by dimension,
+using the relative basis proved below. The log-free calibration
+is invertible, so these copies also span the interior prefix.
+The gap remains open along the path to \eqref{scale} for small
+$\varepsilon$, first varying the base logarithms on a compact
+path, then the scaled bulk, by Section~\ref{horizontal}.
+
+\paragraph{The first-order separation.}
+Write $h_J=\widetilde h(\lambda_j:j\in J)$. The elementary
+symmetric coordinates determine the subset, so within each
+equal-sum group the $h_J$ are distinct for a generic choice.
+For $k=1$ the groups already have one subset each. Put
+$x=\varepsilon t$. For $U_J=U$, the centered columns satisfy
+\begin{equation}\label{compact}
+ Z_\varepsilon(x):=
+ e^{Ux/\varepsilon}\varepsilon^{\mu_Y}
+ s^X_{E_J\otimes\pi^*v}(x/\varepsilon)
+ \longrightarrow
+ e^{-x a h_J}s^Y_v(L_J,\tau,x)\otimes\psi_J
+\end{equation}
+locally uniformly on a sector about the ray away from zero.
+
+To see this, start at zero bulk and vary $Q$ by $u^{c_Y}$.
+The equation for $u\partial_u$ has coefficient $-x$ times
+transported multiplication by $c_Y$ and residue
+$R_0=-x c_Y\cup$ independent of $\varepsilon$. After factoring
+$u^{R_0}$ on the right the analytic matrix normalized at zero
+converges to that of the limiting equation. Indeed the order $l>0$
+recursion inverts $l-\operatorname{ad}R_0$ with norm at most
+$C/l$ by nilpotence on compact $x$ sets. With positive coefficients
+bounded in norm by $M R^{-l}$, the scalar majorant solves
+$u f'=CMu f/(R-u)$, $f(0)=1$. The remaining compact transport is
+continuous. The initial column before the normalized transport is
+\[
+ (2\pi)^{-b/2}x^{\mu_Y}
+ \left(e^{-c_Y\log x-L}\widehat\Gamma(TY)\Ch(v)
+                       e^{Ut}W_J(t)\right).
+\]
+Here $\log t+\log\varepsilon=\log x$. Formula \eqref{vertical}
+changes $L$ to $L_J$ inside the grading. Both the radial and the
+base bulk equations limit to the translated base equations by
+the leading product. Finally varying $a$ gives coefficient $-x$
+times transported multiplication by $\widetilde h$, hence the
+scalar shift in \eqref{compact}. Holomorphy gives convergence
+after one $x$ derivative as well.
+
+The Euler field and the leading product give
+$D A_X D^{-1}=1\otimes A_F+\varepsilon A_1+O(\varepsilon^2)$,
+with $A_F$ the ordinary fiber Euler operator. In
+\[
+ Z_\varepsilon'=\left(
+ -\frac{D A_X D^{-1}-U}{\varepsilon}+\frac{\mu_X}{x}\right)
+ Z_\varepsilon
+\]
+project onto the whole $U$-eigenspace of $1\otimes A_F$ before
+taking the limit. The pole drops out. The compression of $\mu_F$
+vanishes by \cite[Lemma 2.4.4]{GGI}, including on a multiple
+eigenspace. The limiting columns in \eqref{compact} span that
+space, so the compression of $A_1$ there is
+\[
+                 \bigoplus_{J:U_J=U}
+                 \big(A_Y(L_J,\tau)+a h_J I\big).
+\]
+Choose small base data tame at the finitely many translates by
+density. Generic ray and small generic $a$ separate the shifted
+heights. The eigenvalues are simple for small $\varepsilon>0$.
+Indeed take analytic spectral projections onto the whole groups,
+subtract each group scalar, divide by $\varepsilon$ and use
+simplicity at zero. This gives diagonalizers with uniformly
+bounded inverses converging to eigenbases for the displayed sums.
+
+\paragraph{Uniformity on the tail.}
+Within a group subtract the earlier whole groups, already known
+to be in the prefix. The remaining index subspace in that group
+is constant for small positive $\varepsilon$ by the growth-cut
+argument. On $x=e^{i\theta}s$, use the preceding diagonalization
+of the constant part of the centered equation. The remaining
+coefficient is $O(1/s)$ uniformly. Pick a cut $c_0$ in the real
+parts of the exponents, with earlier entries at most
+$c_0-3\gamma$ and later ones at least $c_0+3\gamma$ for some
+$\gamma>0$. Gaps to external groups grow like $1/\varepsilon$.
+Let $P,Q$ here denote the norms of the earlier and later components.
+On a uniform tail the cone $Q\ge P$ is forward invariant. At its
+boundary the derivative of $Q^2-P^2$ is positive on nonzero
+solutions, since the constant part contributes at least
+$6\gamma(Q^2+P^2)$ there and the error is $O((P^2+Q^2)/s)$.
+In the cone $Q'\ge(c_0+2\gamma)Q$. Consequently prefix solutions
+satisfy $Q\le P$ on that tail. This inequality passes at each fixed
+$s$ to \eqref{compact}, where the external components vanish.
+In the limiting system it gives $P'\le(c_0-2\gamma)P$ on a
+possibly later tail. Thus the limiting index lies in the indicated
+direct sum of base prefixes, ordered with the scalar shifts.
+The dimensions agree, proving equality.
+
+\paragraph{Objects and integral classes.}
+For $m=\max W$, adding $m$ to the Schur weights produces the
+partitions $(m-j_a-k+a)_a$ in the $k$ by $r-k$ rectangle once
+each. The $E_J$ in increasing partition size thus restrict to
+Kapranov's collection with a common determinant twist
+\cite[Theorem 3.4]{Kap}, in the form \cite[Theorem 3.1]{KS}.
+The functors $E_J\otimes\pi^*(-)$ are fully faithful and their
+images semiorthogonal by fiberwise computation of the derived
+pushforwards of $E_J^\vee\otimes E_{J'}$. They have both adjoints
+by smooth proper duality. For an object in the common right
+orthogonal, the pushforwards against all $E_J^\vee$ vanish. By
+base change each derived fiber is zero by fullness on the fiber.
+This proves fullness and in particular the asserted direct sum
+of index spaces.
+
+Use in each block a base collection for the translated marking.
+To obtain the new total order select each next desired entry
+from the remaining list by right-mutating the entries before it
+through it. By \eqref{move} the selected entry is unchanged and
+each unselected class still agrees up to sign with its initial
+class modulo the selected span. Thus every prefix has exactly
+the required span even for interleaved blocks. Semiorthonormality
+identifies the normalized indices up to sign. This proves the
+transfer. Repeated insertion proves the last assertion.
+\end{proof}
+
+For clarity, the integrality implication in the projective case
+of \cite[Proposition 2 and Corollary 5]{L} uses the same estimates
+without assuming realization on the base. The translated base
+indices are already semiorthonormal over $\mathbb C$. The block
+argument and selection on classes therefore still determine the
+total indices. If the latter are integral, invert the selection
+by integral mutations. The window for lines contains $j=0$,
+so $R\pi_*$ on the untwisted copy gives integral base indices.
+Build a complete flag from a point by lines in the symplectic
+tail, then use line refinements of any partial flag and this
+downward argument. An integral semiorthonormal list of full
+length is a lattice basis by determinants. This proves the
+ordinary integrality used in Section~\ref{inputs} without using
+any cancellation assertion about mutations of objects.
 
 \section{A sector of outgoing solutions}\label{sector}
-At $q=1$ with zero logarithm write $H=c_1(\det U^\vee)$ for the
-Pl\"ucker class of the tautological subbundle $U$, $r=13-k$,
+On $\IG(k,2n)$ with $2\le k\le n$, call the nonzero Euler
+values and their indices exterior. At $q=1$ with zero logarithm write $H=c_1(\det U^\vee)$ for the
+Pl\"ucker class of the tautological subbundle $U$, $r=2n+1-k$,
 $A=rH\star$, $R=rH\cup$, and $\mu|_{H^{2d}}=d-f/2$.
-Put $a=2\pi/r$. By the grading, the nonzero spectrum is invariant
+Put $a=2\pi/r$. Since $A$ raises codimension by one modulo $r$,
+$e^{ia\mu}Ae^{-ia\mu}=e^{ia}A$. Thus the spectrum is invariant
 under rotation through $a$. Assume all its values are simple. Allow
 a multiple value at the origin. Choose a sector with lifted angular
 interval $(c-a/2,c+a/2)$ whose boundaries avoid the nonzero values,
@@ -201,8 +749,20 @@ $k$&$f$&$N$&$r$&$m$&$s$&$10^4c$&$10^4\delta$\\
 \bottomrule
 \end{tabular}
 \end{center}
-The signed Weyl conventions and the quantum Chevalley formula
-\cite[Theorem 8.1]{BM} are as in \cite[\S4]{L}. For $A$ check
+We use the signed Weyl conventions of \cite[\S4]{L}. The
+Schubert basis is indexed by minimal right coset representatives
+$w$ of the signed permutation group modulo
+$S_k\times W(C_{n-k})$, with $n=6$. Thus $N=2^k\binom nk$.
+The Poincar\'e dual is the minimal representative of $-wW_P$,
+where $W_P$ denotes that parabolic subgroup.
+For $i\le k$ allow a sign change at $i$, an exchange of $i,j$
+with $i\le k<j$ with or without changing both signs, or an
+exchange of $i<j\le k$ changing both signs. Act on the right
+and take the minimal representative $v$. The divisor coefficient
+$d$ is two in the last case and one otherwise, by pairing
+$\omega_k$ with the coroot. Add $rd$ to entry $(v,w)$ of $A$
+if $\ell(v)-\ell(w)$ is $1$ or $1-rd$, and to the same entry
+of $R$ only in the first instance \cite[Theorem 8.1]{BM}. For $A$ check
 the multiplicity of zero and the degree of the gcd of the
 characteristic polynomial with its derivative. All other values
 are simple. The kernel has dimension $m$, so $A$ is diagonalizable
@@ -225,9 +785,44 @@ the characters $T_w$ have dual
  \lambda_w=\sum_{s_iw<w}\omega_i,\qquad
  D_i p=\frac{p-e^{-\alpha_i}s_i p}{1-e^{-\alpha_i}}.
 \]
-Here $w_0=-1$. The descent and triangular comparison of
-\cite[\S4.1]{L} apply unchanged. Compute the raw Gamma frame $g_0$
-by the divided differences there, through degree $f$. Let $J$ be
+Here $w_0=-1$, and the rightmost divided operator acts first.
+We recall why the character calculation gives the classes of the
+specified objects. In the negative Borel convention $T_w$ is the
+dual of the Joseph module $P(-w^{-1}\lambda_w)$ by
+\cite[\S2.5, Definitions 3.1--3.2, Lemma 3.3 and Proposition 6.1]{SVK}.
+The displayed formula follows by iterating minimal parabolic
+induction in Euler characteristic. Stabilizer factors in a
+nonminimal word for the weight fix the dominant monomial.
+
+In the complete Weyl enumeration, the pairing of the $T_v$ with
+the modules $Q(e_w)$ of \cite[Theorem 7.6]{SVK} is lower
+unitriangular, where $e_w=w^{-1}\lambda_w$. Thus the $T_v$ form
+a basis after forgetting equivariance. The cone in triangle (25)
+of \cite[\S10]{SVK} is generated, allowing summands and group
+representation factors, by earlier terms. Its derived pairing
+with $Q(e_w)$ for the current and all later indices vanishes by
+the same theorem, so the reference class differs from $T_v$
+by earlier terms. For minimal representatives the characters
+descend, since the Levi simple reflections are left descents of
+$w^{-1}w_0$ and give invariance. A Levi invariant character is a
+virtual homogeneous bundle. Pullback from the quotient is split
+by pushforward of the structure sheaf along the flag fibers.
+By \cite[Theorems 13.1, 14.5 and 14.7]{SVK} its image has basis
+the retained reference classes, with exceptional order the
+reverse enumeration. Expanding each retained $T_v$ in that basis
+therefore restricts the triangular transition to the quotient.
+
+For $g_0$ multiply the weight exponentials by the Gamma factors
+of the tangent weights below and the scalar in \eqref{cal}.
+In degree $\ell(w)$ the ordinary divided difference $\partial_w$
+extracts the $w$-coefficient, by the projective line push-pull
+calculation of \cite[\S4.1]{L}. Each simple operator
+$(1-s_i)/\alpha_i$ removes the corresponding right descent when
+present and gives zero otherwise. Evaluate at signed permutations
+of $(1,\ldots,6)$, regular for all roots. The Taylor expansion of
+$\log\Gamma(1+x)$ uses $-\gamma x$ and
+$(-1)^j\zeta(j)x^j/j$ through degree $f$ for $j\ge2$.
+Let $J$ be
 the Poincar\'e matrix and set
 \[
  K=(e^{\pi i\mu}e^{-\pi iR}g_0)^{\mathsf T}J,\qquad G_0=Kg_0.
@@ -262,7 +857,9 @@ $l=0,1$ is the specialization at $t=1$ of
  \sum_w \frac{P_w(t^{-1})Q_w(t)t^{l\sum_{i\le k}w_i}}
                    {\prod_{b\in B_w}(1-t^{-b})}.
 \]
-Indeed group the full Weyl alternation by Levi cosets. The
+Indeed apply Borel--Bott--Weil \cite[Theorem 2.6]{GN}
+and the Weyl character formula to irreducible Levi characters,
+then extend linearly. Group the full alternation by Levi cosets. The
 characters and determinant twist are Levi invariant, and the
 sum over the Levi cancels its denominator by the Levi Weyl
 denominator identity. The resulting character is regular at one.
@@ -302,6 +899,58 @@ In reference coordinates the index is
 This is the integrated pairing of \cite[\S4.2]{L}, with
 $\log\Lambda=\log256+i\delta$ and $|\delta|<\pi$. The endpoint at
 infinity gives no remainder since $\|A\|_\infty\le63<256$.
+
+Integration by parts writes the Laplace solution as
+\[
+   t^{b+1}\int_u^\infty e^{-t\lambda}B_u(\lambda)\,d\lambda .
+\]
+Pair its tail
+from $\Lambda$ with $s_v(e^{\pi i}t)$. Upon differentiation in
+$t$, the equations leave just the boundary term
+\[
+  -t^b e^{-\Lambda t}
+  \big(s_v(e^{\pi i}t),(\Lambda-A)B_u(\Lambda)\big)_X .
+\]
+The pairing tends to zero at infinity by the norm bound above.
+Near zero the finite segment removed from the pairing contributes
+$O(|t|^{1+\eta}(1+|\log t|)^f)$ by \eqref{cal}. Thus the limit
+is the full Euler pairing. Integrating the boundary term yields
+\eqref{pair}.
+
+Write $p(\lambda)=\sum_{m\ge0}\lambda^{-m-1-\eta}
+P_m(\log\lambda)$. Only indices $m=j+rn$, $n\ge0$, occur on
+rows of codimension $j$. Denote these rows by brackets with
+subscript $j$. The initial term and the recursion for $m>j$
+are
+\begin{align*}
+ [P_j(\ell)]_j&=\big[e^{\pi i(j-f/2)}
+        \Gamma(j+1+\eta-R)e^{(\ell-\pi i)R}\big]_j,\\
+ (j-m)[P_m]_j+[P_mR]_j&=[A P_{m-1}(R-(m+\eta)I)]_j .
+\end{align*}
+Indeed integrate the leading calibrated term on the chosen
+logarithmic lift. Integration by parts gives
+$(\lambda-A)p'=(-b-1-\mu)p$. Logarithmic differentiation of
+$P_m$ is right multiplication by $R$, first on the initial terms,
+then by the recursion. Inverting on each row uses the finite
+geometric sum in $R/(m-j)$. The bounds below give local convergence
+for $|\lambda|>255$. Termwise asymptotics of the integral follow
+by cutting near zero and estimating the remaining exponentially
+small tail. A flat difference at infinity vanishes since inverse
+transport has only polynomial growth there.
+
+In an eigenframe let $C$ be the grading matrix. For a step $h$
+from $\lambda_0$ write $X_j$ for the Taylor coefficient including
+$h^j$. Then
+\[
+    (X_j)_l=\frac{h}{\lambda_0-u_l}
+                \frac{[(b+1-j-C)X_{j-1}]_l}{j}.
+\]
+At the initial pole $u_i$ first remove the factor $x^b/b!$ and
+start with the $i$th coordinate vector. Use $j+b$ in place of
+$j$ on the right on other rows and
+$(X_j)_i=-(CX_j)_i/j$ on the pole row. Restore the factor after
+this step.
+
 
 Here are the bounds for this computation.
 \begin{enumerate}
@@ -403,7 +1052,7 @@ realization at the common phase.
 \section{The Lagrangian quotient}\label{lagrangian}
 For completeness we include the separate calculation for
 $\LG(6,12)$. Here $f=21$, $N=64$ and $r=7$. The verifier
-\texttt{lg6/verify\_lg.py} works at $\delta=123/1000$ using
+\texttt{verify\_lg.py} works at $\delta=123/1000$ using
 all nonzero poles at once. There are 64 simple values including
 zero. The moduli are below 29, consecutive heights differ by
 more than $10^{-4}$, and 30 heights are positive. Thus the
@@ -439,160 +1088,113 @@ steps. Again every coordinate is within $10^{-16}$ of the unique
 integer enclosed.
 
 There is a single missing column at position 31. The certificate
-in \texttt{lg6/certificate.json} inserts the 32nd coordinate
+in \texttt{certificate.json} inserts the 32nd coordinate
 vector up to sign. The completed matrix is unimodular with upper
 unitriangular Gram matrix. As in Section~\ref{completion} the
 orthogonality equations leave just this one line and normalization
 fixes the column up to sign. A separate direct calculation in
-\texttt{lg6/check\_zero.py} agrees. Replay of 191 positive and
+\texttt{check\_zero.py} agrees. Replay of 191 positive and
 24 negative letters from the reference verifies the whole matrix.
 This proves the Lagrangian case.
 
-\section{Insertion of a subspace in arbitrary rank}
-Here is a direct extension of \cite[Proposition 2]{L} in the
-homogeneous case. It explains why the computation on the maximal
-quotient suffices even for an insertion of three dimensions in six.
-We give the changes to the proof there, with the same asymptotic
-filtrations, lifted rays and grading conventions.
-
-\begin{lemma}\label{lem:transfer}
-Let $Y$ be a symplectic partial flag variety with smallest retained
-dimension $r$ and tautological $r$-bundle $V$. For every $0<k<r$,
-Gamma Conjecture II on $Y$ implies Gamma Conjecture II on
-$X=\Gr_Y(k,V)$.
-\end{lemma}
-\begin{proof}
-All spaces here, including $\mathbb P_Y(V)$, are homogeneous.
-Use the ordinary Schur lifts of the fiber basis as in
-\cite[\S3]{L}. For this section $r$ denotes the bundle rank,
-$f=k(r-k)$ the fiber dimension, and $S$ the new tautological
-$k$-bundle. Write $p_i$ for the roots of $S^\vee$. For a small
-generic inverse angle $\theta$, take the $r$ consecutive indices
-with $|\theta+\alpha_j|<\pi$, where
-$\alpha_j=(\pi(k-1)+2\pi j)/r$, and set
-$\lambda_j=e^{i\alpha_j}$. For a $k$-subset $J$ of this window,
-the vertical Gamma solution uses the Schur weight
-$(-j_b-k+b)_{b=1}^k$ with $j_1<\dots<j_k$. Its leading
-coefficient on the base is the normalized fiber vector times
-$\exp(i\sum_{j\in J}\alpha_j c_1(V))$, by the same argument
-as in \cite[Lemma 3]{L}.
-The vertical exterior-power identity there is valid for arbitrary
-$k$ by equivariant Satake \cite[(7.19), Proposition 7.14 and
-Theorem 7.16]{CV}. The factor $(2\pi i)^{-\binom{k}{2}}$ and the
-logarithm correction follow from the same alternant identity.
-For identification of the idempotent lines use the first $k$
-power sums in \cite[Remark 6.2.6]{GGI}. By Newton identities they
-distinguish the $k$-subsets $J$ of the roots of
-$\lambda^r=(-1)^{k-1}$. As in \cite[Lemma 3]{L}, evaluation of the
-alternant on a subset then identifies every Schur character, also
-when some sums of roots coincide.
-
-\paragraph{Horizontal leading product.}
-In the scaling of \cite[Lemma 4]{L}, keep first the pure base bulk.
-The base dimension bound there only uses the base codimensions
-of the two inputs, the output and the additional base insertions.
-Thus it gives the same leading calculation in every rank. Over a
-general smooth map to $Y$ in a contributing component, twist the
-pullback of $V$ to $\OO(1)^h\oplus\OO^{r-h}$ with $0\le h<r$.
-The balanced splitting argument applies verbatim because the highest
-line lifts to the homogeneous $\mathbb P_Y(V)$. In particular
-$h\equiv c_1(V)\cdot\beta\bmod r$ for base degree $\beta$.
-
-Write $s=\min(k,h)$, $t=\max(k,h)$, $f=k(r-k)$. For a smooth lift
-the rank $k$ subbundle of the twisted bundle has degree $s-l$ for
-some $l\ge0$. The relative dimension over the general base map is
-\[
- f+kh-r(s-l)= f-s(r-t)+rl .
-\]
-If $l=0$ evaluation at the output identifies the lifts with the
-$k$-planes inside the high space when $h\ge k$, or with those
-containing it when $h<k$. Indeed the degree-one summands exhaust
-the smaller dimension, and any remaining quotient in the trivial
-part is constant. These are regular lifts since all relative tangent
-summands have degrees at least $-1$.
-
-If $l>0$ and the displayed dimension is at most $f$, then
-$rl\le s(r-t)$, hence $l<s$ and $l<r-t$. At least $s-l$ summands
-have degree one, since every summand has degree at most one.
-Evaluation therefore meets the fixed high space in dimension at
-least $s-l$. The resulting Schubert locus has codimension
-$(s-l)(r-t-l)$. This exceeds $s(r-t)-rl$ by
-$l(t-s+l)>0$. Thus the image has strictly smaller dimension than
-the relative cycle. When the relative dimension exceeds $f$ the
-pushforward is already zero. Boundary strata have smaller dimension
-over the general base map by convexity as in \cite[\S3.2]{L}.
-Consequently only the highest-degree lifts contribute.
-
-The class
-for $h\ge k$ is $(\prod p_i)^{r-h}$. For $h<k$ the class is the
-Schur polynomial of shape $((r-k)^h)$. Both evaluate on $J$ to
-$(\prod_{j\in J}\lambda_j)^{-h}$. In the second case subtract $r$
-from the first $h$ exponents of the numerator alternant and move
-these rows to the bottom. The sign is
-$(-1)^{h(k-1)+h(k-h)}=1$. This gives exactly the translated
-logarithm in \cite[Lemma 4]{L}.
-
-\paragraph{Separation and transfer.}
-In the horizontal scaling the Novikov monomial
-of base degree $\beta$ acquires $\varepsilon^{c_1(Y)\cdot\beta}$,
-a base bulk of codimension $d$ acquires $\varepsilon^{1-d}$,
-and we transport the product by $\varepsilon^{K_Y}$, with
-$K_Y$ counting only base codimension. Use the additional bulk $\varepsilon a\widetilde h$, with
-$\widetilde h$ a generic linear combination of the elementary
-symmetric polynomials of degrees two through $k$ in $p$.
-For $k=1$ take zero. In the absolute convergence argument each
-homogeneous term can be scaled separately by its total degree.
-The base dimension bound still supplies at least one power of
-$\varepsilon$ for each additional vertical mark, irrespective of
-its fiber degree, by forgetting these marks on the base.
-Thus the new bulk leaves the leading product unchanged.
-
-Write $U_J=r\sum_{j\in J}\lambda_j$ and
-$h_J=\widetilde h(\lambda_j:j\in J)$. Within each equal-$U_J$
-group all $h_J$ are distinct by generic choice and the elementary
-symmetric coordinates. For $x=\varepsilon/z$ the equation for
-variation in $a$ has limiting coefficient $-x h_J$ on this line.
-Hence the limiting solution of \cite[\S3.3]{L} acquires the scalar
-$\exp(-x a h_J)$. The other equations and the compact convergence
-with one $x$-derivative are unchanged. In particular the compression
-of the first-order Euler term to each equal-sum group is the direct
-sum of the translated base Euler operators shifted by $a h_J$.
-This uses vanishing of the compressed fiber grading
-\cite[Lemma 2.4.4]{GGI}. Generic base data and small $a$ separate
-all the shifted heights. The uniform growth argument of
-\cite[\S3.3]{L} now applies with these gaps. It requires only
-finitely many groups, a bounded diagonalization after first-order
-separation, and the uniform $O(1/|x|)$ remainder, all supplied by
-the same scaled equations. Thus each prefix is the specified sum
-of translated base prefixes in the fiber blocks.
-
-Finally the window of $r$ consecutive indices gives the partitions
-of the $k$ by $r-k$ rectangle after a common determinant twist.
-The relative Kapranov blocks and the selection by right mutations
-of \cite[\S3.3]{L} work in every rectangle. They realize those
-prefixes by a full collection. Semiorthogonality and normalization
-then identify the individual classes up to signs.
-\end{proof}
-
+\section{Proofs in ranks at most six}
 \begin{proof}[Proof of Theorem~\ref{main}]
 For $k=1$ the quotient is $\mathbb P^{11}$, covered by
 \cite[Theorem 1.3.1]{GGI}. The other five cases follow from
 Sections~\ref{intermediate} and \ref{lagrangian}. For any nonempty
 $D$, begin with the quotient with dimension parameter $\max D$ and
 insert the other dimensions in strictly decreasing order by
-Lemma~\ref{lem:transfer}. This gives $2^{k-1}$ types with largest
+Theorem~\ref{transfer}. This gives $2^{k-1}$ types with largest
 dimension $k$, hence $1+2+4+8+16+32=63$ in all.
 \end{proof}
 
-\begin{thebibliography}{9}
-\small\raggedright
+\begin{proof}[Proof of Corollary~\ref{low}]
+Theorem~\ref{main} treats rank six, and \cite[Theorem 1]{L}
+treats ranks four and five. In ranks one through three,
+projective spaces and Theorem~\ref{transfer} leave three maximal
+quotients. We include short direct checks for all three. The
+first is also a smooth quadric threefold by the Pl\"ucker
+embedding, covered by \cite[Theorem 1.1]{HK}.
+
+At $\delta=123/1000$ use all simple nonzero poles in height order
+as in Section~\ref{lagrangian}. The data and words in the
+convention of \eqref{move} are
+\begin{center}
+\begin{tabular}{lrrrrrl}
+\toprule
+$X$&$f$&$N$&$r$&$m$&$b_*$&positive letters\\
+\midrule
+$\LG(2,4)$&3&4&3&1&1&$3$\\
+$\IG(2,6)$&7&12&5&2&5&$5,4,6,11,10,9,8,10,9,10$\\
+$\LG(3,6)$&6&8&4&0&4&$7,6$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here $b_*$ counts positive heights. In the notation of
+\eqref{pair}, the moduli are below 25 and the height gaps
+including zero exceed $10^{-4}$. The bounds
+$\|A\|_\infty,\|R\|_1\le48$, $R^{19}=0$ give term ratios
+at most $48(m'+48.5)/(255(m'-66))<1/2$ for $m'\ge141$.
+The term at 140 is below $10^{-100}$. We use 920 bits,
+$\|C\|_\infty<40$ and 390 terms at step ratios below $0.37$.
+The same integer tests apply. For $m>0$, put
+$R_0=(E+E^{\mathsf T})/2$ as in Section~\ref{completion}.
+It is positive definite, so each root satisfies
+$|x_i|\le\sqrt{(R_0^{-1})_{ii}}$ by Cauchy--Schwarz.
+Enumeration gives one root up to sign and one list for the
+first row, three roots up to sign and three lists for the second.
+Each time all lists are reached by mutations. The program
+\texttt{low.py} checks these calculations and the full ordered
+columns against \texttt{small.json}. This proves the corollary.
+\end{proof}
+
+\section{Reproducing the calculations}
+The ancillary files include \texttt{anc/flags45.py} from
+\cite{L}. Use Python 3.12 on Linux with assertions enabled,
+\texttt{python-flint} 0.8.0, \texttt{sympy} 1.14.0,
+\texttt{mpmath} 1.3.0 and \texttt{numpy} 2.3.5. From the archive
+root run the following commands. The worker count can be reduced.
+\begin{verbatim}
+cd anc/rank-six
+python replay.py
+python low.py
+python characters.py 2 3 4 5
+for k in 2 3 4 5; do
+    python analytic.py "$k" --workers 8 || exit 1
+done
+python verify_lg.py --workers 8 --out regenerated.json
+cmp certificate.json regenerated.json
+python check_zero.py
+\end{verbatim}
+The first command after changing directory checks the integral
+certificates for the intermediate quotients. Validating their
+analytic inputs also requires the longer computations above.
+
+\paragraph{Disclosure.}
+The manuscript and programs were developed primarily with OpenAI's
+ChatGPT. The proof and reference checks were automated. No human
+verification is claimed.
+
+\begin{thebibliography}{99}\small\raggedright
 \bibitem{BM} A.~S. Buch and L.~C. Mihalcea, \emph{Curve neighborhoods of Schubert varieties}, \arx{1303.6013v1}.
+\bibitem{Chow} C.~H. Chow, \emph{Gamma conjecture I for flag varieties}, \arx{2501.13221v3}.
 \bibitem{CV} G. Cotti and A. Varchenko, \emph{On the Satake correspondence for the equivariant quantum differential equations and $q$KZ difference equations of Grassmannians}, \arx{2409.09657v1}.
+\bibitem{FP} W. Fulton and R. Pandharipande, \emph{Notes on stable maps and quantum cohomology}, \arx{alg-geom/9608011v2}.
 \bibitem{GGI} S. Galkin, V. Golyshev and H. Iritani, \emph{Gamma classes and quantum cohomology of Fano manifolds: Gamma conjectures}, \arx{1404.6407v4}.
+\bibitem{GN} L. Guseva and A. Novikov, \emph{Full exceptional collections on the isotropic Grassmannians}, \arx{2505.13005v1}.
+\bibitem{HK} X. Hu and H.-Z. Ke, \emph{Gamma conjecture II for quadrics}, \arx{2103.15143v1}.
+\bibitem{HKLS} J. Hu, H.-Z. Ke, C. Li and Z. Su, \emph{Gamma conjecture II via global Gamma-I}, \arx{2606.07418v1}.
+\bibitem{IInt} H. Iritani, \emph{An integral structure in quantum cohomology and mirror symmetry for toric orbifolds}, \arx{0903.1463v3}.
+\bibitem{IK} H. Iritani and Y. Koto, \emph{Quantum cohomology of projective bundles}, \arx{2307.03696v4}.
 \bibitem{Arb} F. Johansson, \emph{Arb: efficient arbitrary-precision midpoint-radius interval arithmetic}, \arx{1611.02831v1}.
+\bibitem{Kap} M.~M. Kapranov, \href{https://www.math.ucdavis.edu/~egorskiy/InformalAG/f20/Kapranov.pdf}{\emph{On the derived categories of coherent sheaves on some homogeneous spaces}}, Invent. Math. \textbf{92} (1988), no.~3, 479--508.
+\bibitem{KP} A. Kuznetsov and A. Polishchuk, \emph{Exceptional collections on isotropic Grassmannians}, \arx{1110.5607v2}.
+\bibitem{KS} A. Kuznetsov and M. Smirnov, \emph{On residual categories for Grassmannians}, \arx{1802.08097v3}.
 \bibitem{LLYZ} C. Li, Z. Liu, T.~Y. Yu and C. Zhang, \emph{Convergence and semisimplicity of big quantum cohomology of flag varieties}, \arx{2610.28418v1}.
+\bibitem{C} C.~D. Long, \href{https://hexagonmath.org/abs/2612.02702}{\emph{Gamma Conjecture II for complete symplectic flags}}, Hexagon \texttt{2612.02702v1} (2026), submitted manuscript.
 \bibitem{L} C.~D. Long, \href{https://hexagonmath.org/abs/2612.02741}{\emph{Gamma Conjecture II for symplectic flags of ranks four and five}}, Hexagon \texttt{2612.02741v1} (2026), submitted manuscript.
-\bibitem{SVK} A. Samokhin and W. van der Kallen, \emph{Highest weight category structures on $\operatorname{rep}(B)$ and full exceptional collections on generalized flag varieties over $\mathbb Z$}, \arx{2407.13653v5}.
 \bibitem{Flint} The python-flint developers, \href{https://pypi.org/project/python-flint/0.8.0/}{\emph{python-flint}, version 0.8.0}, Python interface to FLINT.
+\bibitem{SVK} A. Samokhin and W. van der Kallen, \emph{Highest weight category structures on $\operatorname{rep}(B)$ and full exceptional collections on generalized flag varieties over $\mathbb Z$}, \arx{2407.13653v5}.
+\bibitem{TV} V. Tarasov and A. Varchenko, \emph{Equivariant quantum differential equation, Stokes bases, and $K$-theory for a projective space}, \arx{1901.02990v1}.
 \end{thebibliography}
 \end{document}

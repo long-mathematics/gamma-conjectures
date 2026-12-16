@@ -1,8 +1,8 @@
 # Gamma Conjecture II for symplectic flags of rank six
 
-[Working draft](rank-six.pdf) · [Source](main.tex) · [Integer replay](replay.py) · [Analytic verification](analytic.py) · [Character check](characters.py)
+[Manuscript](rank-six.pdf) · [Audit](rank-six-audit.md) · [Source](main.tex) · [Integer replay](replay.py) · [Analytic verification](analytic.py) · [Character check](characters.py)
 
-We propose a computer-assisted proof for every nonempty subset of dimensions in type $C_6$. The argument is AI-generated and awaits independent review. It uses the **arbitrary-rank integrality input** of Corollary 5 in the [rank-four and rank-five manuscript](../ranks-four-five/) and the comparison arguments there. The earlier [Lagrangian note](../lg6/) supplies the separate calculation on $LG(6,12)$ and the extension to arbitrary subspace insertions, both included in this draft. There is no claim here for every symplectic rank.
+The proposed proof covers all 63 nonempty dimension sets in type $C_6$. Corollary 3 combines this with [ranks four and five](../ranks-four-five/), projective spaces and [three small direct checks](../anc/rank-six/low.py) to cover all 120 nonempty types in ranks one through six. Theorem 2 reduces the general flag problem to the maximal quotients in arbitrary rank. Construction of the required collections on those quotients remains open. The manuscript is primarily AI-generated and awaits independent review.
 
 ## What the reduction does
 
@@ -17,7 +17,7 @@ Fix the largest retained dimension $k$. Establish the conjecture on the maximal 
 | 5 | [IG(5,12)](ig5.json) | 16 | 24 | −3 to 4 | 192 | 0 | 6,273 |
 | 6 | [LG(6,12)](../lg6/certificate.json) | 32 | — | direct | 63 | 1 after 30 | 215 |
 
-The sector argument in Section 2 compares lists computed at different lifted phases. One must first turn a sector split by the middle ray to that ray. Sweeping each half separately, then moving the central block to the end while preserving all exterior entries, allows the split portions to be reunited. The final list of Plücker translates is generally a mutation of an asymptotic basis. Its order alone does not define a common phase.
+The sector argument in Section 3 compares lists computed at different lifted phases. One must first turn a sector split by the middle ray to that ray. Sweeping each half separately, then moving the central block to the end while preserving all exterior entries, allows the split portions to be reunited. The final list of Plücker translates is generally a mutation of an asymptotic basis. Its order alone does not define a common phase.
 
 ## Reproduction
 
@@ -48,7 +48,7 @@ The character check uses only Weyl alternation and exact integer series for the 
 
 ## Review priorities
 
-1. Check the rotation identity, the direction of the mutations and the separation of forward rays from omitted poles in Proposition 2. This is the step that extends the sector computation to the other columns.
+1. Check the rotation identity, the direction of the mutations and the separation of forward rays from omitted poles in Proposition 4. This is the step that extends the sector computation to the other columns.
 2. Check the dependence on integrality and the outgoing contour in the earlier manuscript. An interval containing one integer identifies the index only after integrality is proved.
 3. Check the generalization of the relative comparison to arbitrary insertions, especially the dimension drop for lower-degree lifts and the separation of equal sums by higher elementary symmetric polynomials.
 4. Check the reference descent against the Samokhin–van der Kallen conventions. Neither the integer replay nor agreement between the two Euler computations independently establishes this categorical identification.
@@ -57,8 +57,6 @@ To build the paper, run three passes of `pdflatex -no-shell-escape -interaction=
 
 ## Verification record, 16 December 2026
 
-The four intermediate calculations used 71 interval transports. The two- and three-plane verifier runs recomputed the frame, calibration at infinity and rays together. The larger four- and five-plane runs computed those parts in stages, saving interval enclosures between stages. The final check recomputed the spectrum and seed order, then paired the saved frames and transported vectors with the endpoint series. A full single-command run for each of the two larger cases has not been repeated. The separate exact character calculation agreed with the two reference matrices in all four cases. The corrected four-plane calibration was recomputed before the final pairing.
+The [audit](rank-six-audit.md) records the analytic reruns, Weyl checks, central orbits and source verification. The [ancillary directory](../anc/rank-six/) contains the self-contained submission scripts and certificates for use with [flags45.py](../anc/flags45.py). Section 7 gives the commands, including the low-rank cases.
 
-The central lists modulo signs numbered 1,296 on the two-plane quotient and 31,250 on the four-plane quotient. In each case one orbit exhausted all lists. The integer replay includes every central column. The earlier clean Lagrangian run regenerated its certificate byte for byte, and the additional zero-column check agreed.
-
-These are automated checks. They do not certify the geometric input, the contour argument or the relative comparison. The rank-six working draft has not been submitted.
+The separate [rotation note](../sector-blocks/) treats repeated nonzero values and explains the next objective for Lagrangian Grassmannians. It is outside the submission.

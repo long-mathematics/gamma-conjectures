@@ -1,0 +1,870 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{upquote,lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!50!black]{hyperref}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newtheorem{theorem}{Proposed theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{\texttt{arXiv:#1}}}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\Db}{D^{\mathrm b}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\im}{\operatorname{Im}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\LG}{\operatorname{LG}}
+\newcommand{\Ch}{\operatorname{Ch}}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\Sp}{\operatorname{Sp}}
+\newcommand{\IG}{\operatorname{IG}}
+\newcommand{\eps}{\varepsilon}
+\title{Equivariant Gamma indices on symplectic flags\\[3pt]
+\large A projective bundle argument in both directions}
+\author{Research draft for Christopher D. Long}
+\date{15 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We propose that the Gamma indices of every complex symplectic partial
+flag, with equivariant parameters retained to all orders, belong
+to algebraic equivariant $K$-theory. We derive the transfer formula for
+a projective step by counting lines in a balanced bundle on the
+source curve. Going up one tower and down another gives a comparison
+over the representation ring after flag refinement. This also gives
+a direct route to ordinary integral indices in type $C$. Categorical
+cancellation on the smaller space remains open.
+\end{abstract}
+
+\section{The statement}
+Let $G=\Sp_{2n}(\CC)$, $A=R(G)$ and $Z=G/P$. Put
+$B=H^*(BG,\CC)$, graded by complex codimension, and
+$B_m=B/B_{>m}$. The characters of $G$ are self-dual and $B$ has
+only even codimensions. Write $M_Z=K^G_0(Z)$ and
+\[
+ [v,w]_Z=\chi_G(Z,v^\vee w),\qquad
+ \Ch=\sum_j(2\pi i)^j\operatorname{ch}_j^G .
+\]
+Use the induced form over the completion at the identity over $\CC$,
+via $\Ch$. For equivariant indices we keep the equivariant variables
+fixed in the divisor equation at $z=1$. In the equation at inverse
+variable $t=1/z$ the variables of weight one are consequently divided
+by $t$. Section~2 gives the convention. The underlying tame point,
+exponential factors and phase are ordinary.
+
+\begin{theorem}\label{main}
+In the connected large-radius big quantum germ of any $Z$ as above,
+take a tame point, lifted divisor logarithms and an admissible ray.
+There are classes $v_i\in M_Z$ whose modified Chern characters give
+the normalized equivariant Gamma indices modulo $B_{>m}$ for every
+$m$, with compatible signs. The $v_i$ form an $A$-basis and
+$([v_i,v_j]_Z)$ is upper unitriangular. In particular the ordinary
+indices are an integral exceptional basis of classes.
+
+On the complete flag the $v_i$ are obtained from the successive
+projective bundle collection by equivariant mutations and signs.
+For arbitrary $Z$, complete each gap in its tautological flag by
+choosing lines successively, finishing the symplectic tail the same
+way. At each step of rank $r$ replace a list $C$ by
+\[
+                 (\OO(a)\otimes\pi^*C)_{a\in I_r}
+\]
+in increasing order, where $I_r$ is the consecutive interval in
+Section~3. The refined list belongs to the same equivariant mutation
+orbit as the complete tower.
+\end{theorem}
+
+This strengthens the comparison after refinement in
+\cite[Section 6]{Par} by retaining characters and gives a different
+proof of the type $C$ integrality input in \cite{Tower}. No mirror
+integrality or Gamma I assertion enters the projective argument.
+On $\IG(k,2n)$ we may stop refinement at the consecutive
+flag $(1,\ldots,k)$, itself a projective tower. Here one needs
+$k!$ copies, independent of $n$. The theorem concerns a full
+exceptional collection on the refined space. It does not identify
+one on $\IG(k,2n)$ realizing the original list.
+
+\paragraph{The two coefficient rings.}
+Pullback from $Z$ to the complete flag has left inverse derived
+pushforward since the fibers are towers of projective bundles.
+On the complete flag, successive projective formulas give a free
+$A$-module with the monomial basis of consecutive powers of the
+dual lines. They also give a free $B$-module in cohomology with
+the corresponding powers of the divisor classes starting at zero.
+In $K$-theory use the Koszul resolution of the relative
+diagonal, cut out by the map from the first tautological line into
+the second universal quotient. It generates by $1,\OO(-1),\ldots,
+\OO(1-r)$ over the base. Relative line cohomology gives triangular
+independence and twisting gives any consecutive window. The same
+argument on objects gives the projective exceptional collection
+over a full collection on the base.
+
+The map $A\to\widehat B$ is injective by restricting to the torus
+and expanding exponentials at zero. It identifies the complex
+completion with $\widehat B$ by the formal exponential and logarithm
+in the torus coordinates and Weyl invariants (the identity is its
+whole Weyl orbit). After this extension $\Ch$ is an isomorphism on
+the complete flag by the projective bases and the ordinary Chern
+character. On $Z$, surjectivity follows by equivariant
+Riemann--Roch applied to the projection, dividing upstairs by
+the invertible modified relative Todd factor before pushing down.
+Injectivity follows by the split pullback. In particular $\Ch$
+detects equality of algebraic classes on every $Z$. Ordinary
+specialization gives the usual $K_0(Z)$ by the same split projection.
+
+\section{The analytic flag with truncated coefficients}
+Fix $m$, write $d=\dim Z$, and choose homogeneous $G$-equivariant
+lifts $h_i$ of an ordinary basis of codimensions $d_i$. These
+exist by evenness and give a free basis by Leray--Hirsch.
+Include the unit and divisors.
+Let $K$ count $d_i$ on the chosen basis, $K_B$ count coefficient
+codimension and $\mu=K-d/2$. Subscript $[t]$ on a matrix
+means multiplying coefficients of degree $j$ by $t^{-j}$.
+The Euler field is
+$E=c_1^G(TZ)+\sum_i(1-d_i)\tau_i h_i$.
+Write $A(t)$ for the matrix of $E\star$ with this substitution and
+$A_0$ for its ordinary part. We use
+\begin{equation}\label{ode}
+ y'=(-A(t)+\mu/t)y,\qquad
+ \partial_{\tau_i} y=-t(h_i\star)_{[t]} y .
+\end{equation}
+For a divisor use the logarithmic derivative. Work on the finite
+dimensional complex vector space of truncated coefficients.
+In particular $A(t)=A_0+O(t^{-2})$.
+
+\paragraph{Convergence and calibration.}
+We use the ordinary generic semisimplicity and reconstruction
+of \cite[Theorem 1.2, Propositions 3.1--3.3]{LLYZ}. In their torus
+coordinates choose a product of circles on which the cyclic
+determinant of Proposition 3.2 never vanishes. This is possible
+by making one monomial strictly dominant using generic weights
+for the radii. The same reconstruction estimate applies uniformly
+on this compact set. Indeed the inverse cyclic matrix at $q=0$
+is uniformly bounded, and so is its deformation for small $q$
+by polynomial small quantum multiplication. The initial bulk
+matrices are bounded by their formula (3.4). These are all the
+parameter-dependent bounds in Proposition 3.1. Multivariable
+Cauchy now bounds each Taylor coefficient on a common polydisc.
+Restricting to $G$ and changing to our polynomial lifts preserves
+convergence after shrinking. Equivalently at any fixed order one
+can interpolate homogeneous terms using finitely many generic
+lines of Proposition 3.3.
+
+Let $L=\sum H_i\log q_i$ and let $S$ be the fundamental
+matrix with the classical divisor exponential removed on the right,
+normalized to the identity at zero Novikov variables and zero bulk.
+At zero bulk the radial recursions invert a positive integer plus a
+nilpotent commutator, since cup divisors are nilpotent at finite
+order. They converge by a geometric majorant, and the flat equations
+give the extension in the other directions. In the following formula
+$S$ uses the parameter connection at $1/t$ before the substitution.
+For a completed class $v$ the calibration is
+\begin{equation}\label{cal}
+ y_v(t)=(2\pi)^{-d/2}t^{-K_B} S(q,\tau,1/t)
+       t^{\mu+K_B}\left(e^{-c_1^G(TZ)\log t-L}
+                 \widehat\Gamma_G(TZ)\Ch(v)\right).
+\end{equation}
+The grading operators on opposite sides of $S$ make the
+map linear over $B_m$. To verify \eqref{ode}, first omit the outer
+$t^{-K_B}$. With total grading $\mu+K_B$ the Euler equation is
+the usual homogeneous one. Indeed for multiplication $C_i$ the
+commutator with total grading is $d_i C_i-\partial_E C_i$ by the
+dimension formula, where $\partial_E$ differentiates parameters.
+Together with $\partial_i C_j=\partial_j C_i$ this gives flatness
+with the $t$ equation. The normalization at zero satisfies that
+equation directly. Conjugating back removes $K_B/t$ and effects
+the substitution in \eqref{ode}.
+
+For the metric $g$ of equivariant integration,
+\begin{equation}\label{rr}
+ g_{[t]}(y_v(e^{\pi i}t),y_w(t))=\Ch([v,w]_Z).
+\end{equation}
+Restoring both coefficient gradings restores the total
+grading calculation, since $e^{\pi i K_B}=1$. Flat transport
+cancels by self-adjoint multiplication at opposite arguments.
+The half-turn dualizes $\Ch(v)$, and the Gamma reflection
+identity with $e^{\pi i c_1}$ gives the modified Todd class.
+The factor $(2\pi)^{-d}e^{-\pi i d/2}$ accounts for integration,
+so equivariant Riemann--Roch gives the identity after undoing
+$t^{K_B}$. This is the pairing convention of \cite[Sections 2--4]{GGI}.
+
+\paragraph{Growth and mutation.}
+Use the lifted ray $\arg t=\theta$ and order by decreasing
+$\re(e^{i\theta}u_i)$ for the eigenvalues of $A_0$. An index belongs
+to the prefix above a cut $a$ if its solution is $O(e^{-as})$ for
+$t=e^{i\theta}s$. For a separated cut this is a free submodule of
+the expected rank, even with collisions on either side. Indeed
+center the equation by $e^{as}$, prescribe the stable component at
+$s_0$, integrate the stable equation forward and the unstable
+equation backward from infinity. The kernels for the constant
+splitting are bounded by $C e^{-\delta|s-w|}$ locally uniformly,
+and the perturbation is $O(1/s_0)$, so this is a contraction on
+bounded functions on the tail. It identifies the submodule with
+the free stable data and gives holomorphic dependence including
+at the boundary. Nested cuts inside the same gap give identical
+spaces by dimension over $\CC$. These spaces are locally constant
+in the flat framing since short transport costs at most
+$\exp(Cs\,\mathrm{length})$ and the margin absorbs this in either
+direction. Changing homogeneous lifts of bulk classes makes no
+difference. The displacement in fixed lifts has positive coefficient
+degree, and after substitution it is $O(s^{-2})$.
+Transport along this nilpotent segment in the flat bulk equations
+is bounded with bounded inverse. A basis change itself after
+substitution is likewise bounded.
+
+At a tame point the normalized indices are the unique unitriangular
+Euler basis respecting these prefixes, up to signs. Here are details
+to ensure the ordinary Stokes argument extends to $B_m$. In an
+ordinary orthonormal eigenbasis the $1/t$ term has zero diagonal by
+skew adjointness. Remove it by $I+K'/t$ using the nonzero differences.
+After centering at $u_i$ the equation has the form
+$y'=-D y+R(t)y$, with $D=\operatorname{diag}(u_j-u_i)$ and
+$R=O(t^{-2})$ analytic at infinity. Substitute
+$y=e_i+\int e^{-ts}b(s)\,ds$ and solve
+\[
+ (D-s)b(s)=\widehat R(s)e_i+(\widehat R*b)(s),
+ \qquad \widehat{t^{-a}}=s^{a-1}/(a-1)! .
+\]
+Use an open sector of rays around $-\theta-\pi/2$ avoiding
+nonzero differences. The pole at zero is removable in the equation
+for $b$ since $\widehat R(s)=O(|s|e^{C|s|})$. On a smaller closed
+sector the inverse is bounded by $C'/|s|$ and convolution is a
+contraction in the norm $\sup e^{-L'|s|}\|b(s)\|$ for large $L'$,
+by $|s-v|\le |s|$ along the integration segment. Solve first on
+a small disk by the same bound and patch. Laplace integration
+gives the required normalized columns on a sector containing
+both $\theta$ and $\theta+\pi$ in its interior. Equation~\eqref{rr}
+on these rays gives zero below the diagonal and one on it.
+The columns span the prefixes by growth and dimension. Successive
+orthogonality against the preceding columns and normalization give
+uniqueness, since $a^2=1$ in $B_m$ forces $a=\pm1$.
+
+At a simple crossing only one prefix changes. One of the two
+columns persists by Laplace continuation, since the ray encounters
+a difference pointing in only one of the two orientations.
+For parameter motion one may also hold parameters fixed and tilt
+the ray across this wall, by local constancy on either side.
+Triangularity thus gives either
+\[
+                (v,w)\longmapsto(w,v-[v,w]_Z w)
+\]
+or its inverse, up to signs. This proves the mutation rule at every
+order with the same direction, including when the ordinary coefficient
+vanishes. Tame points in the connected germ are joined off the
+complex discriminant. A generic compact path (allowing phase changes)
+crosses finitely many simple walls since the Euler values are local
+coordinates. The rules are compatible with reduction in $m$.
+
+\section{One projective step}
+Take a projection $X=\PP_Y(V)\to Y$ between symplectic flags
+with its homogeneous bundle $V$ of rank $r\ge2$. Lines are
+subspaces. Write $p=c_1^G(\OO(1))$, $c=c_1^G(V)$, $f=r-1$,
+$b=\dim Y$, $c_Y=c_1^G(TY)$. The relative anticanonical class
+is $rp+c$. The vertical Novikov variable is one with logarithm
+zero. Put
+\[
+ q_h=\eps^{c_Y}Q,\qquad
+ \tau^X=\sum_d\eps^{1-d}\pi^*\tau_d,\qquad
+ L=\sum H_i\log Q_i ,
+\]
+with $\eps>0$, $\tau_d$ of codimension $d$ and divisors in $L$.
+Here and below $Q$ is small and nonzero in each coordinate, and
+bulk coordinates are sufficiently small. Use a generic small
+positive $\theta$ and write
+\[
+ W=\{j\in\ZZ:|\theta+2\pi j/r|<\pi\},\quad
+ I_r=-W,\qquad \ell_j=2\pi i j/r,\quad \lambda_j=e^{\ell_j},
+ \qquad L_j=L-\ell_j c .
+\]
+There is no purely equivariant term in a divisor of $Y$.
+
+\begin{proposition}\label{step}
+Choose data so all base points $(L_j,\tau)$ are tame and the
+ray separates their heights within each point, and separates
+the $r\lambda_j$. For small positive $\eps$ the total point is
+tame. Its successive prefix spaces are the spans of the list
+\[
+       \OO(-j)\otimes\pi^* C_j
+\]
+in decreasing order of $\re(e^{i\theta} r\lambda_j)$, keeping
+each base list $C_j$ of normalized indices at $(L_j,\tau)$ in
+its ray order. The assertion holds modulo every $B_{>m}$.
+\end{proposition}
+Tameness here is ordinary. Simultaneous choices exist since each
+translation is an invertible phase change of the small torus and
+there are finitely many open dense conditions. The ray can be
+perturbed after choosing the points.
+
+\subsection{The leading horizontal product}
+Use the lifts $h_i p^a$, $0\le a\le f$, and let $K_Y$ count
+$d_i$ alone. First work before the $[t]$ substitution. Transport
+the product by $D=\eps^{K_Y+K_B}$, applying $D^{-1}$ to both
+arguments and $D$ to the result.
+
+\begin{lemma}\label{leading}
+This product is analytic at zero. At zero it splits by
+$p=\lambda_j$ as the sum of the equivariant base products
+at $(L_j,\tau)$.
+\end{lemma}
+\begin{proof}
+Consider two inputs with base codimensions $a,k$, output base
+codimension $o$ including coefficient degree, and $l$ extra
+insertions of base degrees $d_\nu$. For projected degree $\beta$
+the exponent is
+\[
+           c_Y\cdot\beta+l-\sum_\nu d_\nu+o-a-k .
+\]
+To see nonnegativity, extract the desired output power of $p$
+by pairing with its relative cup dual, defined by the projective
+bundle formula. Push the two fiber factors and this dual at their
+three marks to $\overline M_{0,3+l}(Y,\beta)$, stabilizing.
+The exponent is precisely the codimension of this pushforward
+by the dimension formula and the projection formula for the base
+evaluations. Negative codimension vanishes also equivariantly.
+At equality the pushforward is a scalar on each component, computed
+nonequivariantly over the general map. In the dual only the pure
+fiber term can contribute, since a positive base factor leaves a
+pushforward of negative codimension. This argument uses convexity
+for the dimensions and the smaller boundary dimension
+\cite[Theorems 2 and 3]{FP}.
+
+For convergence at vertical variable one, first use a fixed small
+homogeneity scaling of all Novikov variables by anticanonical
+weights and of bulk variables by $1-$codimension. This takes a
+sufficiently small unscaled horizontal and bulk polydisc inside
+large-radius convergence. At a fixed coefficient order the grading
+introduces only bounded constant factors for this fixed scaling.
+Every surviving term for $|\eps|\le1$ is then bounded by the
+unscaled absolute majorant. The same proof works in a full chart
+with extra fiber insertions scaled by their base degrees (include
+their fiber parts in the pushforward). Thus these charts for
+$\eps\ne0$ are connected to the original germ.
+
+At equality multiplication by a pure fiber lift acts just by
+fiber quantum multiplication. Indeed except for $\beta=0,l=0$,
+forget its mark after projecting to the base. The remaining base
+evaluations factor through this smaller moduli space, and the
+codimension of the pushforward there drops by one. For
+$\beta=0,l=0$ use the associated family of fiber maps.
+Hence $p^r=1$ at leading order by the quantum product of projective
+space. Multiplying a base vector by $p^a$ gives its displayed
+lift in the product module. Associativity reduces everything
+to two pure base inputs. For $\beta=0$ these give cup product by
+the unit axiom. For $\beta\ne0$ only one fiber condition remains,
+at the output. We compute its class.
+
+Fix a general smooth-source map $g:\PP^1\to Y$ in any component.
+Write $g^*V=\bigoplus_i\OO(a_i)$ with $a_1\ge\cdots\ge a_r$.
+Then $a_1-a_r\le1$. Indeed the splitting is constant on a dense
+open by semicontinuity. Lifting by a highest summand gives maps
+of fixed degree to $X$ over that open, since base degrees and the
+relative line degree determine the class. For these degrees the
+two smooth-source Hom schemes are smooth by global generation of
+the tangent bundles. By generic smoothness and omission of
+nondominant components the differential is onto at every lift
+over general $g$. The tangent sequence and convexity give
+\[
+          H^1\left(\PP^1,\bigoplus_{i>1}\OO(a_i-a_1)\right)=0 .
+\]
+This proves the assertion, also when there are ties.
+
+After twisting, write the bundle as
+$\OO(1)^h\oplus\OO^{r-h}$ with $0\le h<r$ and
+$h\equiv c\cdot\beta\bmod r$. Put $s=h$ for $h>0$ and $s=r$
+otherwise. The highest lines are parametrized by $\PP^{s-1}$.
+For this degree the relative dimension is $s-1$ by the relative
+tangent sequence. Any lower line degree or added vertical degree
+increases this expected dimension by a positive multiple of $r$,
+too large for one fiber condition. At minimal degree there are no
+vertical bubbles, and evaluation is a linear embedding of that
+projective space into the specified fiber. Equivalently, the
+boundary over a general base map has smaller dimension and makes
+no contribution to a general complementary condition. The general
+marked source is rigidified by the first three marks and the
+highest lines are regular by the same $H^1$ calculation. Thus the
+class at the output is $p^{r-s}$. It is the same on every
+component. At $p=\lambda_j$ this is
+$\lambda_j^{-c\cdot\beta}$, exactly the multiplier for the
+logarithm $L_j$. This proves the lemma.
+\end{proof}
+
+\subsection{The vertical calculation}
+Work over $H_G^*(Y)\otimes_B B_m$, a finite graded ring, and
+write $u_b$ for the roots of $V$, using the splitting principle.
+We include the projective calculation from \cite[Section 6]{Tower}
+to specify the angular range and the logarithm. The vertical
+quantum relation is $\prod_b(p+u_b)=q_v$. Indeed only the
+degree-one correction to the top power can occur by dimension,
+and its coefficient is one by the unique line through two general
+points with one divisor mark. All lower powers are classical.
+The vertical invariants are obtained by the associated bundle
+construction over $Y$, equally after equivariant base change.
+
+On $\PP_Y(V)$ let $p=c_1(\OO(1))$, $d=r-1$ and write $P(T)=
+\sum_{a=0}^{d} P_a(T)p^a$ for the solution with
+\[
+ T\partial_T P=-r(p\star_{T^r})P,\qquad
+ P\big|_{\text{initial}}=T^{-rp}\prod_{b=1}^r\Gamma(1+p+u_b).
+\]
+We claim that for every $0\le a\le d$,
+\begin{equation}\label{eq:grass-sector}
+ (2\pi)^{-d/2}T^{a-d/2-c}e^{rT}P_a(T)
+      =r^{-1/2}+O(|T|^{-1}),\qquad |\arg T|<\pi+\pi/r
+\end{equation}
+on closed subsectors of the lifted sector. In particular this statement
+also applies to the boundary of the half-plane of decay.
+
+Here are details of the initial estimate on the positive axis.
+The projective relation is $\prod_b(p+u_b)=T^r$ in the vertical
+product. Let $g$ be the fiber integral of $P$ and
+$D=-T\partial_T/r$. For $0\le a\le d$ the rows $D^a g$ equal the
+fiber integrals of $p^a P$ by the Frobenius property and the classical
+powers up to $d$. Thus $\prod_b(D+u_b)g=T^r g$ and
+\[
+ g(T)=\frac1{2\pi i}\int_{\re s=1/2}
+             \prod_b\Gamma(s+u_b)T^{-rs}\,ds .
+\]
+Indeed a unit contour shift gives the equation. Moving the initial
+line left to $\re s=-1/2$ yields the integral around the small roots
+$-u_b$ of
+$\prod_b\Gamma(1+s+u_b)T^{-rs}/\prod_b(s+u_b)$ with measure
+$ds/(2\pi i)$. These residues give exactly the required initial
+projective pushforward, by interpolation. The remainder and its first
+$d$ logarithmic derivatives vanish to positive order. The rows recover
+$P$ by triangular inversion, and the nilpotent residue determines it
+from this initial term. The calculation is valid first under the
+integral for small complex roots, then in symmetric Taylor coefficients.
+
+By multiplicative Mellin convolution the same integral for $T>0$ is
+\[
+ T^c\int_{y_1,\ldots,y_d>0}
+     e^{-T\sum_{b=1}^r y_b}\prod_{b=1}^r y_b^{u_b}
+     \prod_{b=1}^d\frac{dy_b}{y_b},\qquad
+                 y_r=(y_1\cdots y_d)^{-1}.
+\]
+In logarithmic coordinates the phase has a unique minimum $r$ at
+zero, with Hessian determinant $r$, and grows exponentially at
+infinity. Laplace expansion gives
+$D^a g=(2\pi)^{d/2}r^{-1/2}T^{c-d/2+a}e^{-rT}(1+O(T^{-1}))$.
+After extracting $T^c$ the error is uniform for small complex roots,
+hence for the required Taylor coefficients by Cauchy estimates.
+The row for $D^a g$ is $P_{d-a}$ plus a combination of $P_b$ with
+$b>d-a$. This proves \eqref{eq:grass-sector} on the positive axis.
+
+To enlarge the sector, use the differential equation over the
+finite-dimensional coefficient algebra. Put
+$y_a=(2\pi)^{-d/2}T^{a-d/2-c} P_a$. If $C$ is the cyclic shift
+$e_a\mapsto e_{a+1\bmod r}$, then
+\[
+ y'=\left(-rC+\frac{B}{T}+O(T^{-2})\right)y,\qquad
+ B=\operatorname{diag}(a-d/2-c)_{a=0}^d+rc\,e_d e_d^{\mathsf T}.
+\]
+In fact the last column of multiplication by $p$ uses
+$p^r=T^r-cp^d-\cdots$. In a Fourier basis the diagonal of $B$
+is zero because its trace is zero. A change $I+K/T$ then removes
+the entire $1/T$ term, by division by distinct eigenvalue
+differences. After multiplication by $e^{rT}$ the new vector $v$
+satisfies
+\[
+ v'=(A+R(T))v,\qquad A=\operatorname{diag}_{\zeta^r=1}r(1-\zeta),
+                \qquad R=O(T^{-2}).
+\]
+Choose the first Fourier vector to be $r^{-1/2}\sum_a e_a$, so the
+limit on the positive axis is the first coordinate vector $v_0$.
+
+For $|\eta|<\pi/r$ every nonzero diagonal entry of $e^{i\eta}A$
+has positive real part. Integrate to infinity along
+$w=T+s e^{i\eta}$ by solving
+\[
+ v(T)=v_0-\int_T^{T+e^{i\eta}\infty}
+             e^{A(T-w)}R(w)v(w)\,dw .
+\]
+On $|\arg T-\eta|\le\pi-\delta$ one has
+$|T+s e^{i\eta}|\ge C_\delta(|T|+s)$ and the exponential kernel is
+bounded. The iterated integrals converge normally for large $|T|$,
+since their bounds are $(C'_\delta/|T|)^n/n!$ by ordering the $n$
+integration variables. They define a holomorphic solution there
+equal to $v_0+O(1/|T|)$. Differentiation along the path gives the
+equation. For $\eta=0$ it agrees with the positive-axis solution by
+uniqueness of the bounded solution with that limit, from the same
+integral equation. For any other allowed $\eta$, the solution for
+$\eta=0$ already has this limit on the ray of angle $\eta$.
+Uniqueness there identifies the two solutions on their common lift.
+Taking the union and using finite covers of closed subsectors proves
+\eqref{eq:grass-sector}. This continuation uses bounds in the
+coefficient algebra, so it retains all nilpotent root terms.
+
+Return to $f=r-1$. In the vertical part of \eqref{cal} remove
+the total base grading, including coefficient grading. For
+$\OO(-j)$ the result is
+\[
+ W_j(t)=(2\pi)^{-f/2}\sum_{a=0}^f
+ t^{a-f/2-c} P_a(e^{\ell_j}t)p^a .
+\]
+Indeed the divisor equation and homogeneity replace the vertical
+variable by $t^r$ at inverse variable one. The initial twist
+$e^{-2\pi i j p}$ is exactly the logarithm change in $T^{-rp}$,
+and $t^{-c}$ comes from the relative anticanonical class.
+The initial Gamma factor is the relative Euler sequence product
+in the calculation above. Consequently
+\begin{equation}\label{vertical}
+ e^{r\lambda_j t}W_j(t)=e^{\ell_j c}
+       \big(\psi_j+O(|t|^{-1})\big),\qquad
+ \psi_j=r^{-1/2}\sum_{a=0}^f e^{(f/2-a)\ell_j}p^a .
+\end{equation}
+The $\psi_j$ are eigenvectors of cyclic multiplication by $p$
+with eigenvalues $\lambda_j$, orthonormal for the ordinary
+fiber metric. The multiplier in \eqref{vertical} uses the
+actual lift of the phase.
+
+\subsection{Separating whole groups}
+At zero horizontal variables and zero bulk, multiplication by
+$c_1(X)$ is triangular by base degree with the ordinary fiber
+operator on the diagonal. Make cuts between projected fiber
+values $U_j=r\lambda_j$. For small positive horizontal variables
+$q_h=\delta^{c_Y}$ the corresponding flat prefix is constant as
+$\delta\downarrow0$. For an index in it, apply local holomorphic
+annihilators of the growth space at fixed $t$ to \eqref{cal}.
+The result is polynomial in $\log\delta$ with analytic
+coefficients. Indeed the horizontal radial equation has classical
+cup residue by the divisor axiom. The log-free matrix extends
+invertibly by the nilpotent recursion of Section~2, with initial
+matrix the vertical one by the vertical divisor equation. Each
+coefficient vanishes, by taking the lowest Taylor order.
+In particular the log-free boundary column lies in the boundary
+growth space.
+
+This last space is known exactly. The image of
+$\OO(-j)\pi^*v$ under the log-free boundary matrix is, with
+$\mu_Y=K_Y-b/2$ and base grading acting on all coefficients in
+the following parentheses,
+\[
+ (2\pi)^{-b/2} t^{-K_B}t^{\mu_Y+K_B}
+ \left(e^{-c_Y\log t}\widehat\Gamma_G(TY)\Ch(v)\, W_j(t)\right).
+\]
+Vertical transport is base-linear by the projection formula.
+Thus \eqref{vertical} puts all copies above a cut in its growth
+space, since polynomial and logarithmic factors do not affect
+the cut. By the projective basis their joint dimension is
+exactly its dimension. Invertibility of the log-free matrix now
+identifies the constant interior prefix as the same direct sum
+of copies in the framing. The identification extends to the scaled
+data of Proposition~\ref{step} by local constancy. Indeed for
+fixed small $\eps$ start with small positive $Q$, then move its
+logarithms and the bulk in the scaled chart. Lemma~\ref{leading}
+keeps the ordinary spectrum near the same fiber groups along
+this path. This argument applies to each lifted logarithm.
+
+\subsection{Inside a group}
+Put $x=\eps t$, and for a completed base class $v$ define
+\[
+ Z_{\eps,v}(x)=
+  e^{U_j x/\eps}\eps^{\mu_Y}y^X_{\OO(-j)\pi^*v}(x/\eps).
+\]
+Here $\mu_Y$ does \emph{not} count $B$-degree. We claim
+\begin{equation}\label{compact}
+ Z_{\eps,v}(x)\ \longrightarrow\
+       y_v^Y(L_j,\tau,x)\otimes\psi_j
+\end{equation}
+locally uniformly on an open sector about the chosen ray, where $x$
+is the inverse variable on the base. The distinction between the two
+gradings matters here. For a matrix $M$,
+\[
+ \eps^{K_Y}M_{[x/\eps]}\eps^{-K_Y}=(DMD^{-1})_{[x]}
+\]
+for $B_m$-linear $M$. Thus the scaled parameter equations use
+exactly Lemma~\ref{leading} with coefficient substitution $[x]$.
+
+First vary the horizontal variables by $u^{c_Y}$ at zero bulk.
+The $u\partial_u$ matrix is $-x$ times scaled multiplication
+by $c_Y$ with that substitution. The residue is
+$-x(c_Y\cup)_{[x]}$ on the base, identical for every $\eps$.
+Factoring the residue exponential on the right gives a normalized
+analytic matrix converging to the limiting one. Indeed the order
+$n>0$ recursion inverts $n$ minus the adjoint of the nilpotent
+residue, with norm at most $C/n$ on compact $x$ sets. A common
+convergent majorant follows by bounding the positive coefficients
+by a geometric series and integrating its scalar regular recursion.
+Ordinary continuous dependence suffices beyond the initial disk.
+
+Before this transport the log-free initial column for $Z_{\eps,v}$
+is
+\[
+ (2\pi)^{-b/2}x^{-K_B}x^{\mu_Y+K_B}
+ \left(e^{-c_Y\log x-L}\widehat\Gamma_G(TY)\Ch(v)\,
+                      e^{U_j t} W_j(t)\right).
+\]
+This follows from the boundary formula with the horizontal
+logarithm added and $\log t+\log\eps=\log x$.
+By \eqref{vertical} the base logarithm becomes $L_j$.
+On this summand the limiting transport is exactly base transport
+by Lemma~\ref{leading}. Along each further base bulk coordinate
+the equation likewise uses $-x$ times the corresponding scaled
+multiplication. This proves \eqref{compact}, also after one
+$x$ derivative by holomorphy.
+
+For clarity, let $\mathcal A^\eps(x)$ be $D(E_X\star)D^{-1}$
+with substitution $[x]$, and $P_j$ the fixed projector to $\psi_j$.
+Lemma~\ref{leading} and the expression for $E_X$ give
+\[
+ \mathcal A^\eps(x)=1\otimes(rp\star_F)+
+                    \eps A_1(x)+O(\eps^2),\qquad
+ Z'=\left(-\frac{\mathcal A^\eps(x)-U_j}{\eps}
+                      +\frac{\mu_X}{x}\right)Z .
+\]
+The expansions are uniform for $|x|\ge1$ at each truncation.
+Here $rp\star_F$ is the ordinary cyclic matrix times $r$.
+Apply $P_j$ and pass to the limit using \eqref{compact}.
+The pole is killed identically, the compressed grading is
+$\mu_Y$ since the fiber diagonal grading averages to zero,
+and the limits span the summand. Therefore
+\[
+               P_j A_1(x)P_j=A_Y(x)
+\]
+in its base identification. Taking the ordinary part proves
+tameness and the stated group and internal orders for small $\eps$
+by ordinary simple spectral perturbation.
+
+\paragraph{Uniformity on the tail.}
+For an internal cut, all earlier whole copies are already in the
+prefix and all later ones excluded, by the whole-group comparison.
+Thus subtract the earlier copies. The remaining subspace consists
+of indices $\OO(-j)\pi^*v$ with $v$ in a fixed submodule independent
+of small positive $\eps$, by local constancy and the internal
+order just proved. We must show that their limits in
+\eqref{compact} satisfy the base cut. Compact convergence alone
+would not justify this.
+
+Write $x=e^{i\theta}s$. Use a constant basis diagonalizing the
+ordinary part of the scaled generator. This basis and its inverse
+are bounded uniformly and converge as $\eps\to0$. Indeed first
+use the analytic group projectors, then diagonalize each group
+after subtracting its scalar and dividing by $\eps$, with simple
+limit as proved above. Tensor with any fixed basis of $B_m$.
+All remaining terms have norm $O(1/s)$ uniformly for $s\ge1$.
+For the coefficient terms this follows because the order-zero
+matrix in $\eps$ has no positive $B$-degree and substitution
+on every positive degree gives at least $s^{-2}$.
+
+In the centered equation choose a growth cut $a$ and margin
+$\gamma>0$ so the earlier diagonal real parts are $\le a-3\gamma$
+and later ones $\ge a+3\gamma$, for all small $\eps$.
+The outside groups have gaps of order $1/\eps$. Write $S,F$
+for the norms of the earlier and later components. For $s\ge s_0$
+large the cone $F\ge S$ is forward invariant, since at equality
+the derivative of $F^2-S^2$ is positive for a nonzero solution.
+In it $F'\ge(a+2\gamma)F$ by the same norm bound.
+Thus a solution of growth $O(e^{as})$ must have $F\le S$
+throughout that tail. Passing to \eqref{compact} gives the
+inequality for the base limit there. In the base equation this
+implies $S'\le(a-2\gamma)S$ by increasing $s_0$ if necessary,
+so the limit belongs to the required base prefix. Equality follows
+from dimension over $\CC$, completing Proposition~\ref{step}.
+
+\section{Proof of Theorem~\ref{main}}
+For one projective step, start with $\OO(-j)\pi^* C_j$ in
+increasing line exponent. This list is upper unitriangular over
+the completed ring by relative line cohomology and \eqref{rr}.
+Reorder the raw entries to the order of Proposition~\ref{step}
+by repeatedly bringing the next selected entry to the left by
+right mutations. The prefix spans are those of the raw reordered
+list. Indeed every unselected entry differs from its original by
+earlier selected columns after each selection. Hence uniqueness
+identifies the mutated list with the actual indices. Different
+translated markings on the base are connected by mutations, along
+paths including the prescribed logarithms. Thus the raw consecutive
+list can also be obtained by independent internal words from any
+one base marking repeated in every copy.
+
+Start at a point and build the complete flag, choosing the next
+line in $U^\perp/U$. All the operations just described are
+mutations of classes with coefficients in $A$ once the starting
+list is algebraic. In particular \emph{one finite word} on the
+ordinary parameter path gives the answer to every coefficient
+order. The word records the actual crossings even when the
+numerical action is trivial up to exchange. The same holds on
+transport to any other tame point. On objects the equivariant
+evaluation and coevaluation cones realize these mutations,
+since duality fixes $A$. Forgetting equivariance gives the
+ordinary full exceptional collection.
+
+Conversely suppose the assertion of algebraicity holds upstairs.
+Undo selection at the special parameters. The entries of
+each raw block are now algebraic upstairs, because the inverse
+operations still use $A$. The interval contains zero, so apply
+$R\pi_*$ to the untwisted block. This gives algebraic classes
+downstairs with exactly the required completed images. Indeed
+the completed map is the extension of pushforward by linearity
+and $R\pi_*\pi^*=1$. Transport as before. For any algebraic
+class on the base its expansion in the resulting completed basis
+has coefficients in $A$ by triangular Euler pairing. The equality
+of the expansion holds already before completion by injectivity.
+This also proves independence.
+
+For an arbitrary partial flag, fill a gap between subspaces of
+dimensions $a<b'$ by choosing the next line in $U_{b'}/U_a$.
+After all such gaps, use $U^\perp/U$ on the tail. All intermediate
+spaces are homogeneous symplectic flags. Descending this tower
+proves the assertion for every quotient. Applying the consecutive
+list comparison back up the same tower proves the final orbit
+statement. This proves Theorem~\ref{main}.
+
+\section{Consecutive Grassmannians}
+Put $Y_i=\IG(i,2n)$, let $U_i$ denote the tautological bundle
+and let $C_i$ be any of the equivariant markings in
+Theorem~\ref{main} on $Y_i$. On $X=\operatorname{IFl}(k-1,k;2n)$
+write $p_-,p_+$ for the projections to $Y_{k-1},Y_k$ and
+$D=U_k/U_{k-1}$ for the middle line. All bundles in the
+next formula are pulled back where necessary.
+
+\begin{corollary}\label{adjacent}
+For $2\le k\le n$ put $s=2(n-k+1)$. The following lists are
+in one mutation orbit over $A$ on $X$.
+\[
+ \big(D^{-a}p_-^* C_{k-1}\big)_{a\in I_s}
+       \quad\sim\quad
+ \big(D^a p_+^* C_k\big)_{a\in I_k}.
+\]
+Here exponents increase on each side. If the ordinary $C_{k-1}$
+is realized by a full exceptional collection then the whole list
+on the right is realized on $X$ by one as well.
+\end{corollary}
+\begin{proof}
+Over $Y_{k-1}$ the flag chooses a line $D$ in
+$U_{k-1}^\perp/U_{k-1}$ of rank $s$. Over $Y_k$ it chooses a
+hyperplane, equivalently a line $D^\vee$ in $U_k^\vee$ of rank
+$k$. The two relative positive generators are inverse to each other.
+The consecutive-list comparison in the proof above applies on
+both sides, and the two tame chambers are connected on $X$.
+Specializing to dimensions, the left list is realized by the
+projective formula under the hypothesis, and one may perform the
+word on objects.
+\end{proof}
+
+Thus induction on $k$ for the categorical statement needs only
+a single projective cancellation at each stage. This is a
+reduction assuming the preceding case. The unconditional refinement
+in Theorem~\ref{main} can be larger. For example, with the
+two-plane input, the three-plane problem uses three copies
+instead of six in every ambient rank. In rank four the comparison
+then has size $96$ instead of $192$.
+
+\subsection{One twist for three-planes}
+For $k=3$ the remaining test has a particularly simple form.
+The following statement applies to arbitrary realizations, even
+without equivariance.
+
+\begin{proposition}\label{twist}
+Let $p:X=\PP_Y(V)\to Y$ be a rank-three projective bundle over
+a smooth projective variety over $\CC$, and $H$ an ample line bundle
+on $Y$. Let $\langle\mathcal U,\mathcal V\rangle$ be a full
+exceptional collection split into two blocks. Assume the first
+block classes span exactly $p^*K_0(Y)$. Then
+$\mathcal U=p^*\Db(Y)$ if and only if
+\[
+       \operatorname{RHom}_X(F,E\otimes p^*H)=0
+\]
+for all listed $E\in\mathcal U$, $F\in\mathcal V$.
+\end{proposition}
+\begin{proof}
+Necessity is immediate. Conversely the test means
+$\mathcal U\otimes p^*H\subseteq\mathcal U$, hence the
+vanishing holds for all positive powers. By projection and Serre
+vanishing applied to each cohomology sheaf,
+$Rp_*(F^\vee\otimes E)=0$. Derived base change gives
+semiorthogonality on every geometric fiber.
+
+On a fiber take the two thick subcategories generated by the
+derived restrictions. They generate since the global objects
+$\OO_X(i)$ for $0\le i\le2$ restrict to generators. This gives
+a semiorthogonal decomposition. In detail the category of
+triangles with the two prescribed components is triangulated
+by orthogonality and closed under summands by functoriality of
+the triangles and idempotent completeness. Thus the inclusions
+have the respective projection adjoints, and both adjoints exist
+by saturation. Indeed each component has a strong generator
+obtained by applying its projection to a strong generator of the
+plane, so the representability theorem of Bondal and Van den Bergh
+\cite[Theorem 1.3]{BV} applies to each component and its opposite.
+
+The restrictions of first-block classes span $\ZZ[\OO]$.
+The restrictions of all listed classes span $K_0(\PP^2)$
+since the three line bundles lift. Hence the second component
+has rank at least two on $K_0$ and the first has rank exactly
+one by additivity. This rank argument allows for new summands
+after restriction. By Pirozhkov \cite[Theorem 4.2 and its
+proof]{Pir} the rank-one component is generated by an exceptional
+vector bundle up to shift. Its class generates a rank-one direct
+summand containing $[\OO]$, so it has rank one and degree zero.
+It is therefore $\OO$.
+
+The counit $p^*Rp_*E\to E$ is an isomorphism on every fiber
+and hence globally. Also $Rp_*F^\vee=0$ by fiber orthogonality
+to $\OO$. This gives both inclusions since
+$\mathcal U=\mathcal V^\perp$.
+\end{proof}
+
+In Corollary~\ref{adjacent} move the exponent-zero block to the
+front by right mutations that keep the selected objects fixed.
+Apply Proposition~\ref{twist} with $H=\det U_3^\vee$. If the test
+holds, full faithfulness gives the desired full exceptional
+collection on $Y_3$. The Euler characteristics in the test
+already vanish because the class span is stable under the twist.
+Vanishing of the actual complexes is the additional requirement.
+For $k>3$ the same proof up to the classification step gives
+an admissible fiber component of rank one on $K_0$. We make
+no classification assertion in those dimensions.
+
+\paragraph{What remains.}
+A braid carrying one refined list to another is allowed to mix
+different line exponents. To get a full exceptional collection on
+the quotient one sufficient further result would be a comparison
+of the unrefined list with a known full collection by mutations
+on the quotient. Even class equality over the representation ring
+does not in general guarantee that given mutated objects descend
+\cite[Section on categorical obstruction]{Tower}. The argument here
+neither assumes that implication nor establishes the desired
+comparison on every isotropic Grassmannian.
+
+\paragraph{Review dependencies.}
+The ordinary specialization can be read with $m=0$ throughout.
+In particular it uses only the ordinary convergence assertion of
+\cite{LLYZ}. The stronger character assertion also needs the
+coefficient calculation in Section~2 and compatibility of the
+crossing direction at all orders. The use of \cite{Pir} is confined
+to Proposition~\ref{twist}. Neither that proposition nor the
+categorical assertion on a quotient is used to obtain the
+integrality needed for finite enclosures. The earlier flag drafts
+supply context and the projective integral calculation reproduced
+here. Their general transfer assertions are not inputs to the proof.
+This AI-assisted draft awaits independent mathematical review.
+
+\begin{thebibliography}{9}
+\small\raggedright
+\bibitem{BV} A. Bondal and M. Van den Bergh,
+\emph{Generators and representability of functors in commutative
+and noncommutative geometry}, \arx{math/0204218v2}.
+\bibitem{FP} W. Fulton and R. Pandharipande,
+\emph{Notes on stable maps and quantum cohomology},
+\arx{alg-geom/9608011v2}.
+\bibitem{GGI} S. Galkin, V. Golyshev and H. Iritani,
+\emph{Gamma classes and quantum cohomology of Fano manifolds:
+Gamma conjectures}, \arx{1404.6407v4}.
+\bibitem{LLYZ} C. Li, Z. Liu, T. Y. Yu and C. Zhang,
+\emph{Convergence and semisimplicity of big quantum cohomology
+of flag varieties}, \arx{2610.28418v1}.
+\bibitem{Pir} D. Pirozhkov, \emph{Admissible subcategories of del
+Pezzo surfaces}, \arx{2006.07643v1}.
+\bibitem{Tower} \emph{Gamma Conjecture II for flag fibrations},
+\texttt{flag-fibrations/main.tex}, revision \texttt{0ce5a2f}.
+\bibitem{Par} \emph{Parabolic Gamma markings in type C},
+\texttt{parabolic-orbits/main.tex}, revision \texttt{428ee4d}.
+\end{thebibliography}
+\end{document}

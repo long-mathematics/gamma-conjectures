@@ -2,7 +2,7 @@
 
 Research on **Gamma Conjecture II for Fano varieties** by Christopher D. Long. The central question is when the asymptotic basis of the quantum connection comes from a full exceptional collection via the Gamma class. The general conjecture remains open in this program.
 
-**Start with [Gamma markings on IG(4,10) and LG(5,10)](four-ten/four-ten.pdf)** for the latest draft, or [Virtual pushforwards for flag bundles](virtual-schubert/virtual-schubert.pdf) for the geometric input to several transfer arguments.
+**Start with [Equivariant Gamma indices on symplectic flags](equivariant-flags/equivariant-flags.pdf)** for the all-rank argument, or [Virtual pushforwards for flag bundles](virtual-schubert/virtual-schubert.pdf) for the geometric input to several transfer arguments.
 
 This private collection includes submitted manuscripts, working drafts, automated proof audits and reproducible calculations. The manuscripts were developed with AI assistance. The proofs require independent mathematical review. Submission records establish deposit only.
 
@@ -19,6 +19,7 @@ Both submissions were deposited on 15 December 2026 under [CC BY 4.0](https://cr
 
 | Manuscript | Focus | Supporting material |
 | --- | --- | --- |
+| [Equivariant Gamma indices on symplectic flags](equivariant-flags/equivariant-flags.pdf) | A proposed representation-ring basis in every rank, a projective induction and the one-twist descent test for three-planes. | [Review guide](equivariant-flags/) |
 | [Gamma markings on IG(4,10) and LG(5,10)](four-ten/four-ten.pdf) | Exterior rotations, central completions and conditional Gamma II for all type C₅ partial flags. | [Proof guide and checks](four-ten/) |
 | [A Gamma marking on IG(3,10)](three-ten/ig310.pdf) | Eightfold symmetry, direct transport of all 80 columns and a conditional 767-mutation comparison on the quotient. | [Proof guide and checks](three-ten/) |
 | [Gamma markings on IG(3,8) and LG(4,8)](rank-four/rank-four.pdf) | Finite Laplace transport, integer mutation certificates and a conditional comparison on every type C₄ quotient. | [Proof guide and checks](rank-four/) |

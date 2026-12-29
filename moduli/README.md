@@ -32,6 +32,10 @@ Here $ab$ is even, and for odd $b$ the second entry is immaterial. The rank is z
 
 The [class calculation](class.md) uses the toric $J$-function. It also proves exceptionality. The discussion here proves the spectral claims and identifies the region where the structure sheaf gives the principal class, using [GHIKLS, Theorem 7.7](https://arxiv.org/pdf/2405.16979v4#page=40) on the positive side.
 
+## Largest moduli and discrete limits
+
+The [modulus wall](radius.md) classifies Property $\mathcal O$ for the same family. The [discrete criterion](coefficients.md) gives convergence to Gamma for every primitive functional exactly above that second wall. At a [collision of leading values](coalescence.md) both columns contribute. The [first two examples](examples.md) have exact rational walls and explicit nonzero amplitudes.
+
 ## The basic comparison
 
 Divide all eigenvalues by $q_1^{1/h}$. We can now put $q_1=1,q_2=c$. The toric mirror has monomials corresponding to $N$ copies of $H$, $p$ of $\xi$ and $b$ of $Z=\xi-aH$. At a critical point the monomial values in these groups are $x,y,z=y-ax$ respectively, and
@@ -123,4 +127,4 @@ There are two real roots $t_+>0$ and $t_-<-n$. No roots collide on $c>0$ by diff
 
 ## Finite checks
 
-Run `python3 check.py` here with [python-flint](../requirements.txt). The [recorded transcript](check.log) uses all $1\le a,b,p,h\le4$, each at $c=2^{-24p}$, $7/13$ and $(4a^{ab+1})^{p+b}$. It isolates all roots of a rational polynomial in $v$ after first removing the common exponent $\gcd(h,B)$, then reconstructs all allowed $x$ by Bézout and checks both original equations in complex balls. At these 768 choices, the real-part tests on 36,000 points give the predicted order of the chambers. These checks do not establish the transition values in general or the asymptotics of the series.
+Run `python3 check.py`, `python3 walls.py` and `python3 amplitudes.py` here with [python-flint and SymPy](../requirements.txt). The [recorded transcript](check.log) uses all $1\le a,b,p,h\le4$, each at $c=2^{-24p}$, $7/13$ and $(4a^{ab+1})^{p+b}$. It isolates all roots of a rational polynomial in $v$ after first removing the common exponent $\gcd(h,B)$, then reconstructs all allowed $x$ by Bézout and checks both original equations in complex balls. At these 768 choices, the real-part and modulus tests on 36,000 points give the predicted order of the chambers. The second script brackets selected transitions by rational bisection, in order $(a,b,p,h)$, $c_0$, $c_R$. The third checks the exact first two walls and compares direct coefficients through degree 1,201 at six selected degrees per wall. These checks do not establish the transition values in general or the asymptotics of the series.

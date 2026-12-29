@@ -85,7 +85,7 @@ python -m pip install -r requirements.txt
 python verify.py
 ```
 
-The default command checks eight groups, including the signed-correlator calculations, virtual Schubert tests, a type G₂ restriction, and the symplectic twist sweep. It compares each available transcript exactly. For detailed commands, see each manuscript directory.
+The default command checks nine groups, including the period and signed-correlator calculations, virtual Schubert tests, a type G₂ restriction, and the symplectic twist sweep. It compares each available transcript exactly. For detailed commands, see each manuscript directory.
 
 ```sh
 python verify.py --only anc/flags45.log

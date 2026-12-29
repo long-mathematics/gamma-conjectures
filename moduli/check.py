@@ -73,8 +73,30 @@ def classify(values):
     return 'no SR'
 
 
+def moduli(a, b, p, h, values):
+    B, g = p+b, gcd(h, p+b)
+    m = p*h//g
+    even = (b*h+a*b*B)//g % 2 == 0
+    expected = g if even or m == 1 else 2*g
+    prop = b % 2 == 0 or (a % 2 == 0 and m == 1)
+    largest = max(abs(w[3]).lower() for w in values)
+    peaks = [w for w in values if not (abs(w[3]) < largest)]
+    assert all(not u[3].overlaps(v[3]) for i, u in enumerate(peaks)
+               for v in peaks[:i])
+    pos = [w for w in peaks if all(
+        0 in z.imag and z.real > 0 for z in w[:3])]
+    if pos:
+        assert len(peaks) == g
+        return 'positive'
+    assert len(peaks) == expected
+    real = [w for w in peaks if 0 in w[3].imag and w[3].real > 0]
+    assert len(real) == int(prop)
+    return 'second orbit' if real else 'no O'
+
+
 def grid():
     cases = Counter()
+    radii = Counter()
     count = 0
     for a, b, p, h in product(range(1, 5), repeat=4):
         params = (a, b, p, h)
@@ -84,10 +106,20 @@ def grid():
         if b % 2 == 0 or (p == 1 and a % 2 == 0):
             low = 'subbundle'
         last = low
+        passed_wall = False
         for i, c in enumerate((fmpq(1, 2**(24*p)), fmpq(7, 13),
                                fmpq((4*a**(a*b+1))**(p+b)))):
             values = spectrum(*params, c)
             result = classify(values)
+            side = moduli(*params, values)
+            radii[i, side] += 1
+            if side == 'positive':
+                assert i > 0 and result == 'Gamma'
+                passed_wall = True
+            else:
+                assert i < 2 and not passed_wall
+                if side == 'second orbit':
+                    assert result == 'subbundle'
             if i == 0:
                 assert result == low, (params, result)
             if i == 2:
@@ -100,6 +132,8 @@ def grid():
           "points:", count)
     for (i, result), size in sorted(cases.items()):
         print(('small', '7/13', 'large')[i], result, size)
+    for (i, result), size in sorted(radii.items()):
+        print('modulus', ('small', '7/13', 'large')[i], result, size)
 
 
 if __name__ == '__main__':

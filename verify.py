@@ -32,6 +32,7 @@ extended = [
     ("odd-lines", "check.log", ["check.py"]),
     ("odd-lines", "compare.log", ["compare.py"]),
     ("products", "check.log", ["check.py"]),
+    ("homogeneous", "similitudes.log", ["similitudes.py"]),
     ("homogeneous", "schubert.log", ["schubert_checks.py"]),
     ("homogeneous", "sectors/check.log", ["sector_checks.py"]),
     ("homogeneous", "check.log", ["recover.py", "match.py", "audit.py"]),

@@ -83,7 +83,8 @@ def endpoint_value(q):
 def inverse_pair(q,H,w,N):
     # Sum Q_m H backwards with Q_m=Gamma(m+1+rho) w^(-m-1-rho) F_m.
     d,n=q.d,q.n
-    assert d==6 and N>=14 and w==endpoint_value(q)
+    assert d in (6,7) and N>=14 and w==endpoint_value(q)
+    assert d==6 or N>=16
     # polynomial weights on the left of each column, one row per j
     b=arb_mat(n,d+1)
     for i,h in enumerate(H.entries()):b[i,0]=h
@@ -122,7 +123,10 @@ def inverse_pair(q,H,w,N):
     assert w>=1
     R=sum((2*size(q.rho.transpose()))**k for k in range(d+1))
     a,b=weight(q)
-    err=(2**27)*R*sum(v.abs_upper()*s for v,s in zip(H.entries(),b))/2**(N-13)
+    # For sevenfolds use 2^14 initially, five through r=8, two at
+    # 9 and 10, one until 15, and a half starting at 16.
+    bits,last=(27,13) if d==6 else (37,15)
+    err=(2**bits)*R*sum(v.abs_upper()*s for v,s in zip(H.entries(),b))/2**(N-last)
     return arb_mat(n,1,[v+arb(0,err) for v in u.entries()])
 
 
@@ -142,7 +146,7 @@ def unframe(q,u,g):
     e=parity.pop()
     r=arb_mat(n,1,[x*(-1)**((h-e)//2) if h%2==e else 0
                    for h,x in zip(q.deg,values)])
-    # Todd polynomial through codimension six.
+    # Todd polynomial through codimension seven (zero seventh coefficient).
     td=[1,fmpq(1,2),fmpq(1,12),0,fmpq(-1,720),0,fmpq(1,30240)]
     t=r
     for D in q.div:
@@ -152,10 +156,10 @@ def unframe(q,u,g):
         t=v
     square=((r.transpose()*q.P*t)[0,0])*(-1)**e
     assert square>0
-    b=d//2
+    b=arb(d)/2
     # Independent normalization check. The proof of isolation only needs
     # the square computed by Riemann-Roch.
-    assert square.overlaps(abs(g)*factorial(b)**2/twopi**d)
+    assert square.overlaps(abs(g)*(b+1).gamma()**2/twopi**d)
     arr=[v*factorial(h)/square.sqrt() for v,h in zip(r.entries(),q.deg)]
     assert all(x.rad()<arb((1,-24)) for x in arr)
     answer=[x.unique_fmpz() for x in arr]
@@ -163,14 +167,14 @@ def unframe(q,u,g):
     return [int(v) for v in answer]
 
 
-def solve(q,prec,order):
+def solve(q,prec,order,endpoint_order=240):
     ctx.prec=prec
     specs,S,C,g=projection(q)
-    b=q.d//2
+    b=arb(q.d)/2 if q.d%2 else q.d//2
     w=endpoint_value(q)
     # The subsequent inequalities check the chosen Taylor order.
     order=max(order,round(float(norm(C))*2.2)+10)
     v,steps=advance(specs,C,b,w,order)
     H=(q.I*w-q.A)*(S*v)
-    u=inverse_pair(q,H,w,240)
+    u=inverse_pair(q,H,w,endpoint_order)
     return unframe(q,u,g)

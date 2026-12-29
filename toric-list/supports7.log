@@ -1,0 +1,13 @@
+wall 2209 sum of ranks 163554 maximum rank 150
+  O- group sizes 1 count 1149
+  O- group sizes 1 1 count 917
+  R- group sizes 1 count 59
+  R- group sizes 1 1 count 84
+dual 1607 sum of ranks 147266 maximum rank 192
+  O- group sizes 1 count 878
+  O- group sizes 1 1 count 411
+  R- group sizes 1 count 219
+  R- group sizes 1 1 count 87
+  R- group sizes 1 2 count 2
+  R- group sizes 2 count 10
+covered 3816 missing 0

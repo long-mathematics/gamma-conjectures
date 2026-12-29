@@ -27,7 +27,7 @@ For the other 51,726 varieties take $\tau=0$. This verifies the existence part o
 | 13 | 2 | 0 | 0 | 0 | 0 | 0 |
 | **Total** | **51,726** | **3,355** | **12,669** | **461** | **3,650** | **395** |
 
-For 2,209 of the 3,816 rank-zero cases the [nef wall calculation](wall7.md) identifies an explicit exceptional sheaf, with 1,208 prime divisors and 1,001 pairwise intersections as supports.
+The [sheaf calculation](seven-sheaves.md) identifies exceptional representatives in all 68,211 SR cases. Of the 3,816 rank-zero cases, the [nef wall calculation](wall7.md) treats 2,209 with 1,208 prime divisors and 1,001 pairwise intersections as supports. The other 1,607 use the dual differential equation. Twelve of them have reducible support.
 
 In particular, **Picard rank at least ten suffices for SR with the Gamma line at zero in dimension seven**. This bound is sharp. There are thirteen failures even under $\mathcal O$ at rank nine. The [transcript](sevenfold.log) also groups the results by Fano index. Five of the O− cases have index two.
 
@@ -61,3 +61,21 @@ diff -u sevenfold.log "$folder/report"
 ~~~
 
 The first Python command can be split with the option **--range** followed by two integers, start inclusive and stop exclusive. Pass all the resulting files to **--summarize** together. The latter requires every index to occur exactly once and performs the distinctness test. It assumes the row files were produced by the first command. No stored spectral estimates are used.
+
+## Repeat calculation
+
+A second calculation from the source and witness CSV completed all 72,256 rows in four disjoint ranges. The rows, sorted numerically on the fan label, agreed byte for byte with the first run, including all 20,530 weight strings and all slack digests. The summary and the 277 extra inequivalence comparisons agreed as well. This checks reproducibility with the same verifier. It does not constitute an independent proof review.
+
+For the compressed source pinned by the reader the SHA-256 of the witness CSV is
+~~~text
+e6f54165687110af3e6cd9dd12e4b9ae0c2a13fbc3e0453eccbb23bf90eb76ca
+~~~
+and the SHA-256 of the sorted row output is
+~~~text
+944de9cb4f01e1a00140ced52ba5a3d6808c01728a5c13a19490f6117598048a
+~~~
+using LF line endings and the command below.
+
+~~~sh
+LC_ALL=C sort -n "$folder/rows" | sha256sum
+~~~

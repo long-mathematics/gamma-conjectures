@@ -1,0 +1,1607 @@
+29 R- rank 34 equations 8 half 0 0 0 0 0 0 0 2 0 0 0 steps 31 isolated 34
+30 R- rank 24 equations 7 half 0 0 0 0 0 0 0 0 2 0 steps 24 isolated 24
+31 R- rank 30 equations 1 half 0 0 0 0 0 0 0 0 0 0 2 steps 25 isolated 30
+32 R- rank 48 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 2 steps 25 isolated 48
+34 R- rank 34 equations 0 half 0 0 0 0 0 0 0 0 0 2 0 steps 22 isolated 34
+38 R- rank 34 equations 8 half 0 0 0 0 0 0 0 0 0 0 2 steps 25 isolated 34
+42 R- rank 24 equations 7 half 0 0 0 0 0 0 0 0 0 2 steps 114 isolated 24
+43 R- rank 30 equations 4 half 0 0 0 0 0 0 0 0 0 2 0 steps 25 isolated 30
+44 R- rank 24 equations 2 half 0 0 0 0 0 0 0 0 0 2 steps 117 isolated 24
+146 O- rank 50 equations 10 half 2 0 0 0 0 0 0 0 0 0 0 0 steps 18 isolated 50
+147 O- rank 60 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 2 0 steps 17 isolated 60
+148 O- rank 50 equations 10 half 2 0 0 0 0 0 0 0 0 0 0 0 steps 18 isolated 50
+151 O- rank 84 equations 10 half 0 0 0 0 0 2 0 0 0 0 0 0 0 0 steps 17 isolated 84
+152 O- rank 70 equations 9 half 0 0 0 0 0 0 0 2 0 0 0 0 0 steps 18 isolated 70
+154 O- rank 50 equations 11 half 0 0 0 0 0 0 0 2 0 0 0 0 steps 18 isolated 50
+155 O- rank 60 equations 1 half 2 0 0 0 0 0 0 0 0 0 0 0 0 steps 17 isolated 60
+156 O- rank 50 equations 10 half 0 0 2 0 0 0 0 0 0 0 0 0 steps 18 isolated 50
+216 O- rank 42 equations 2 half -1 0 0 0 0 0 0 0 2 0 0 steps 28 isolated 42
+221 O- rank 42 equations 4 half -1 0 0 0 0 0 0 0 2 0 0 steps 27 isolated 42
+223 O- rank 42 equations 9 half 0 0 0 2 0 0 0 -1 0 0 0 steps 74 isolated 42
+237 O- rank 30 equations 4 half 0 0 0 0 0 0 0 0 2 -1 steps 105 isolated 30
+239 O- rank 80 equations 5 8 half 0 0 0 0 0 0 0 1 0 0 0 2 steps 12 isolated 80
+240 O- rank 56 equations 6 9 half 0 0 0 0 -1 0 0 0 0 0 2 steps 12 isolated 56
+241 O- rank 50 equations 2 3 half 0 0 0 0 0 0 0 0 2 -1 0 steps 12 isolated 50
+242 O- rank 50 equations 2 3 half 0 0 0 0 0 0 2 0 0 -1 0 steps 12 isolated 50
+243 O- rank 38 equations 4 6 half 0 0 0 0 0 -1 0 0 0 2 steps 12 isolated 38
+256 O- rank 44 equations 3 5 half 0 0 2 0 0 0 0 0 0 0 0 steps 13 isolated 44
+257 O- rank 54 equations 1 7 half 0 0 0 0 0 0 0 0 0 2 0 0 steps 13 isolated 54
+258 O- rank 44 equations 0 10 half 0 0 0 0 0 0 2 0 0 0 0 steps 13 isolated 44
+259 R- rank 54 equations 3 10 half 0 0 0 0 0 0 0 0 2 0 0 0 steps 16 isolated 54
+260 R- rank 44 equations 5 10 half 0 0 0 0 0 0 0 0 2 0 0 steps 16 isolated 44
+261 O- rank 44 equations 4 9 half 0 0 2 0 0 0 0 0 0 0 0 steps 12 isolated 44
+302 O- rank 54 equations 0 9 half 0 0 0 0 0 2 0 0 0 0 0 steps 14 isolated 54
+303 O- rank 54 equations 4 10 half 0 0 0 0 0 0 2 0 0 0 0 steps 16 isolated 54
+314 O- rank 54 equations 6 8 half 0 0 0 2 -1 0 0 0 0 0 0 steps 20 isolated 54
+317 O- rank 54 equations 0 10 half 0 -1 0 0 0 2 0 0 0 0 0 steps 24 isolated 54
+319 O- rank 38 equations 5 8 half 0 0 0 0 2 0 0 0 0 -1 steps 26 isolated 38
+408 R- rank 68 equations 9 11 half 0 0 0 0 0 0 0 -1 0 0 2 0 steps 26 isolated 68
+426 R- rank 50 equations 1 5 half 2 0 0 0 0 0 0 0 0 0 0 0 steps 27 isolated 50
+427 R- rank 60 equations 6 7 half 0 0 0 0 0 0 0 0 0 0 0 0 2 steps 27 isolated 60
+428 R- rank 50 equations 0 4 half 0 0 0 0 0 0 0 0 0 0 2 0 steps 28 isolated 50
+429 R- rank 50 equations 1 6 half 0 0 0 0 0 0 0 0 0 0 2 0 steps 20 isolated 50
+430 R- rank 60 equations 3 4 half 0 0 0 0 0 0 0 0 2 0 0 0 0 steps 20 isolated 60
+431 R- rank 50 equations 1 5 half 0 0 0 0 0 0 0 0 0 0 0 2 steps 19 isolated 50
+451 R- rank 56 equations 1 8 half 0 0 0 0 0 0 0 0 0 0 2 0 steps 30 isolated 56
+456 R- rank 40 equations 0 3 half 0 2 0 0 0 0 0 0 0 0 0 steps 28 isolated 40
+471 O- rank 56 equations 2 7 half 0 0 0 0 0 0 0 0 0 0 2 0 steps 16 isolated 56
+477 O- rank 40 equations 2 8 half 0 0 0 0 0 0 0 0 0 0 2 steps 15 isolated 40
+478 O- rank 50 equations 0 4 half 0 0 0 0 0 0 0 0 0 2 0 0 steps 15 isolated 50
+486 O- rank 40 equations 0 4 half 0 0 0 0 0 0 0 0 0 2 -1 steps 25 isolated 40
+492 O- rank 60 equations 4 8 half 0 0 2 0 0 0 0 0 0 0 0 0 steps 16 isolated 60
+511 O- rank 60 equations 6 8 half 0 0 0 0 2 0 0 0 0 0 0 0 steps 13 isolated 60
+525 O- rank 40 equations 0 10 half 0 -1 0 0 0 0 0 0 0 2 0 steps 25 isolated 40
+555 O- rank 62 equations 0 3 half 0 0 0 0 0 0 0 0 0 0 2 0 steps 14 isolated 62
+556 O- rank 62 equations 2 3 half 0 0 0 0 0 0 0 0 0 2 0 0 steps 16 isolated 62
+559 O- rank 64 equations 1 10 half 0 0 0 0 0 0 0 0 0 0 0 2 steps 14 isolated 64
+560 O- rank 64 equations 8 10 half 0 0 0 0 0 0 0 0 0 0 0 2 steps 16 isolated 64
+569 O- rank 64 equations 4 5 half 0 0 0 0 0 0 0 0 2 0 -1 0 steps 20 isolated 64
+571 O- rank 64 equations 3 10 half 0 0 0 0 0 -1 0 0 0 0 0 2 steps 25 isolated 64
+572 O- rank 50 equations 3 6 half 0 0 0 0 0 0 0 0 2 0 -1 steps 26 isolated 50
+573 O- rank 46 equations 7 10 half 0 0 0 0 0 0 0 0 2 0 0 steps 13 isolated 46
+583 O- rank 46 equations 4 10 half 0 0 0 0 0 0 0 -1 0 2 0 steps 23 isolated 46
+584 O- rank 32 equations 3 8 half 0 0 0 0 0 0 2 0 0 -1 steps 26 isolated 32
+585 O- rank 52 equations 1 9 half -1 0 0 0 0 0 2 0 0 0 0 steps 17 isolated 52
+586 O- rank 54 equations 5 6 half 0 0 0 0 -1 0 0 0 0 0 2 steps 16 isolated 54
+588 O- rank 46 equations 8 9 half 0 0 0 0 0 0 0 0 0 0 2 steps 15 isolated 46
+598 O- rank 62 equations 1 9 half -1 0 0 0 0 0 0 0 0 0 0 2 steps 25 isolated 62
+599 O- rank 48 equations 2 10 half 0 0 0 0 0 0 0 0 -1 2 0 steps 24 isolated 48
+602 O- rank 54 equations 3 6 half 0 0 0 0 0 0 0 0 -1 2 0 steps 26 isolated 54
+609 O- rank 46 equations 3 4 half 0 0 0 0 0 0 0 0 0 2 -1 steps 24 isolated 46
+612 O- rank 56 equations 1 8 half 0 0 0 0 0 0 0 0 0 0 2 -1 steps 24 isolated 56
+613 O- rank 42 equations 9 10 half 0 -1 2 0 0 0 0 0 0 0 0 steps 24 isolated 42
+615 O- rank 50 equations 0 3 half 0 0 0 0 0 0 -1 0 0 2 0 steps 25 isolated 50
+616 O- rank 52 equations 1 3 half 2 0 0 0 0 0 0 0 0 0 -1 steps 25 isolated 52
+617 O- rank 46 equations 7 8 half 0 0 0 0 0 0 0 0 0 2 -1 steps 24 isolated 46
+618 O- rank 32 equations 8 9 half 0 0 0 0 -1 0 2 0 0 0 steps 24 isolated 32
+619 O- rank 36 equations 4 8 half 0 -1 0 0 0 0 0 0 0 2 steps 15 isolated 36
+629 O- rank 36 equations 2 6 half 0 0 0 0 0 0 0 0 2 -1 steps 25 isolated 36
+635 O- rank 44 equations 8 10 half 0 -1 0 0 0 0 0 0 0 2 0 steps 20 isolated 44
+640 O- rank 30 equations 4 9 half 0 0 0 -1 0 0 0 0 2 0 steps 23 isolated 30
+643 O- rank 40 equations 0 2 half 0 -1 0 0 0 0 0 0 0 2 0 steps 23 isolated 40
+644 O- rank 30 equations 4 9 half 0 0 0 -1 0 0 0 0 2 0 steps 23 isolated 30
+646 O- rank 30 equations 0 8 half 0 0 0 0 0 0 0 2 0 -1 steps 24 isolated 30
+647 O- rank 20 equations 0 2 half 0 0 0 0 0 0 0 2 -1 steps 24 isolated 20
+648 O- rank 62 equations 4 10 half 1 0 0 0 0 2 0 0 0 0 0 steps 13 isolated 62
+649 O- rank 86 equations 2 9 half 0 0 0 0 1 0 0 0 0 0 0 2 steps 14 isolated 86
+650 O- rank 86 equations 5 7 half 0 0 0 0 0 0 0 0 0 2 1 0 steps 13 isolated 86
+651 O- rank 80 equations 6 11 half 0 0 0 1 0 0 0 0 0 0 2 0 steps 13 isolated 80
+652 O- rank 80 equations 1 7 half 0 0 0 0 0 0 0 0 0 2 0 1 steps 13 isolated 80
+653 O- rank 98 equations 4 7 half 0 0 0 0 0 0 0 0 0 0 2 1 0 steps 14 isolated 98
+654 O- rank 80 equations 1 11 half 0 0 0 0 0 0 0 1 0 0 2 0 steps 13 isolated 80
+655 O- rank 62 equations 6 8 half 0 0 1 0 0 0 0 0 0 0 2 steps 13 isolated 62
+656 O- rank 56 equations 1 7 half -1 0 0 0 0 0 0 0 0 0 2 steps 13 isolated 56
+657 O- rank 54 equations 3 6 half 0 2 0 0 0 -1 0 0 0 0 0 steps 13 isolated 54
+658 O- rank 56 equations 8 9 half 0 -1 0 0 0 0 0 0 0 0 2 steps 12 isolated 56
+659 O- rank 50 equations 2 3 half 0 0 0 0 0 0 0 0 2 -1 0 steps 13 isolated 50
+660 O- rank 62 equations 5 8 half 0 0 2 0 0 0 0 0 0 -1 0 0 steps 14 isolated 62
+661 O- rank 50 equations 2 6 half 0 0 0 0 0 0 0 -1 2 0 0 steps 13 isolated 50
+662 O- rank 38 equations 4 7 half 0 0 0 0 0 -1 2 0 0 0 steps 12 isolated 38
+670 O- rank 52 equations 5 8 half 0 0 0 0 0 0 0 0 0 2 -1 steps 27 isolated 52
+671 O- rank 44 equations 2 4 half 0 0 0 0 0 0 2 0 0 0 0 steps 14 isolated 44
+672 O- rank 54 equations 1 8 half 0 0 0 0 0 0 0 0 0 0 0 2 steps 15 isolated 54
+673 O- rank 44 equations 0 9 half 0 0 0 0 0 2 0 0 0 0 0 steps 13 isolated 44
+681 O- rank 52 equations 5 9 half 0 0 0 0 0 0 0 0 2 0 -1 steps 29 isolated 52
+713 O- rank 80 equations 1 4 half 2 0 0 0 0 0 0 0 0 0 1 0 steps 13 isolated 80
+714 O- rank 62 equations 6 9 half 0 0 0 0 0 1 0 2 0 0 0 steps 12 isolated 62
+715 O- rank 86 equations 7 10 half 0 0 0 0 0 0 0 0 0 2 0 1 steps 14 isolated 86
+716 O- rank 70 equations 6 7 half 0 0 -1 0 0 0 0 0 0 0 0 2 steps 16 isolated 70
+717 O- rank 54 equations 5 9 half -1 0 0 0 2 0 0 0 0 0 0 steps 16 isolated 54
+718 O- rank 60 equations 5 9 half 0 0 -1 0 0 0 2 0 0 0 0 steps 16 isolated 60
+719 O- rank 62 equations 7 8 half 0 0 0 0 1 0 0 0 0 2 0 steps 16 isolated 62
+720 O- rank 54 equations 0 9 half 0 0 0 0 0 0 0 0 0 0 2 steps 14 isolated 54
+726 O- rank 54 equations 2 9 half 0 0 0 0 0 0 0 -1 0 0 2 steps 25 isolated 54
+730 O- rank 62 equations 2 5 half 0 0 0 0 0 0 0 0 0 1 2 steps 21 isolated 62
+731 O- rank 62 equations 2 5 half 0 0 0 0 0 0 0 0 0 -1 2 steps 25 isolated 62
+736 O- rank 74 equations 9 11 half 0 0 0 0 -1 0 0 0 0 0 2 0 steps 21 isolated 74
+737 O- rank 76 equations 2 11 half 0 0 0 0 0 0 0 0 0 2 -1 0 steps 20 isolated 76
+740 O- rank 54 equations 0 9 half 0 -1 0 0 0 0 0 0 0 0 2 steps 23 isolated 54
+741 O- rank 54 equations 0 2 half 0 0 0 0 0 0 -1 0 0 0 2 steps 23 isolated 54
+742 O- rank 38 equations 6 7 half 0 0 0 0 -1 0 0 0 0 2 steps 23 isolated 38
+798 O- rank 50 equations 0 4 half 0 0 0 0 0 0 0 0 0 0 2 0 steps 18 isolated 50
+799 O- rank 60 equations 5 6 half 0 0 0 0 0 0 0 0 0 0 2 0 0 steps 19 isolated 60
+800 O- rank 50 equations 1 5 half 0 0 0 0 0 0 0 0 0 0 2 0 steps 18 isolated 50
+814 O- rank 56 equations 1 7 half 0 0 0 0 0 0 0 0 0 0 2 0 steps 18 isolated 56
+819 O- rank 50 equations 1 5 half 0 0 2 0 0 0 0 0 0 0 0 0 steps 17 isolated 50
+820 O- rank 40 equations 0 3 half 0 2 0 0 0 0 0 0 0 0 0 steps 16 isolated 40
+828 O- rank 40 equations 1 4 half 0 0 0 0 0 0 0 0 0 -1 2 steps 28 isolated 40
+834 O- rank 60 equations 5 8 half 0 0 0 0 0 0 0 0 0 0 2 0 steps 15 isolated 60
+851 O- rank 40 equations 0 10 half 0 -1 0 0 0 0 0 0 0 2 0 steps 24 isolated 40
+875 O- rank 62 equations 0 3 half 0 0 0 0 0 0 0 0 0 0 2 0 steps 16 isolated 62
+877 O- rank 64 equations 1 3 half 0 0 0 0 0 0 0 0 0 0 2 0 steps 16 isolated 64
+884 O- rank 64 equations 3 7 half 0 0 0 0 0 0 0 0 0 0 2 -1 steps 25 isolated 64
+885 O- rank 68 equations 6 7 half 0 0 0 0 0 0 0 0 0 -1 0 2 steps 25 isolated 68
+886 O- rank 50 equations 7 10 half 0 0 0 0 0 0 0 0 -1 2 0 steps 28 isolated 50
+887 O- rank 52 equations 3 9 half -1 2 0 0 0 0 0 0 0 0 0 steps 19 isolated 52
+888 O- rank 54 equations 2 4 half 0 0 0 0 0 -1 0 2 0 0 0 steps 18 isolated 54
+889 O- rank 46 equations 7 8 half 0 0 0 0 0 0 0 0 0 2 0 steps 14 isolated 46
+897 O- rank 48 equations 5 7 half 0 0 0 0 0 0 0 0 2 0 -1 steps 24 isolated 48
+900 O- rank 54 equations 4 7 half 0 0 2 0 0 0 0 0 0 0 -1 steps 24 isolated 54
+907 O- rank 42 equations 9 10 half 0 -1 2 0 0 0 0 0 0 0 0 steps 23 isolated 42
+909 O- rank 46 equations 4 10 half 0 0 0 0 0 0 0 0 -1 2 0 steps 23 isolated 46
+910 O- rank 46 equations 7 9 half 2 0 0 0 0 0 0 0 0 0 -1 steps 23 isolated 46
+911 O- rank 32 equations 3 8 half 0 0 0 0 0 0 2 0 0 -1 steps 27 isolated 32
+912 O- rank 36 equations 4 6 half 0 -1 0 0 0 0 0 2 0 0 steps 15 isolated 36
+919 O- rank 46 equations 4 8 half 0 0 0 0 0 -1 0 0 0 0 2 steps 20 isolated 46
+920 O- rank 46 equations 4 8 half 0 0 0 0 0 0 -1 0 0 2 0 steps 23 isolated 46
+921 O- rank 36 equations 2 8 half 0 0 0 0 0 0 0 -1 0 2 steps 25 isolated 36
+926 O- rank 44 equations 8 10 half 0 -1 0 0 0 0 0 0 0 2 0 steps 22 isolated 44
+929 O- rank 50 equations 1 5 half 0 0 0 0 0 0 0 0 0 0 -1 2 steps 24 isolated 50
+932 O- rank 40 equations 4 9 half 2 0 0 0 0 0 0 0 0 0 -1 steps 23 isolated 40
+933 O- rank 30 equations 4 9 half 0 0 0 -1 0 0 0 0 2 0 steps 22 isolated 30
+935 O- rank 30 equations 0 9 half 0 0 0 2 0 0 0 0 -1 0 steps 22 isolated 30
+936 O- rank 20 equations 0 2 half 0 0 0 0 0 0 0 2 -1 steps 25 isolated 20
+1111 R- rank 40 equations 8 half 0 0 0 0 0 0 0 0 0 -1 1 steps 27 isolated 40
+1194 O- rank 78 equations 11 half 0 0 0 0 0 0 0 1 0 0 0 0 0 steps 27 isolated 78
+1203 O- rank 68 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 1 steps 31 isolated 68
+1406 R- rank 54 equations 0 3 half 0 0 0 0 0 0 0 0 -1 1 1 steps 67 isolated 54
+1410 R- rank 66 equations 6 half 0 0 0 0 1 0 0 0 0 0 0 0 steps 27 isolated 66
+1412 R- rank 48 equations 2 half 0 0 0 0 0 0 0 0 0 0 1 steps 28 isolated 48
+1416 R- rank 64 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 1 steps 25 isolated 64
+1417 R- rank 64 equations 7 half 0 0 0 0 0 0 0 0 0 0 1 0 steps 26 isolated 64
+1424 R- rank 48 equations 8 half 0 0 0 0 0 0 0 0 0 0 1 steps 23 isolated 48
+1425 R- rank 66 equations 6 half 0 0 0 0 0 0 0 0 0 0 0 1 steps 73 isolated 66
+1426 R- rank 66 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 1 steps 82 isolated 66
+1427 R- rank 48 equations 6 half 0 0 0 0 0 0 0 0 0 0 1 steps 48 isolated 48
+1428 R- rank 66 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 1 steps 45 isolated 66
+1439 R- rank 64 equations 5 half 0 1 0 0 0 0 0 0 0 0 0 0 steps 25 isolated 64
+1440 R- rank 64 equations 3 half 0 0 0 0 0 1 0 0 0 0 0 0 steps 25 isolated 64
+1441 R- rank 48 equations 7 half 0 0 0 0 0 0 0 0 0 0 1 steps 23 isolated 48
+1448 R- rank 64 equations 4 half 0 0 0 0 0 0 0 0 0 1 0 0 steps 19 isolated 64
+1449 R- rank 64 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 1 steps 24 isolated 64
+1452 R- rank 64 equations 4 half 0 0 0 0 0 0 0 0 0 0 1 0 steps 23 isolated 64
+1455 R- rank 48 equations 7 half 0 0 0 0 1 0 0 0 0 3 0 steps 20 isolated 48
+1456 R- rank 60 equations 4 half 3 0 0 0 0 0 0 0 0 0 0 1 steps 19 isolated 60
+1457 R- rank 64 equations 2 half 0 0 0 0 0 1 0 0 0 0 3 0 steps 16 isolated 64
+1458 R- rank 64 equations 3 half 0 0 0 0 0 0 1 0 3 0 0 0 steps 17 isolated 64
+1459 R- rank 48 equations 10 half 0 0 0 0 0 0 0 3 1 0 0 steps 14 isolated 48
+1460 R- rank 64 equations 3 half 0 0 3 0 1 0 0 0 0 0 0 0 steps 19 isolated 64
+1462 R- rank 64 equations 6 half 0 0 0 0 3 0 0 1 0 0 0 0 steps 19 isolated 64
+1465 R- rank 48 equations 10 half 0 0 0 0 0 1 0 0 0 3 0 steps 17 isolated 48
+1467 R- rank 48 equations 8 half 0 0 0 0 0 0 0 0 0 3 1 steps 17 isolated 48
+1470 R- rank 54 equations 2 3 half 0 0 0 0 0 1 0 1 -1 0 0 steps 97 isolated 54
+1480 R- rank 66 equations 0+5 half 0 1 0 0 0 0 0 0 0 0 1 0 steps 28 isolated 66
+1486 R- rank 66 equations 4+7 half 1 0 0 0 0 0 0 0 0 1 0 0 steps 31 isolated 66
+1487 R- rank 66 equations 6+11 half 0 0 1 0 0 0 0 0 0 0 1 0 steps 30 isolated 66
+1488 R- rank 66 equations 5+8 half 1 0 0 0 0 0 0 1 0 0 0 0 steps 30 isolated 66
+1640 R- rank 66 equations 6+11 half 0 1 0 0 1 0 0 0 0 0 0 0 steps 40 isolated 66
+1730 R- rank 54 equations 1 3 half 0 0 -1 0 0 1 0 0 0 1 0 steps 30 isolated 54
+1805 R- rank 54 equations 1 2 half 1 0 0 0 0 0 0 1 0 0 -1 steps 113 isolated 54
+2129 R- rank 44 equations 5 half 0 0 0 0 1 0 0 0 0 0 0 steps 27 isolated 44
+2641 R- rank 44 equations 8+9 half 1 0 0 0 0 0 0 1 0 0 0 steps 29 isolated 44
+2647 R- rank 50 equations 0 half 0 0 0 0 0 0 0 0 0 0 1 steps 43 isolated 50
+2648 R- rank 44 equations 6+7 half 1 0 0 0 0 0 0 0 0 0 1 steps 34 isolated 44
+2747 R- rank 32 equations 7 half 0 0 0 0 0 0 0 0 3 1 steps 33 isolated 32
+2838 R- rank 50 equations 8 half 0 0 0 0 0 0 1 1 0 0 0 steps 20 isolated 50
+2845 R- rank 68 equations 1 half 0 0 0 0 0 0 0 0 1 0 0 1 steps 23 isolated 68
+2850 R- rank 50 equations 10 half 0 0 0 1 0 0 0 0 1 0 0 steps 16 isolated 50
+2986 O- rank 56 equations 0 2 half 0 0 0 0 0 1 0 0 2 0 0 steps 13 isolated 56
+3093 O- rank 66 equations 1 half 0 0 0 0 0 0 0 0 1 0 0 1 steps 13 isolated 66
+3094 R- rank 48 equations 8 half 0 0 0 0 0 0 0 0 0 1 1 steps 16 isolated 48
+3095 R- rank 60 equations 3 half 0 0 0 0 0 0 0 0 0 0 1 1 steps 16 isolated 60
+3096 O- rank 64 equations 0 half 0 0 0 0 0 0 0 0 0 1 0 1 steps 12 isolated 64
+3097 O- rank 64 equations 5 half 0 0 0 0 1 0 0 0 0 1 0 0 steps 12 isolated 64
+3098 O- rank 66 equations 7 half 1 0 0 0 0 0 0 0 0 0 0 1 steps 12 isolated 66
+3099 O- rank 48 equations 10 half 0 0 0 0 0 0 0 0 1 1 0 steps 11 isolated 48
+3100 O- rank 88 equations 2 half 0 1 0 0 0 0 0 0 0 0 0 0 1 steps 13 isolated 88
+3104 R- rank 64 equations 7 half 0 0 0 0 0 0 0 0 0 1 1 0 steps 14 isolated 64
+3107 O- rank 90 equations 9 half 1 0 1 0 0 0 0 0 0 0 0 0 0 steps 12 isolated 90
+3109 O- rank 66 equations 9 half 0 0 0 1 0 0 0 0 0 0 1 0 steps 12 isolated 66
+3113 R- rank 66 equations 7 half 0 0 0 0 0 0 0 0 0 1 0 1 steps 14 isolated 66
+3117 R- rank 48 equations 8 half 0 0 0 0 0 0 0 0 0 1 1 steps 13 isolated 48
+3118 R- rank 60 equations 7 half 0 0 0 0 0 0 0 0 0 0 1 1 steps 16 isolated 60
+3119 R- rank 48 equations 9 half 0 0 0 0 0 0 0 0 1 0 1 steps 14 isolated 48
+3276 R- rank 88 equations 5 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 27 isolated 88
+3290 O- rank 88 equations 4 half 0 1 0 1 0 0 0 0 0 0 0 0 0 steps 29 isolated 88
+3298 O- rank 66 equations 6 half 0 0 0 0 0 0 0 0 0 1 0 1 steps 24 isolated 66
+3299 O- rank 66 equations 2 half 0 0 0 0 0 0 0 0 0 1 1 0 steps 28 isolated 66
+3393 O- rank 108 equations 4 12 half 1 0 0 0 0 1 0 0 0 0 1 0 0 steps 22 isolated 108
+3394 O- rank 84 equations 0 2 half 0 1 0 0 0 0 0 0 1 0 0 0 steps 19 isolated 84
+3395 O- rank 78 equations 5 6 half 0 0 1 0 0 0 0 0 1 0 0 1 steps 18 isolated 78
+3396 O- rank 78 equations 4 5 half 0 0 1 0 0 0 0 1 0 0 0 1 steps 20 isolated 78
+3397 O- rank 60 equations 1 6 half 0 0 0 1 0 1 0 0 0 0 0 steps 18 isolated 60
+3409 R- rank 66 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 1 steps 34 isolated 66
+3410 O- rank 66 equations 4 half 0 0 0 1 0 0 0 0 0 0 0 0 steps 24 isolated 66
+3415 R- rank 66 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 1 steps 28 isolated 66
+3417 O- rank 90 equations 5 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 26 isolated 90
+3424 O- rank 90 equations 12 half 0 0 0 1 0 0 0 0 0 0 0 0 0 steps 29 isolated 90
+3426 O- rank 66 equations 6 half 0 0 1 0 0 0 0 0 0 0 0 0 steps 20 isolated 66
+3558 O- rank 68 equations 4 7 half 0 0 0 0 0 0 0 0 0 0 1 1 steps 22 isolated 68
+3559 O- rank 84 equations 6 9 half 0 0 0 0 0 0 0 0 0 0 0 1 1 steps 25 isolated 84
+3621 R- rank 84 equations 2 12 half 0 0 0 0 1 0 0 0 0 0 2 0 0 steps 27 isolated 84
+3860 R- rank 54 equations 1 2+5 half 1 0 0 0 0 0 0 0 0 0 1 steps 60 isolated 54
+3914 R- rank 64 equations 3 half 0 0 0 0 0 0 0 0 0 0 1 0 steps 48 isolated 64
+3915 R- rank 66 equations 2 half 0 0 0 0 0 0 0 0 0 0 1 0 steps 33 isolated 66
+3916 R- rank 66 equations 0 half 0 0 0 0 0 1 0 0 0 0 0 0 steps 27 isolated 66
+3948 R- rank 66 equations 9 half 0 0 0 1 0 0 0 0 0 0 0 0 steps 24 isolated 66
+3949 R- rank 66 equations 10 half 0 0 0 0 0 0 0 0 0 1 0 0 steps 31 isolated 66
+4044 R- rank 86 equations 3 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 28 isolated 86
+4045 R- rank 70 equations 9 half 0 0 0 0 0 0 0 0 0 0 1 0 steps 45 isolated 70
+4047 R- rank 70 equations 6 half 0 0 0 0 0 0 0 0 0 0 1 0 steps 30 isolated 70
+4285 R- rank 78 equations 4 11 half 0 0 0 0 0 1 0 0 1 1 0 0 steps 25 isolated 78
+4287 R- rank 60 equations 1 7 half 0 0 1 0 1 0 0 0 0 0 0 steps 25 isolated 60
+4301 O- rank 66 equations 11 half 0 0 0 0 1 0 0 0 0 0 0 0 steps 23 isolated 66
+4302 O- rank 66 equations 4 half 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 66
+4303 R- rank 48 equations 7 half 0 0 0 0 0 0 0 0 0 1 0 steps 35 isolated 48
+4307 R- rank 90 equations 11 half 0 0 0 0 0 0 1 0 0 0 0 0 0 steps 26 isolated 90
+4311 O- rank 66 equations 7 half 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 66
+4313 O- rank 90 equations 2 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 18 isolated 90
+4321 O- rank 90 equations 6 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 22 isolated 90
+4323 O- rank 66 equations 11 half 0 0 0 1 0 0 0 0 0 0 0 0 steps 16 isolated 66
+4346 O- rank 86 equations 6 10 half 0 0 0 0 0 1 0 0 0 1 0 0 steps 47 isolated 86
+4361 R- rank 72 equations 7 half 0 0 0 0 0 0 0 0 0 1 0 0 steps 24 isolated 72
+4362 R- rank 72 equations 5 half 0 0 0 0 0 0 1 0 0 0 0 0 steps 21 isolated 72
+4373 R- rank 72 equations 10 half 0 0 0 0 0 0 0 0 0 1 0 0 steps 22 isolated 72
+4377 O- rank 72 equations 8 half 0 0 0 0 0 0 0 0 0 0 1 0 steps 22 isolated 72
+4378 O- rank 72 equations 6 half 0 0 0 0 0 0 0 1 1 0 0 0 steps 19 isolated 72
+4409 O- rank 72 equations 6 half 0 0 0 0 1 0 0 0 0 0 0 0 steps 17 isolated 72
+4416 O- rank 98 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 18 isolated 98
+4420 O- rank 98 equations 9 half 0 0 0 0 0 0 0 1 0 0 0 1 0 steps 23 isolated 98
+4424 O- rank 72 equations 6 half 0 0 1 0 0 0 0 0 0 0 0 1 steps 16 isolated 72
+4612 O- rank 62 equations 0 8 half 0 0 0 0 0 0 2 0 0 0 0 steps 27 isolated 62
+4658 O- rank 62 equations 5 9 half 0 0 0 0 2 0 0 0 0 0 0 steps 27 isolated 62
+5415 R- rank 64 equations 9 half 0 0 0 0 0 0 0 1 0 0 1 0 steps 18 isolated 64
+5566 R- rank 64 equations 9 half 0 0 0 0 0 0 0 0 0 0 1 1 steps 20 isolated 64
+5640 R- rank 64 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 1 steps 18 isolated 64
+5692 R- rank 64 equations 10 half 0 0 0 0 0 0 0 0 -1 0 0 1 steps 24 isolated 64
+6051 R- rank 88 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 29 isolated 88
+6079 R- rank 88 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 23 isolated 88
+6123 R- rank 64 equations 4 half 0 0 0 0 0 0 0 0 0 0 1 -1 steps 25 isolated 64
+6162 R- rank 88 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 26 isolated 88
+6166 R- rank 80 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 45 isolated 80
+6168 R- rank 80 equations 10 half 0 0 0 0 0 0 1 0 0 0 0 0 0 steps 43 isolated 80
+6176 R- rank 86 equations 4 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 27 isolated 86
+6187 R- rank 88 equations 0 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 24 isolated 88
+6188 R- rank 88 equations 0 half 0 0 0 0 0 0 0 1 0 0 0 0 0 steps 21 isolated 88
+6189 R- rank 64 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 1 steps 49 isolated 64
+6192 R- rank 88 equations 10 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 21 isolated 88
+6193 R- rank 88 equations 9 half 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 25 isolated 88
+6194 R- rank 88 equations 8 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 31 isolated 88
+6195 R- rank 72 equations 9 half 0 0 0 0 0 0 0 0 0 0 1 0 steps 25 isolated 72
+6244 R- rank 88 equations 8 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 20 isolated 88
+6268 O- rank 88 equations 6 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 25 isolated 88
+6310 R- rank 88 equations 0 half 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 20 isolated 88
+6344 R- rank 80 equations 0 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 24 isolated 80
+6354 R- rank 86 equations 2 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 23 isolated 86
+6355 R- rank 86 equations 5 half 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 29 isolated 86
+6532 R- rank 88 equations 0 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 20 isolated 88
+6533 O- rank 88 equations 11 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 18 isolated 88
+6534 R- rank 64 equations 3 half 0 0 0 0 0 0 0 0 0 0 0 1 steps 41 isolated 64
+6536 O- rank 88 equations 6 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 18 isolated 88
+6537 R- rank 88 equations 0 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 21 isolated 88
+6538 O- rank 88 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 22 isolated 88
+6539 R- rank 72 equations 5 half 0 0 0 0 0 0 1 0 0 0 0 0 steps 21 isolated 72
+6571 O- rank 88 equations 3 half 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 19 isolated 88
+6572 O- rank 88 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 26 isolated 88
+6597 O- rank 98 equations 11 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 21 isolated 98
+6624 O- rank 88 equations 7 half 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 21 isolated 88
+6629 O- rank 72 equations 11 half 0 0 0 0 0 0 0 0 0 1 0 0 steps 17 isolated 72
+6630 O- rank 78 equations 4 11 half 0 0 2 0 0 0 0 0 -1 0 0 0 steps 25 isolated 78
+6642 O- rank 72 equations 4 half 0 0 0 1 0 0 0 0 0 0 0 0 steps 20 isolated 72
+6726 O- rank 48 equations 4 half 0 0 0 0 0 0 0 0 1 1 0 steps 30 isolated 48
+6756 R- rank 64 equations 0 half 0 0 0 0 0 0 0 0 0 -1 1 0 steps 22 isolated 64
+6800 O- rank 132 equations 0 half 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 24 isolated 132
+6801 O- rank 110 equations 4 half 1 0 0 0 0 0 0 0 0 0 0 0 0 0 steps 27 isolated 110
+6802 O- rank 94 equations 7 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 27 isolated 94
+6811 O- rank 88 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 22 isolated 88
+6812 O- rank 88 equations 1 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 18 isolated 88
+6813 O- rank 64 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 1 steps 30 isolated 64
+6816 O- rank 88 equations 5 half 0 1 0 0 0 0 0 0 0 0 0 0 0 steps 19 isolated 88
+6817 O- rank 88 equations 4 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 27 isolated 88
+6888 O- rank 110 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 17 isolated 110
+6889 O- rank 110 equations 2 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 21 isolated 110
+6890 O- rank 94 equations 9 half 1 0 0 0 0 0 0 0 0 0 0 0 0 steps 20 isolated 94
+6891 O- rank 94 equations 9 half 0 0 0 0 0 0 1 0 0 0 0 0 0 steps 22 isolated 94
+6910 O- rank 88 equations 1 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 20 isolated 88
+7021 O- rank 94 equations 2 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 21 isolated 94
+7022 O- rank 88 equations 3 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 20 isolated 88
+7039 O- rank 88 equations 5 half 1 0 0 0 0 0 0 0 0 0 0 0 0 steps 19 isolated 88
+7041 O- rank 120 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 19 isolated 120
+7050 O- rank 88 equations 1 half 0 0 0 0 0 0 0 1 0 0 0 0 0 steps 16 isolated 88
+7224 R- rank 64 equations 7 half 0 0 0 0 0 0 0 0 1 -1 0 0 steps 41 isolated 64
+7304 R- rank 64 equations 0 half 0 0 -1 0 0 0 0 0 0 0 1 0 steps 48 isolated 64
+7488 R- rank 64 equations 10 half 0 0 0 0 0 1 0 0 0 0 0 0 steps 47 isolated 64
+7511 R- rank 88 equations 6 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 22 isolated 88
+7512 O- rank 88 equations 2 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 18 isolated 88
+7513 R- rank 64 equations 10 half 1 0 0 0 0 0 0 0 0 0 0 0 steps 29 isolated 64
+7515 O- rank 88 equations 4 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 19 isolated 88
+7517 O- rank 88 equations 5 half 1 0 0 0 0 0 0 0 0 0 0 0 0 steps 20 isolated 88
+7518 O- rank 88 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 22 isolated 88
+7519 O- rank 88 equations 0 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 23 isolated 88
+7521 O- rank 88 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 17 isolated 88
+7522 O- rank 64 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 1 steps 27 isolated 64
+7525 O- rank 88 equations 2 half 1 0 0 0 0 0 0 0 0 0 0 0 0 steps 18 isolated 88
+7526 O- rank 88 equations 2 half 0 0 0 1 0 0 0 0 0 0 0 0 0 steps 19 isolated 88
+7527 O- rank 88 equations 11 half 0 0 0 1 0 0 0 0 0 0 0 0 0 steps 20 isolated 88
+7534 R- rank 64 equations 10 half 1 0 0 0 0 0 0 0 0 0 0 0 steps 49 isolated 64
+7541 R- rank 48 equations 7 half 0 0 0 0 0 0 1 0 0 0 0 steps 39 isolated 48
+7549 R- rank 66 equations 1 half 0 0 1 0 0 0 0 0 0 0 0 0 steps 25 isolated 66
+7559 O- rank 88 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 20 isolated 88
+7563 R- rank 88 equations 5 half 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 27 isolated 88
+7607 R- rank 48 equations 5 half 0 0 0 0 0 0 0 0 1 0 0 steps 38 isolated 48
+7650 R- rank 80 equations 5 half 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 24 isolated 80
+7876 O- rank 88 equations 2 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 19 isolated 88
+7882 O- rank 88 equations 6 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 16 isolated 88
+7910 O- rank 66 equations 5 half 0 0 0 0 0 0 0 0 1 0 0 0 steps 22 isolated 66
+7933 O- rank 88 equations 2 half 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 27 isolated 88
+8066 R- rank 88 equations 12 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 19 isolated 88
+8068 R- rank 120 equations 0 half 0 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 18 isolated 120
+8075 O- rank 120 equations 12 half 0 0 0 1 0 0 0 0 0 0 0 0 0 0 steps 22 isolated 120
+8077 O- rank 88 equations 1 half 0 0 0 0 0 0 0 1 0 0 0 0 0 steps 15 isolated 88
+8097 O- rank 120 equations 6 half 0 0 0 0 0 0 0 0 1 0 0 0 0 0 steps 21 isolated 120
+8101 O- rank 88 equations 12 half 0 1 0 0 0 0 0 0 0 0 0 0 0 steps 16 isolated 88
+8125 O- rank 88 equations 11 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 25 isolated 88
+8132 O- rank 120 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 17 isolated 120
+8142 O- rank 98 equations 0 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 21 isolated 98
+8192 O- rank 120 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 22 isolated 120
+8194 O- rank 88 equations 12 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 14 isolated 88
+8234 O- rank 72 equations 1 half 0 0 0 0 0 0 0 0 0 0 0 1 steps 16 isolated 72
+8239 O- rank 88 equations 1 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 17 isolated 88
+8992 O- rank 56 equations 3 9 half -1 0 0 0 0 0 0 0 0 0 2 steps 12 isolated 56
+9334 R- rank 50 equations 0 half 0 0 0 0 1 0 0 0 0 0 1 steps 16 isolated 50
+9397 O- rank 50 equations 5 9 half 0 0 0 -1 0 0 2 0 0 0 0 steps 11 isolated 50
+9398 O- rank 62 equations 9 11 half -1 0 0 0 0 0 0 0 0 0 2 0 steps 11 isolated 62
+9707 R- rank 68 equations 0 2 half 0 0 0 1 0 0 0 0 0 0 1 0 steps 27 isolated 68
+9713 O- rank 66 equations 1 half 1 0 0 0 0 0 0 0 0 0 1 0 steps 15 isolated 66
+9719 O- rank 88 equations 5 half 0 0 0 0 0 0 0 0 0 1 0 1 0 steps 15 isolated 88
+9733 O- rank 88 equations 2 half 0 0 0 0 0 0 0 0 0 1 1 0 0 steps 15 isolated 88
+9735 O- rank 66 equations 1 half 0 0 0 0 0 0 0 0 1 0 0 1 steps 14 isolated 66
+9753 O- rank 88 equations 2 10 half 1 0 0 0 1 0 0 0 0 0 0 0 steps 23 isolated 88
+9754 O- rank 88 equations 0 7 half 0 0 0 1 0 1 0 0 0 1 0 0 steps 25 isolated 88
+9756 O- rank 86 equations 2 10 half 0 0 0 0 0 0 0 0 1 1 0 1 steps 19 isolated 86
+9757 O- rank 110 equations 4 7 half 1 0 0 0 0 1 0 0 0 1 0 0 0 steps 20 isolated 110
+9782 O- rank 80 equations 3 7 half 0 0 1 0 0 0 0 0 0 0 1 0 steps 32 isolated 80
+10255 O- rank 80 equations 2 8 half 0 0 0 0 0 0 0 0 0 0 1 2 steps 12 isolated 80
+10256 O- rank 98 equations 5 10 half 0 0 0 2 0 0 0 0 0 1 0 0 0 steps 12 isolated 98
+10258 R- rank 74 equations 0 7 half 0 0 0 0 0 0 0 0 1 0 1 0 steps 29 isolated 74
+10563 O- rank 94 equations 6 7 half 0 0 1 1 0 0 0 0 0 0 1 0 steps 20 isolated 94
+10565 O- rank 94 equations 5 7 half 0 0 0 0 1 0 0 0 0 0 1 1 steps 25 isolated 94
+10569 O- rank 86 equations 2 6 half 1 0 0 0 0 1 0 0 0 0 0 0 steps 22 isolated 86
+10578 O- rank 62 equations 4 9 half 0 0 0 0 0 0 1 1 0 0 1 steps 24 isolated 62
+10696 O- rank 62 equations 1 2 half 0 0 0 0 0 0 0 0 0 1 2 steps 16 isolated 62
+11643 R- rank 54 equations 5 9 half -1 0 0 0 0 0 2 0 0 0 0 steps 21 isolated 54
+11668 O- rank 54 equations 4 6 half 0 -1 0 2 0 0 0 0 0 0 0 steps 12 isolated 54
+14211 O- rank 90 equations 10 half 0 0 1 1 0 0 0 0 0 0 0 0 0 steps 14 isolated 90
+14212 O- rank 108 equations 4 half 0 0 1 0 0 0 0 0 0 0 0 0 0 1 steps 13 isolated 108
+14213 O- rank 90 equations 11 half 0 0 0 0 0 0 0 1 0 0 0 0 1 steps 14 isolated 90
+14216 O- rank 144 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 steps 13 isolated 144
+14217 O- rank 120 equations 2 half 0 0 0 1 0 0 0 0 0 0 0 0 0 1 steps 13 isolated 120
+14219 O- rank 90 equations 0 half 0 0 0 1 0 0 0 0 0 0 0 0 1 steps 14 isolated 90
+14220 O- rank 108 equations 8 half 0 0 0 0 0 0 1 0 0 0 0 0 0 1 steps 13 isolated 108
+14221 O- rank 90 equations 7 half 1 0 0 0 1 0 0 0 0 0 0 0 0 steps 13 isolated 90
+14297 O- rank 72 equations 7 half 0 0 0 0 0 -1 0 0 1 0 0 1 steps 24 isolated 72
+14303 O- rank 72 equations 2 half 0 0 0 1 0 0 0 0 0 0 -1 1 steps 22 isolated 72
+14305 O- rank 72 equations 7 half 0 0 0 0 0 0 0 0 -1 0 1 1 steps 39 isolated 72
+14319 O- rank 54 equations 2 half 0 0 0 0 0 1 0 0 0 -1 1 steps 36 isolated 54
+14327 R- rank 78 equations 2 6 half 1 0 0 0 0 0 0 0 0 0 0 1 steps 40 isolated 78
+14328 R- rank 96 equations 8 10 half 0 0 0 1 0 0 0 0 0 0 0 0 1 steps 41 isolated 96
+14336 O- rank 96 equations 4 7 half 0 0 0 0 0 0 0 0 0 1 1 0 -2 steps 32 isolated 96
+14337 O- rank 78 equations 1 8 half 0 0 0 0 0 0 0 0 0 1 1 -2 steps 29 isolated 78
+14338 O- rank 84 equations 0 10 half 0 0 0 0 0 0 0 0 0 1 0 1 steps 24 isolated 84
+14339 O- rank 78 equations 3 8 half 0 0 1 0 0 0 0 0 0 -2 1 0 steps 28 isolated 78
+14340 R- rank 102 equations 3 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 27 isolated 102
+14341 R- rank 78 equations 5 half 0 0 0 1 0 0 0 0 0 0 0 0 steps 31 isolated 78
+14342 O- rank 102 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 28 isolated 102
+14343 O- rank 78 equations 7 half 0 0 0 0 0 0 1 0 0 0 0 0 steps 25 isolated 78
+14355 O- rank 84 equations 3 11 half 0 -1 0 0 0 0 0 0 0 1 1 0 steps 25 isolated 84
+14364 O- rank 102 equations 0 7 half 0 0 0 1 0 0 0 0 0 0 0 1 -1 steps 24 isolated 102
+14365 O- rank 78 equations 8 9 half 0 0 -1 0 0 0 0 1 0 0 1 0 steps 21 isolated 78
+14373 R- rank 84 equations 8 9 half 0 0 1 0 0 0 0 0 0 0 1 -1 steps 30 isolated 84
+14386 R- rank 90 equations 3 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 27 isolated 90
+14387 R- rank 108 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 28 isolated 108
+14388 R- rank 90 equations 4 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 28 isolated 90
+14389 R- rank 96 equations 2 half 0 0 0 0 0 0 0 1 0 0 0 0 0 steps 27 isolated 96
+14391 R- rank 72 equations 10 half 0 0 1 0 0 0 0 0 0 0 0 0 steps 29 isolated 72
+14395 R- rank 90 equations 3 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 23 isolated 90
+14396 R- rank 108 equations 2 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 25 isolated 108
+14397 R- rank 90 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 22 isolated 90
+14398 R- rank 96 equations 10 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 22 isolated 96
+14400 R- rank 72 equations 4 half 0 0 0 0 0 0 0 0 0 0 1 0 steps 23 isolated 72
+14407 R- rank 108 equations 3 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 24 isolated 108
+14408 R- rank 90 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 26 isolated 90
+14411 O- rank 90 equations 2 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 25 isolated 90
+14412 O- rank 96 equations 6 11 half -2 0 0 0 0 0 0 1 1 0 0 0 0 steps 39 isolated 96
+14418 O- rank 72 equations 7 half 0 0 0 0 0 0 0 0 0 1 0 -1 steps 22 isolated 72
+14421 O- rank 96 equations 6 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 17 isolated 96
+14422 O- rank 96 equations 6 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 17 isolated 96
+14429 O- rank 72 equations 2 half 0 0 0 0 0 0 0 0 0 0 0 1 steps 16 isolated 72
+14430 R- rank 96 equations 0 half 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 24 isolated 96
+14431 R- rank 96 equations 0 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 27 isolated 96
+14433 O- rank 96 equations 4 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 22 isolated 96
+14450 R- rank 90 equations 6+8 half 0 0 0 0 0 0 0 0 0 1 0 0 1 steps 58 isolated 90
+14454 R- rank 72 equations 10 half 0 -1 0 0 0 0 0 0 0 0 0 1 steps 33 isolated 72
+14457 R- rank 90 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 32 isolated 90
+14458 R- rank 96 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 23 isolated 96
+14467 R- rank 96 equations 0 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 26 isolated 96
+14468 R- rank 96 equations 0 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 28 isolated 96
+14469 R- rank 96 equations 6 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 28 isolated 96
+14470 R- rank 78 equations 3 half 0 0 1 0 0 0 0 0 0 0 0 0 steps 27 isolated 78
+14486 R- rank 90 equations 2 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 21 isolated 90
+14490 O- rank 96 equations 3 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 18 isolated 96
+14491 O- rank 96 equations 11 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 18 isolated 96
+14492 O- rank 72 equations 9 half 0 0 0 0 0 0 0 0 0 0 1 0 steps 17 isolated 72
+14494 O- rank 96 equations 10 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 20 isolated 96
+14496 O- rank 96 equations 11 half 0 0 0 0 0 0 0 1 0 0 0 0 0 steps 26 isolated 96
+14502 O- rank 90 equations 6 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 24 isolated 90
+14504 O- rank 78 equations 6 11 half 0 0 -2 0 0 0 0 0 0 1 1 0 steps 39 isolated 78
+14511 O- rank 72 equations 10 half 0 0 0 0 0 0 0 0 1 2 0 -1 steps 43 isolated 72
+14516 O- rank 128 equations 8 half 0 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 18 isolated 128
+14526 O- rank 128 equations 4 half 0 0 0 0 0 0 0 1 0 0 0 0 0 0 steps 19 isolated 128
+14537 O- rank 96 equations 3 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 18 isolated 96
+14538 O- rank 96 equations 4 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 16 isolated 96
+14539 O- rank 96 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 20 isolated 96
+14550 O- rank 96 equations 0 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 27 isolated 96
+14555 O- rank 96 equations 8 half 0 0 0 0 0 0 0 1 0 0 0 0 0 steps 30 isolated 96
+14557 R- rank 104 equations 3 11 half 0 0 0 0 1 1 0 0 0 -1 0 0 0 steps 28 isolated 104
+14560 O- rank 104 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 17 isolated 104
+14561 O- rank 104 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 18 isolated 104
+14576 R- rank 78 equations 5 9 half 0 0 0 0 0 0 0 0 1 0 1 -1 steps 24 isolated 78
+14583 O- rank 96 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 96
+14584 O- rank 78 equations 1 half 0 0 0 0 1 0 0 0 0 0 0 0 steps 20 isolated 78
+14587 O- rank 84 equations 7 9 half 0 0 0 0 0 0 0 0 1 0 1 -1 steps 25 isolated 84
+14588 O- rank 78 equations 6 half 0 0 0 0 0 0 0 0 0 0 0 1 steps 15 isolated 78
+14589 O- rank 86 equations 9 10 half -2 0 0 1 0 0 0 0 0 0 0 1 steps 34 isolated 86
+14614 O- rank 60 equations 0 8 half 0 1 0 0 0 0 0 0 0 1 -2 steps 30 isolated 60
+14628 O- rank 54 equations 5 half 0 0 2 0 0 0 0 0 0 1 -1 steps 27 isolated 54
+14661 O- rank 84 equations 1 4 half 1 0 -1 0 0 0 0 0 0 0 1 0 steps 23 isolated 84
+14662 O- rank 102 equations 4 12 half 0 0 0 1 0 0 0 0 0 0 1 0 0 steps 23 isolated 102
+14663 O- rank 102 equations 5 11 half 0 0 0 0 1 0 0 0 0 0 1 0 0 steps 29 isolated 102
+14664 O- rank 84 equations 4 11 half 0 0 1 0 0 0 1 0 0 0 0 0 steps 22 isolated 84
+14666 R- rank 78 equations 4 11 half 0 1 0 0 0 0 0 1 0 0 0 0 steps 20 isolated 78
+14667 O- rank 78 equations 1 6 half 0 0 0 0 0 0 0 0 0 0 1 1 steps 25 isolated 78
+14668 O- rank 60 equations 1 10 half 0 0 0 0 0 1 0 0 0 1 0 steps 24 isolated 60
+14673 O- rank 72 equations 8 half 1 0 0 0 1 0 0 0 0 0 2 0 steps 17 isolated 72
+14686 R- rank 96 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 16 isolated 96
+14687 O- rank 96 equations 8 half 0 0 0 0 0 0 0 1 0 0 0 0 0 steps 16 isolated 96
+14688 O- rank 72 equations 0 half 0 0 0 0 0 0 0 0 0 0 0 1 steps 15 isolated 72
+14775 O- rank 144 equations 12 half 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 steps 16 isolated 144
+14776 O- rank 120 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 16 isolated 120
+14785 O- rank 90 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 2 1 steps 16 isolated 90
+14786 O- rank 108 equations 3 half 0 0 0 0 0 0 0 0 0 0 0 0 1 2 steps 14 isolated 108
+14787 O- rank 90 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 2 1 steps 16 isolated 90
+14790 O- rank 144 equations 6 half 0 0 0 0 1 0 0 0 0 0 0 0 0 2 0 steps 15 isolated 144
+14791 O- rank 120 equations 10 half 0 0 0 0 1 0 0 0 0 0 0 0 0 2 steps 15 isolated 120
+14793 O- rank 90 equations 6 half 0 0 0 0 0 0 0 0 0 1 0 0 2 steps 15 isolated 90
+14794 O- rank 108 equations 7 half 0 0 0 0 0 0 2 0 0 0 0 1 0 0 steps 15 isolated 108
+14795 O- rank 90 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 1 2 steps 14 isolated 90
+14907 O- rank 102 equations 0 2 half 0 0 0 0 -1 0 0 0 0 0 1 0 1 steps 30 isolated 102
+14908 R- rank 84 equations 0 5 half 0 0 0 0 0 0 -1 0 0 0 1 1 steps 34 isolated 84
+14958 O- rank 62 equations 6 8 half 0 2 0 0 0 0 0 0 0 0 -1 steps 80 isolated 62
+14965 O- rank 78 equations 2 4 half 1 0 0 0 0 0 0 0 0 0 0 1 steps 19 isolated 78
+14966 O- rank 96 equations 2 8 half 0 0 0 0 0 0 0 0 0 0 0 1 1 steps 22 isolated 96
+14967 O- rank 78 equations 2 5 half 0 0 0 0 0 0 0 0 0 1 1 0 steps 19 isolated 78
+14968 O- rank 108 equations 8 9 half 0 0 0 0 0 0 1 0 0 0 1 0 0 steps 21 isolated 108
+14969 O- rank 78 equations 1 7 half 0 0 0 0 0 0 0 0 1 0 0 1 steps 17 isolated 78
+14975 O- rank 108 equations 7 11 half 0 0 0 0 0 0 0 0 0 1 -1 0 1 steps 24 isolated 108
+14995 O- rank 84 equations 2 7 half 0 0 0 0 0 0 0 0 0 0 1 1 steps 21 isolated 84
+14997 O- rank 84 equations 1 8 half 0 0 0 0 0 0 1 0 0 1 0 0 steps 23 isolated 84
+15005 O- rank 60 equations 1 6 half 0 0 0 0 0 0 0 0 0 1 1 steps 18 isolated 60
+15006 O- rank 84 equations 1 7 half 0 0 0 0 0 0 0 0 0 1 0 1 steps 24 isolated 84
+15028 R- rank 108 equations 6 7 half 0 0 0 0 0 0 0 0 0 0 1 1 0 steps 23 isolated 108
+15063 O- rank 108 equations 2 7 half 0 0 0 0 0 0 0 0 0 0 -1 1 1 steps 48 isolated 108
+15094 O- rank 102 equations 1 2 half 0 0 0 0 0 0 0 0 1 0 1 -1 0 steps 22 isolated 102
+15109 O- rank 102 equations 2 7 half 0 1 0 0 0 0 0 0 0 0 1 -1 0 steps 23 isolated 102
+15111 O- rank 102 equations 2 7 half 0 1 0 0 0 0 0 0 0 0 0 1 -1 steps 29 isolated 102
+15119 O- rank 102 equations 6 11 half 0 0 0 0 0 0 0 0 0 0 1 0 1 steps 23 isolated 102
+15120 O- rank 126 equations 3 11 half 0 0 0 0 0 0 0 1 0 0 0 0 0 1 steps 24 isolated 126
+15146 O- rank 102 equations 2 6 half 0 0 0 0 0 0 0 0 0 0 1 1 0 steps 24 isolated 102
+15147 O- rank 126 equations 6 11 half 0 0 0 0 0 0 0 0 1 0 0 0 1 0 steps 24 isolated 126
+15163 O- rank 108 equations 0 5 half 0 0 0 0 0 0 0 0 1 0 0 -1 1 steps 25 isolated 108
+15164 O- rank 78 equations 1 10 half 0 0 0 0 -1 0 0 1 0 0 0 1 steps 22 isolated 78
+15177 O- rank 110 equations 2 6 half 0 0 0 0 0 -1 0 1 0 0 0 1 0 steps 24 isolated 110
+15181 O- rank 78 equations 4 11 half 0 -1 1 0 0 0 0 0 0 0 1 0 steps 21 isolated 78
+15182 O- rank 108 equations 2 10 half -1 0 0 0 0 0 0 0 0 1 0 0 1 steps 28 isolated 108
+15183 O- rank 110 equations 4 10 half 0 0 0 0 0 1 0 0 -1 0 0 1 0 steps 25 isolated 110
+15184 O- rank 102 equations 3 4 half 1 -1 0 0 0 0 0 0 0 0 0 1 0 steps 22 isolated 102
+15187 O- rank 102 equations 6 8 half 0 0 0 -1 0 0 0 1 0 0 0 1 0 steps 23 isolated 102
+15188 O- rank 78 equations 0 11 half 0 0 0 0 1 -1 0 0 0 1 0 0 steps 21 isolated 78
+15190 O- rank 110 equations 0 9 half 0 0 0 0 0 0 -1 0 0 0 1 1 0 steps 30 isolated 110
+15192 O- rank 80 equations 0 10 half 0 0 0 0 0 0 1 0 0 0 0 1 steps 86 isolated 80
+15193 O- rank 78 equations 0 9 half 0 0 0 0 0 0 0 0 1 0 1 0 steps 20 isolated 78
+15194 R- rank 96 equations 5 9 half 0 1 0 0 0 0 0 0 0 0 0 1 0 steps 34 isolated 96
+15206 R- rank 78 equations 9 11 half 0 0 -1 0 0 0 1 0 0 0 1 0 steps 30 isolated 78
+15209 O- rank 108 equations 2 6 half 0 0 0 1 0 0 0 0 0 0 1 0 0 steps 31 isolated 108
+15219 O- rank 110 equations 3 9 half 0 -1 0 0 0 0 1 1 0 0 0 0 0 steps 30 isolated 110
+15220 O- rank 102 equations 0 3 half 0 0 0 0 0 0 0 0 0 0 1 1 0 steps 24 isolated 102
+15235 O- rank 78 equations 5 10 half 0 0 0 1 0 0 0 0 0 1 0 0 steps 21 isolated 78
+15236 O- rank 96 equations 6 9 half 0 0 0 0 0 0 0 0 0 0 1 1 0 steps 24 isolated 96
+15237 O- rank 78 equations 9 10 half 0 0 1 0 0 0 0 0 0 0 0 1 steps 23 isolated 78
+15244 O- rank 108 equations 2 12 half 1 0 0 -1 0 0 0 0 1 0 0 0 0 steps 45 isolated 108
+15247 O- rank 96 equations 4 8 half 0 0 0 0 0 0 1 0 0 1 0 0 0 steps 24 isolated 96
+15250 O- rank 78 equations 0 6 half 0 0 0 0 0 0 0 0 1 1 0 0 steps 20 isolated 78
+15251 O- rank 78 equations 3 8 half 0 0 0 0 0 0 0 0 0 1 0 1 steps 25 isolated 78
+15271 O- rank 78 equations 2 6 half 0 1 0 0 0 0 0 -1 0 1 0 0 steps 22 isolated 78
+15272 O- rank 78 equations 0 5 half 0 0 0 0 0 0 0 0 1 0 1 0 steps 20 isolated 78
+15273 O- rank 78 equations 3 9 half 0 -1 0 0 0 0 0 0 0 0 1 1 steps 28 isolated 78
+15281 O- rank 78 equations 3 10 half 0 0 -1 0 0 0 0 0 1 0 0 1 steps 26 isolated 78
+15286 O- rank 78 equations 2 6 half -1 0 0 0 0 0 0 0 0 1 1 0 steps 22 isolated 78
+15289 O- rank 78 equations 1 11 half 0 0 0 0 0 0 0 0 1 0 1 0 steps 24 isolated 78
+15290 O- rank 78 equations 2 9 half 0 1 0 0 -1 0 0 0 0 0 1 0 steps 29 isolated 78
+15294 O- rank 84 equations 0 2 half 0 0 0 0 0 0 1 1 0 0 0 -1 steps 25 isolated 84
+15297 O- rank 84 equations 1 9 half 0 0 0 0 0 0 0 1 0 0 1 0 steps 21 isolated 84
+15299 O- rank 54 equations 4 9 half 1 -1 1 0 0 0 0 0 0 0 0 steps 22 isolated 54
+15308 O- rank 84 equations 8 9 half 0 0 0 0 0 0 0 1 0 0 0 1 steps 22 isolated 84
+15309 O- rank 78 equations 1 7 half 0 0 0 0 0 1 0 0 0 0 1 0 steps 16 isolated 78
+15331 O- rank 110 equations 4 7 half 0 0 0 -1 0 0 1 0 0 0 1 0 0 steps 26 isolated 110
+15336 O- rank 86 equations 2 11 half 0 1 0 -1 0 0 0 1 0 0 0 0 steps 25 isolated 86
+15374 O- rank 84 equations 4 9 half 1 0 0 0 0 0 0 0 0 0 0 1 steps 29 isolated 84
+15494 R- rank 72 equations 0+1 10 half 0 0 0 0 0 0 0 1 0 0 0 1 steps 36 isolated 72
+15595 R- rank 90 equations 1 9 half 0 0 0 0 1 0 0 0 0 0 1 0 0 steps 24 isolated 90
+15601 R- rank 96 equations 2 7 half 0 0 0 0 0 0 0 0 0 0 0 1 1 steps 28 isolated 96
+15603 R- rank 96 equations 7 8 half 0 0 0 0 0 0 0 0 0 0 0 1 1 steps 22 isolated 96
+15610 O- rank 72 equations 7 8 half 0 0 0 0 0 0 0 0 0 1 1 0 steps 21 isolated 72
+15611 O- rank 90 equations 0 5 half 0 0 0 0 0 0 0 0 0 0 0 1 1 steps 24 isolated 90
+15621 O- rank 72 equations 6 7 half 0 0 0 0 0 0 0 0 0 1 -1 1 steps 29 isolated 72
+15624 R- rank 90 equations 3 8 half 0 0 0 0 0 0 0 0 0 0 0 1 1 steps 20 isolated 90
+15627 R- rank 96 equations 4 7 half 0 0 0 0 0 0 0 0 0 0 1 0 1 steps 17 isolated 96
+15628 O- rank 102 equations 6 9 half 0 0 0 0 1 0 0 0 0 0 0 0 1 steps 27 isolated 102
+15634 R- rank 96 equations 3 8 half 0 0 0 0 0 0 0 1 0 1 0 0 0 steps 16 isolated 96
+15636 R- rank 72 equations 3 9 half 0 0 0 0 0 0 0 0 0 0 1 1 steps 15 isolated 72
+15637 O- rank 102 equations 4 9 half 0 0 0 0 0 1 1 0 0 0 0 0 0 steps 25 isolated 102
+15647 R- rank 90 equations 7 8 half 0 0 0 0 0 0 0 0 0 0 1 0 1 steps 20 isolated 90
+15648 R- rank 90 equations 6 10 half 0 0 0 0 0 0 0 0 0 0 0 1 1 steps 21 isolated 90
+15657 R- rank 96 equations 6 7 half 0 0 0 0 0 0 0 0 0 0 1 0 1 steps 19 isolated 96
+15710 R- rank 126 equations 1 11 half 1 0 0 0 0 0 1 0 0 0 0 0 0 0 steps 24 isolated 126
+15750 R- rank 126 equations 5 12 half 0 1 0 0 0 0 0 0 0 0 0 0 0 1 steps 25 isolated 126
+15757 O- rank 108 equations 1 7 half 0 0 0 0 0 0 0 0 0 0 1 0 1 steps 27 isolated 108
+15759 R- rank 102 equations 5 6 half 0 0 0 0 0 0 0 0 0 1 1 0 0 steps 25 isolated 102
+15770 R- rank 126 equations 3 7 half 0 0 0 0 0 0 0 0 0 0 0 0 1 1 steps 30 isolated 126
+15776 R- rank 78 equations 0 10 half 0 0 0 0 0 0 1 1 0 0 0 0 steps 22 isolated 78
+15777 R- rank 126 equations 9 11 half 0 0 0 0 0 0 0 0 0 0 1 0 0 1 steps 17 isolated 126
+15781 R- rank 102 equations 3 5 half 0 0 0 0 0 0 0 0 0 0 0 1 1 steps 30 isolated 102
+15807 R- rank 78 equations 5 8 half 0 0 0 0 1 0 0 0 0 0 1 0 steps 33 isolated 78
+15815 R- rank 96 equations 6 11 half 0 0 0 0 0 0 0 0 0 0 1 0 1 steps 16 isolated 96
+15818 R- rank 104 equations 1 5 half 0 0 0 1 0 0 0 0 0 0 0 1 0 steps 25 isolated 104
+15831 R- rank 80 equations 5 6 half 0 1 0 1 -1 0 0 0 0 0 0 0 steps 31 isolated 80
+15832 O- rank 78 equations 4 7 half 0 0 0 0 0 -1 0 0 0 1 1 0 steps 25 isolated 78
+15833 R- rank 78 equations 4 7 half 0 -1 0 0 0 0 0 0 1 0 0 1 steps 29 isolated 78
+15834 O- rank 84 equations 1 2 half 0 0 0 0 -1 0 0 0 1 0 1 0 steps 24 isolated 84
+15844 R- rank 78 equations 1 5 half 0 0 0 0 0 0 1 0 0 0 0 1 steps 22 isolated 78
+15847 R- rank 78 equations 0 6 half 0 0 0 0 0 0 0 0 0 0 1 1 steps 23 isolated 78
+15852 O- rank 78 equations 1 6 half 0 0 0 0 0 0 0 0 0 -1 1 1 steps 25 isolated 78
+15853 R- rank 96 equations 1 9 half 1 0 0 0 0 0 0 0 0 0 0 0 1 steps 21 isolated 96
+15859 R- rank 54 equations 3 5 half 0 -1 0 0 0 0 1 0 0 0 1 steps 31 isolated 54
+15874 R- rank 78 equations 5 9 half 0 1 -1 0 0 0 0 0 0 0 0 1 steps 21 isolated 78
+15875 R- rank 96 equations 1 4 half 0 0 0 0 0 0 0 0 -1 0 0 1 1 steps 25 isolated 96
+15876 O- rank 84 equations 6 7 half 0 0 -1 0 0 0 0 0 0 1 0 1 steps 21 isolated 84
+15878 O- rank 84 equations 3 6 half -1 0 0 0 0 0 0 1 0 1 0 0 steps 21 isolated 84
+15879 O- rank 78 equations 0 9 half 0 0 0 0 0 -1 0 0 1 0 0 1 steps 22 isolated 78
+15880 O- rank 96 equations 3 4 half 0 0 0 0 0 0 0 -1 0 0 0 1 1 steps 24 isolated 96
+15885 O- rank 78 equations 5 9 half 1 0 0 0 0 0 0 0 0 0 0 1 steps 20 isolated 78
+15901 O- rank 78 equations 4 8 half 0 0 0 1 0 0 0 0 0 1 0 0 steps 21 isolated 78
+15903 O- rank 104 equations 5 8 half 0 0 0 0 0 0 0 0 0 0 0 1 1 steps 19 isolated 104
+15915 O- rank 78 equations 4 8 half -1 1 0 0 0 0 0 0 0 0 1 0 steps 26 isolated 78
+15916 O- rank 78 equations 0 5 half 0 0 0 0 0 0 0 0 0 1 0 1 steps 20 isolated 78
+15918 O- rank 78 equations 5 7 half 0 0 0 0 0 0 0 0 0 -1 1 1 steps 27 isolated 78
+15923 O- rank 84 equations 0 7 half 0 0 0 0 0 -1 0 0 0 0 1 1 steps 24 isolated 84
+15924 O- rank 86 equations 6 7 half -1 0 0 0 0 0 0 0 1 0 1 0 steps 25 isolated 86
+15932 O- rank 78 equations 1 7 half 0 0 0 0 0 0 0 0 0 1 1 -1 steps 22 isolated 78
+15938 O- rank 78 equations 2 7 half 0 0 0 0 0 0 0 0 0 1 -1 1 steps 32 isolated 78
+15940 O- rank 78 equations 6 10 half 0 0 0 0 0 0 0 0 1 -1 0 1 steps 31 isolated 78
+15941 O- rank 72 equations 0 7 half 0 0 0 0 0 -1 0 0 0 0 1 1 steps 23 isolated 72
+15947 O- rank 84 equations 7 11 half 0 0 0 0 0 0 0 0 1 -1 1 0 steps 38 isolated 84
+15948 O- rank 84 equations 6 10 half 0 0 0 0 0 0 0 0 0 1 0 1 steps 25 isolated 84
+15950 O- rank 54 equations 1 3 half 0 0 0 0 0 0 0 0 1 -1 1 steps 24 isolated 54
+15991 R- rank 72 equations 1 6 half 0 0 0 1 1 0 0 0 -1 0 0 0 steps 29 isolated 72
+15992 O- rank 86 equations 7 11 half 0 0 0 1 0 0 1 0 0 0 0 0 steps 18 isolated 86
+15994 O- rank 86 equations 8 11 half 0 0 0 0 0 1 0 1 0 0 0 0 steps 19 isolated 86
+15995 O- rank 72 equations 0 3 half 0 -1 0 0 0 1 0 0 0 0 0 1 steps 35 isolated 72
+15999 O- rank 84 equations 3 11 half 1 0 1 0 0 0 0 0 -1 0 0 0 steps 59 isolated 84
+16001 O- rank 78 equations 2 11 half 1 0 0 0 0 0 1 0 0 0 0 0 steps 19 isolated 78
+16007 O- rank 86 equations 6 11 half 0 0 1 0 -1 0 0 0 0 0 1 0 steps 19 isolated 86
+16008 O- rank 86 equations 5 11 half 0 0 0 0 0 0 0 1 0 1 -1 0 steps 25 isolated 86
+16015 O- rank 96 equations 6 7 half 1 1 0 0 0 -1 0 0 0 0 0 0 0 steps 25 isolated 96
+16027 O- rank 78 equations 2 11 half 1 0 0 0 0 0 1 0 0 0 -1 0 steps 25 isolated 78
+16029 O- rank 72 equations 2 3 half 0 0 0 0 0 0 1 -1 0 0 1 0 steps 21 isolated 72
+16030 O- rank 72 equations 2 3 half 0 0 0 0 0 0 1 1 0 0 0 0 steps 23 isolated 72
+16037 O- rank 84 equations 8 10 half 0 0 0 1 0 0 0 0 0 1 0 -1 steps 27 isolated 84
+16040 O- rank 54 equations 4 7 half 0 0 0 1 0 0 1 0 0 -1 0 steps 23 isolated 54
+16041 O- rank 54 equations 2 10 half -1 0 0 0 0 0 0 1 0 1 0 steps 20 isolated 54
+16042 O- rank 60 equations 1 8 half 0 0 0 0 0 0 0 0 0 1 1 steps 18 isolated 60
+16043 O- rank 84 equations 1 2 half 0 0 0 0 0 0 1 0 0 0 0 1 steps 20 isolated 84
+16044 O- rank 60 equations 1 3 half 0 0 0 0 0 0 0 0 0 1 1 steps 19 isolated 60
+16053 O- rank 78 equations 2 8 half 0 0 0 0 1 0 0 0 0 -1 0 1 steps 23 isolated 78
+16055 O- rank 60 equations 0 1 half 0 0 0 -1 0 0 0 0 0 1 1 steps 19 isolated 60
+16056 O- rank 60 equations 3 8 half 0 0 0 0 0 0 0 -1 0 1 1 steps 26 isolated 60
+16066 O- rank 78 equations 3 8 half 0 0 0 0 0 -1 0 0 0 0 1 1 steps 27 isolated 78
+16067 O- rank 78 equations 0 8 half 0 1 0 0 0 0 0 -1 0 0 0 1 steps 22 isolated 78
+16072 O- rank 54 equations 8 9 half 0 0 1 0 -1 0 0 0 0 0 1 steps 22 isolated 54
+16073 O- rank 54 equations 4 7 half -1 0 0 0 0 0 0 0 0 1 1 steps 20 isolated 54
+16077 O- rank 54 equations 2 10 half 0 0 0 0 1 -1 0 0 0 1 0 steps 21 isolated 54
+16079 O- rank 54 equations 0 9 half 0 0 0 0 0 0 0 1 -1 0 1 steps 23 isolated 54
+16080 O- rank 36 equations 0 2 half 0 -1 0 0 0 0 0 0 1 1 steps 22 isolated 36
+16081 O- rank 78 equations 4 10 half 0 0 0 0 0 0 -1 0 0 1 0 1 steps 21 isolated 78
+16082 O- rank 96 equations 0 5 half 0 0 0 0 0 0 0 0 0 0 1 1 -1 steps 24 isolated 96
+16086 O- rank 126 equations 0 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 126
+16087 O- rank 102 equations 7 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 21 isolated 102
+16089 O- rank 102 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 20 isolated 102
+16093 O- rank 126 equations 9 half 0 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 22 isolated 126
+16094 O- rank 102 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 20 isolated 102
+16095 O- rank 102 equations 8 half 0 0 0 0 0 0 0 1 0 0 0 0 0 steps 20 isolated 102
+16096 O- rank 138 equations 6 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 20 isolated 138
+16097 O- rank 180 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 34 isolated 180
+16099 O- rank 138 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 24 isolated 138
+16100 O- rank 102 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 22 isolated 102
+16104 O- rank 102 equations 5 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 25 isolated 102
+16110 O- rank 136 equations 11 half 0 0 0 0 1 0 0 0 0 0 0 0 0 0 steps 14 isolated 136
+16111 O- rank 104 equations 7 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 15 isolated 104
+16112 O- rank 136 equations 4 half 1 0 1 0 0 0 0 0 0 0 1 0 0 0 steps 14 isolated 136
+16113 O- rank 104 equations 6 half 1 0 0 1 0 0 0 1 0 0 0 0 0 steps 16 isolated 104
+16127 O- rank 78 equations 0 half 0 0 0 0 0 0 0 0 1 0 0 0 steps 15 isolated 78
+16143 O- rank 102 equations 0 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 14 isolated 102
+16144 O- rank 78 equations 10 half 0 0 0 0 0 0 0 0 0 1 0 0 steps 14 isolated 78
+16162 O- rank 102 equations 3 11 half 0 0 0 0 0 0 0 0 0 1 -1 0 1 steps 21 isolated 102
+16163 O- rank 78 equations 3 10 half 0 -1 0 0 0 0 0 0 1 0 0 1 steps 19 isolated 78
+16185 O- rank 102 equations 1 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 15 isolated 102
+16186 O- rank 78 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 1 steps 15 isolated 78
+16259 O- rank 72 equations 7 half 0 0 0 0 0 0 0 0 0 1 -1 0 steps 19 isolated 72
+16292 R- rank 90 equations 9 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 22 isolated 90
+16293 R- rank 108 equations 4 half 0 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 23 isolated 108
+16294 R- rank 90 equations 10 half 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 24 isolated 90
+16295 R- rank 96 equations 8 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 22 isolated 96
+16296 R- rank 90 equations 1 half 0 0 0 0 0 0 0 1 0 0 0 0 0 steps 21 isolated 90
+16297 R- rank 72 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 1 steps 25 isolated 72
+16299 O- rank 90 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 20 isolated 90
+16300 O- rank 108 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 20 isolated 108
+16304 R- rank 90 equations 8 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 23 isolated 90
+16307 O- rank 96 equations 5 9 half 0 0 0 0 0 0 0 0 0 0 1 1 -1 steps 29 isolated 96
+16313 O- rank 96 equations 0 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 19 isolated 96
+16314 O- rank 90 equations 3 half 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 26 isolated 90
+16315 O- rank 72 equations 6 half 0 0 0 0 0 0 0 0 0 0 0 1 steps 20 isolated 72
+16316 R- rank 96 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 18 isolated 96
+16317 O- rank 96 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 20 isolated 96
+16321 O- rank 96 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 96
+16325 O- rank 90 equations 1 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 20 isolated 90
+16326 O- rank 72 equations 3 half 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 72
+16337 R- rank 72 equations 11 half 0 0 0 0 0 0 0 0 0 0 1 0 steps 25 isolated 72
+16339 O- rank 78 equations 0 6 half 0 0 0 0 0 0 0 0 0 1 1 -1 steps 25 isolated 78
+16348 O- rank 102 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 19 isolated 102
+16349 O- rank 126 equations 5 half 0 0 0 0 0 0 0 0 1 0 0 0 0 0 steps 19 isolated 126
+16350 O- rank 126 equations 4 half 0 0 0 0 0 0 0 0 1 0 0 0 0 0 steps 29 isolated 126
+16351 O- rank 126 equations 8 half 0 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 22 isolated 126
+16352 O- rank 108 equations 2 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 21 isolated 108
+16353 O- rank 144 equations 3 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 27 isolated 144
+16354 O- rank 108 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 22 isolated 108
+16355 O- rank 102 equations 3 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 18 isolated 102
+16356 O- rank 96 equations 10 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 20 isolated 96
+16359 O- rank 78 equations 5 half 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 78
+16360 O- rank 96 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 15 isolated 96
+16362 O- rank 102 equations 9 half 0 0 0 0 1 0 0 0 0 0 0 0 0 steps 27 isolated 102
+16364 O- rank 102 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 26 isolated 102
+16366 O- rank 96 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 22 isolated 96
+16368 O- rank 78 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 1 steps 28 isolated 78
+16389 R- rank 102 equations 3 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 19 isolated 102
+16390 R- rank 126 equations 2 half 0 0 0 0 0 0 0 1 0 0 0 0 0 0 steps 20 isolated 126
+16391 O- rank 102 equations 3 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 19 isolated 102
+16392 O- rank 126 equations 2 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 20 isolated 126
+16397 O- rank 108 equations 1 9 half 0 0 0 0 0 0 0 0 0 0 1 1 0 steps 19 isolated 108
+16398 O- rank 132 equations 1 10 half 0 0 0 0 0 0 0 0 0 1 0 1 0 0 steps 24 isolated 132
+16400 O- rank 102 equations 7 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 28 isolated 102
+16402 O- rank 108 equations 0 10 half 0 0 0 0 0 0 0 -1 0 0 0 1 1 steps 21 isolated 108
+16405 O- rank 108 equations 2 10 half 0 0 0 0 0 0 0 0 0 1 0 -1 1 steps 31 isolated 108
+16408 O- rank 126 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 18 isolated 126
+16409 O- rank 108 equations 6 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 21 isolated 108
+16410 O- rank 144 equations 0 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 27 isolated 144
+16411 O- rank 108 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 108
+16412 O- rank 102 equations 0 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 102
+16413 O- rank 126 equations 8 half 0 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 30 isolated 126
+16414 O- rank 102 equations 0 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 21 isolated 102
+16416 O- rank 96 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 17 isolated 96
+16417 O- rank 78 equations 0 half 0 0 0 0 0 0 0 0 0 0 0 1 steps 18 isolated 78
+16438 O- rank 108 equations 8 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 19 isolated 108
+16439 O- rank 102 equations 2 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 21 isolated 102
+16440 O- rank 96 equations 8 half 0 0 0 1 0 0 0 0 0 0 0 0 0 steps 22 isolated 96
+16442 O- rank 78 equations 5 half 0 0 0 0 0 0 0 0 0 1 0 0 steps 22 isolated 78
+16443 O- rank 128 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 14 isolated 128
+16445 O- rank 128 equations 11 half 1 0 0 0 0 0 0 0 0 0 0 0 0 0 steps 15 isolated 128
+16447 O- rank 96 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 13 isolated 96
+16454 O- rank 104 equations 12 half 0 0 0 0 0 0 1 0 0 0 0 0 0 steps 15 isolated 104
+16457 O- rank 104 equations 12 half 1 0 1 0 0 0 0 0 0 1 0 0 0 steps 15 isolated 104
+16476 O- rank 108 equations 1 10 half 0 0 0 0 0 0 0 0 0 0 0 1 1 steps 26 isolated 108
+16482 O- rank 78 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 1 steps 13 isolated 78
+16504 O- rank 90 equations 1 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 21 isolated 90
+16598 O- rank 54 equations 6 half 0 0 0 -1 0 0 0 0 0 1 1 steps 24 isolated 54
+16919 R- rank 96 equations 0 8 half 0 0 0 0 0 0 0 0 0 0 -1 1 1 steps 28 isolated 96
+16960 O- rank 84 equations 5 8 half 0 0 0 0 0 0 0 0 0 1 1 0 steps 20 isolated 84
+16970 O- rank 102 equations 3 7 half 0 -1 0 0 0 0 1 0 0 0 0 1 0 steps 21 isolated 102
+16971 R- rank 126 equations 1 3 half -1 0 0 0 0 0 0 0 0 0 0 1 0 1 steps 22 isolated 126
+16975 O- rank 102 equations 2 12 half 0 0 0 0 0 1 -1 0 0 0 0 1 0 steps 22 isolated 102
+16976 O- rank 126 equations 3 6 half -1 0 0 0 0 0 0 0 0 1 0 1 0 0 steps 27 isolated 126
+16977 O- rank 102 equations 2 6 half 0 0 0 0 -1 0 0 0 0 0 0 1 1 steps 19 isolated 102
+16989 O- rank 78 equations 0 11 half 0 0 0 0 -1 0 0 1 0 1 0 0 steps 18 isolated 78
+16990 O- rank 102 equations 0 10 half 0 -1 0 0 0 0 0 0 0 0 0 1 1 steps 25 isolated 102
+16991 O- rank 102 equations 3 7 half 0 0 0 0 0 0 0 0 -1 0 0 1 1 steps 28 isolated 102
+17011 O- rank 102 equations 0 1 half 0 0 0 0 0 0 0 -1 0 0 1 1 0 steps 25 isolated 102
+17049 O- rank 84 equations 1 10 half 1 0 0 0 0 0 0 0 0 1 0 -1 steps 21 isolated 84
+17050 O- rank 102 equations 3 4 half 0 -1 0 0 0 0 0 0 0 1 0 0 1 steps 24 isolated 102
+17051 O- rank 78 equations 1 3 half 0 0 1 0 0 0 0 0 0 0 1 -1 steps 21 isolated 78
+17052 O- rank 96 equations 0 4 half 0 -1 0 0 0 0 0 1 0 0 0 1 0 steps 24 isolated 96
+17058 O- rank 78 equations 4 11 half 0 0 0 0 0 0 0 1 0 -1 1 0 steps 24 isolated 78
+17090 O- rank 54 equations 0 2 half 0 0 0 0 0 0 1 0 0 -2 1 steps 28 isolated 54
+17091 O- rank 78 equations 5 6 half 0 0 0 0 -2 0 0 0 0 0 1 1 steps 29 isolated 78
+17136 O- rank 78 equations 1 3 half 1 0 0 0 -1 0 0 0 1 0 0 0 steps 29 isolated 78
+17785 R- rank 90 equations 10 half 0 0 0 0 0 0 0 1 0 0 0 0 0 steps 18 isolated 90
+17786 O- rank 108 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 16 isolated 108
+17787 R- rank 90 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 18 isolated 90
+17788 R- rank 96 equations 11 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 17 isolated 96
+17789 R- rank 72 equations 8 half 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 72
+17790 R- rank 90 equations 7 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 23 isolated 90
+17791 O- rank 90 equations 1 half 0 0 0 0 0 1 0 0 0 0 0 0 0 steps 17 isolated 90
+17792 O- rank 108 equations 4 half 0 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 16 isolated 108
+17793 O- rank 90 equations 1 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 16 isolated 90
+17794 O- rank 144 equations 3 half 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 steps 19 isolated 144
+17795 O- rank 120 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 23 isolated 120
+17796 O- rank 120 equations 6 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 20 isolated 120
+17799 O- rank 144 equations 13 half 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 28 isolated 144
+17804 O- rank 90 equations 12 half 0 0 0 0 0 0 1 0 0 0 0 0 0 steps 17 isolated 90
+17805 O- rank 90 equations 5 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 18 isolated 90
+17806 O- rank 108 equations 2 half 0 0 0 0 0 1 0 0 0 0 0 0 0 0 steps 16 isolated 108
+17807 O- rank 90 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 16 isolated 90
+17808 O- rank 108 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 17 isolated 108
+17809 O- rank 108 equations 3 half 0 0 0 0 0 0 0 1 0 0 0 0 0 0 steps 18 isolated 108
+17810 O- rank 90 equations 0 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 17 isolated 90
+17811 O- rank 90 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 16 isolated 90
+17812 O- rank 90 equations 12 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 17 isolated 90
+17815 O- rank 96 equations 2 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 15 isolated 96
+17816 O- rank 72 equations 6 half 0 0 0 0 0 0 0 0 0 0 0 1 steps 16 isolated 72
+17817 O- rank 128 equations 1 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 17 isolated 128
+17819 O- rank 128 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 19 isolated 128
+17821 O- rank 96 equations 12 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 15 isolated 96
+17822 O- rank 96 equations 11 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 16 isolated 96
+17831 O- rank 96 equations 7 half 0 0 0 0 0 1 0 0 0 0 0 0 0 steps 20 isolated 96
+17842 O- rank 72 equations 2 half 0 0 0 0 0 0 0 0 0 0 1 0 steps 16 isolated 72
+17844 O- rank 72 equations 11 half 0 0 0 1 0 0 0 0 0 0 0 0 steps 19 isolated 72
+17875 R- rank 72 equations 6 half 0 0 0 0 0 0 0 0 0 -1 0 1 steps 63 isolated 72
+17916 O- rank 72 equations 9 half 0 0 0 0 0 0 0 0 0 0 1 0 steps 17 isolated 72
+17917 O- rank 90 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 18 isolated 90
+17918 O- rank 96 equations 10 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 16 isolated 96
+17919 O- rank 96 equations 11 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 16 isolated 96
+17920 O- rank 72 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 1 steps 17 isolated 72
+17921 O- rank 90 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 19 isolated 90
+17922 O- rank 96 equations 9 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 15 isolated 96
+17923 O- rank 96 equations 9 half 0 0 0 0 1 0 0 0 0 0 0 0 1 steps 14 isolated 96
+17925 O- rank 96 equations 8 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 16 isolated 96
+17926 O- rank 96 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 16 isolated 96
+17927 O- rank 96 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 16 isolated 96
+17928 O- rank 78 equations 9 half 0 0 0 0 0 0 0 1 0 0 0 0 steps 16 isolated 78
+17951 O- rank 72 equations 5 half 0 1 0 0 0 0 0 0 0 0 0 0 steps 16 isolated 72
+17952 O- rank 90 equations 1 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 15 isolated 90
+17953 O- rank 90 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 23 isolated 90
+17958 O- rank 96 equations 3 half 1 0 0 0 0 0 1 0 0 0 1 0 0 steps 13 isolated 96
+17962 O- rank 120 equations 6 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 18 isolated 120
+17963 O- rank 96 equations 4 half 0 0 0 0 0 1 0 0 0 0 0 0 0 steps 21 isolated 96
+17967 O- rank 96 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 14 isolated 96
+17968 O- rank 96 equations 4 half 0 0 0 0 0 0 0 0 0 0 1 1 1 steps 15 isolated 96
+17969 O- rank 72 equations 7 half 0 0 0 0 0 0 0 0 1 0 1 1 steps 13 isolated 72
+17972 O- rank 120 equations 6 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 23 isolated 120
+17979 O- rank 72 equations 5 half 0 1 0 0 0 0 0 0 0 0 0 0 steps 18 isolated 72
+17980 O- rank 90 equations 11 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 15 isolated 90
+17981 O- rank 90 equations 12 half 0 0 0 0 0 0 0 1 0 0 0 0 0 steps 16 isolated 90
+17982 O- rank 72 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 1 steps 16 isolated 72
+17984 O- rank 72 equations 2 half 0 0 0 0 0 0 0 0 1 0 0 0 steps 18 isolated 72
+17988 O- rank 96 equations 4 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 14 isolated 96
+17989 O- rank 120 equations 7 half 0 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 18 isolated 120
+17990 O- rank 102 equations 2 half 0 1 0 0 0 0 0 0 0 0 0 0 0 steps 18 isolated 102
+17991 O- rank 78 equations 9 half 0 0 0 0 1 0 0 0 0 0 0 0 steps 16 isolated 78
+18012 O- rank 128 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 16 isolated 128
+18014 O- rank 128 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 17 isolated 128
+18016 O- rank 96 equations 12 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 14 isolated 96
+18018 O- rank 128 equations 4 half 0 0 0 0 0 0 0 1 0 0 0 0 0 0 steps 15 isolated 128
+18020 O- rank 128 equations 12 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 16 isolated 128
+18022 O- rank 96 equations 10 half 0 0 0 0 0 0 1 0 0 0 0 0 0 steps 13 isolated 96
+18027 O- rank 96 equations 6 half 1 0 0 1 0 0 0 1 0 0 0 0 0 steps 13 isolated 96
+18032 O- rank 96 equations 11 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 17 isolated 96
+18035 O- rank 96 equations 0 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 13 isolated 96
+18036 O- rank 96 equations 3 half 0 0 0 0 0 0 0 0 0 0 1 1 1 steps 14 isolated 96
+18037 O- rank 72 equations 6 half 0 0 0 0 1 0 0 0 0 0 1 1 steps 12 isolated 72
+18039 O- rank 96 equations 12 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 20 isolated 96
+18043 O- rank 72 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 1 steps 15 isolated 72
+18044 O- rank 90 equations 4 half 0 0 0 1 0 0 0 0 0 0 0 0 0 steps 26 isolated 90
+18045 O- rank 72 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 1 steps 15 isolated 72
+18049 O- rank 128 equations 1 half 0 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 14 isolated 128
+18051 O- rank 128 equations 13 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 14 isolated 128
+18053 O- rank 96 equations 12 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 13 isolated 96
+18055 O- rank 128 equations 9 half 0 0 0 0 0 0 1 0 1 0 0 0 0 0 steps 13 isolated 128
+18063 O- rank 104 equations 4 half 1 0 0 0 0 1 0 0 0 0 0 0 0 steps 13 isolated 104
+18064 O- rank 128 equations 1 half 0 0 0 0 1 0 0 0 0 0 0 0 0 0 steps 16 isolated 128
+18069 O- rank 104 equations 9 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 16 isolated 104
+18072 O- rank 128 equations 11 half 0 0 0 0 0 1 0 0 0 0 0 0 0 0 steps 13 isolated 128
+18074 O- rank 128 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 0 1 1 steps 15 isolated 128
+18076 O- rank 96 equations 4 half 1 0 0 0 0 0 0 0 0 0 0 0 1 steps 12 isolated 96
+18082 O- rank 128 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 18 isolated 128
+18086 O- rank 104 equations 7 half 0 0 1 0 0 0 0 0 0 0 0 0 1 steps 14 isolated 104
+18088 O- rank 104 equations 10 half 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 18 isolated 104
+18096 O- rank 78 equations 9 half 0 0 0 0 0 0 0 0 0 0 1 1 steps 13 isolated 78
+18098 O- rank 96 equations 11 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 14 isolated 96
+18102 O- rank 78 equations 9 half 0 0 0 0 0 0 0 0 0 0 1 0 steps 14 isolated 78
+18615 O- rank 86 equations 3 5 half -1 0 0 0 0 0 0 0 0 1 0 1 steps 23 isolated 86
+18736 O- rank 60 equations 0 4 half 0 0 0 0 0 -2 0 0 0 0 2 steps 26 isolated 60
+18781 O- rank 60 equations 0 5 half 0 0 0 2 0 0 -2 0 0 0 0 steps 29 isolated 60
+18803 O- rank 62 equations 0 5 half 0 0 0 0 -2 0 0 0 0 2 0 steps 40 isolated 62
+18838 R- rank 102 equations 2 6 half 0 0 0 0 0 0 0 0 0 0 1 0 1 steps 25 isolated 102
+18839 R- rank 78 equations 3 10 half 0 0 0 0 0 0 0 0 1 0 0 1 steps 21 isolated 78
+18919 O- rank 90 equations 2 half 0 0 0 0 0 0 1 0 0 0 0 0 1 steps 14 isolated 90
+18920 O- rank 108 equations 10 half 0 1 0 0 1 0 0 0 0 0 0 0 0 0 steps 13 isolated 108
+18921 O- rank 90 equations 8 half 0 0 0 0 0 0 0 0 0 0 1 0 1 steps 14 isolated 90
+18924 O- rank 144 equations 12 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 14 isolated 144
+18925 O- rank 120 equations 12 half 0 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 14 isolated 120
+18927 O- rank 144 equations 6 half 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 steps 15 isolated 144
+18928 O- rank 120 equations 6 half 0 0 0 0 0 0 0 0 1 0 0 1 0 0 steps 15 isolated 120
+18930 O- rank 90 equations 8 half 0 0 0 0 0 0 0 0 0 0 1 0 1 steps 14 isolated 90
+18931 O- rank 108 equations 10 half 0 0 1 0 0 0 0 0 0 0 0 0 0 1 steps 13 isolated 108
+18932 O- rank 90 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 1 1 steps 12 isolated 90
+19097 O- rank 72 equations 5 half 0 0 0 0 0 0 0 0 0 1 1 -1 steps 33 isolated 72
+19209 O- rank 78 equations 4 9 half -1 0 0 0 0 0 0 0 0 0 2 0 steps 17 isolated 78
+19234 O- rank 78 equations 4 5 half 0 0 0 -1 0 0 0 0 0 0 2 0 steps 17 isolated 78
+19705 R- rank 50 equations 0 3 half 0 0 0 0 1 0 2 0 0 0 0 steps 29 isolated 50
+19713 O- rank 78 equations 0 7 half 0 0 0 -2 2 0 0 0 0 0 0 0 steps 28 isolated 78
+19745 O- rank 62 equations 4 5 half 0 0 0 0 0 0 2 0 -1 0 0 steps 20 isolated 62
+19842 O- rank 78 equations 1 2 half 0 0 0 0 0 0 0 0 -1 0 2 0 steps 23 isolated 78
+19923 O- rank 62 equations 2 3 half 0 0 0 0 -1 0 0 0 0 2 0 steps 24 isolated 62
+20291 R- rank 66 equations 8 half 0 0 0 0 0 0 0 0 0 0 1 0 steps 28 isolated 66
+20368 O- rank 96 equations 8 half 0 0 0 0 0 0 0 1 0 0 1 -1 1 steps 18 isolated 96
+20458 O- rank 96 equations 7 half 0 0 0 -1 0 0 0 0 0 1 0 1 1 steps 20 isolated 96
+20662 O- rank 96 equations 4 half 0 0 0 0 0 0 -1 0 0 0 0 1 1 steps 19 isolated 96
+20708 R- rank 96 equations 9 half 0 0 0 0 0 0 0 0 1 0 0 0 -1 steps 20 isolated 96
+20752 O- rank 96 equations 5 half 0 0 0 0 0 0 1 0 0 0 0 1 -1 steps 27 isolated 96
+20868 O- rank 96 equations 8 half 0 0 0 0 0 0 0 0 0 0 1 1 -1 steps 25 isolated 96
+20933 O- rank 98 equations 0 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 35 isolated 98
+20986 O- rank 66 equations 8 half 0 0 0 1 0 0 0 0 0 0 0 0 steps 38 isolated 66
+21215 R- rank 96 equations 11 half 0 0 0 0 0 0 0 0 0 -1 0 0 1 steps 20 isolated 96
+21266 R- rank 96 equations 11 half 0 0 0 0 1 0 0 0 0 0 -1 0 0 steps 25 isolated 96
+21381 R- rank 96 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 -1 1 steps 22 isolated 96
+21471 R- rank 66 equations 7 half 0 0 0 1 1 0 2 0 0 0 0 0 steps 20 isolated 66
+21653 R- rank 60 equations 5+9 half 0 0 1 1 0 0 0 0 0 0 0 0 steps 61 isolated 60
+21665 R- rank 66 equations 0 half 0 0 0 0 0 0 0 0 0 0 1 0 steps 26 isolated 66
+21669 O- rank 66 equations 0 half 0 0 0 0 0 0 0 0 0 0 0 1 steps 21 isolated 66
+21670 O- rank 66 equations 9 half 0 0 0 0 0 0 0 0 0 0 1 0 steps 20 isolated 66
+21691 O- rank 72 equations 10 half 0 0 0 0 0 -1 0 0 0 0 0 1 steps 27 isolated 72
+21787 R- rank 72 equations 7 half 0 0 0 0 0 0 0 0 0 0 1 -1 steps 31 isolated 72
+21811 O- rank 72 equations 1 half 0 0 0 0 0 0 0 0 0 1 1 -1 steps 28 isolated 72
+21840 R- rank 72 equations 9 half 0 1 0 0 0 0 0 0 0 0 0 -1 steps 23 isolated 72
+22023 O- rank 72 equations 3 half 0 0 0 0 1 0 0 0 0 0 0 -1 steps 43 isolated 72
+22185 O- rank 72 equations 10 half 0 0 1 0 0 0 0 0 0 0 0 0 steps 18 isolated 72
+22344 R- rank 42 equations 3+6 half 0 0 0 0 1 0 0 0 0 1 0 steps 66 isolated 42
+22346 O- rank 48 equations 3 half 0 1 0 0 0 0 0 0 0 1 2 steps 21 isolated 48
+22422 R- rank 120 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 20 isolated 120
+22423 R- rank 144 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 21 isolated 144
+22424 R- rank 120 equations 10 half 0 0 0 0 0 0 1 0 0 0 0 0 0 0 steps 21 isolated 120
+22425 R- rank 96 equations 11 half 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 22 isolated 96
+22427 R- rank 120 equations 0 half 0 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 19 isolated 120
+22428 R- rank 144 equations 2 half 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 steps 22 isolated 144
+22429 R- rank 120 equations 3 half 0 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 18 isolated 120
+22430 R- rank 120 equations 1 half 0 0 1 0 0 0 0 0 0 0 0 0 0 0 steps 18 isolated 120
+22431 R- rank 144 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 20 isolated 144
+22432 R- rank 120 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 120
+22441 O- rank 120 equations 1 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 22 isolated 120
+22442 O- rank 126 equations 4 13 half 0 0 -1 1 0 0 0 0 0 1 0 0 0 0 steps 24 isolated 126
+22451 R- rank 96 equations 6 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 96
+22452 O- rank 128 equations 4 half 0 0 0 0 0 1 0 0 0 0 0 0 0 0 steps 15 isolated 128
+22453 O- rank 128 equations 10 half 0 0 1 0 0 0 0 0 0 0 0 0 0 0 steps 15 isolated 128
+22454 O- rank 96 equations 10 half 0 0 0 0 1 0 0 0 0 0 0 0 0 steps 14 isolated 96
+22464 R- rank 96 equations 10 half 0 0 0 0 0 1 0 0 0 0 0 0 0 steps 19 isolated 96
+22465 R- rank 120 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 22 isolated 120
+22466 R- rank 120 equations 11 half 0 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 19 isolated 120
+22467 R- rank 144 equations 3 half 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 steps 21 isolated 144
+22468 R- rank 120 equations 6 half 0 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 20 isolated 120
+22469 R- rank 120 equations 2 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 18 isolated 120
+22470 R- rank 144 equations 3 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 21 isolated 144
+22471 R- rank 120 equations 2 half 0 0 0 0 0 0 1 0 0 0 0 0 0 0 steps 20 isolated 120
+22472 R- rank 120 equations 5 half 0 1 0 0 0 0 0 0 0 0 0 0 0 0 steps 19 isolated 120
+22473 R- rank 96 equations 10 half 0 0 0 0 0 1 0 0 0 0 0 0 0 steps 20 isolated 96
+22475 R- rank 120 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 16 isolated 120
+22476 O- rank 144 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 15 isolated 144
+22477 O- rank 120 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 16 isolated 120
+22482 R- rank 120 equations 8 half 0 0 0 0 0 1 0 0 0 0 0 0 0 0 steps 20 isolated 120
+22483 R- rank 144 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 25 isolated 144
+22484 R- rank 120 equations 5 half 0 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 21 isolated 120
+22485 R- rank 126 equations 6 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 19 isolated 126
+22486 R- rank 120 equations 10 half 0 0 0 0 1 0 0 0 0 0 0 0 0 0 steps 18 isolated 120
+22487 R- rank 144 equations 5 half 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 steps 21 isolated 144
+22490 R- rank 120 equations 6 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 20 isolated 120
+22492 R- rank 120 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 25 isolated 120
+22493 R- rank 96 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 21 isolated 96
+22494 R- rank 96 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 18 isolated 96
+22495 R- rank 96 equations 8 half 0 0 0 0 0 0 1 0 0 0 0 0 0 steps 19 isolated 96
+22496 R- rank 96 equations 10 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 16 isolated 96
+22497 R- rank 120 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 18 isolated 120
+22505 R- rank 96 equations 9 half 0 1 0 0 0 0 0 0 0 0 0 0 0 steps 20 isolated 96
+22509 R- rank 96 equations 9 half 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 23 isolated 96
+22513 R- rank 96 equations 0 half 0 0 0 0 0 1 0 0 0 0 0 0 0 steps 19 isolated 96
+22514 O- rank 120 equations 0 half 0 0 0 0 0 1 0 0 0 0 0 0 0 0 steps 19 isolated 120
+22519 O- rank 96 equations 2 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 18 isolated 96
+22520 O- rank 120 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 20 isolated 120
+22521 O- rank 128 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 14 isolated 128
+22522 O- rank 128 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 15 isolated 128
+22523 O- rank 96 equations 11 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 13 isolated 96
+22533 O- rank 120 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 23 isolated 120
+22535 O- rank 102 equations 0 10 half 0 0 0 0 0 1 0 0 0 0 0 1 -1 steps 22 isolated 102
+22546 O- rank 120 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 21 isolated 120
+22547 O- rank 144 equations 1 half 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 steps 20 isolated 144
+22548 O- rank 120 equations 1 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 18 isolated 120
+22549 O- rank 120 equations 1 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 20 isolated 120
+22550 O- rank 144 equations 1 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 18 isolated 144
+22551 O- rank 120 equations 3 half 0 0 0 0 0 1 0 0 0 0 0 0 0 0 steps 17 isolated 120
+22552 O- rank 120 equations 2 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 20 isolated 120
+22553 O- rank 96 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 17 isolated 96
+22555 O- rank 120 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 28 isolated 120
+22556 O- rank 144 equations 3 half 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 21 isolated 144
+22557 O- rank 120 equations 7 half 1 0 0 0 0 0 0 0 0 0 0 0 0 0 steps 18 isolated 120
+22558 O- rank 126 equations 2 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 23 isolated 126
+22559 O- rank 120 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 25 isolated 120
+22560 O- rank 144 equations 5 half 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 steps 25 isolated 144
+22563 O- rank 144 equations 4 half 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 24 isolated 144
+22564 O- rank 120 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 25 isolated 120
+22566 O- rank 120 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 30 isolated 120
+22572 O- rank 96 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 14 isolated 96
+22573 O- rank 120 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 15 isolated 120
+22580 O- rank 96 equations 6 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 25 isolated 96
+22590 O- rank 120 equations 6 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 22 isolated 120
+22593 O- rank 126 equations 1 11 half 1 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 23 isolated 126
+22594 O- rank 126 equations 2 10 half 0 0 0 0 0 0 0 0 0 0 0 -1 1 1 steps 29 isolated 126
+22600 O- rank 120 equations 1 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 18 isolated 120
+22601 O- rank 144 equations 0 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 18 isolated 144
+22602 O- rank 120 equations 1 half 0 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 18 isolated 120
+22603 O- rank 120 equations 2 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 24 isolated 120
+22604 O- rank 96 equations 1 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 17 isolated 96
+22605 O- rank 120 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 19 isolated 120
+22606 O- rank 144 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 23 isolated 144
+22607 O- rank 120 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 17 isolated 120
+22614 O- rank 120 equations 1 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 21 isolated 120
+22616 O- rank 120 equations 1 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 27 isolated 120
+22620 O- rank 120 equations 6 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 21 isolated 120
+22629 O- rank 120 equations 3 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 120
+22630 O- rank 96 equations 1 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 18 isolated 96
+22631 O- rank 128 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 14 isolated 128
+22632 O- rank 128 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 15 isolated 128
+22633 O- rank 96 equations 0 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 13 isolated 96
+22641 O- rank 96 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 25 isolated 96
+22652 O- rank 120 equations 8 half 1 0 0 0 0 0 0 0 0 0 0 0 0 0 steps 15 isolated 120
+22653 O- rank 144 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 15 isolated 144
+22654 O- rank 120 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 14 isolated 120
+22656 O- rank 120 equations 2 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 120
+22658 O- rank 120 equations 8 half 0 0 0 1 0 0 0 0 0 0 0 0 0 0 steps 19 isolated 120
+22659 O- rank 144 equations 2 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 21 isolated 144
+22660 O- rank 120 equations 7 half 0 1 0 0 0 0 0 0 0 0 0 0 0 0 steps 17 isolated 120
+22664 O- rank 126 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 126
+22665 O- rank 126 equations 5 half 0 0 0 1 0 0 0 0 0 0 0 0 0 0 steps 20 isolated 126
+22666 O- rank 120 equations 2 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 19 isolated 120
+22667 O- rank 144 equations 5 half 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 24 isolated 144
+22671 O- rank 120 equations 4 half 0 0 0 1 0 0 0 0 0 0 0 0 0 0 steps 27 isolated 120
+22672 O- rank 120 equations 1 half 0 0 0 0 0 0 0 0 1 0 0 0 0 0 steps 17 isolated 120
+22673 O- rank 120 equations 6 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 18 isolated 120
+22675 O- rank 96 equations 2 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 18 isolated 96
+22676 O- rank 96 equations 2 half 0 0 0 0 0 0 0 1 0 0 0 0 0 steps 17 isolated 96
+22677 O- rank 120 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 15 isolated 120
+22678 O- rank 144 equations 7 half 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 steps 15 isolated 144
+22679 O- rank 120 equations 1 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 15 isolated 120
+22680 O- rank 120 equations 6 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 18 isolated 120
+22681 O- rank 126 equations 5 half 0 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 18 isolated 126
+22685 O- rank 120 equations 8 half 0 1 0 0 0 0 0 0 0 0 0 0 0 0 steps 18 isolated 120
+22686 O- rank 144 equations 8 half 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 steps 20 isolated 144
+22688 O- rank 120 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 120
+22689 O- rank 120 equations 2 half 0 1 0 0 0 0 0 0 0 0 0 0 0 0 steps 21 isolated 120
+22690 O- rank 96 equations 3 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 17 isolated 96
+22691 O- rank 96 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 18 isolated 96
+22692 O- rank 192 equations 9 half 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 steps 16 isolated 192
+22693 O- rank 160 equations 5 half 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 16 isolated 160
+22694 O- rank 160 equations 5 half 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 steps 16 isolated 160
+22697 O- rank 192 equations 13 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 19 isolated 192
+22698 O- rank 160 equations 4 half 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 steps 19 isolated 160
+22699 O- rank 160 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 19 isolated 160
+22702 O- rank 120 equations 12 half 0 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 15 isolated 120
+22703 O- rank 120 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 16 isolated 120
+22704 O- rank 144 equations 0 half 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 steps 15 isolated 144
+22705 O- rank 120 equations 6 half 0 0 1 0 0 0 0 0 0 0 0 0 0 0 steps 15 isolated 120
+22707 O- rank 144 equations 1 half 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 15 isolated 144
+22708 O- rank 144 equations 2 half 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 steps 17 isolated 144
+22709 O- rank 120 equations 2 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 14 isolated 120
+22710 O- rank 120 equations 11 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 14 isolated 120
+22711 O- rank 120 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 16 isolated 120
+22730 O- rank 128 equations 11 half 1 0 0 0 0 0 0 0 0 0 0 0 0 0 steps 15 isolated 128
+22736 O- rank 128 equations 1 half 1 0 0 0 0 1 0 0 0 0 0 0 0 0 steps 16 isolated 128
+22774 O- rank 96 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 14 isolated 96
+22780 O- rank 126 equations 0 12 half 0 0 1 0 0 0 0 0 0 0 0 1 0 0 steps 25 isolated 126
+22800 O- rank 96 equations 4 half 0 0 0 0 0 0 1 0 0 0 0 0 0 steps 16 isolated 96
+22804 O- rank 120 equations 2 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 21 isolated 120
+22806 O- rank 96 equations 1 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 21 isolated 96
+22815 O- rank 96 equations 12 half 0 1 0 0 0 0 0 0 0 0 0 0 0 steps 14 isolated 96
+22853 O- rank 96 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 14 isolated 96
+22856 O- rank 96 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 96
+22860 O- rank 102 equations 4 9 half 0 0 0 0 0 0 0 0 0 0 1 1 -1 steps 23 isolated 102
+22862 O- rank 96 equations 7 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 18 isolated 96
+22863 O- rank 96 equations 7 half 0 1 0 0 0 0 0 0 0 0 0 0 0 steps 20 isolated 96
+22866 O- rank 128 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 14 isolated 128
+22867 O- rank 128 equations 12 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 14 isolated 128
+22868 O- rank 96 equations 11 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 13 isolated 96
+22869 O- rank 128 equations 9 half 0 0 0 0 1 1 1 0 1 0 0 0 0 0 steps 13 isolated 128
+22872 O- rank 128 equations 11 half 0 0 0 0 0 0 0 1 0 0 0 0 0 0 steps 16 isolated 128
+22875 O- rank 128 equations 1 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 13 isolated 128
+22876 O- rank 128 equations 5 half 1 0 0 0 0 0 0 1 0 0 0 0 1 1 steps 14 isolated 128
+22877 O- rank 96 equations 3 half 0 1 0 0 0 0 0 0 0 0 1 1 1 steps 12 isolated 96
+22879 O- rank 128 equations 2 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 128
+22882 O- rank 96 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 14 isolated 96
+22884 O- rank 96 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 17 isolated 96
+22888 O- rank 128 equations 6 half 0 0 0 0 0 0 0 1 0 0 0 0 0 0 steps 13 isolated 128
+22890 O- rank 128 equations 10 half 0 0 0 0 0 0 0 0 1 0 0 0 0 0 steps 14 isolated 128
+22893 O- rank 128 equations 0 half 0 0 0 0 1 0 0 0 0 0 0 0 0 0 steps 14 isolated 128
+22895 O- rank 128 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 15 isolated 128
+22898 O- rank 96 equations 1 half 0 0 1 0 0 0 0 0 0 0 0 0 0 steps 12 isolated 96
+22900 O- rank 96 equations 11 half 0 0 1 0 0 0 0 0 0 0 0 0 0 steps 13 isolated 96
+22919 O- rank 110 equations 2 7 half 1 0 0 0 0 1 0 0 0 0 0 -1 0 steps 26 isolated 110
+22952 O- rank 78 equations 1 3 half 0 0 0 0 0 0 0 -1 0 1 0 1 steps 20 isolated 78
+22980 O- rank 72 equations 3 half 0 0 0 0 0 0 1 0 0 1 1 -1 steps 24 isolated 72
+22983 O- rank 150 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 19 isolated 150
+22984 O- rank 180 equations 5 half 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 steps 17 isolated 180
+22987 O- rank 180 equations 5 half 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 steps 20 isolated 180
+22988 O- rank 150 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 22 isolated 150
+22989 O- rank 126 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 23 isolated 126
+22990 O- rank 120 equations 7 half 0 0 0 0 0 1 0 0 0 0 0 0 0 0 steps 20 isolated 120
+22991 O- rank 144 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 19 isolated 144
+22993 O- rank 120 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 20 isolated 120
+22996 O- rank 96 equations 5 half 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 20 isolated 96
+22997 O- rank 96 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 18 isolated 96
+22998 O- rank 120 equations 1 half 0 0 0 0 0 1 0 0 0 0 0 0 0 0 steps 19 isolated 120
+22999 O- rank 96 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 19 isolated 96
+23001 O- rank 120 equations 0 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 15 isolated 120
+23002 O- rank 144 equations 4 half 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 steps 14 isolated 144
+23003 O- rank 120 equations 2 half 0 0 0 1 0 0 0 0 0 0 0 0 0 0 steps 14 isolated 120
+23008 O- rank 120 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 23 isolated 120
+23009 O- rank 120 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 19 isolated 120
+23012 O- rank 120 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 21 isolated 120
+23015 O- rank 96 equations 7 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 20 isolated 96
+23016 O- rank 96 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 24 isolated 96
+23017 O- rank 96 equations 1 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 14 isolated 96
+23018 O- rank 120 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 15 isolated 120
+23026 O- rank 96 equations 9 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 20 isolated 96
+23029 O- rank 96 equations 2 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 19 isolated 96
+23051 O- rank 120 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 19 isolated 120
+23052 O- rank 144 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 144
+23053 O- rank 120 equations 6 half 0 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 19 isolated 120
+23054 O- rank 96 equations 4 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 19 isolated 96
+23055 O- rank 192 equations 12 half 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 steps 14 isolated 192
+23056 O- rank 160 equations 3 half 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 steps 14 isolated 160
+23058 O- rank 192 equations 13 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 16 isolated 192
+23059 O- rank 160 equations 6 half 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 steps 15 isolated 160
+23061 O- rank 120 equations 5 half 0 0 0 0 1 0 0 0 0 0 0 0 0 0 steps 14 isolated 120
+23062 O- rank 144 equations 2 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 14 isolated 144
+23063 O- rank 120 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 13 isolated 120
+23091 O- rank 96 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 14 isolated 96
+23112 O- rank 120 equations 1 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 22 isolated 120
+23113 O- rank 96 equations 6 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 18 isolated 96
+23114 O- rank 96 equations 3 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 18 isolated 96
+23115 O- rank 128 equations 5 half 0 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 14 isolated 128
+23116 O- rank 128 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 15 isolated 128
+23117 O- rank 96 equations 9 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 13 isolated 96
+23128 O- rank 96 equations 2 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 21 isolated 96
+23136 O- rank 96 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 14 isolated 96
+23139 O- rank 96 equations 8 half 0 0 0 0 0 0 1 0 0 0 0 0 0 steps 20 isolated 96
+23144 O- rank 96 equations 6 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 19 isolated 96
+23145 O- rank 120 equations 2 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 23 isolated 120
+23146 O- rank 96 equations 5 half 0 0 0 1 0 0 0 0 0 0 0 0 0 steps 26 isolated 96
+23148 O- rank 96 equations 6 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 18 isolated 96
+23150 O- rank 128 equations 7 half 0 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 13 isolated 128
+23151 O- rank 128 equations 12 half 0 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 13 isolated 128
+23152 O- rank 96 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 12 isolated 96
+23153 O- rank 128 equations 10 half 0 0 0 0 1 0 0 0 0 1 0 1 0 0 steps 12 isolated 128
+23155 O- rank 128 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 13 isolated 128
+23157 O- rank 128 equations 8 half 0 0 0 0 0 0 0 1 0 0 0 0 0 0 steps 14 isolated 128
+23160 O- rank 128 equations 9 half 0 0 0 0 0 0 0 0 0 0 1 0 1 1 steps 14 isolated 128
+23161 O- rank 96 equations 9 half 0 1 0 0 0 0 0 0 0 0 0 1 1 steps 12 isolated 96
+23162 O- rank 128 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 14 isolated 128
+23164 O- rank 128 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 15 isolated 128
+23167 O- rank 96 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 12 isolated 96
+23169 O- rank 96 equations 2 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 13 isolated 96
+23170 O- rank 120 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 18 isolated 120
+23171 O- rank 96 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 14 isolated 96
+23237 O- rank 72 equations 4 half 0 0 0 0 0 0 0 0 0 1 -1 1 steps 23 isolated 72
+23241 O- rank 102 equations 8 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 18 isolated 102
+23242 O- rank 102 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 18 isolated 102
+23243 O- rank 102 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 20 isolated 102
+23244 O- rank 96 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 15 isolated 96
+23245 O- rank 120 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 16 isolated 120
+23248 R- rank 96 equations 11 half 0 0 0 0 1 0 0 0 0 0 0 0 0 steps 20 isolated 96
+23253 O- rank 96 equations 8 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 21 isolated 96
+23255 R- rank 96 equations 7 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 21 isolated 96
+23256 O- rank 102 equations 6 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 20 isolated 102
+23257 O- rank 96 equations 11 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 15 isolated 96
+23258 O- rank 96 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 18 isolated 96
+23259 O- rank 120 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 28 isolated 120
+23263 O- rank 96 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 26 isolated 96
+23266 O- rank 120 equations 4 half 0 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 14 isolated 120
+23267 O- rank 96 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 15 isolated 96
+23268 O- rank 120 equations 10 half 0 1 0 0 0 0 0 0 0 0 0 0 0 0 steps 17 isolated 120
+23270 R- rank 96 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 96
+23276 O- rank 96 equations 1 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 18 isolated 96
+23277 O- rank 96 equations 1 half 0 0 0 0 0 0 1 0 0 0 0 0 0 steps 18 isolated 96
+23282 O- rank 120 equations 6 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 120
+23284 O- rank 96 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 96
+23285 O- rank 96 equations 10 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 19 isolated 96
+23290 O- rank 96 equations 11 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 25 isolated 96
+23294 O- rank 120 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 14 isolated 120
+23295 O- rank 144 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 13 isolated 144
+23296 O- rank 120 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 14 isolated 120
+23297 O- rank 120 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 1 0 1 steps 14 isolated 120
+23298 O- rank 144 equations 0 half 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 13 isolated 144
+23299 O- rank 120 equations 11 half 0 1 0 0 0 0 0 0 0 1 0 0 0 0 steps 14 isolated 120
+23304 O- rank 120 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 16 isolated 120
+23305 O- rank 120 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 15 isolated 120
+23306 O- rank 144 equations 5 half 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 steps 14 isolated 144
+23308 O- rank 120 equations 11 half 0 0 1 0 0 0 0 0 0 0 0 0 0 0 steps 15 isolated 120
+23310 O- rank 120 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 16 isolated 120
+23311 O- rank 96 equations 9 half 0 0 0 0 0 1 0 0 0 0 0 0 0 steps 15 isolated 96
+23312 O- rank 96 equations 10 half 0 0 0 0 0 1 0 0 0 0 0 0 0 steps 15 isolated 96
+23316 O- rank 90 equations 0 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 21 isolated 90
+23317 R- rank 90 equations 6 7 half 0 0 0 0 0 0 0 0 0 0 0 1 1 steps 20 isolated 90
+23324 O- rank 90 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 16 isolated 90
+23325 O- rank 120 equations 6 half 1 0 0 0 0 0 0 0 0 0 0 0 0 0 steps 22 isolated 120
+23326 O- rank 96 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 22 isolated 96
+23327 O- rank 96 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 20 isolated 96
+23331 R- rank 90 equations 4 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 18 isolated 90
+23332 O- rank 108 equations 11 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 21 isolated 108
+23333 R- rank 90 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 20 isolated 90
+23355 O- rank 126 equations 8 half 0 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 26 isolated 126
+23356 O- rank 96 equations 11 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 19 isolated 96
+23357 R- rank 90 equations 0 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 18 isolated 90
+23358 O- rank 108 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 24 isolated 108
+23359 R- rank 90 equations 0 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 20 isolated 90
+23360 O- rank 120 equations 12 half 0 0 0 0 0 0 1 0 0 0 0 0 0 0 steps 21 isolated 120
+23361 O- rank 120 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 29 isolated 120
+23364 O- rank 96 equations 8 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 20 isolated 96
+23365 O- rank 96 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 21 isolated 96
+23366 O- rank 90 equations 5 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 15 isolated 90
+23367 O- rank 108 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 15 isolated 108
+23368 O- rank 90 equations 3 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 15 isolated 90
+23370 O- rank 120 equations 10 half 0 1 0 0 0 0 0 0 0 0 0 0 0 0 steps 19 isolated 120
+23382 O- rank 90 equations 5 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 21 isolated 90
+23385 O- rank 90 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 90
+23386 O- rank 90 equations 10 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 29 isolated 90
+23387 O- rank 120 equations 11 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 21 isolated 120
+23390 O- rank 96 equations 6 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 18 isolated 96
+23391 O- rank 96 equations 10 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 20 isolated 96
+23395 O- rank 90 equations 6 half 0 0 0 0 1 0 0 0 0 0 0 0 0 steps 21 isolated 90
+23397 R- rank 90 equations 8 10 half 0 0 0 0 0 1 0 0 0 0 0 0 1 steps 21 isolated 90
+23399 O- rank 90 equations 6 half 0 0 1 0 0 0 0 0 0 0 0 0 0 steps 23 isolated 90
+23401 O- rank 90 equations 2 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 16 isolated 90
+23402 O- rank 90 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 21 isolated 90
+23406 O- rank 102 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 30 isolated 102
+23411 O- rank 96 equations 11 half 0 0 0 0 0 1 0 0 0 0 0 0 0 steps 14 isolated 96
+23412 O- rank 120 equations 10 half 0 0 0 0 0 0 1 0 0 0 0 0 0 0 steps 15 isolated 120
+23414 O- rank 96 equations 11 half 0 0 0 1 0 0 0 0 0 1 0 0 0 steps 14 isolated 96
+23415 O- rank 120 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 0 1 1 steps 14 isolated 120
+23426 O- rank 96 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 15 isolated 96
+23427 O- rank 120 equations 5 half 0 0 0 0 1 0 0 0 0 0 0 0 0 0 steps 17 isolated 120
+23428 O- rank 120 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 19 isolated 120
+23430 O- rank 96 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 16 isolated 96
+23495 O- rank 96 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 20 isolated 96
+23533 O- rank 96 equations 6 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 13 isolated 96
+23534 O- rank 120 equations 10 half 0 0 0 0 0 1 0 0 0 0 0 0 0 0 steps 15 isolated 120
+23537 O- rank 96 equations 6 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 30 isolated 96
+23540 O- rank 96 equations 6 half 0 1 0 0 0 0 0 0 0 0 0 0 0 steps 19 isolated 96
+23543 O- rank 96 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 21 isolated 96
+23546 O- rank 96 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 24 isolated 96
+23547 O- rank 120 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 25 isolated 120
+23564 O- rank 96 equations 1 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 14 isolated 96
+23565 O- rank 120 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 14 isolated 120
+23567 O- rank 102 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 102
+23569 O- rank 96 equations 0 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 19 isolated 96
+23570 O- rank 96 equations 10 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 18 isolated 96
+23573 O- rank 96 equations 1 half 0 0 0 0 0 1 0 0 0 0 0 0 0 steps 14 isolated 96
+23574 O- rank 96 equations 6 half 0 1 0 0 0 0 0 0 0 0 0 0 0 steps 18 isolated 96
+23575 O- rank 120 equations 2 half 1 0 0 0 0 0 0 0 0 0 0 0 0 0 steps 21 isolated 120
+23579 O- rank 96 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 21 isolated 96
+23581 O- rank 128 equations 9 half 0 0 0 0 0 0 0 0 1 0 0 0 0 0 steps 14 isolated 128
+23582 O- rank 128 equations 11 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 14 isolated 128
+23583 O- rank 96 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 12 isolated 96
+23584 O- rank 128 equations 5 half 0 0 0 0 0 0 1 0 0 0 1 1 0 0 steps 13 isolated 128
+23588 O- rank 160 equations 2 half 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 16 isolated 160
+23589 O- rank 128 equations 9 half 0 0 0 0 0 0 0 1 0 0 0 0 0 0 steps 16 isolated 128
+23593 O- rank 128 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 13 isolated 128
+23594 O- rank 128 equations 5 half 0 0 0 0 0 0 0 0 1 0 0 0 1 1 steps 14 isolated 128
+23595 O- rank 96 equations 2 half 0 1 0 0 0 0 0 0 0 0 0 1 1 steps 12 isolated 96
+23598 O- rank 160 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 160
+23599 O- rank 128 equations 12 half 1 0 0 0 0 0 0 0 0 0 0 0 0 0 steps 19 isolated 128
+23604 O- rank 96 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 16 isolated 96
+23606 O- rank 120 equations 0 half 0 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 14 isolated 120
+23607 O- rank 120 equations 12 half 0 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 15 isolated 120
+23608 O- rank 96 equations 0 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 14 isolated 96
+23610 O- rank 96 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 16 isolated 96
+23615 O- rank 128 equations 3 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 14 isolated 128
+23617 O- rank 128 equations 5 half 0 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 14 isolated 128
+23620 O- rank 128 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 14 isolated 128
+23622 O- rank 128 equations 11 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 15 isolated 128
+23625 O- rank 96 equations 9 half 0 0 0 0 0 0 0 1 0 0 0 0 0 steps 13 isolated 96
+23627 O- rank 96 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 13 isolated 96
+23666 O- rank 128 equations 8 half 0 0 0 0 0 1 0 0 0 0 0 0 0 0 steps 15 isolated 128
+23674 O- rank 128 equations 9 half 0 0 1 0 0 0 0 1 0 0 0 0 0 0 steps 17 isolated 128
+23706 O- rank 66 equations 5 half 1 0 0 0 0 0 0 0 0 0 2 0 steps 22 isolated 66
+23743 O- rank 96 equations 11 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 14 isolated 96
+23780 O- rank 78 equations 0 2 half 0 -1 0 0 0 0 0 1 0 0 0 1 steps 26 isolated 78
+23784 O- rank 120 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 14 isolated 120
+23785 O- rank 144 equations 1 half 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 14 isolated 144
+23786 O- rank 180 equations 1 half 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 180
+23787 O- rank 150 equations 10 half 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 steps 18 isolated 150
+23788 O- rank 126 equations 3 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 19 isolated 126
+23789 O- rank 96 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 16 isolated 96
+23798 O- rank 90 equations 11 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 19 isolated 90
+23799 O- rank 108 equations 6 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 20 isolated 108
+23802 O- rank 90 equations 8 half 0 1 0 0 0 0 0 0 0 0 0 0 0 steps 19 isolated 90
+23810 O- rank 144 equations 2 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 18 isolated 144
+23811 O- rank 120 equations 9 half 0 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 18 isolated 120
+23815 O- rank 120 equations 5 half 0 0 0 0 0 0 0 1 0 0 0 0 0 0 steps 24 isolated 120
+23816 O- rank 144 equations 4 half 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 steps 25 isolated 144
+23823 O- rank 108 equations 0 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 21 isolated 108
+23827 O- rank 90 equations 8 half 0 0 1 0 0 0 0 0 0 0 0 0 0 steps 22 isolated 90
+23828 O- rank 90 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 22 isolated 90
+23835 O- rank 96 equations 6 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 27 isolated 96
+23837 O- rank 90 equations 4 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 18 isolated 90
+23844 O- rank 96 equations 5 half 0 0 1 0 0 0 0 0 0 0 0 0 0 steps 14 isolated 96
+23845 O- rank 120 equations 3 half 0 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 14 isolated 120
+23847 O- rank 96 equations 5 half 0 0 0 0 0 0 0 0 0 0 1 1 1 steps 13 isolated 96
+23848 O- rank 120 equations 5 half 0 0 0 0 0 0 0 0 1 0 0 0 1 1 steps 13 isolated 120
+23857 O- rank 96 equations 6 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 14 isolated 96
+23858 O- rank 120 equations 10 half 0 0 0 1 0 0 0 0 0 0 0 0 0 0 steps 18 isolated 120
+23860 O- rank 96 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 14 isolated 96
+23878 O- rank 96 equations 9 half 0 0 0 1 0 0 0 0 0 0 0 0 0 steps 14 isolated 96
+23879 O- rank 120 equations 3 half 0 0 0 0 0 0 0 0 1 0 0 0 0 0 steps 14 isolated 120
+23883 O- rank 96 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 14 isolated 96
+23884 O- rank 120 equations 2 half 1 0 0 0 0 0 0 0 0 0 0 0 0 0 steps 15 isolated 120
+23977 O- rank 96 equations 6 half 0 1 0 0 0 0 0 0 0 0 0 0 0 steps 24 isolated 96
+23980 O- rank 96 equations 6 half 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 22 isolated 96
+23986 O- rank 96 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 24 isolated 96
+23994 O- rank 72 equations 3 half 0 0 0 0 0 0 0 0 1 0 1 -1 steps 52 isolated 72
+24015 O- rank 192 equations 0 half 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 steps 14 isolated 192
+24016 O- rank 160 equations 3 half 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 14 isolated 160
+24018 O- rank 192 equations 14 half 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 steps 14 isolated 192
+24019 O- rank 160 equations 3 half 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 14 isolated 160
+24021 O- rank 120 equations 13 half 0 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 14 isolated 120
+24022 O- rank 144 equations 2 half 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 steps 13 isolated 144
+24023 O- rank 120 equations 0 half 0 1 0 0 0 0 0 0 0 0 0 0 0 0 steps 13 isolated 120
+24025 O- rank 192 equations 11 half 0 0 0 0 0 0 0 0 0 0 1 0 0 1 0 0 steps 13 isolated 192
+24026 O- rank 160 equations 11 half 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 steps 13 isolated 160
+24037 O- rank 192 equations 1 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 16 isolated 192
+24038 O- rank 160 equations 11 half 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 steps 16 isolated 160
+24046 O- rank 128 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 16 isolated 128
+24049 O- rank 192 equations 5 half 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 15 isolated 192
+24050 O- rank 160 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 steps 15 isolated 160
+24052 O- rank 120 equations 13 half 0 0 0 0 0 0 0 0 0 1 0 0 1 0 steps 13 isolated 120
+24053 O- rank 144 equations 4 half 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 steps 13 isolated 144
+24054 O- rank 120 equations 6 half 1 0 0 0 1 0 0 0 0 0 0 0 0 0 steps 12 isolated 120
+24062 O- rank 192 equations 13 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 19 isolated 192
+24063 O- rank 160 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 160
+24071 O- rank 128 equations 13 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 128
+24074 R- rank 96 equations 7 10 half 0 0 0 0 0 0 0 0 0 1 0 0 1 steps 16 isolated 96
+24075 O- rank 96 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 14 isolated 96
+24076 O- rank 96 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 13 isolated 96
+24077 O- rank 96 equations 12 half 0 0 0 0 0 1 0 0 0 1 0 0 0 steps 13 isolated 96
+24078 O- rank 120 equations 0 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 15 isolated 120
+24079 O- rank 96 equations 12 half 0 0 1 0 0 0 0 0 0 0 0 0 0 steps 15 isolated 96
+24083 O- rank 144 equations 8 half 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 steps 15 isolated 144
+24084 O- rank 120 equations 1 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 14 isolated 120
+24091 O- rank 96 equations 1 half 0 0 1 0 0 0 0 0 0 0 0 0 0 steps 14 isolated 96
+24143 O- rank 144 equations 11 half 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 steps 17 isolated 144
+24144 O- rank 120 equations 3 half 0 0 0 0 0 0 1 0 0 0 0 0 0 0 steps 16 isolated 120
+24155 O- rank 144 equations 12 half 0 0 1 0 1 0 0 0 0 0 0 0 0 0 0 steps 20 isolated 144
+24156 O- rank 120 equations 4 half 0 0 0 0 0 0 0 1 0 1 0 0 0 0 steps 20 isolated 120
+24197 O- rank 88 equations 2 half 0 1 0 0 0 0 0 0 0 0 0 0 0 steps 16 isolated 88
+24198 O- rank 88 equations 3 half 1 1 0 0 0 0 0 0 0 0 0 0 0 steps 18 isolated 88
+24215 O- rank 66 equations 1 half 0 0 0 0 0 0 0 0 1 0 0 1 steps 12 isolated 66
+24217 O- rank 72 equations 4 half 0 0 0 -1 0 0 0 0 0 0 2 1 steps 24 isolated 72
+24227 O- rank 66 equations 11 half 0 0 1 0 0 0 0 0 1 0 0 0 steps 14 isolated 66
+24229 R- rank 96 equations 6 8 half 0 0 0 0 0 0 0 0 0 0 0 1 1 steps 20 isolated 96
+24230 R- rank 72 equations 0 9 half 0 0 0 0 0 1 0 0 0 0 -1 1 steps 40 isolated 72
+24243 O- rank 90 equations 7 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 15 isolated 90
+24244 O- rank 96 equations 11 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 14 isolated 96
+24254 O- rank 66 equations 10 half 0 0 0 0 0 0 0 0 0 1 0 0 steps 14 isolated 66
+24258 O- rank 96 equations 4 7 half 0 0 1 0 0 -1 0 0 0 0 0 0 1 steps 27 isolated 96
+24278 O- rank 108 equations 1 half 0 0 0 0 0 1 0 0 0 0 0 0 0 0 steps 16 isolated 108
+24279 O- rank 90 equations 3 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 14 isolated 90
+24320 O- rank 66 equations 8 half 0 0 0 0 1 0 0 0 0 0 0 0 steps 14 isolated 66
+24332 O- rank 96 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 13 isolated 96
+24333 O- rank 96 equations 1 half 1 0 0 0 0 0 0 0 0 0 0 1 0 steps 13 isolated 96
+24336 O- rank 96 equations 10 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 14 isolated 96
+24341 O- rank 96 equations 3 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 14 isolated 96
+24359 O- rank 78 equations 0 10 half 0 0 1 -1 0 0 0 0 0 1 0 0 steps 23 isolated 78
+24361 O- rank 66 equations 9 half 0 0 0 0 0 0 0 0 1 0 0 0 steps 15 isolated 66
+24365 O- rank 102 equations 0 12 half 0 0 -1 0 0 0 0 0 1 0 0 1 0 steps 29 isolated 102
+24368 O- rank 78 equations 1 4 half 1 0 0 0 0 0 0 0 0 0 -2 1 steps 47 isolated 78
+24369 R- rank 78 equations 4 11 half 1 0 0 1 0 0 0 0 0 -1 0 0 steps 27 isolated 78
+24372 O- rank 78 equations 8 half 0 0 0 0 0 0 0 0 0 1 0 0 steps 17 isolated 78
+24380 O- rank 90 equations 10 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 25 isolated 90
+24383 O- rank 96 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 20 isolated 96
+24414 O- rank 96 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 19 isolated 96
+24429 R- rank 128 equations 4 half 0 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 14 isolated 128
+24430 O- rank 128 equations 0 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 13 isolated 128
+24431 O- rank 96 equations 11 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 12 isolated 96
+24432 O- rank 128 equations 8 half 0 0 0 0 0 1 1 1 0 0 0 0 0 0 steps 12 isolated 128
+24435 O- rank 128 equations 4 half 0 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 14 isolated 128
+24438 O- rank 128 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 12 isolated 128
+24439 O- rank 128 equations 10 half 0 0 0 1 0 0 0 0 0 0 0 0 1 1 steps 13 isolated 128
+24440 O- rank 96 equations 0 half 0 0 0 0 1 0 0 0 0 0 1 0 1 steps 12 isolated 96
+24442 O- rank 128 equations 3 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 14 isolated 128
+24446 O- rank 96 equations 1 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 13 isolated 96
+24447 O- rank 120 equations 3 half 0 1 0 0 0 0 0 0 0 0 0 0 0 0 steps 16 isolated 120
+24448 O- rank 96 equations 11 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 14 isolated 96
+24451 O- rank 128 equations 8 half 0 0 0 0 0 0 0 1 0 1 0 0 0 0 steps 12 isolated 128
+24453 O- rank 128 equations 8 half 0 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 13 isolated 128
+24455 O- rank 128 equations 11 half 0 0 0 0 0 0 1 0 0 0 0 0 0 0 steps 14 isolated 128
+24458 O- rank 128 equations 11 half 0 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 12 isolated 128
+24459 O- rank 128 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 0 1 1 steps 13 isolated 128
+24460 O- rank 96 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 1 1 steps 12 isolated 96
+24461 O- rank 128 equations 0 half 0 0 0 1 0 0 0 0 0 0 0 0 0 0 steps 13 isolated 128
+24463 O- rank 128 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 14 isolated 128
+24467 O- rank 96 equations 2 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 12 isolated 96
+24469 O- rank 96 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 12 isolated 96
+24472 O- rank 128 equations 9 half 0 0 0 0 0 0 1 1 0 0 0 0 0 0 steps 12 isolated 128
+24475 O- rank 128 equations 10 half 0 0 0 0 1 1 0 0 0 0 0 0 0 0 steps 13 isolated 128
+24480 O- rank 128 equations 2 half 0 0 0 1 1 0 0 0 1 0 0 0 0 0 steps 12 isolated 128
+24481 O- rank 128 equations 11 half 0 0 0 0 0 1 1 0 0 0 1 0 0 0 steps 13 isolated 128
+24522 O- rank 128 equations 10 half 0 0 0 0 0 0 0 1 0 0 0 0 0 0 steps 16 isolated 128
+24525 O- rank 128 equations 10 half 0 0 0 0 0 0 0 1 0 0 0 0 0 0 steps 16 isolated 128
+24536 O- rank 96 equations 2 half 0 0 0 0 1 1 0 0 0 0 0 0 0 steps 11 isolated 96
+24537 O- rank 128 equations 0 half 0 0 0 0 0 0 0 0 1 0 0 0 1 0 steps 15 isolated 128
+24540 O- rank 96 equations 1 half 0 0 0 0 0 0 0 0 1 0 0 0 1 steps 12 isolated 96
+24541 O- rank 120 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 0 1 1 steps 16 isolated 120
+24542 O- rank 96 equations 0 half 0 0 0 0 0 0 0 0 0 0 0 1 1 steps 14 isolated 96
+24545 O- rank 128 equations 11 half 0 0 1 0 0 0 0 0 0 0 0 0 0 1 steps 12 isolated 128
+24547 O- rank 128 equations 3 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 13 isolated 128
+24549 O- rank 128 equations 1 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 13 isolated 128
+24552 O- rank 128 equations 4 half 0 0 0 1 0 0 0 0 0 0 1 0 0 1 steps 14 isolated 128
+24553 O- rank 128 equations 5 half 0 0 0 0 0 0 0 0 1 0 0 0 1 1 steps 14 isolated 128
+24556 O- rank 96 equations 9 half 0 0 0 0 0 0 0 1 0 0 0 1 1 steps 12 isolated 96
+24558 O- rank 96 equations 2 half 0 1 0 0 0 0 0 0 0 0 0 1 1 steps 12 isolated 96
+24588 O- rank 128 equations 1 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 128
+24591 O- rank 128 equations 1 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 128
+24624 O- rank 96 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 14 isolated 96
+24625 O- rank 120 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 26 isolated 120
+24626 O- rank 96 equations 12 half 0 0 0 0 1 0 0 0 0 0 0 0 0 steps 15 isolated 96
+24629 O- rank 96 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 13 isolated 96
+24664 O- rank 128 equations 7 half 0 0 0 0 0 0 0 0 1 0 0 0 0 0 steps 14 isolated 128
+24671 O- rank 128 equations 11 half 0 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 14 isolated 128
+24698 O- rank 128 equations 12 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 14 isolated 128
+24705 O- rank 128 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 15 isolated 128
+24728 O- rank 96 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 13 isolated 96
+24736 O- rank 96 equations 6 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 13 isolated 96
+24750 O- rank 64 equations 1 10 half 0 0 0 0 0 -1 2 0 0 0 0 0 steps 22 isolated 64
+25018 R- rank 54 equations 8 9 half 1 0 0 0 0 0 0 1 0 0 0 steps 23 isolated 54
+25171 O- rank 96 equations 11 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 14 isolated 96
+25172 O- rank 120 equations 5 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 14 isolated 120
+25174 O- rank 96 equations 4 half 0 0 0 0 0 0 0 1 0 0 0 0 1 steps 13 isolated 96
+25175 O- rank 120 equations 6 half 0 0 0 0 0 0 0 0 0 0 0 0 1 1 steps 13 isolated 120
+25185 O- rank 96 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 14 isolated 96
+25186 O- rank 120 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 15 isolated 120
+25195 O- rank 96 equations 10 half 0 1 0 0 0 0 0 0 0 0 0 0 1 steps 13 isolated 96
+25196 O- rank 120 equations 9 half 0 0 1 0 0 0 0 0 0 0 0 0 0 1 steps 13 isolated 120
+25204 O- rank 96 equations 5 half 0 0 0 0 0 0 0 0 0 1 0 1 0 steps 14 isolated 96
+25205 O- rank 120 equations 6 half 0 0 0 0 0 0 0 0 0 0 0 1 0 1 steps 14 isolated 120
+25277 O- rank 96 equations 9 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 15 isolated 96
+25278 O- rank 120 equations 5 half 0 0 0 0 0 0 0 0 1 0 0 0 0 0 steps 18 isolated 120
+25509 O- rank 72 equations 1 8 half 0 0 0 0 0 0 0 0 0 1 1 -1 steps 31 isolated 72
+25568 O- rank 96 equations 10 half 0 0 0 0 0 0 1 0 0 0 0 0 0 steps 27 isolated 96
+25663 R- rank 128 equations 1 half 0 0 0 0 1 0 0 0 0 0 0 0 0 0 steps 14 isolated 128
+25664 O- rank 128 equations 11 half 0 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 13 isolated 128
+25665 O- rank 96 equations 12 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 13 isolated 96
+25666 O- rank 128 equations 7 half 0 0 0 0 0 0 1 0 1 0 0 0 0 0 steps 12 isolated 128
+25669 R- rank 128 equations 12 half 0 0 0 0 0 0 0 1 0 0 0 0 0 0 steps 14 isolated 128
+25672 O- rank 128 equations 13 half 0 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 12 isolated 128
+25673 O- rank 128 equations 6 half 0 0 0 0 0 0 0 0 0 0 0 0 1 1 steps 13 isolated 128
+25674 O- rank 96 equations 12 half 0 0 0 0 0 0 0 0 0 0 1 1 0 steps 12 isolated 96
+25676 O- rank 128 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 14 isolated 128
+25680 O- rank 96 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 13 isolated 96
+25683 O- rank 128 equations 4 half 0 0 0 0 0 1 0 0 1 1 0 0 0 0 steps 12 isolated 128
+25684 O- rank 128 equations 12 half 0 0 0 0 0 0 1 0 0 0 0 0 0 1 steps 12 isolated 128
+25687 O- rank 128 equations 11 half 0 0 0 0 0 1 0 0 0 0 0 0 0 1 steps 13 isolated 128
+25710 O- rank 128 equations 4 half 0 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 14 isolated 128
+25719 O- rank 128 equations 10 half 0 0 0 0 1 0 0 0 0 0 0 1 0 1 steps 13 isolated 128
+25720 O- rank 96 equations 0 half 0 0 0 0 0 0 0 0 0 1 1 0 1 steps 11 isolated 96
+25721 O- rank 128 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 1 1 0 steps 12 isolated 128
+25724 O- rank 128 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 13 isolated 128
+25727 O- rank 96 equations 0 half 0 0 0 0 1 0 0 1 0 0 0 0 0 steps 11 isolated 96
+25728 O- rank 128 equations 5 half 0 0 0 0 0 0 0 1 0 0 0 0 0 1 steps 14 isolated 128
+25732 O- rank 96 equations 1 half 0 0 1 0 0 0 0 0 0 1 0 0 0 steps 12 isolated 96
+25750 O- rank 128 equations 3 half 0 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 14 isolated 128
+25775 O- rank 96 equations 1 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 13 isolated 96
+25786 O- rank 128 equations 11 half 0 0 0 0 1 0 0 1 0 0 0 0 0 0 steps 12 isolated 128
+25811 O- rank 128 equations 9 half 0 0 0 1 1 0 0 0 0 0 0 0 0 0 steps 13 isolated 128
+25833 O- rank 78 equations 4 7 half 0 0 0 0 0 0 -2 0 0 0 2 0 steps 28 isolated 78
+25841 O- rank 98 equations 9 12 half 0 0 0 0 0 0 0 1 0 0 0 1 0 steps 64 isolated 98
+25843 O- rank 80 equations 1 7 half 1 0 0 0 0 0 0 0 0 0 0 1 steps 24 isolated 80
+25934 O- rank 128 equations 11 half 0 0 0 0 0 0 0 1 0 0 0 0 0 0 steps 16 isolated 128
+25969 O- rank 96 equations 7 half 0 0 0 0 1 0 0 0 0 0 0 0 1 steps 12 isolated 96
+25977 O- rank 128 equations 1 half 1 0 0 0 0 0 1 0 0 0 0 0 0 0 steps 15 isolated 128
+25992 O- rank 96 equations 1 half 0 0 1 0 0 0 0 0 0 0 0 0 1 steps 13 isolated 96
+26012 O- rank 96 equations 11 half 0 0 0 1 0 0 0 0 0 1 0 0 -1 steps 20 isolated 96
+26014 O- rank 96 equations 9 half 0 0 0 0 0 0 0 0 0 0 1 1 -1 steps 24 isolated 96
+26018 O- rank 72 equations 4 half 0 0 0 0 0 0 0 1 0 0 1 1 steps 24 isolated 72
+26094 O- rank 128 equations 3 half 0 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 19 isolated 128
+26135 O- rank 64 equations 9 half 0 0 0 0 0 0 0 0 0 0 0 1 steps 18 isolated 64
+26198 O- rank 96 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 14 isolated 96
+26240 O- rank 46 equations 1 10 half 0 0 0 0 -1 0 0 0 2 0 0 steps 21 isolated 46
+26254 O- rank 52 equations 3 9 half 0 0 0 0 0 2 -1 0 0 0 0 steps 31 isolated 52
+26270 O- rank 72 equations 11 half 1 0 1 0 0 0 0 0 -1 0 0 0 steps 19 isolated 72
+26272 O- rank 72 equations 5 half 1 0 0 0 0 0 0 1 0 0 0 -1 steps 21 isolated 72
+26284 O- rank 78 equations 4 11 half 0 0 0 -1 0 0 0 0 0 0 2 0 steps 25 isolated 78
+26457 O- rank 50 equations 9 10 half 0 0 0 0 -1 0 0 2 0 0 0 steps 21 isolated 50
+26578 O- rank 52 equations 3 8 half 0 0 0 0 0 0 0 2 0 0 -1 steps 29 isolated 52
+26624 O- rank 40 equations 5 9 half 0 0 0 0 0 0 -1 0 2 0 0 steps 27 isolated 40
+26661 O- rank 52 equations 2 7 half -1 0 0 2 0 0 0 0 0 0 0 steps 26 isolated 52
+26875 R- rank 78 equations 4 7 half 0 0 0 0 0 0 0 0 0 0 1 1 steps 21 isolated 78
+26876 R- rank 96 equations 5 6 half 0 0 0 0 0 0 0 0 0 0 0 1 1 steps 23 isolated 96
+26877 O- rank 78 equations 2 4 half 0 0 0 0 0 0 0 0 0 1 0 1 steps 19 isolated 78
+26878 O- rank 96 equations 2 8 half 0 0 0 1 0 0 0 0 0 0 0 0 1 steps 21 isolated 96
+26879 R- rank 108 equations 3 10 half 0 0 0 0 0 0 0 1 0 0 0 0 1 steps 22 isolated 108
+26880 O- rank 78 equations 2 4 half 0 0 0 0 0 0 1 0 0 0 0 1 steps 17 isolated 78
+26881 O- rank 78 equations 6 7 half 0 0 0 0 0 0 0 0 0 0 1 1 steps 19 isolated 78
+27072 O- rank 78 equations 2 3 half 0 -1 0 0 0 0 1 0 1 0 0 0 steps 43 isolated 78
+27104 O- rank 78 equations 8 10 half 0 0 0 0 0 0 0 1 0 1 0 0 steps 24 isolated 78
+27131 R- rank 78 equations 5 9 half 0 0 1 0 0 0 0 0 0 0 1 0 steps 27 isolated 78
+27133 O- rank 78 equations 1 9 half 0 0 1 0 0 0 0 0 0 0 1 0 steps 24 isolated 78
+27280 R- rank 86 equations 3 5 half 0 0 0 0 1 0 0 0 0 0 1 -1 steps 38 isolated 86
+27297 O- rank 86 equations 3 9 half 0 1 0 0 0 0 0 0 0 0 1 0 steps 22 isolated 86
+27304 R- rank 84 equations 0 2 half 0 0 0 0 1 0 1 0 0 0 0 0 steps 24 isolated 84
+27586 R- rank 78 equations 6 11 half 0 0 0 0 0 1 0 0 0 1 0 0 steps 33 isolated 78
+27597 R- rank 78 equations 5 6 half 1 0 0 0 0 0 0 0 0 0 0 1 steps 36 isolated 78
+27636 O- rank 54 equations 3 9 half -1 0 0 0 0 0 0 1 0 0 1 steps 26 isolated 54
+31277 R- rank 90 equations 4 8 half 0 0 0 0 0 0 1 0 0 0 1 0 0 steps 102 isolated 90
+31296 R- rank 78 equations 3 4 half 0 0 0 0 0 0 0 0 0 1 0 1 steps 34 isolated 78
+32019 O- rank 76 equations 10 11 half 0 0 2 0 0 0 0 0 0 0 0 0 steps 28 isolated 76
+32910 O- rank 76 equations 7 11 half 1 0 0 0 0 0 0 0 0 2 0 0 steps 20 isolated 76
+32913 O- rank 60 equations 3 6 half 0 0 0 0 0 1 0 0 0 2 0 steps 15 isolated 60
+34959 O- rank 78 equations 5 9 half 0 2 0 0 0 0 0 -1 0 0 0 0 steps 16 isolated 78
+35061 O- rank 78 equations 6 11 half 0 0 0 -1 0 0 0 0 0 0 2 0 steps 16 isolated 78
+35515 O- rank 74 equations 0 6 half 0 0 2 0 -1 0 0 0 0 0 0 0 steps 21 isolated 74
+35517 O- rank 62 equations 2 4 half 0 0 0 0 0 0 0 0 0 2 0 steps 29 isolated 62
+35589 O- rank 78 equations 2 9 half 0 0 0 0 0 0 -1 0 0 0 0 2 steps 20 isolated 78
+35892 O- rank 78 equations 2 11 half 0 0 0 0 0 0 0 0 -1 2 0 0 steps 24 isolated 78
+36884 O- rank 72 equations 6 half 0 0 0 0 0 0 0 0 0 1 0 0 steps 17 isolated 72
+36889 O- rank 70 equations 3 6 half 0 0 0 0 2 0 0 0 0 -1 0 0 steps 16 isolated 70
+36890 O- rank 86 equations 2 7 half 0 0 0 0 0 0 0 0 0 0 0 1 2 steps 17 isolated 86
+36891 O- rank 70 equations 2 7 half 0 0 0 0 0 0 0 0 0 1 0 2 steps 16 isolated 70
+36894 O- rank 86 equations 6 half 0 0 0 1 0 0 0 0 0 1 0 0 0 steps 29 isolated 86
+37139 O- rank 86 equations 3 5 half 0 0 0 0 0 0 0 0 0 0 2 0 -1 steps 16 isolated 86
+37152 O- rank 70 equations 5 6 half 0 0 -1 0 0 0 0 0 0 0 2 0 steps 16 isolated 70
+37766 O- rank 72 equations 8 half 0 0 0 0 0 0 0 0 0 0 1 0 steps 16 isolated 72
+38021 O- rank 76 equations 8 10 half -2 0 0 0 0 0 0 0 0 0 0 2 steps 29 isolated 76
+38046 O- rank 54 equations 1 7 half 0 0 0 -1 0 0 0 0 0 2 0 steps 24 isolated 54
+38456 O- rank 86 equations 7 9 half 0 0 0 -1 0 0 0 0 0 0 0 0 2 steps 24 isolated 86
+38478 O- rank 70 equations 6 9 half 0 0 0 0 0 -1 0 0 0 0 2 0 steps 24 isolated 70
+44854 R- rank 66 equations 0 half 0 0 0 0 0 0 0 0 0 0 0 1 steps 18 isolated 66
+44873 O- rank 72 equations 11 half 0 0 0 0 0 -1 0 0 1 1 0 0 steps 23 isolated 72
+45388 O- rank 72 equations 10 half 0 0 0 0 0 1 0 0 0 -1 0 1 steps 35 isolated 72
+49102 O- rank 66 equations 5 half 1 0 0 0 0 0 0 0 0 0 1 0 steps 17 isolated 66
+52267 R- rank 48 equations 0 5 half 0 0 0 0 0 0 0 0 0 1 1 steps 29 isolated 48
+53304 O- rank 52 equations 1 7 half 0 0 0 0 0 0 0 0 2 0 -1 steps 17 isolated 52
+54418 O- rank 68 equations 5 6 half 0 0 0 0 -1 0 0 0 0 2 0 0 steps 21 isolated 68
+54433 O- rank 78 equations 4 5 half 0 2 0 0 0 0 0 -1 0 0 0 0 steps 21 isolated 78
+54435 O- rank 86 equations 5 half 0 0 0 0 1 0 1 0 0 0 0 0 0 steps 20 isolated 86
+54438 O- rank 70 equations 3 5 half 0 2 0 0 -1 0 0 0 0 0 0 0 steps 15 isolated 70
+54654 O- rank 70 equations 3 9 half 0 -1 0 0 0 0 0 0 0 0 2 0 steps 17 isolated 70
+54868 O- rank 68 equations 0 half 0 0 0 0 0 1 0 0 0 0 0 1 steps 24 isolated 68
+54876 O- rank 78 equations 1 3 half 0 0 1 0 0 0 0 0 0 0 0 1 steps 29 isolated 78
+55190 O- rank 54 equations 5 9 half 0 0 0 0 -1 0 2 0 0 0 0 steps 15 isolated 54
+55191 O- rank 70 equations 8 11 half 0 0 0 0 0 2 0 0 0 -1 0 0 steps 15 isolated 70
+55444 O- rank 76 equations 3 9 half 0 -1 0 0 0 0 0 0 0 0 0 2 steps 26 isolated 76
+55746 O- rank 76 equations 3 10 half 0 0 2 0 0 0 0 0 0 -1 0 0 steps 24 isolated 76
+55905 O- rank 68 equations 4 9 half 0 0 0 2 0 0 0 0 0 0 0 -1 steps 25 isolated 68
+56112 O- rank 70 equations 1 11 half 0 0 2 0 0 0 0 -1 0 0 0 0 steps 24 isolated 70
+56113 O- rank 86 equations 10 11 half -1 0 0 0 0 0 0 0 2 0 0 0 0 steps 25 isolated 86
+56142 O- rank 54 equations 6 7 half 0 0 -1 2 0 0 0 0 0 0 0 steps 25 isolated 54
+56585 O- rank 70 equations 3 8 half 0 0 0 0 0 0 0 0 0 0 -1 2 steps 20 isolated 70
+56649 O- rank 70 equations 3 10 half 0 0 0 0 0 0 0 0 2 -1 0 0 steps 24 isolated 70
+56855 O- rank 54 equations 6 10 half 0 0 0 0 0 0 0 2 0 -2 0 steps 27 isolated 54
+56857 O- rank 70 equations 10 11 half 0 0 0 -1 0 0 2 0 0 0 0 0 steps 25 isolated 70
+56858 O- rank 54 equations 4 7 half 0 0 2 -1 0 0 0 0 0 0 0 steps 24 isolated 54
+58133 R- rank 88 equations 9 half 1 0 0 0 0 0 0 0 0 0 0 0 0 steps 19 isolated 88
+58566 R- rank 88 equations 9 half 0 0 0 0 1 1 0 0 0 0 1 0 1 steps 16 isolated 88
+58628 R- rank 80 equations 8 half 0 0 1 0 0 0 0 0 0 0 0 0 0 steps 25 isolated 80
+58636 R- rank 88 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 88
+58640 O- rank 88 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 17 isolated 88
+58641 R- rank 88 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 16 isolated 88
+58658 R- rank 96 equations 10 half 0 0 0 0 -1 0 0 0 0 0 0 1 0 steps 24 isolated 96
+58661 R- rank 80 equations 9 half 0 0 1 0 0 0 0 0 0 0 0 0 0 steps 23 isolated 80
+58984 O- rank 96 equations 7 half 0 0 0 0 0 0 0 0 0 0 0 1 -1 steps 35 isolated 96
+59291 O- rank 120 equations 12 half 0 0 0 0 0 0 0 0 1 0 0 0 0 0 steps 19 isolated 120
+59708 O- rank 120 equations 6 half 0 1 0 0 0 0 0 0 0 0 1 0 0 0 steps 25 isolated 120
+60031 O- rank 88 equations 9 half 1 0 0 0 0 0 0 0 0 0 0 0 0 steps 18 isolated 88
+60441 O- rank 88 equations 5 half 1 0 0 0 0 0 0 0 1 0 0 1 0 steps 17 isolated 88
+60444 O- rank 120 equations 10 half 0 0 0 0 0 0 1 0 0 0 0 0 0 0 steps 25 isolated 120
+60667 O- rank 88 equations 7 half 1 0 0 0 0 0 0 0 0 0 0 0 0 steps 17 isolated 88
+61150 O- rank 96 equations 6 half 0 0 0 0 -1 0 0 0 1 1 1 0 0 steps 23 isolated 96
+61156 O- rank 88 equations 6 half 0 0 1 0 0 0 0 0 0 0 0 0 0 steps 18 isolated 88
+61635 O- rank 88 equations 12 half 0 0 1 0 0 1 0 0 0 0 1 0 0 steps 15 isolated 88
+61988 O- rank 88 equations 4 half 0 0 1 0 0 0 0 0 0 0 0 0 0 steps 18 isolated 88
+62103 O- rank 80 equations 3 half 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 23 isolated 80
+62110 O- rank 88 equations 6 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 16 isolated 88
+62111 O- rank 88 equations 8 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 88
+62118 O- rank 88 equations 10 half 0 0 0 0 1 0 0 0 0 0 0 0 1 steps 15 isolated 88
+62125 O- rank 88 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 20 isolated 88
+62137 O- rank 96 equations 5 half 0 1 0 0 0 0 0 -1 0 0 0 0 1 steps 23 isolated 96
+62146 O- rank 80 equations 4 half 0 0 0 1 0 0 0 0 0 0 0 0 0 steps 18 isolated 80
+62147 O- rank 96 equations 1 half 0 0 0 0 1 0 0 0 0 0 0 0 0 0 steps 25 isolated 96
+62148 O- rank 80 equations 6 half 0 0 0 1 0 0 0 0 0 0 0 0 0 steps 20 isolated 80
+62667 O- rank 96 equations 10 half 0 0 0 0 0 1 0 0 0 0 0 1 -1 steps 36 isolated 96
+62784 O- rank 68 equations 6 10 half -1 0 0 0 0 0 0 0 0 0 0 2 steps 21 isolated 68
+62917 O- rank 88 equations 9 half 1 0 0 0 0 0 0 0 0 0 0 0 0 steps 17 isolated 88
+62920 O- rank 88 equations 10 half 0 1 0 0 0 0 0 0 0 0 0 0 0 steps 19 isolated 88
+63131 O- rank 62 equations 6 8 half 0 -1 2 0 0 0 0 0 0 0 0 0 steps 19 isolated 62
+63161 O- rank 70 equations 6 10 half 2 0 -1 0 0 0 0 0 0 0 0 0 steps 21 isolated 70
+63169 O- rank 88 equations 8 half 1 0 0 0 0 0 0 0 0 0 0 0 0 steps 19 isolated 88
+63170 O- rank 88 equations 1 half 1 0 0 0 0 0 0 0 0 0 0 0 0 steps 21 isolated 88
+63479 O- rank 88 equations 3 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 17 isolated 88
+63480 O- rank 88 equations 1 half 0 0 0 0 0 0 0 0 1 0 0 0 0 steps 17 isolated 88
+63488 R- rank 80 equations 4 half 0 1 0 0 0 0 0 0 0 0 0 0 0 steps 22 isolated 80
+63727 O- rank 80 equations 6 half 0 0 0 1 0 0 0 0 0 0 0 0 0 steps 24 isolated 80
+63768 O- rank 88 equations 10 half 0 0 0 0 0 1 0 0 0 0 0 0 0 steps 16 isolated 88
+63829 O- rank 80 equations 8 half 0 1 0 0 0 0 0 0 0 0 0 0 0 steps 28 isolated 80
+63836 O- rank 88 equations 1 half 0 0 0 0 0 0 0 0 0 1 1 0 1 steps 21 isolated 88
+63841 O- rank 88 equations 10 half 0 1 0 0 0 0 0 0 0 0 0 1 1 steps 17 isolated 88
+63842 O- rank 80 equations 5 half 1 0 0 0 0 0 0 0 0 0 0 0 0 steps 24 isolated 80
+63863 O- rank 96 equations 7 half 0 -1 0 0 0 0 0 0 0 1 0 0 0 steps 24 isolated 96
+64298 O- rank 88 equations 9 half 0 0 0 1 0 0 0 0 0 0 0 0 0 steps 19 isolated 88
+64303 O- rank 88 equations 9 half 0 0 1 0 0 0 0 0 0 0 0 0 0 steps 17 isolated 88
+64428 O- rank 62 equations 4 7 half 2 0 0 0 0 -1 0 0 0 0 0 0 steps 20 isolated 62
+64580 R- rank 50 equations 7 10 half 0 0 0 2 0 0 0 0 0 0 0 0 steps 28 isolated 50
+64604 O- rank 62 equations 5 8 half 0 0 0 0 0 0 0 0 0 2 0 -1 steps 26 isolated 62
+64625 O- rank 64 equations 7 half 0 0 0 0 0 0 0 0 0 0 1 0 steps 26 isolated 64
+64643 R- rank 64 equations 10 half 0 0 0 0 0 0 -1 0 0 0 0 1 steps 27 isolated 64
+64698 O- rank 88 equations 10 half 0 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 88
+64699 O- rank 88 equations 3 half 0 0 0 0 0 0 0 0 0 1 0 0 0 steps 22 isolated 88
+64726 O- rank 88 equations 7 half 0 0 0 1 0 0 0 0 0 0 0 0 0 steps 19 isolated 88
+64727 O- rank 88 equations 2 half 0 0 0 0 0 0 0 0 0 0 1 0 0 steps 27 isolated 88
+64728 O- rank 88 equations 11 half 0 0 0 0 0 0 0 0 0 0 0 0 1 steps 19 isolated 88
+64749 R- rank 64 equations 10 half -1 0 0 0 0 0 0 0 0 0 0 1 steps 26 isolated 64
+64808 O- rank 86 equations 6 half 1 0 0 0 0 0 0 0 0 0 0 0 0 steps 21 isolated 86
+64811 R- rank 80 equations 7 half 0 0 0 1 0 0 0 0 0 0 0 0 0 steps 29 isolated 80
+65768 O- rank 62 equations 7 8 half 0 0 0 0 -1 0 0 0 0 0 2 0 steps 27 isolated 62
+66008 O- rank 46 equations 6 7 half 0 0 0 0 0 0 0 0 -1 2 0 steps 20 isolated 46
+66210 O- rank 88 equations 10 half 0 0 0 0 1 0 0 1 0 0 0 0 0 steps 16 isolated 88
+66396 O- rank 88 equations 4 half 0 1 0 0 0 0 0 0 0 0 0 0 0 steps 17 isolated 88
+66769 O- rank 88 equations 9 half 0 0 0 1 0 0 0 0 0 0 0 0 0 steps 18 isolated 88
+66914 O- rank 88 equations 8 half 0 1 0 0 0 0 0 0 0 0 0 0 0 steps 20 isolated 88
+67313 O- rank 88 equations 4 half 0 0 0 0 0 0 0 0 0 0 0 1 1 steps 18 isolated 88
+67323 O- rank 88 equations 5 half 1 0 0 0 0 0 0 0 0 0 0 1 0 steps 19 isolated 88
+67329 O- rank 88 equations 10 half 0 0 1 0 0 0 0 0 0 0 0 0 0 steps 24 isolated 88
+67773 O- rank 68 equations 8 9 half 2 0 0 0 0 -1 0 0 0 0 0 0 steps 26 isolated 68
+67972 O- rank 64 equations 8 11 half 0 -1 0 0 0 0 0 0 0 2 0 0 steps 27 isolated 64
+68055 R- rank 64 equations 8 half 0 -1 1 0 0 0 0 0 0 0 0 1 steps 24 isolated 64
+68076 O- rank 88 equations 9 half 0 0 1 0 0 0 0 0 0 0 0 0 0 steps 21 isolated 88
+68661 O- rank 88 equations 5 half 0 0 0 0 0 0 0 0 0 1 0 0 1 steps 22 isolated 88
+68663 O- rank 70 equations 6 7 half 0 0 0 0 0 -1 0 0 0 0 0 2 steps 24 isolated 70
+69001 O- rank 68 equations 10 11 half 0 0 0 0 0 0 0 0 2 -1 0 0 steps 26 isolated 68
+69005 O- rank 62 equations 5 9 half 0 0 2 0 0 0 0 -1 0 0 0 0 steps 26 isolated 62
+69491 O- rank 62 equations 5 6 half 0 0 0 0 0 0 0 0 0 0 2 -1 steps 24 isolated 62
+69547 R- rank 34 equations 6 half 0 0 0 0 2 0 0 0 0 0 0 steps 25 isolated 34
+69565 O- rank 56 equations 4 9 half 0 0 0 0 0 0 0 2 0 0 0 -1 steps 26 isolated 56
+69568 O- rank 62 equations 3 5 half 0 2 0 0 0 0 0 0 0 0 0 -1 steps 20 isolated 62
+69570 O- rank 48 equations 2 10 half 0 0 0 0 0 0 -1 0 2 0 0 steps 26 isolated 48
+69879 O- rank 56 equations 4 9 half 0 0 0 0 0 0 0 2 0 0 0 -1 steps 26 isolated 56
+69880 O- rank 62 equations 5 10 half 0 0 0 2 0 0 0 0 0 -1 0 0 steps 26 isolated 62
+70354 R- rank 34 equations 6 8 half 0 0 0 0 2 0 0 0 0 0 0 steps 34 isolated 34
+70386 O- rank 46 equations 0 5 half 0 0 0 0 2 0 0 0 0 -1 0 steps 25 isolated 46
+70420 R- rank 40 equations 0 3 half 0 -1 0 0 0 0 0 0 0 0 2 steps 34 isolated 40
+70455 O- rank 42 equations 8 10 half 0 0 0 0 0 -1 0 2 0 0 0 steps 24 isolated 42
+70525 R- rank 40 equations 4 half 1 0 0 0 0 0 0 0 0 2 0 steps 41 isolated 40
+71176 R- rank 34 equations 1 10 half 0 0 0 0 0 0 0 2 0 0 0 steps 45 isolated 34
+71274 O- rank 46 equations 9 10 half 0 0 0 0 0 0 -1 0 2 0 0 steps 24 isolated 46
+71637 O- rank 50 equations 5 9 half 0 0 0 0 0 0 0 0 2 0 0 -1 steps 25 isolated 50
+71640 O- rank 40 equations 4 6 half 0 0 0 0 0 0 0 0 0 2 -1 steps 25 isolated 40

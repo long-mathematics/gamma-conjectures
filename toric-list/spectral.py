@@ -68,7 +68,7 @@ def projection(q):
     g=(v.transpose()*q.P*v)[0,0]
     assert g>0 or g<0
     assert (v.transpose()*q.P)[0,0].overlaps(g)
-    b=q.d//2
+    b=arb(q.d)/2 if q.d%2 else q.d//2
     assert 2*b==q.d
     D=arb_mat(n,n)
     for i,h in enumerate(q.deg):D[i,i]=b-h

@@ -70,11 +70,16 @@ class Fan:
             h &= self.mask[j]
         return (h & -h).bit_length()-1
 
-    def matrix(self,weights=None, reverse=False):
+    def matrix(self,weights=None, reverse=False, *, boundary=None):
         """Return denominator times Euler matrix and positive common denominator."""
         W = None if weights is None else tuple(fmpq(x) for x in weights)
         if W is not None:
             assert len(W)==self.m and min(W)>0
+        if boundary is not None:
+            assert len(boundary)==self.m
+            for F,L in zip(self.faces,self.maps):
+                assert all(boundary[j]>=sum(a*boundary[i] for i,a in zip(F,row))
+                           for j,row in enumerate(L))
         basis, lin = self.basis, self.lin
 
         @cache
@@ -88,6 +93,11 @@ class Fan:
                 assert min(powers)>=0
                 y = tuple(k for k,s in zip(self.faces[h],powers) for _ in range(s))
                 assert len(y)<len(x) and (len(y)-len(x))%self.index==0
+                if boundary is not None:
+                    exponent = sum(boundary[k] for k in x)-sum(boundary[k] for k in y)
+                    assert exponent>=0
+                    if exponent>0:
+                        return ()
                 r = reduce(y)
                 if W is None:
                     return r

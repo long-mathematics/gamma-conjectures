@@ -21,6 +21,8 @@ Under SR the sign $+$ is equivalent to having the principal Gamma line. Thus **f
 
 The [opposite-ray theorem](paired.md) handles every dimension when the opposite pairs span a subspace of codimension at most one. The positive mirror minimum is strictly rightmost at all ones. The [large-imbalance bounds](paired-estimates.md) complement a finite [root test](paired.py). A [transition starting in dimension 19](paired-discrete.md) gives the sheaf on the opposite ray and the exact exponential rate and leading constant in a divergent discrete ratio.
 
+For an arbitrary pair the [projection argument](projection.md) gives the full limiting characteristic polynomial at the associated nef boundary. It transfers real SR Gamma parameters whenever the projection is simplicial, including multiple lifts of a ray. A square face can give a strictly larger positive eigenvalue.
+
 ## Reading the certificates
 
 The [witness list](witnesses.csv) contains exactly the 1,895 cases outside O+ in dimensions three through six. Unlisted rows use all ones. The number is the integer in the filename of the [Paffenholz smooth reflexive list](https://polymake.org/polytopes/paffenholz/www/fano.html), starting at zero. Rank means total cohomology dimension. In the last column read each character as a base-36 digit $h_i$ in the order of the **facet rows** in the source file. Preserve leading zeros. With $D_i$ the corresponding invariant divisor take

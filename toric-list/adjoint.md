@@ -1,6 +1,6 @@
 # The nef value and the speed of a spectral collision
 
-Proposed theorem for review. This gives an arbitrary-dimensional extension of [the tuned projection](tuned.md). It relates the local spectral exponent to the nef value of a lattice polytope. The genericity statement below is **on one tuning hypersurface**. We make no automatic genericity assertion on the simultaneous intersection of several such hypersurfaces.
+Proposed theorem for review. This gives an arbitrary-dimensional extension of [the tuned projection](tuned.md). It relates the local spectral exponent to the nef value of a lattice polytope. Here the nondegeneracy assertion is generic on one tuning hypersurface. The [persistence argument](sharp.md) gives sharpness at **every** tuning, including simultaneous tuning, without asserting simplicity of the resulting critical points.
 
 ## Statement
 
@@ -177,3 +177,26 @@ python links.py "$folder" 4 5 6 > "$folder/face-types"
 python nef_value.py "$folder" 4 5 6 > "$folder/levels"
 python nef_value.py "$folder" --report "$folder/levels" --compare "$folder/face-types"
 ~~~
+
+### Sevenfolds
+
+For the [sevenfold input](sevenfold.md#reproduction), in the folder under the name **smooth_fano_7d.gz**, run
+
+~~~sh
+python nef_value.py "$folder" 7 > "$folder/levels7"
+sha256sum "$folder/levels7"
+python nef_value.py "$folder" --report "$folder/levels7" > "$folder/summary7"
+diff -u nef7.log "$folder/summary7"
+python tuning7.py "$folder" "$folder/levels7" --targets "$folder/targets7" > "$folder/tuning7"
+diff -u tuning7.log "$folder/tuning7"
+~~~
+
+The levels file has 26,500 rows, with SHA-256
+**9e6a58ab4a2d336f42abede0524e7fd74536639614f7bb6969ff2f85044bb185**.
+See the [counts by exponent](nef7.log) and [obstruction counts](tuning7.log).
+
+Of these pairs, 6,301 have more than one even support and 2,076 have more than one with $\beta>0$. For 12,573 pairs there is a support with $\beta>0$ different from $2/3$. This test includes some cases where the largest $\beta$ is $2/3$. Apply [sharpness and stability](sharp.md) to the selected support.
+
+The [sign check](tuning7.py) treats all 2,192 supports with $\beta=2/3$. To get the labels tight everywhere on $H(\beta)$ intersect the equality lists at the limiting old vertices. These vertices still generate the whole polytope at the first change. Indeed a point there can be approximated from the less displaced polytopes, each the convex hull of its old vertices. At level $2/3$ tightness in the chart of an old vertex is tested by assigning height 3 to its labels on $R$ and height 2 to its other labels and testing equality with 2. In all these cases exactly three labels remain tight, and their quotient vectors have rank two and sum zero. The first equations therefore say their monomials are equal. The cube of the first critical value is $27\prod d_j$ over those three labels. Its sign is independent of positive coefficients, read from the parity of the sum of the three coordinates over the negative entries of $c$ in the original facet basis. There are 1,629 positive and 563 negative supports. The positive ones rule out a further 1,360 pairs.
+
+Thus **13,933 of the 26,500 pairs** have a uniform obstruction to strict dominance of the positive point on every compact positive coefficient set. The other pairs consist of 445 with purely imaginary first displacements from these triangles and 12,122 with at most linear shifts. The geometry alone leaves their real comparison open.

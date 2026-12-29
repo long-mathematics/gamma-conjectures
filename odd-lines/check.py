@@ -108,7 +108,7 @@ def powers(X):
 
 def series(X, count):
     """Compute the scalar J from the small connection in the Schubert basis."""
-    N = 2*X.n-1
+    N = X.r+1
     def harmonic(j):
         return sum((fmpq(1, i+1) for i in range(j)), fmpq(0))
 

@@ -36,6 +36,7 @@ The $k=1$ quotient is projective space. For $k=4$ the [local pairing](local-stok
 
 | Family | Main check |
 | --- | --- |
+| [Even orthogonal two-planes in all ranks $n\ge4$](even-lines/) | Challenge the sign, the anti-invariant calibration, the cubic separation and triality. The categorical block proof is separate from the numerical Gamma II input for individual indices. |
 | [Odd orthogonal two-planes in all ranks $n\ge3$](odd-lines/) | Check the Wronskian and Laplace formula in full cohomology, the spinor sector, the shifted weights and the two orders on the helix. |
 | [All $F_4$ flags and adjoint $E_7/P_1$](homogeneous/sectors/) | Audit nearby integrality, rotation, the sector inputs and the two bundle transfers. The replay checks all central possibilities in the listed lattices. |
 | [Cayley plane and Freudenthal variety](homogeneous/) | Check the Lie normalization, the two auxiliary sectors, the zero-block marking and the reference on the parabolic. The [reverse calculation](homogeneous/audit.md) tests both stabilizers directly. |

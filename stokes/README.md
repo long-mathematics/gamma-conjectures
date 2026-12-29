@@ -8,6 +8,8 @@ We address [Sanda–Shamoto, Definition 5.2](https://arxiv.org/pdf/1705.05989v2#
 
 For the topological and rational versions see [algebraic correspondences](correspondences.md), [integral lattice tests](lattice.md) and [products with repeated sums](products.md). A separate [arithmetic reduction](../arithmetic/) treats the existence of a categorical realization.
 
+The [type D two-plane argument](../even-lines/) gives a proposed small Stokes comparison with a Dynkin residual category and both double and triple nonzero groups.
+
 ## Statement
 
 Suppose that the calibrated quantum connection is analytic in a neighborhood of a parameter $p$ and there are arbitrarily close tame points with the ordered exceptional realization of [GGI, Conjecture 4.6.1](https://arxiv.org/pdf/1404.6407v4#page=35). It suffices to have the needed realization after changing the admissible phase by mutation, as in GGI Remark 4.6.3. We work on the full cohomology, with a full exceptional collection giving a basis. Then the following implications hold.

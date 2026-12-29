@@ -16,6 +16,8 @@ The [rank-seven computation](rank-seven/) gives exact mutation certificates for 
 
 The [odd orthogonal two-plane argument](odd-lines/) proposes Gamma II in every rank $n\ge3$ using the odd quadric, its spinor solution and Kuznetsov’s rectangular collection.
 
+The [even orthogonal two-plane argument](even-lines/) recovers whole Stokes summands including the residual $D_n$ category. The individual Gamma II columns additionally use nearby integrality.
+
 The [exceptional minuscule calculation](homogeneous/) gives a proposed Gamma II proof for the Cayley plane and Freudenthal variety. It recovers individual classes at repeated Euler values from the Lie algebra and the principal Gamma class, and checks their realization by mutations.
 
 The [exceptional sector comparisons](homogeneous/sectors/) give conditional results for all 15 partial flag types of $F_4$ and the adjoint $E_7/P_1$. They compare both directions of each mutation word and enumerate the possible central bases up to signs.

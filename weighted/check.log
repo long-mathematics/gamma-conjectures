@@ -1,0 +1,5 @@
+del Pezzo degree 4 orbit 16 pencil 0 primitive -4
+del Pezzo degree 3 orbit 27 pencil 0 primitive -6
+del Pezzo degree 2 orbit 56 pencil 0 primitive -12
+del Pezzo degree 1 orbit 240 pencil 12 primitive -60
+17 polarizations passed polynomial push and mirror identities

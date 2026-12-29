@@ -13,6 +13,7 @@ P = "parabolic-paths/checks"
 quick = [
     ("hu-special-correlator", None, ["check_correlator.py"]),
     ("conifold", "check.log", ["check.py"]),
+    ("weighted", "check.log", ["check.py"]),
     ("archive", None, ["check_two_rows.py"]),
     ("archive", "check-results.txt", ["check_even.py", "check_mutations.py"]),
     ("virtual-schubert", "checks.txt", [

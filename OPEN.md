@@ -41,6 +41,10 @@ The $k=1$ quotient is projective space. For $k=4$ the [local pairing](local-stok
 | [Two-planes, the threefolds $V_5$ and $V_{22}$, and projective bundles over odd quadrics](seven/) | Check the central limit and exceptional objects, reflection normalization, and the winding argument, respectively. |
 | [Ordinary partial flags, complete classical flags, $G_2$ and the stated fibrations](flag-fibrations/) | Check transfer at repeated fiber values and the base hypotheses of each application. The [adjoint fivefold argument](g2/) has separate absolute and relative parts. |
 
+## Related small-point comparison
+
+The [Stokes specialization argument](stokes/) passes from nearby tame Gamma II realizations to semiorthogonal components at a collision. The [weighted complete intersection application](stokes/two-values.md) identifies the residual subcategory by orthogonality. Neither step constructs the individual members of a missing exceptional collection.
+
 ## Stronger questions
 
 The [fixed-reference problem](parabolic-orbits/) asks for a word of mutations from a specified collection. [Projective cancellation](block-rotation/) asks for descent of actual subcategories after a refinement. [Simultaneous comparison](quotient-flags/) distinguishes a single local marking from separate analytic paths. These restrictions can fail for a particular construction while Gamma II still holds. In particular, classes alone do not determine descent of given objects, as the example in [Section 14 of the flag-fibration draft](flag-fibrations/) illustrates.

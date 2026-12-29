@@ -68,6 +68,6 @@ python3 assemble.py "$scratch" pair 7,3
 python3 confirm.py "$scratch" 3
 ```
 
-The verification of the complete characteristic polynomial is included in the first and last commands. To compare selected rays against the older dense Python transport using an intermediate point at distance 120 instead of 110, run `python3 dense.py "$scratch" 7 20`. These indices are zero-based. The full forward calculation is substantially longer than the integer replay.
+The verification of the complete characteristic polynomial is included in the first and last commands. To compare selected rays against the older dense Python transport using an intermediate point at distance 120 instead of 110, run `python3 dense.py "$scratch" 7 20`. These indices are zero-based. In a second run the dense transport matched both seed 7 (83 steps) and seed 20 (18 steps), with maximal index enclosure errors below $2^{-262}$ and $2^{-718}$ respectively. This checks the transport and path choice with the same geometric inputs. The full forward calculation is substantially longer than the integer replay.
 
 See the [analytic details](transport.md) for the coordinate change, rounding and truncation bounds. The scripts contain parameter choices for further cases in progress. A parameter choice alone carries no conclusion.

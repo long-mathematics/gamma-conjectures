@@ -4,6 +4,8 @@ Research on **Gamma Conjecture II for Fano varieties** by Christopher D. Long. T
 
 The [open questions and review status](OPEN.md) separate the general existence problem, individual families and stronger mutation questions. The [research queue](QUEUE.md) also tracks the related Gamma I, Apéry and Stokes block questions. The [discrete Gamma notes](discrete/) give a proposed counterexample to the universal Gamma I′ and a proof of convergence under additional hypotheses. The [quantum period notes](conifold/) propose a proof of the conifold eigenvalue conjecture via one-point stable maps. The [Kähler moduli notes](moduli/) describe the real chambers and exceptional sheaves for a family of projective bundles.
 
+The [weighted complete intersection notes](weighted/) give a proposed full spectrum, Gamma I and the principal chambers along the polarization. The [Stokes notes](stokes/) compare nearby Gamma II with a multiple-value fiber and treat [complete intersections](stokes/two-values.md) by a separate argument.
+
 **Start with the three symplectic flag papers.** [Complete flags in all ranks](symplectic-flags/) treats complete flags and consecutive dimensions starting at one. [All flag types in ranks four and five](ranks-four-five/) gives a computer-assisted argument for all 46 nonempty dimension sets in the two ranks. The [integer certificates](anc/certificates.json) and [verifier](anc/flags45.py) accompany the second paper. [Rank six](rank-six/) covers all 63 nonempty types in that rank and gives the reduction from arbitrary flags to maximal quotients.
 
 The [rank-seven computation](rank-seven/) gives an exact mutation certificate for three-planes and describes its analytic inputs. The main open step is to realize the asymptotic classes by exceptional objects on arbitrary symplectic Grassmannians. [Block rotation and descent](block-rotation/) describes a sufficient categorical compatibility condition and an obstruction to proving it by braid relations alone.
@@ -85,7 +87,7 @@ python -m pip install -r requirements.txt
 python verify.py
 ```
 
-The default command checks nine groups, including the period and signed-correlator calculations, virtual Schubert tests, a type G₂ restriction, and the symplectic twist sweep. It compares each available transcript exactly. For detailed commands, see each manuscript directory.
+The default command checks ten groups, including the weighted complete intersection, period and signed-correlator calculations, virtual Schubert tests, a type G₂ restriction, and the symplectic twist sweep. It compares each available transcript exactly. For detailed commands, see each manuscript directory.
 
 ```sh
 python verify.py --only anc/flags45.log

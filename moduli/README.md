@@ -2,6 +2,8 @@
 
 29 December 2026. Proposed result, developed with AI assistance and open for independent review.
 
+The [general split bundle calculation](split.md) gives the entire real Gamma chamber for arbitrarily many degrees. The [phase bound](envelope.md) and [discrete calculation](slice.md) also cover every real chamber for even multiplicities at the positive degrees. For two degrees the argument below includes the cases without that parity condition.
+
 Consider, in the quotient convention,
 $$
  X=\mathbb P_{\mathbb P^{N-1}}(\mathcal O^p\oplus\mathcal O(a)^b),\qquad

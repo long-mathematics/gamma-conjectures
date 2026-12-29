@@ -47,6 +47,8 @@ extended = [
     ("rank-seven", "check.log", ["replay.py"]),
     ("discrete", "check.log", ["check.py"]),
     ("moduli", "check.log", ["check.py", "walls.py", "amplitudes.py"]),
+    ("moduli", "split.log", ["split.py"]),
+    ("moduli", "middle.log", ["middle.py"]),
     ("lg6", "check.log", ["verify_lg.py --replay certificate.json"]),
     ("local-stokes", "elliptic.log", ["elliptic.py"]),
     ("local-stokes", "normal-forms.log", ["normal-forms.py"]),

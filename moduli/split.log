@@ -1,0 +1,9 @@
+c 1/4 winner 0 M 19.81455032 T 18.27976245 roots 150
+c 1 winner 1 M 20.50590362 T 20.49735700 roots 150
+c 4 winner 2 M 22.98941067 T 22.98941067 roots 150
+above T (real, modulus), winner sign ((0, 0), 1) 71
+above T (real, modulus), winner sign ((0, 1), -1) 22
+above T (real, modulus), winner sign ((0, 1), 1) 7
+above T (real, modulus), winner sign ((1, 1), -1) 35
+above T (real, modulus), winner sign ((1, 1), 1) 57
+points 18738

@@ -16,6 +16,7 @@ Let $X$ be a smooth complex Fano manifold of positive dimension, $G(t)$ its quan
 | Limit on individual supported degrees | [Attach a free curve](gluing.md) and estimate the resulting incidence locus by weighted degree. Apply this to the [leading Fourier sum](growth.md#growth-on-individual-supported-degrees). |
 | Arbitrary positive weights | [Two proofs of the root limit](weights.md) use a rational column span and analytic specialization respectively. The latter also gives concentration at transcendental weights. |
 | A rank test in Kähler moduli | The [simple rightmost eigenvalue is the conifold value](rank.md) exactly when the principal class has nonzero rank, for positive weights. Complex weights give a one-sided modulus obstruction. |
+| Simple scalar conifold value | [Laplace residues](residue.md) give sharp scalar asymptotics and a two-path test for the strong modified conjecture even past faster eigenvalues. See [the numerical control](residue-test.md). |
 | Scope of the index | The [marked sphere argument](index.md) gives equality of the support gcd and the Fano index using a refinement of Hu–Wu. The spectral and averaged conclusions do not require this step. |
 
 The first row and the second row share the weighted cycle formula. The elementary degree estimate in the first row avoids both integrality and the attachment construction. The results concern the scalar period. Identifying the flat section corresponding to the Gamma class in the [modified Gamma conjectures](https://arxiv.org/pdf/2405.16979v4#page=22) requires more information.

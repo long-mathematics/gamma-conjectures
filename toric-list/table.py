@@ -15,8 +15,11 @@ def different(A,B):
     # An equivalence must send the first facet to a facet in the second fan.
     goal = set(A.maps[0])
     pattern = sorted(A.slack[0])
+    columns = sorted(tuple(sorted(c)) for c in zip(*goal))
     for i,row in enumerate(B.slack):
         if pattern!=sorted(row):
+            continue
+        if sorted(tuple(sorted(c)) for c in zip(*B.maps[i]))!=columns:
             continue
         for pi in permutations(range(A.d)):
             if all(tuple(v[j] for j in pi) in goal for v in B.maps[i]):

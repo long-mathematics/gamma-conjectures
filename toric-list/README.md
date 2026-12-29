@@ -1,8 +1,8 @@
-# The principal Gamma line on smooth toric Fanos through dimension six
+# The principal Gamma line on smooth toric Fanos through dimension seven
 
 29 December 2026. Proposed computer-assisted results, developed with AI assistance and awaiting independent review. The classification counts are an external input. The universal questions remain open here.
 
-**Real existence.** Every smooth complex toric Fano variety of positive dimension at most six has a real divisor logarithm at which the small Euler operator has a simple strictly rightmost eigenvalue and the principal line is $[\widehat\Gamma_X]$. In fact one can also arrange that the simple positive mirror value is the spectral radius and that its index rotations are the entire peripheral spectrum. This addresses the existence parts of [GHIKLS, Question 6.12](https://arxiv.org/pdf/2405.16979v4#page=30) in these dimensions. It does not describe all components of the region.
+**Real existence.** Every smooth complex toric Fano variety of positive dimension at most seven has a real divisor logarithm at which the small Euler operator has a simple strictly rightmost eigenvalue and the principal line is $[\widehat\Gamma_X]$. In fact one can also arrange that the simple positive mirror value is the spectral radius and that its index rotations are the entire peripheral spectrum. This addresses the existence parts of [GHIKLS, Question 6.12](https://arxiv.org/pdf/2405.16979v4#page=30) in these dimensions. It does not describe all components of the region.
 
 **At the logarithm zero.** We obtain the following table. In the labels, O means Property $\mathcal O$, R means SR without Property $\mathcal O$, and C means no simple strictly rightmost eigenvalue. In each case $+$ means that the largest positive real eigenvalue is the positive mirror minimum $T$, and $-$ means it is larger. Only the first four columns have a principal line.
 
@@ -14,6 +14,7 @@
 | 4 | 112 | 4 | 8 | 0 | 0 | 0 | 124 |
 | 5 | 721 | 34 | 101 | 1 | 9 | 0 | 866 |
 | 6 | 5884 | 338 | 1122 | 41 | 225 | 12 | 7622 |
+| 7 | 51726 | 3355 | 12669 | 461 | 3650 | 395 | 72256 |
 
 Under SR the sign $+$ is equivalent to having the principal Gamma line. Thus **four is the smallest toric dimension with a failure of Gamma I under Property $\mathcal O$**. The [fourfold argument](four.md) gives all four exceptional sheaves and an elementary radius-seven example. This gives the exceptional-object assertion of [Question 6.13](https://arxiv.org/pdf/2405.16979v4#page=30) at zero through dimension four. The [orbit closure criterion](boundary.md) adds all 35 cases in dimension five, so every fivefold with SR at zero has a proposed exceptional representative as well. The [sixfold classification](six.md) gives 7,385 more, with the 379 nonstandard classes represented by 263 prime divisors, 114 pairwise intersections and two unions. For comparison [GHIKLS, Theorem 1.1](https://arxiv.org/pdf/2405.16979v4#page=3) gives a family of failures under Property $\mathcal O$ starting in dimension five, and failures of $\mathcal O$ with the Gamma line starting in dimension four. Our table makes no novelty claim about any individual example.
 
@@ -24,6 +25,8 @@ The [opposite-ray theorem](paired.md) handles every dimension when the opposite 
 For an arbitrary pair the [projection argument](projection.md) gives the full limiting characteristic polynomial at the associated nef boundary. It transfers real SR Gamma parameters whenever the projection is simplicial, including multiple lifts of a ray. A square face can give a strictly larger positive eigenvalue.
 
 ## Reading the certificates
+
+For dimension seven see the [sevenfold proof and replay](sevenfold.md), including the [20,530 weights](sevenfold.csv), counts by Picard rank and index, and the extra root-squaring test. At zero, Picard rank at least ten suffices for SR with the Gamma line in dimension seven. There are failures at rank nine.
 
 The [witness list](witnesses.csv) contains exactly the 1,895 cases outside O+ in dimensions three through six. Unlisted rows use all ones. The number is the integer in the filename of the [Paffenholz smooth reflexive list](https://polymake.org/polytopes/paffenholz/www/fano.html), starting at zero. Rank means total cohomology dimension. In the last column read each character as a base-36 digit $h_i$ in the order of the **facet rows** in the source file. Preserve leading zeros. With $D_i$ the corresponding invariant divisor take
 $$
@@ -65,13 +68,13 @@ $$
        |z|^{1/r}/d,\qquad
        (|z|^{1/r}/d)\cos(\arg(z)/r),\qquad |\arg z|\le\pi .
 $$
-The interval for $T$ contains one positive candidate, simple in the computation. Compare the **largest positive** candidate to all remaining roots by each of these measures. A non-real simple rightmost value is impossible for a real polynomial. For $\mathcal O$ one requires the positive candidate to be simple and strictly greater in modulus after removing its own rotations. Every decision uses a strict ball inequality or exact multiplicity. An unresolved comparison stops the test. The precision used was 100 bits for the spectral comparisons.
+The interval for $T$ contains one positive candidate, simple in the computation. Compare the **largest positive** candidate to all remaining roots by each of these measures. A non-real simple rightmost value is impossible for a real polynomial. For $\mathcal O$ one requires the positive candidate to be simple and strictly greater in modulus after removing its own rotations. Every decision uses a strict ball inequality or exact multiplicity. An unresolved comparison stops the test. The comparisons after full root isolation use 100 bits, with a higher working precision in the optional sevenfold root-squaring test.
 
 ### Completeness and reproduction
 
 The counts are those of [Øbro, Theorem 1.1 and the table on page 15](https://arxiv.org/pdf/0704.0049v1#page=15). The small cases in dimensions one and two are constructed directly. For the larger lists, each row gives a primitive generator. For the negative of every supplied vertex the test checks all inequalities, the number of tight inequalities and unimodularity. Every ridge occurs twice. Hence these are all facets of the convex hull of the generators, by connectedness of its facet graph, and zero is interior. No ray is omitted. To test distinctness use the multiset of sorted slack rows as an invariant. A hash is used only to select candidate pairs. On each collision test all matches for a fixed facet against the second fan and all permutations of a lattice basis, comparing the entire ray sets. These checks together with the published counts suffice for exhaustiveness.
 
-Run the standalone checks with Python 3.12, python-flint 0.8.0 and NumPy 2.3.5. The first two commands need only the repository. The full pass needs the four original archives locally in a scratch directory. The loader checks their SHA-256 values and reads the XML members in memory without extracting paths.
+Run the standalone checks with Python 3.12, python-flint 0.8.0 and NumPy 2.3.5. The first two commands need only the repository. The pass through dimension six needs the four original archives locally in a scratch directory. The loader checks their SHA-256 values and reads the XML members in memory without extracting paths.
 
 ```sh
 python four.py
@@ -86,4 +89,4 @@ python table.py "$folder" > "$folder/replay.log"
 diff -u table.log "$folder/replay.log"
 ```
 
-The [standalone transcript](check.log) includes a separate check at each interpolation point of the fourfold proof. The [list transcript](table.log) includes every selected parameter, also those that change only Property $\mathcal O$. The code checks all the rows from the original archives. It does not need stored floating-point estimates. Do not run it with assertions disabled.
+The [standalone transcript](check.log) includes a separate check at each interpolation point of the fourfold proof. The [list transcript](table.log) includes every selected parameter, also those that change only Property $\mathcal O$. The code in this section checks all the rows in dimensions three through six from the original archives. It does not need stored floating-point estimates. Do not run it with assertions disabled.

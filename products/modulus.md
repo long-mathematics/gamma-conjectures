@@ -1,6 +1,6 @@
 # A bound including the degree-one correction
 
-Use the [product notation](README.md). Set $K_0=\min_{i\in I} K_i$ if $I\ne\varnothing$.
+Use the [product notation](README.md). This page retains the first bound, a negative example and an explicit elimination. The [stronger proof](origin.md) removes all extra size hypotheses at $q_i=1$ and improves (6) for general parameters. Set $K_0=\min_{i\in I} K_i$ if $I\ne\varnothing$.
 
 **Claim.** The spectral radius is $T$ and the only eigenvalues on the circle are its $r$ simple rotations by $r$th roots of unity if either $I=\varnothing$ or
 $$
@@ -62,7 +62,7 @@ $$
 $$
 For $w=1$ the bound is strict except at $p$. Taking $w$ in the direction of the eigenvalue proves the assertion, since $r=1$ when $I\ne\varnothing$.
 
-This test concerns the full positive orthant via a sufficient inequality. Its failure leaves the modulus question open for the particular parameters. For example, for bidegree $(1,1)$ in $\mathbb P^1\times\mathbb P^m$ we have $I=\{1\}$ for $m\ge2$ and $K_0=2$. Then (6) requires $p_1>4q_1$. It cannot certify the entire orthant.
+This test concerns the full positive orthant via a sufficient inequality. Its failure is inconclusive. See also the sharper (11) and (12) in the [origin argument](origin.md). For example, for bidegree $(1,1)$ in $\mathbb P^1\times\mathbb P^m$ we have $I=\{1\}$ for $m\ge2$ and $K_0=2$. Then (6) requires $p_1>4q_1$. It cannot certify the entire orthant.
 
 ## A failure on the real parameter space
 

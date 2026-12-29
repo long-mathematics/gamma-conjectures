@@ -1,6 +1,6 @@
 # The principal class of an ample complete intersection in a product
 
-29 December 2026. Proposed proof with AI assistance. Independent review remains outstanding. The result concerns all positive real small parameters. A separate argument bounds the absolute values of the eigenvalues in a range including large defining degrees.
+29 December 2026. Proposed proof with AI assistance. Independent review remains outstanding. The principal class calculation concerns all positive real small parameters. We also propose a proof of Property $\mathcal O$ for every variety below at the origin of logarithmic coordinates.
 
 Let $Y$ be a smooth complete intersection of dimension $n\ge 3$ in
 $$
@@ -29,7 +29,7 @@ This is the inverse radius of the regularized scalar period at those weights. Th
 
 The [spectrum formula](spectrum.md) gives the characteristic polynomial with all multiplicities from a quotient ring of dimension $\prod_i K_i$. The [finite checks](checks.md) include a Chevalley comparison, a separate elimination and a [counterexample on the real parameter space](modulus.md#a-failure-on-the-real-parameter-space).
 
-The [modulus estimate](modulus.md) gives the stronger spectral conclusion of Property $\mathcal O$ when $I$ is empty or a specified inequality holds. At all ones it also covers [proportional multidegrees](modulus.md#proportional-multidegrees). It applies to [a family suggested by Sayed Barez's construction](barez.md) in every index. For arbitrary degrees the assertion above only concerns real parts. The [nef partition proof](../toric-sections/partition.md) also applies here to give the growth on a sector of opening greater than $\pi$. The real-axis argument below uses the hypergeometric series directly.
+**At the origin** $q_i=1$, [the modulus proof](origin.md) gives Property $\mathcal O$ and Gamma Conjecture I in the original sense for all the multidegrees above. There are also [sufficient conditions at positive parameters](origin.md#a-sharper-phase-estimate), a separate argument for [proportional multidegrees](modulus.md#proportional-multidegrees) and [an application to Sayed Barez's construction](barez.md) in every index. The [nef partition proof](../toric-sections/partition.md) also applies here to give the growth on a sector of opening greater than $\pi$. The real-axis argument below uses the hypergeometric series directly.
 
 For bidegree $(1,1)$ in $\mathbb P^a\times\mathbb P^b$ with $a\ge b\ge2$, [Hu, Ke, Li and Song, Theorems 1.1–1.2 and Corollary 5.6](https://arxiv.org/pdf/2610.31150v1) already establish Gamma II, the principal class at every real parameter and Property $\mathcal O$ at all ones. See also their §4 on the spectrum and the mirror critical values. Here the restriction of the divisor equations to the extra cohomology and the full characteristic-polynomial comparison work for general positive multidegrees. No assertion of Gamma II for arbitrary complete intersections is made here.
 

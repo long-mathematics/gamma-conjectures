@@ -1,0 +1,8 @@
+P^1 x P^3, (1,1), degree 6, squarings 8
+P^1 x P^8, (1,1), degree 16, squarings 11
+P^1 x P^16, (1,1), degree 32, squarings 15
+P^1 x P^32, (1,1), degree 64, squarings 17
+P^1 x P^64, (1,1), degree 128, squarings 19
+number of contributing columns and counts [(1, 306), (2, 66), (3, 7)]
+squarings and counts [(3, 2), (4, 42), (5, 34), (6, 57), (7, 63), (8, 53), (9, 46), (10, 22), (11, 4), (12, 2), (13, 4), (14, 1), (15, 7), (16, 6), (17, 6), (18, 9), (19, 15), (20, 6)]
+strictly separated 379

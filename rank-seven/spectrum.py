@@ -51,7 +51,10 @@ def setup(X,center,phase):
     for op in X.Ar[1:]:
         B = op*B
     unit = fmpz_mat(B.ncols(),1)
-    unit[0,0]=1
+    if hasattr(X, 'cyclic_input'):
+        unit = fmpz_mat([[x] for x in X.cyclic_input])
+    else:
+        unit[0,0]=1
     e = B*unit
     H = [e]
     for a in list(P)[-2:0:-1]:
@@ -70,13 +73,18 @@ def setup(X,center,phase):
         b,j=lookup[i]
         return [V[b][j,a] for a in range(s)]
     rows=[row(i) for i in range(N)]
-    norms=[sum(rows[i][t]*rows[X.dual[i]][t] for i in range(N)) for t in range(s)]
+    weights=getattr(X, 'dual_weights', None)
+    def square(t):
+        if weights is None:
+            return sum(rows[i][t]*rows[X.dual[i]][t] for i in range(N))
+        return sum(rows[i][t]*rows[X.dual[i]][t]*weights[i] for i in range(N))
+    norms=[square(t) for t in range(s)]
     assert all(abs(z)>0 for z in norms)
     root=[acb(0,1)*(-z).sqrt() if z.real<0 else z.sqrt() for z in norms]
     scale=[1/z for z in root]
     for i,v in enumerate(rows):
         rows[i]=[a*b for a,b in zip(v,scale)]
-    assert all(sum(rows[i][t]*rows[X.dual[i]][t] for i in range(N)).contains(1)
+    assert all(square(t).contains(1)
                for t in range(s))
     # Complete each degree separately. The integer kernel from FLINT can have a
     # large common multiplier, which is removed to improve interval bounds.
@@ -111,7 +119,7 @@ def setup(X,center,phase):
 def unpack(X, S, C, omega, want_frame=False):
     """Convert back to the (unscaled) orbit basis for bounds and direct checks."""
     N,r=X.hdim,X.r
-    s=min(map(len,X.blocks))
+    s=X.profile()[0].degree()
     m=N-r*s
     std=[(a,t) for a in range(r) for t in range(s)]
     extra=[(j,t) for j,b in enumerate(X.blocks) for t in range(s,len(b))]

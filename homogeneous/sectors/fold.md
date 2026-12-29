@@ -1,0 +1,58 @@
+# Double eigenvalues and a diagram involution
+
+29 December 2026. A proposed extension of the [sector comparison](README.md). The same numerical Gamma II input is required. The argument uses the action on the integral lattice, including its reduction modulo two.
+
+## A lattice lemma
+
+Let $T$ be an involution of a finite free abelian group $K$ permuting some basis. Write $d_-(M)$ for the minus multiplicity on $M_\mathbb Q$ and $b(M)$ for the rank of $T-I$ on $M/2M$ when $M$ is a stable direct summand. Then
+$$
+                    b(M)\le d_-(M),\qquad b(K)=d_-(K).
+$$
+The inequality follows by reduction of integer minors. Each two-cycle contributes one to each side of the equality and each fixed vector contributes zero. Hence in *any* integral direct sum decomposition into stable summands we have equality on every summand, by additivity.
+
+Suppose one summand $M$ has rank two and an ordered semiorthonormal integral basis for a symmetric form preserved by $T$. Suppose $d_-(M)=1$. The basis is orthonormal. In it $T$ is an integer orthogonal matrix, thus a signed permutation. A diagonal signed permutation has $b(M)=0$ and is excluded. Consequently $T$ exchanges the two vectors up to a common sign. If $v_+,v_-$ are the two normalized complex eigenvectors of $T$ for that form, the basis, up to signs and order, is
+$$
+          (v_++v_-)/\sqrt2,\quad (v_+-v_-)/\sqrt2.             \tag{1}
+$$
+Indeed one can take the normalized sum and difference of the two basis vectors with the exchange sign incorporated. Each normalized eigenvector in its one-dimensional eigenspace is unique up to sign.
+
+## Application at the small point
+
+Use a diagram automorphism fixing the crossed node of $X=G/P$. Choose the representative preserving the pinning. It preserves the Schubert stratification as a set of strata, and therefore permutes the basis of structure sheaves of Schubert varieties of $K=K_0(X)$. The basis assertion also follows by the cellular filtration, since the leading cycles form the integral Schubert basis. The action on $K$ agrees with the one in Gamma framing by functoriality. It preserves $\chi$, commutes with the small connection at zero logarithm and with $\mu$, and preserves the Poincaré form $J$.
+
+Assume the following properties of $A=c_1(X)\star$ at this point.
+
+* On each parity space every nonzero value is simple and the kernel dimension is the algebraic multiplicity of zero.
+* Every nonzero value in the minus space is also in the plus space.
+
+On a nonzero eigenspace take the $J$-normalized eigenvectors in each parity present. Orthogonality of the parity spaces and self-adjointness of $A$ give a nonzero square on every such line. The compression of $\mu$ to that eigenspace is zero, by parity and skew-adjointness. Each parity separately gives the ordinary regular outgoing germ at a simple pole. In the coordinate $t=1/z$, the corresponding Laplace solution is
+$$
+                     e^{-tu}\big(\psi+O(t^{-1})\big)
+$$
+on a sector of opening strictly larger than $\pi$ centered at $-\delta$ if its outgoing ray at $\delta$ misses every other distinct pole. Indeed the integration direction can be varied by a small angle in either direction. This is the simple-pole construction of [the rank-six argument, §4](../../rank-six/main.tex) on the invariant subspace. Polynomial growth at infinity follows from the logarithmic bound on the coefficient. For any two solutions at the same $u$, compute the constant Euler pairing by pairing the first at $e^{\pi i}t$ with the second at $t$ using $J$, with $\arg t=-\delta-\pi/2$. Both rays are interior. The exponentials cancel, so taking the limit gives the leading $J$-pairing. In particular on the outgoing space of a double value, $\chi$ has identity matrix in the normalized parity basis.
+
+Here is why the relevant *integral* lattice can be recovered without following the individual idempotents through the collision. Fix a phase separating all distinct small heights. Take the [two interior rays and cutoffs](../../stokes/README.md#two-opposite-orders) and a sufficiently close tame marking. The spans of the consecutive groups at the tame point are the intersections of the two opposite rate filtrations at the small point in constant framing coordinates. The transfer bound and the dimension estimate in that argument require only the separation between groups. In particular each such span is $T$-stable, since the two rate filtrations are. Each of the constructed small solutions is in the intersection for its value by its two ray bounds. By dimension they span that intersection for every nonzero value.
+
+Apply the numerical Gamma II input to this tame basis. Its grouped sublattices give a direct sum of $K$. Each is the intersection of its complex span with $K$, hence stable. The Euler matrix on each ordered group is upper unitriangular. For a double value its symmetry, proved above, makes it the identity, and $d_-=1$. The lemma proves (1). For a single value the unique normalized vector gives the integral index up to sign. No assertion about the labeling of the central group is needed. In particular the kernel test on $A$ is not used to infer semisimplicity of the small quantum algebra.
+
+## Rotation and ordering
+
+At each of the finitely many seed phases $\delta-2\pi j/r$ the same argument applies at **one common** sufficiently close marking. A generic such marking makes those phases admissible. The line twist rotates the whole small group by the calibration identity in [the sector proposition](../../rank-six/main.tex) and commutes with $T$. Thus it carries the normalized single lines and the unordered pairs in (1) exactly to their counterparts, up to signs. Within a pair the two orders differ by a mutation of coefficient zero.
+
+To use the two half-plane sweeps in that proposition, arrange the sector boundaries and middle line to miss the distinct nonzero small values and separate distinct heights there. All members of one limiting group stay in the same piece of the sweep at a sufficiently close marking. The exclusions of inactive forward intersections use only the strict angular memberships, the compact phase intervals and the separation from zero. They still hold for these clusters. Make the perturbation generic so crossings are simple. Crossings of members of the same group are internal. Apply the sweeps and their inverses at the tame marking, undo the preparatory rotations, and slide the central block as there. This gives the list of consecutive twists with any prescribed central cut. The choice of order in each seed pair can be made before the final slide. Even a cut inside a pair is permitted.
+
+## Computation
+
+[fold.py](../fold.py) constructs the maps $R_\pm$ to Schubert coordinates from fixed vectors and the integral sums and differences of exchanged vectors. It computes the two matrices by retaining one row per orbit included, and verifies $AR_\pm=R_\pm A_\pm$. The pairing on the reduced coordinates is $R_\pm^\mathsf T J R_\pm$, a weighted permutation matrix. In particular a difference can have a negative weight. The code uses these actual weights when computing the square.
+
+For each sign it checks
+$$
+           \det(x-A_\pm)=x^{m_\pm}P_\pm(x^r)
+$$
+and checks the kernel dimension, squarefreeness, nonvanishing constant term and $P_-\mid P_+$. Exact divisibility and uniqueness in the angular sector justify identifying coincident values by a unique overlap of their isolating balls. For the [polynomial eigenvector construction](../../rank-seven/transport.md#diagonalization) replace the initial vector $1$ by the vector of successive powers of three in residue zero. Its choice is justified by the same checks of annihilation, nonzero norm and invertibility.
+
+After the two separate continuations, restore the full Schubert coordinates, apply (1) and use the **full** calibrated frame for extraction. As a second check, each shared pole's pure plus vector has a coordinate at distance greater than $1/100$ from every integer. The program shows distance between $1/100$ and $51/100$ from one integer. Every other integer is at distance greater than $49/100$. This independently excludes diagonal signs in the lattice lemma under the same integrality hypothesis.
+
+For $E_6/P_2$ the automorphism exchanges $1,6$ and $3,5$. The dimensions are 48 and 24, the kernels have dimensions 4 and 2 and the polynomial degrees are 4 and 2. Thus there are 22 double and 22 single nonzero values. In decreasing sector height, the first and third of the four distinct plus representatives have partners. In one-based reference coordinates 31 and 32 respectively, the real parts of their pure plus indices are between $0.70$ and $0.71$. After (1), the six seed columns in the file are determined up to the allowed choices. The central orbit test and the mutation comparison are in [the tables](README.md).
+
+For $D_5/P_3$ exchange the two spin nodes. The dimensions are 56 and 24, the kernels have dimensions 2 and 0, and the polynomial degrees are 9 and 4. There are 24 double and 30 single nonzero values. The first, second, fifth and sixth distinct representatives have partners. The excluded pure plus indices have real parts in $(0.70,0.71)$ in coordinates 23, 38 and 59 for representatives one, two and six, respectively, and in $(-1.42,-1.41)$ in coordinate 46 for representative five.

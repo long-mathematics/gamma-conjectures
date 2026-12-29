@@ -6,5 +6,20 @@ central determinant 4  roots modulo sign 20  lists in one orbit 2048
 F4P3 columns 96 seeds 13 central 5 moves 4013 negative 53
 central determinant 3  roots modulo sign 3  lists in one orbit 3
 F4P4 columns 24 seeds 2 central 2 moves 377 negative 13
+central determinant 3  roots modulo sign 36  lists in one orbit 41472
+E6P2 columns 72 seeds 6 central 6 moves 3600 negative 34
+B4P2 columns 24 seeds 4 central 0 moves 357 negative 13
+central determinant 3  roots modulo sign 3  lists in one orbit 3
+B4P3 columns 32 seeds 6 central 2 moves 616 negative 11
+B4P4 columns 16 seeds 2 central 0 moves 159 negative 6
+B5P2 columns 40 seeds 5 central 0 moves 1079 negative 24
+central determinant 4  roots modulo sign 6  lists in one orbit 16
+B5P3 columns 80 seeds 11 central 3 moves 3945 negative 39
+central determinant 4  roots modulo sign 2  lists in one orbit 2
+B5P4 columns 80 seeds 13 central 2 moves 4003 negative 29
+central determinant 4  roots modulo sign 2  lists in one orbit 2
+B5P5 columns 32 seeds 3 central 2 moves 695 negative 12
+central determinant 4  roots modulo sign 2  lists in one orbit 2
+D5P3 columns 80 seeds 13 central 2 moves 3639 negative 37
 central determinant 2  roots modulo sign 63  lists in one orbit 1062882
 E7P1 columns 126 seeds 7 central 7 moves 11454 negative 56

@@ -61,7 +61,7 @@ def prepare(X,folder,prec,order,limit=0,only=None):
     center,phase=angles(X)
     U,S,C,omega,gap=setup(X,center,phase)
     N,r,b=X.hdim,X.r,(X.dim+1)//2
-    s=min(map(len,X.blocks))
+    s=X.profile()[0].degree()
     print('sector',X.n,X.k,prec,order,'gap',float(gap),flush=True)
     counts={}
     for i in range(s):
@@ -91,7 +91,7 @@ def columns(X,folder,indices=None):
     center,phase=angles(X)
     U,S,C,omega,gap=setup(X,center,phase)
     N,r=X.hdim,X.r
-    s=min(map(len,X.blocks))
+    s=X.profile()[0].degree()
     if indices is None:
         indices=list(range(s))
     cols=[]

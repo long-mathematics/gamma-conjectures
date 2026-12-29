@@ -1,0 +1,10 @@
+G2P2 columns 6 seeds 2 central 0 moves 10 negative 2
+F4P1 columns 24 seeds 3 central 0 moves 351 negative 12
+central determinant 2  roots modulo sign 1  lists in one orbit 1
+F4P2 columns 96 seeds 19 central 1 moves 5088 negative 44
+central determinant 4  roots modulo sign 20  lists in one orbit 2048
+F4P3 columns 96 seeds 13 central 5 moves 4013 negative 53
+central determinant 3  roots modulo sign 3  lists in one orbit 3
+F4P4 columns 24 seeds 2 central 2 moves 377 negative 13
+central determinant 2  roots modulo sign 63  lists in one orbit 1062882
+E7P1 columns 126 seeds 7 central 7 moves 11454 negative 56

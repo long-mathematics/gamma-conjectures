@@ -29,6 +29,7 @@ quick = [
 extended = [
     ("odd-lines", "check.log", ["check.py"]),
     ("products", "check.log", ["check.py"]),
+    ("homogeneous", "sectors/check.log", ["sector_checks.py"]),
     ("homogeneous", "check.log", ["recover.py", "match.py", "audit.py"]),
     ("toric-sections", "check.log", ["check.py", "contour.py"]),
     ("sector-blocks", "check.log", ["check.py"]),

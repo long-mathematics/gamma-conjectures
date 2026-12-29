@@ -16,6 +16,8 @@ The [odd orthogonal two-plane argument](odd-lines/) proposes Gamma II in every r
 
 The [exceptional minuscule calculation](homogeneous/) gives a proposed Gamma II proof for the Cayley plane and Freudenthal variety. It recovers individual classes at repeated Euler values from the Lie algebra and the principal Gamma class, and checks their realization by mutations.
 
+The [exceptional sector comparisons](homogeneous/sectors/) give conditional results for all 15 partial flag types of $F_4$ and the adjoint $E_7/P_1$. They compare both directions of each mutation word and enumerate the possible central bases up to signs.
+
 This collection includes submitted manuscripts, working drafts, automated proof audits and reproducible calculations. The manuscripts were developed with AI assistance. The proofs require independent mathematical review. Submission records establish deposit only.
 
 ## Submitted manuscripts

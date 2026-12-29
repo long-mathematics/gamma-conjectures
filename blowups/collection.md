@@ -16,7 +16,7 @@ on $Y$. Use even cohomology and the index convention in which $v$ denotes the co
 
 No extra big convergence hypothesis is needed at a simple small spectrum. Indeed the formal products at such a Fano point exist coefficientwise, by the dimension bound at any fixed number of nondivisor insertions and the divisor equation. If $A$ denotes Euler multiplication, then $1,A1,\ldots,A^{n-1}1$ form a basis for $n=\dim H$. The eigenvalues are distinct and every idempotent occurs in the unit. Multiplication by any flat basis class $\phi_i$ is therefore $C_i(A)$, a polynomial in $A$ with coefficients analytic in its entries, obtained by expanding $\phi_i$ in that cyclic basis. The flatness identity $\partial_i A=C_i+[C_i,\mu]$ gives an analytic ODE on each radial segment, with analytic dependence on its direction. This realizes the given formal product by uniqueness of its radial coefficients. Odd cohomology is absent under the full exceptional collection hypotheses, and hence on $Y$ too. For a one-dimensional factor a point has the evident one-object convention.
 
-The [semisimple extension](coalescence.md) allows repeated Euler eigenvalues on either input, with realization at a nearby tame point.
+The [semisimple extension](coalescence.md) allows repeated Euler eigenvalues on either input, with realization at a nearby tame point. The [general transfer on germs](germs.md) also allows nonsemisimple small points and arbitrary anticanonical restriction.
 
 ## Orders and statements to be proved
 

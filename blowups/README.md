@@ -19,7 +19,7 @@ In particular a real Gamma point on $X$ gives a real Gamma point on $Y$. The con
 
 The [higher-codimension argument](higher.md) gives a transfer criterion in codimension three, and a failure of the simple rightmost condition on this real path in every codimension at least four. It uses a [single integral for all codimensions](integral.md).
 
-For [Gamma II in any codimension](collection.md), we impose a Fano center, proportional anticanonical restriction and simple spectra on the two inputs. The [extension to coalescing values](coalescence.md) needs semisimple input algebras. The [exceptional component](satellite.md) also gives a [principal object at negative exceptional weight](collection.md#the-principal-object-at-negative-exceptional-weight).
+For [Gamma II on a convergent germ](germs.md) we assume both inputs have Gamma II, with all three varieties Fano. This allows arbitrary anticanonical restriction. For a [specific small point in any codimension](collection.md), we impose proportional anticanonical restriction and simple spectra on the two inputs. The [extension to coalescing values](coalescence.md) needs semisimple input algebras. The [exceptional component](satellite.md) also gives a [principal object at negative exceptional weight](collection.md#the-principal-object-at-negative-exceptional-weight).
 
 The [convergence argument](analytic.md) proves a separate claim on the formal decomposition. For Fano inputs with convergent big products it gives analytic parameters, factorial bounds on each $z$ coefficient of the splitting, and generic semisimplicity if both inputs have it. It requires neither proportional restriction nor semisimple small algebras.
 

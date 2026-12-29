@@ -80,4 +80,4 @@ $$
 $$
 is ample by the graph embedding. We have $s=(d+r)/d$. Apply [Hu and Ke, Theorem 6.1 and Corollary 6.3](https://arxiv.org/pdf/2103.15143v1) and take $L=0$. For even $d,r$ both small input algebras have a repeated zero Euler value. The argument identifies all the nearby marked classes. The blowup at a point of an even-dimensional quadric of dimension $n\ge2$ also works, using $c_1(Y)=H+(n-1)(H-E)$.
 
-A nonreduced local factor in either small algebra is a separate issue. The uniform diagonalization in §4 uses semisimplicity of the limiting targets.
+A nonreduced local factor in either small algebra is a separate issue. The uniform diagonalization in §4 uses semisimplicity of the limiting targets. The [comparison on a slowly growing time scale](germs.md) addresses this case by a different argument.

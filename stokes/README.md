@@ -10,6 +10,8 @@ For the topological and rational versions see [algebraic correspondences](corres
 
 The [type D two-plane argument](../even-lines/) gives a proposed small Stokes comparison with a Dynkin residual category and both double and triple nonzero groups.
 
+A [power bound on degenerating arcs](arcs.md) controls the full normalized matrix and its inverse when internal gaps shrink, even at a logarithmic parameter boundary. It is used in the [blowup transfer](../blowups/germs.md).
+
 ## Statement
 
 Suppose that the calibrated quantum connection is analytic in a neighborhood of a parameter $p$ and there are arbitrarily close tame points with the ordered exceptional realization of [GGI, Conjecture 4.6.1](https://arxiv.org/pdf/1404.6407v4#page=35). It suffices to have the needed realization after changing the admissible phase by mutation, as in GGI Remark 4.6.3. We work on the full cohomology, with a full exceptional collection giving a basis. Then the following implications hold.

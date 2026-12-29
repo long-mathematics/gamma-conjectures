@@ -1,0 +1,4 @@
+3 18 all ones O+=18 O-=0 R+=0 R-=0 C+=0 C-=0 changed 0 extra equivalence tests 0
+4 124 all ones O+=112 O-=4 R+=8 R-=0 C+=0 C-=0 changed 12 extra equivalence tests 0
+5 866 all ones O+=721 O-=34 R+=101 R-=1 C+=9 C-=0 changed 145 extra equivalence tests 3
+6 7622 all ones O+=5884 O-=338 R+=1122 R-=41 C+=225 C-=12 changed 1738 extra equivalence tests 33

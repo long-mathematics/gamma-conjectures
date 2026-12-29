@@ -28,6 +28,7 @@ quick = [
     (M, "twist.log", ["twist.py 7 2 3 4 5 6"]),
 ]
 extended = [
+    ("toric-list", "check.log", ["four.py","direct.py"]),
     ("flag-bundles", "check.log", ["check.py"]),
     ("sections", "perron.log", ["perron.py"]),
     ("sections", "diagonal.log", ["diagonal.py"]),

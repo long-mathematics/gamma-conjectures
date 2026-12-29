@@ -26,3 +26,7 @@ In index one the common-factor bound would be an equality. The same ambient calc
 For $\mathbb P^n$ multiplication by $c_1$ at Novikov value one is $(n+1)$ times the cyclic shift on powers of the hyperplane class. The independent regularized row recurrence in the [short proof](radius.md) must recover the scalar factorial formula on multiples of $n+1$ and vanish off them. The script verifies twenty full periods for each $1\le n\le9$.
 
 Finally the script tests the [gluing inequality](gluing.md) on the scalar multinomial sums for the [toric bundles](../discrete/bundles.md), for $1\le n\le8$, $1\le d\le90$, $1\le c\le30$, omitting pairs with zero coefficients. Here one may use $m=1$ since the anticanonical bundle of a smooth projective toric Fano is very ample. These examples include zeros in the initial degrees.
+
+## Weighted products
+
+The last check independently compares the regularized matrix row with the convolution of factorial series on $\mathbb P^{r-1}\times\mathbb P^{s-1}$. Quantum multiplication uses $H_1^r=q_1$, $H_2^s=q_2$ and $c_1=rH_1+sH_2$. Four pairs of dimensions and four pairs of weights, including negative rational values, give 1,280 exact coefficient comparisons. Negative weights test the equation with cancellations. The positive real growth statements use nonnegative weights on the curve classes.

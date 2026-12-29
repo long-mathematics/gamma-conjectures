@@ -91,6 +91,28 @@ def gluing():
     return count
 
 
+def weighted_products():
+    """Use both divisor parameters, including sign and reciprocal weights."""
+    count = 0
+    for r, s in [(2, 2), (2, 3), (3, 4), (4, 6)]:
+        for q, u in [(Fraction(1), Fraction(1)), (Fraction(2, 3), Fraction(7, 2)),
+                     (Fraction(-4, 5), Fraction(1, 7)), (Fraction(1), Fraction(-1))]:
+            b = {(i, j): Fraction(int(i == j == 0))
+                 for i in range(r) for j in range(s)}
+            for k in range(1, 81):
+                b = {(i, j): k*(
+                        r*b[(i+1) % r, j]*(q if i+1 == r else 1)
+                        + s*b[i, (j+1) % s]*(u if j+1 == s else 1))/(k+i+j)
+                     for i, j in b}
+                closed = sum(factorial(k)*q**a*u**l
+                             / (factorial(a)**r*factorial(l)**s)
+                             for a in range(k//r+1) if (k-r*a) % s == 0
+                             for l in [(k-r*a)//s])
+                assert closed == b[0, 0]
+                count += 1
+    return count
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Enable assertions.")
@@ -98,3 +120,4 @@ if __name__ == "__main__":
     print("Complete intersections, Hilbert comparisons", complete_intersections())
     print("Projective spaces, row steps", regularized_rows())
     print("Toric bundles, supported gluing pairs", gluing())
+    print("Weighted products, row steps", weighted_products())

@@ -24,6 +24,7 @@ We use the omitted node in [these Cartan conventions](../reference.md). The two 
 | [B₅/P₃](B5P3.json) | 80 | 18 | 7 | 11 | 3 | −3 | 0 | 3,945 |
 | [B₅/P₄](B5P4.json) | 80 | 18 | 6 | 13 | 2 | −3 | 7 | 4,003 |
 | [B₅/P₅](B5P5.json) | 32 | 15 | 10 | 3 | 2 | −5 | 0 | 695 |
+| [B₆/P₃](B6P3.json) | 160 | 24 | 9 | 17 | 7 | −4 | 0 | 15,749 |
 | [D₅/P₃](D5P3.json) | 80 | 15 | 6 | 13 | 2 | −3 | 2 | 3,639 |
 | [D₆/P₃](D6P3.json) | 160 | 21 | 8 | 20 | 0 | −4 | 160 | 13,527 |
 | [E₇/P₁](E7P1.json) | 126 | 33 | 17 | 7 | 7 | −9 | 11 | 11,454 |
@@ -56,6 +57,7 @@ Take the sector of center $11/100$ and half width $\pi/r$, with outgoing phase $
 | B₅/P₃ | 960 | 535 | $2^{-561}$ |
 | B₅/P₄ | 960 | 535 | $2^{-569}$ |
 | B₅/P₅ | 960 | 535 | $2^{-722}$ |
+| B₆/P₃ | 1170 | 660 | $2^{-342}$ |
 | D₅/P₃ | 1150 | 655 | $2^{-771}$ |
 | D₆/P₃ | 1150 | 655 | $2^{-555}$ |
 | E₇/P₁ | 1140 | 660 | $2^{-411}$ |
@@ -82,6 +84,7 @@ Write $E=Z^\mathsf{T}GZ$. For $m>0$ the leading minors of $B=E+E^\mathsf{T}$ are
 | B₅/P₃ | 4 | 6 | 16 | 1 |
 | B₅/P₄ | 4 | 2 | 2 | 1 |
 | B₅/P₅ | 4 | 2 | 2 | 1 |
+| B₆/P₃ | 40 | 13 | 26,250 | 1 |
 | D₅/P₃ | 4 | 2 | 2 | 1 |
 | E₇/P₁ | 2 | 63 | 1,062,882 | 1 |
 
@@ -92,6 +95,8 @@ Lift the word on the full reference collection to categorical mutations, adjust 
 ## Orthogonal refinements and the adjoint quotient of E₆
 
 For $B_n$ with $n=4,5$ start at the largest crossed node $k$. For $k=1$ this is the odd quadric, covered by [Hu and Ke](https://arxiv.org/abs/2103.15143v1). The table gives the remaining singletons, including the maximal isotropic spaces. For $k=2$ there is also a [Wronskian argument](../../odd-lines/) without the integrality input. The group of nodes to the left of $k$ is type $A_{k-1}$. Any desired smaller isotropic subspaces are simply subspaces in the tautological $k$-plane. Successive relative Grassmannians of tautological bundles give the desired flag, so the Grassmannian transfer applies in each step. This accounts for $15+31$ nonempty types.
+
+For $B_6$ the three-plane calculation gives the four flags with largest node 3. Together with the odd quadric and the two-plane calculation this includes all seven types with largest node at most 3. The seven central vectors at node 3 have symmetrized form of type $A_4+3A_1$. The number of ordered lists can also be read as $5^3$ orders on the four connected vertices times $7!/4!$ interleavings of the three distinct singletons. The checker enumerates the lists directly.
 
 For $D_4,D_5$ with neither spin node crossed, begin with the largest crossed node as above. Use the quadric at node 1, the [two-plane result](../../even-lines/) at node 2 and the table at node 3 of $D_5$. The smaller dimensions are ordinary Grassmannian refinements. If there is a spin node in the set, begin there. In $D_4$ triality gives the quadric. In $D_5$ either spin quotient is isomorphic to $B_4/P_4$. In fact, in dimension $2n$ fix a nonisotropic vector and take the hyperplane perpendicular to it. A maximal isotropic space meets the hyperplane in dimension $n-1$. Conversely each isotropic $(n-1)$-space there has two maximal extensions, the isotropic lines of the nondegenerate two-dimensional quotient of its perpendicular by itself. They are interchanged by reflection in the fixed vector, which interchanges the two families since the stabilizer of a maximal space has determinant one. The map from either family is therefore proper and quasi-finite of degree one onto the smooth odd orthogonal Grassmannian, hence an isomorphism. Deleting the chosen spin node leaves $A_{n-1}$, so all further refinements, including the other spin node if present, are ordinary relative Grassmannians. This gives the $15+31$ nonempty types.
 
@@ -127,14 +132,15 @@ For the full computation use the [pinned packages](../../requirements.txt), C++1
 
 ~~~sh
 scratch=$(mktemp -d)
-python3 rootdata.py G22 F41 F42 F43 F44 E71 E62 E63 B42 B43 B44 B52 B53 B54 B55 D53 D63
-python3 basis.py "$scratch" G22 F41 F42 F43 F44 E71 E62 E63 B42 B43 B44 B52 B53 B54 B55 D53 D63
-python3 euler.py "$scratch" G22 F41 F42 F43 F44 E71 E62 E63 B42 B43 B44 B52 B53 B54 B55 D53 D63
+python3 rootdata.py G22 F41 F42 F43 F44 E71 E62 E63 B42 B43 B44 B52 B53 B54 B55 B63 D53 D63
+python3 basis.py "$scratch" G22 F41 F42 F43 F44 E71 E62 E63 B42 B43 B44 B52 B53 B54 B55 B63 D53 D63
+python3 euler.py "$scratch" G22 F41 F42 F43 F44 E71 E62 E63 B42 B43 B44 B52 B53 B54 B55 B63 D53 D63
 g++ -std=c++17 -O3 -fopenmp -Wall -Wextra ../rank-seven/transport.cpp \
   -o "$scratch/rays" -lflint -lgmp -lmpfr
 python3 transport.py "$scratch" "$scratch/rays" 920 500 1 G22 F41 F42 F43 F44
 python3 transport.py "$scratch" "$scratch/rays" 1140 660 1 E71
 python3 transport.py "$scratch" "$scratch/rays" 960 535 1 B42 B43 B44 B52 B53 B54 B55
+python3 transport.py "$scratch" "$scratch/rays" 1170 660 1 B63
 python3 fold.py "$scratch" "$scratch/rays" 920 500 1 E62
 python3 fold.py "$scratch" "$scratch/rays" 1150 655 1 D53 D63
 python3 transport.py "$scratch" "$scratch/rays" 1320 770 1 E63

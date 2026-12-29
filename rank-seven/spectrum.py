@@ -42,7 +42,7 @@ def setup(X,center,phase):
     s=len(base)
     omega=[cis(2*a*arb.pi()/r) for a in range(r)]
     poles = [z*u for z in omega for u in base]
-    assert len(poles)+m==N and all(0<abs(z)<50 for z in poles)
+    assert len(poles)+m==N and all(0<abs(z)<90 for z in poles)
     heights = sorted([(z/d).imag for z in poles]+[arb(0)],key=float)
     gap = min((b-a for a,b in pairwise(heights)),key=float)
     assert all(b-a>arb('1e-12') for a,b in pairwise(heights))
@@ -89,9 +89,13 @@ def setup(X,center,phase):
     # Complete each degree separately. The integer kernel from FLINT can have a
     # large common multiplier, which is removed to improve interval bounds.
     S,C=[],[]
+    chain = getattr(X, 'chain', ())
+    if chain:
+        assert len(chain)==2 and X.chain_scale>0
+        assert len(X.blocks[0])==len(X.blocks[1])==s+1
     for j,indices in enumerate(X.blocks):
         ker,nker = X.Ar[j].nullspace()
-        assert nker+s==len(indices)
+        assert nker+s+int(j==0 and bool(chain))==len(indices)
         v=[]
         for t in range(nker):
             col=[int(ker[l,t]) for l in range(len(indices))]
@@ -100,6 +104,8 @@ def setup(X,center,phase):
             v.append([z//g for z in col])
         if v:
             v = fmpz_mat(v).lll().tolist()
+        if j<len(chain):
+            v = [[acb(t)/X.chain_scale for t in chain[j]]]
         block = acb_mat([rows[i] + [col[a] for col in v] for a,i in enumerate(indices)])
         S.append(block)
         muS = acb_mat([[z*(2*h[i]-F)/2 for z in row] for i,row in zip(indices,block.tolist())])
@@ -110,7 +116,10 @@ def setup(X,center,phase):
         a = acb_mat(X.Ar[j])*S[j]
         for i,l in enumerate(X.blocks[(j+1)%r]):
             assert all(a[i,t].overlaps(base[t]*rows[l][t]) for t in range(s))
-            assert all(a[i,t].contains(0) for t in range(s,a.ncols()))
+            if chain and j==0:
+                assert a[i,s].overlaps(S[1][i,s])
+            else:
+                assert all(a[i,t].contains(0) for t in range(s,a.ncols()))
     # Multiplication by mu has zero diagonal at each simple pole.
     assert all(sum(c[i,i] for c in C).contains(0) for i in range(s))
     return poles+[acb(0)]*m, S, C, omega, gap

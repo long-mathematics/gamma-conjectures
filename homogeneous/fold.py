@@ -1,6 +1,7 @@
 """Resolve double outgoing blocks by a diagram involution and lattice exclusion."""
 import argparse
 import json
+from math import gcd
 from pathlib import Path
 
 from flint import acb_mat, arb, ctx, fmpz_mat
@@ -28,9 +29,9 @@ def symmetry(X):
 
 class Part:
     profile = Space.profile
-    sector_angles = staticmethod(angles)
 
     def __init__(self, X, d, sign):
+        self.sector_angles = lambda: angles(X)
         self.r, self.n, self.k, self.dim = X.r, X.n, X.k, X.dim
         self.name = X.name + ('-plus' if sign == 1 else '-minus')
         I = [i for i, j in enumerate(d) if i < j or i == j and sign == 1]
@@ -44,7 +45,8 @@ class Part:
             R[d[i], j] = sign
         self.A = A = fmpz_mat([row for i, row in enumerate((X.A*R).tolist()) if i in I])
         assert R*A == X.A*R
-        J = fmpz_mat([R.tolist()[j] for j in X.dual])
+        rows = R.tolist()
+        J = fmpz_mat([rows[j] for j in X.dual])
         form = R.transpose()*J
         self.dual_weights = [form[j, t] for j, t in enumerate(self.dual)]
         assert all(self.dual_weights)
@@ -59,14 +61,28 @@ class Part:
         self.P, self.m = self.profile(True)
         self.s = self.P.degree()
         assert self.s > 0 and self.P.gcd(self.P.derivative()).degree() == 0
-        assert self.hdim - sum(a.rank() for a in self.Ar) == self.m
-        status(self.name, self.hdim, 'orbits', self.s, 'kernel', self.m)
+        nullity = self.hdim - sum(a.rank() for a in self.Ar)
+        if nullity != self.m:
+            # Exactly one chain of length two, from residue 0 to residue 1.
+            assert self.m == nullity+1 and len(b[0]) == len(b[1]) == self.s+1
+            a, c = self.Ar[:2]
+            assert a.rank() == a.ncols() and c.rank() == self.s
+            V, count = (c*a).nullspace()
+            assert count == 1
+            x = [int(t[0]) for t in V.tolist()]
+            g = gcd(*x)
+            v = fmpz_mat([[t//g] for t in x])
+            w = a*v
+            assert not w.is_zero() and (c*w).is_zero()
+            self.chain = (v.entries(), w.entries())
+            self.chain_scale = 128
+        status(self.name, self.hdim, 'orbits', self.s, 'zero', self.m, 'kernel', nullity)
 
 
 def parts(X):
     d = symmetry(X)
     A, B = [Part(X, d, s) for s in (1, -1)]
-    P, m = X.profile(True)
+    P, m = X.profile()
     assert A.P*B.P == P and A.m+B.m == m
     assert not A.P % B.P
     assert (A.inc.transpose()*B.inc).is_zero()
@@ -76,7 +92,7 @@ def parts(X):
 def match(A, B):
     # Exact divisibility and sector uniqueness force equality of matched roots.
     pairs = {}
-    U, V = [setup(Y, *angles())[0][:Y.s] for Y in (A, B)]
+    U, V = [setup(Y, *Y.sector_angles())[0][:Y.s] for Y in (A, B)]
     for j, v in enumerate(V):
         i, = [i for i, u in enumerate(U) if u.overlaps(v)]
         assert i not in pairs
@@ -86,10 +102,10 @@ def match(A, B):
 
 def finish(X, folder, A, B, bits=920):
     ctx.prec = bits
-    X.sector_angles = angles
+    X.sector_angles = lambda: angles(X)
     pairs = match(A, B)
     G, g = calibration(X, folder)
-    p = infinity(X, angles()[1])
+    p = infinity(X, angles(X)[1])
     U, V = [(acb_mat(Y.inc)*columns(Y, folder/Y.name)).transpose().tolist()
             for Y in (A, B)]
     rows = []
@@ -103,7 +119,7 @@ def finish(X, folder, A, B, bits=920):
     seed = extract(X, G, g, p, acb_mat(rows).transpose())
     # Rule out *both* parity vectors being integral by testing the plus vector
     # before dividing by sqrt(2). Use the entire ball in this exclusion.
-    end = 384*cis(angles()[1])
+    end = 384*cis(angles(X)[1])
     Y = acb_mat([U[i] for i in pairs]).transpose()
     Z = (Y*end-acb_mat(X.A)*Y).tolist()
     vals = acb_mat(G.inv(integer=True))*(p*g).transpose()*acb_mat([Z[j] for j in X.dual])

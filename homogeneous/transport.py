@@ -12,17 +12,23 @@ from reference import sparse
 
 
 def check(X, folder, exe, bits, order, workers):
-    X.sector_angles = angles
+    X.sector_angles = lambda: angles(X)
     path = folder/X.name
     path.mkdir(exist_ok=True)
     print(X.name, flush=True)
     prepare(X, path, bits, order)
     execute(exe.resolve(), path, workers)
+    finish(X, folder, bits)
+
+
+def finish(X, folder, bits):
+    X.sector_angles = lambda: angles(X)
+    path = folder/X.name
     ctx.prec = max(bits, 920)
     G, g = calibration(X, folder)
     X.profile(True)
     Y = columns(X, path)
-    v = extract(X, G, g, infinity(X, angles()[1]), Y)
+    v = extract(X, G, g, infinity(X, angles(X)[1]), Y)
     target = folder/(X.name+'.seed')
     if target.exists():
         assert json.loads(target.read_text()) == sparse(v)

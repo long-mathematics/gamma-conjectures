@@ -28,11 +28,16 @@ def infinity(X,phase,limit=320):
     delta=arb(F%2)/2
     A=X.A
     R=X.H*r
-    assert max(sum(map(abs,row)) for row in A.tolist())<=88
-    assert max(sum(map(abs,row)) for row in R.transpose().tolist())<=88
-    assert F<=35 and limit>=320
-    assert 88*(2*(limit+1)+177)<383*(limit+1-35-88)
-    # The upper ratio at the first omitted index is below 1/2 and decreases.
+    a = int(max(sum(map(abs,row)) for row in A.tolist()))
+    b = int(max(sum(map(abs,row)) for row in R.transpose().tolist()))
+    assert a <= 150 and limit >= 320
+    # For m > F+b, Q_m/Q_{m-1} in max-entry norm is at most
+    # a*(m+b+1/2)/(383*(m-F-b)). Use either 1/2 or 3/4.
+    def ratio_below(m, numerator, denominator):
+        return m > F+b and denominator*a*(2*m+2*b+1) < 2*numerator*383*(m-F-b)
+    while not ratio_below(limit+1, 3, 4):
+        limit += 10
+    tail = 1 if ratio_below(limit+1, 1, 2) else 3
     levels=[[i for i,h in enumerate(X.h) if h==d] for d in range(F+1)]
     groups=[[d for d in range(F+1) if (d-a)%r==0] for a in range(r)]
     def block(M,d,e):
@@ -68,13 +73,13 @@ def infinity(X,phase,limit=320):
     last=max(v.abs_upper() for t in prev.values() for v in t.entries())
     assert 0<last<arb('1e-120'),last
     # Include the full geometric tail in every coordinate.
-    err=arb(0,last)
+    err=arb(0,tail*last)
     out=acb_mat(N,N)
     for (d,e),mat in total.items():
         for a,i in enumerate(levels[d]):
             for b,j in enumerate(levels[e]):
                 out[i,j]=mat[a,b]+acb(err,err)
-    status('endpoint log2 tail',float(last.log()/arb(2).log()))
+    status('endpoint log2 tail',float((tail*last).log()/arb(2).log()))
     return out
 
 

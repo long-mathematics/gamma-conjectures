@@ -12,7 +12,11 @@ from infinity import infinity, power_sum
 import flags45 as f
 
 
-def angles():
+def angles(X=None):
+    values = {'E8P8': 5752, 'E7P2': 16883, 'E6P4': 8442}
+    if X is not None and X.name in values:
+        phase = arb(values[X.name])/100000
+        return phase, phase
     return arb(11)/100, arb(13)/100
 
 
@@ -52,8 +56,9 @@ def seeds(X, folder, bits=800, order=400):
     s = P.degree()
     assert m == N-sum(a.rank() for a in X.Ar)
     assert s == min(map(len, X.blocks))
-    center, phase = angles()
+    center, phase = angles(X)
     U, S, B, omega, gap = setup(X, center, phase)
+    assert all(abs(u)<50 for u in U)
     V, M = unpack(X, S, B, omega, True)
     assert (acb_mat(X.A)*V).overlaps(V*f.diag(U))
     C = V.solve(f.diag([d-arb(X.dim)/2 for d in X.h])*V)

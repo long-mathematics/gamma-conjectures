@@ -12,6 +12,7 @@
 #include <fstream>
 #include <iostream>
 #include <string>
+#include <sstream>
 #include <vector>
 #include <omp.h>
 
@@ -66,6 +67,7 @@ void safe(mag_srcptr z) {
 
 struct Model {
     const int N,r,s,b,prec,order;
+    int source=-1, target=-1;
     vector<int> sizes, offset, square;
     Balls U, omega, plus, minus, blocks, direct;
     Bounds weight;
@@ -198,6 +200,14 @@ struct Model {
                 acb_get_mag(mag[0],q[l]);
                 assert(mag_cmp(mag[0],mag[3])<0); // ratios below 3/8
             }
+            if(source>=0){
+                // h*(z-A)^(-1) has one extra entry h/z^2 at (target,source).
+                acb_div(aux[4],q[source],origin,prec);
+                acb_get_mag(mag[0],aux[4]);
+                acb_get_mag(mag[1],q[target]);
+                mag_add(mag[0],mag[0],mag[1]);
+                assert(mag_cmp(mag[0],mag[3])<0);
+            }
             _acb_vec_set(term.p,v.p,N);
             for(int j=1;j<=order;j++){
                 // Absolute accuracy is sufficient for the small Taylor terms.
@@ -211,6 +221,10 @@ struct Model {
                     acb_sub(aux[1],aux[1],cx[l],bits);
                     acb_mul(term[l],aux[1],q[l],bits);
                     acb_div_ui(term[l],term[l],e,bits);
+                }
+                if(source>=0){
+                    acb_div(aux[1],term[source],origin,bits);
+                    acb_add(term[target],term[target],aux[1],bits);
                 }
                 if(!step) {
                     acb_zero(term[i]);
@@ -258,10 +272,22 @@ int main(int argc,char **argv){
     int N,r,s,b,bits,order;
     file>>N>>r>>s>>b>>bits>>order;
     assert(file && r>0);
+    string rest;
+    getline(file,rest);
     vector<int> sizes(r);
     for(int& z:sizes)file>>z;
     assert(file);
     Model model(file,N,r,s,b,bits,order,sizes);
+    istringstream header(rest);
+    header>>ws;
+    if(!header.eof()){
+        header>>model.source>>model.target;
+        assert(header && model.source==r*s && model.target==r*s+1 && model.target<N);
+        assert(sizes[0]==s+1 && sizes[1]==s+1);
+        assert(acb_is_zero(model.U[model.source]) && acb_is_zero(model.U[model.target]));
+        header>>ws;
+        assert(header.eof());
+    }
     int jobs;
     file>>jobs;
     assert(file && jobs>0 && jobs<=s);

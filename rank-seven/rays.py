@@ -40,7 +40,9 @@ def path(U, phase, index, factor=.34):
     d=cis(phase)
     z=U[index]
     points=[]
-    for end in (z+110*d,384*d):
+    shift = 110 if all(abs(u)<50 for u in U) else 190
+    assert all(abs(u)<shift/2 for u in U)
+    for end in (z+shift*d,384*d):
         while True:
             dist=min(float(abs(z-u)) for j,u in enumerate(U) if points or j!=index)
             h=end-z
@@ -77,7 +79,8 @@ def prepare(X,folder,prec,order,limit=0,only=None):
         jobs=[i for i in jobs if i in only]
     print('steps',counts,'jobs',jobs,flush=True)
     with (folder/'model').open('w') as f:
-        print(N,r,s,b,prec,order,file=f)
+        chain = [r*s,r*s+1] if hasattr(X, "chain") else []
+        print(N,r,s,b,prec,order,*chain,file=f)
         print(*map(len,X.blocks),file=f)
         f.writelines(map(encode,U))
         f.writelines(map(encode,omega))

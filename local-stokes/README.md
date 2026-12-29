@@ -18,6 +18,8 @@ Corollary 10 predicts the following behavior of the symmetrized pairing.
 
 Theorem 11 uses integral normal forms and the Hurwitz action to compare **all integral semiorthonormal bases in the same lattice** in the first two rows. Corollary 12 reduces the categorical problem in these cases to realizing the exterior columns in their prescribed positions. This includes the semidefinite cases where positive definite enumeration fails.
 
+An [alternative proof](elliptic.md) checks minimal reflection length by residues modulo six and generation by lifting simple roots in the elliptic case. The [exact calculation](elliptic.py) records all 35 nonzero residue pairs and an index-five control.
+
 The origin factor need not exhaust the small zero eigenspace. The calculation for $IG(6,14)$ gives dimensions four and seven, respectively. The rank-four and rank-five method of enumerating unit vectors in a positive definite Euler complement cannot extend unchanged through the two corank-two examples.
 
 ## Review guide

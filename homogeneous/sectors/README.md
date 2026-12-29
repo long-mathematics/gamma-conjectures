@@ -2,7 +2,7 @@
 
 29 December 2026. Proposed conditional Gamma II results with AI assistance. Independent review is outstanding.
 
-**Claim subject to the inputs below.** Gamma II holds for the quotients in the table. Using the bundle transfers in [the flag-fibration argument](../../flag-fibrations/main.tex), this gives all nonempty flag types of $B_4,B_5,D_4,D_5,D_6,F_4$ and the 56 types containing at least one of nodes 2, 3 and 5 of $E_6$. The table also includes the adjoint $E_8/P_8$ with a rank-eight central lattice. The [diagram argument](fold.md) treats the repeated exterior values of $E_6/P_2$, $D_5/P_3$, $D_6/P_3$ and $D_6/P_4$. We include $G_2/P_2$ as a control with a [separate construction](../../g2/). The calculation here uses an integrality assertion. The [minuscule proof](../) has a different argument for identifying classes.
+**Claim subject to the inputs below.** Gamma II holds for the quotients in the table. Using the bundle transfers in [the flag-fibration argument](../../flag-fibrations/main.tex), this gives all nonempty flag types of $B_4,B_5,B_6,D_4,D_5,D_6,F_4$, 99 types of $D_7$ and the 56 types containing at least one of nodes 2, 3 and 5 of $E_6$. The table also includes the adjoint $E_8/P_8$ with a rank-eight central lattice. The [diagram argument](fold.md) treats the repeated exterior values of $E_6/P_2$, $D_5/P_3$, $D_6/P_3$ and $D_6/P_4$. We include $G_2/P_2$ as a control with a [separate construction](../../g2/). The calculation here uses an integrality assertion. The [minuscule proof](../) has a different argument for identifying classes.
 
 ## Data
 
@@ -25,7 +25,9 @@ We use the omitted node in [these Cartan conventions](../reference.md). The two 
 | [B₅/P₄](B5P4.json) | 80 | 18 | 6 | 13 | 2 | −3 | 7 | 4,003 |
 | [B₅/P₅](B5P5.json) | 32 | 15 | 10 | 3 | 2 | −5 | 0 | 695 |
 | [B₆/P₃](B6P3.json) | 160 | 24 | 9 | 17 | 7 | −4 | 0 | 15,749 |
+| [B₆/P₄](B6P4.json) | 240 | 26 | 8 | 30 | 0 | −4 | 240 | 37,108 |
 | [B₆/P₅](B6P5.json) | 192 | 25 | 7 | 27 | 3 | −3 | 3 | 22,072 |
+| [B₆/P₆](B6P6.json) | 64 | 21 | 12 | 5 | 4 | −6 | 2 | 2,835 |
 | [D₅/P₃](D5P3.json) | 80 | 15 | 6 | 13 | 2 | −3 | 2 | 3,639 |
 | [D₆/P₃](D6P3.json) | 160 | 21 | 8 | 20 | 0 | −4 | 160 | 13,527 |
 | [D₆/P₄](D6P4.json) | 240 | 22 | 7 | 33 | 9 | −4 | 231 | 31,649 |
@@ -40,7 +42,9 @@ We use the omitted node in [these Cartan conventions](../reference.md). The two 
 
 For $E_6/P_2$, $D_5/P_3$, $D_6/P_3$ and $D_6/P_4$, replace the simple-pole steps in inputs 2 and 3 by the [two-ray and involution argument](fold.md). It requires the same nearby integrality. The double groups give six columns per sector from four distinct values for $E_6/P_2$, thirteen from nine for $D_5/P_3$, twenty from fifteen for $D_6/P_3$ and thirty-three from twenty-two for $D_6/P_4$. Apply the following polynomial and continuation calculations on each parity separately, restoring the full coordinates before the final calibration. In the other cases apply them directly.
 
-In the direct calculation or in each parity separately, the exact characteristic polynomial is $x^m P(x^r)$ with $P$ squarefree of degree $s$ and $P(0)\ne0$. The kernel dimension of the divisor operator is $m$ in each calculation. Diagonalizability of the operator at zero would not by itself imply that the local algebra is reduced. We use only the separated nonzero poles and the entire remaining span.
+At $B_6/P_6$ use [joint recovery of an integral pair](joint.md), which gives five columns from four distinct nonzero values per sector by isolating the entries of a symmetric tensor. The small quantum product is semisimple. The two columns in the repeated value are determined up to signs and permutation. This uses no diagram symmetry.
+
+Except for the separately described $B_6/P_6$, in the direct calculation or in each parity separately, the exact characteristic polynomial is $x^m P(x^r)$ with $P$ squarefree of degree $s$ and $P(0)\ne0$. The kernel dimension of the divisor operator is $m$ in each calculation. Diagonalizability of the operator at zero would not by itself imply that the local algebra is reduced. We use only the separated nonzero poles and the entire remaining span.
 
 Take the sector of center $11/100$ and half width $\pi/r$, with outgoing phase $\phi=13/100$ in radians, except that for $E_8/P_8$ both center and phase are $5752/100000$. The $s$ columns of $D$ are its normalized indices in decreasing order of $\Im(e^{-i\phi}u)$. Use the full calculation in [the transport note](../../rank-seven/transport.md), replacing the Schubert and character input by [the Cartan construction](../reference.md), including the cocharacter $2\rho^\vee$. The moduli are below 50 and the height tests against other distinct values, including zero when present, are strict in ball arithmetic. The residue degree blocks give the Fourier coordinates of the integrated Laplace equation. At a simple pole the diagonal of the grading in these coordinates vanishes by skew-adjointness, and the initial vector is normalized by its Poincaré square. The two segments end at $u+110d$ and $384d$ for $d=e^{i\phi}$. The second is beyond all poles in projection. The transport estimates with step ratios below $3/8$ and the calibration bound from order 320 apply unchanged. The programs check the hypotheses on norms, dimension, order and inverse matrices. The calibrated twist and half-turn pairing are also tested.
 
@@ -61,14 +65,16 @@ Take the sector of center $11/100$ and half width $\pi/r$, with outgoing phase $
 | B₅/P₄ | 960 | 535 | $2^{-569}$ |
 | B₅/P₅ | 960 | 535 | $2^{-722}$ |
 | B₆/P₃ | 1170 | 660 | $2^{-342}$ |
+| B₆/P₄ | 1320 | 770 | $2^{-344}$ |
 | B₆/P₅ | 1170 | 660 | $2^{-430}$ |
+| B₆/P₆ | 1120 | 650 | $2^{-649}$ (tensor entries) |
 | D₅/P₃ | 1150 | 655 | $2^{-771}$ |
 | D₆/P₃ | 1150 | 655 | $2^{-555}$ |
 | D₆/P₄ | 1150 | 655 | $2^{-361}$ |
 | E₇/P₁ | 1140 | 660 | $2^{-411}$ |
 | E₈/P₈ | 1720 | 980 | $2^{-309}$ |
 
-Each coordinate isolates a unique integer, with the first nonzero coordinate made positive. To infer the actual answer here we need input 2. Without it a small interval containing a lattice point leaves an identification problem.
+Each tested coordinate isolates a unique integer. After the indicated recovery, signs are chosen to make the first nonzero coordinate of each column positive. To infer the actual answer here we need input 2. Without it a small interval containing a lattice point leaves an identification problem.
 
 ## The exact comparison
 
@@ -92,6 +98,7 @@ Write $E=Z^\mathsf{T}GZ$. For $m>0$ except in $D_6/P_4$ the leading minors of $B
 | B₅/P₅ | 4 | 2 | 2 | 1 |
 | B₆/P₃ | 40 | 13 | 26,250 | 1 |
 | B₆/P₅ | 4 | 6 | 16 | 1 |
+| B₆/P₆ | 16 | 4 | 24 | 1 |
 | D₅/P₃ | 4 | 2 | 2 | 1 |
 | E₇/P₁ | 2 | 63 | 1,062,882 | 1 |
 
@@ -109,11 +116,13 @@ For $B_n$ with $n=4,5$ start at the largest crossed node $k$. For $k=1$ this is 
 
 For $B_6$ the three-plane calculation gives the four flags with largest node 3. Together with the odd quadric and the two-plane calculation this includes all seven types with largest node at most 3. The seven central vectors at node 3 have symmetrized form of type $A_4+3A_1$. The number of ordered lists can also be read as $5^3$ orders on the four connected vertices times $7!/4!$ interleavings of the three distinct singletons. The checker enumerates the lists directly.
 
-The five-plane comparison adds all 16 types with largest node 5. By the [small spin refinement](../similitudes.md#spin-refinement-on-a-retained-b-component-of-rank-at-most-three), node 6 can be added at node 5 by a projective line bundle, or at node 3 by a relative six-dimensional quadric. On each resulting flag the remaining components are type A, allowing arbitrary subsets of the other nodes. Thus among types containing 6 we obtain the 16 also containing 5 and the eight containing 3 but omitting 5. In total this gives $7+16+16+8=47$ types of $B_6$.
+The four-plane, five-plane and six-plane comparisons add all $8+16+32$ types with largest node 4, 5 or 6. As for the smaller ranks these use only ordinary relative Grassmannians over the corresponding quotient. Thus all 63 types of $B_6$ occur. The [small spin refinement](../similitudes.md#spin-refinement-on-a-retained-b-component-of-rank-at-most-three) gives a second route to several of them.
 
 For $D_4,D_5$ with neither spin node crossed, begin with the largest crossed node as above. Use the quadric at node 1, the [two-plane result](../../even-lines/) at node 2 and the table at node 3 of $D_5$. The smaller dimensions are ordinary Grassmannian refinements. If there is a spin node in the set, begin there. In $D_4$ triality gives the quadric. In $D_5$ either spin quotient is isomorphic to $B_4/P_4$. In fact, in dimension $2n$ fix a nonisotropic vector and take the hyperplane perpendicular to it. A maximal isotropic space meets the hyperplane in dimension $n-1$. Conversely each isotropic $(n-1)$-space there has two maximal extensions, the isotropic lines of the nondegenerate two-dimensional quotient of its perpendicular by itself. They are interchanged by reflection in the fixed vector, which interchanges the two families since the stabilizer of a maximal space has determinant one. The map from either family is therefore proper and quasi-finite of degree one onto the smooth odd orthogonal Grassmannian, hence an isomorphism. Deleting the chosen spin node leaves $A_{n-1}$, so all further refinements, including the other spin node if present, are ordinary relative Grassmannians. This gives the $15+31$ nonempty types.
 
 For $D_6$ the spin nodes reduce to $B_5/P_5$ by the same isomorphism. Without a spin node start at the largest crossed node, using the quadric, two-plane, three-plane and four-plane comparisons for nodes 1 through 4 respectively. The smaller subspaces are again ordinary Grassmannian refinements. This covers all 63 nonempty flag types, including the four with node 4, possibly 1 or 2, and no other nodes.
+
+For $D_7$ the same hyperplane isomorphism identifies either spin quotient with $B_6/P_6$. Further refinements use type A, so this gives all $128-32=96$ types containing at least one spin node. With neither spin node, the quadric, the [orthogonal two-plane result](../../even-lines/) and its projective bundle of lines add the three types supported in nodes 1 and 2.
 
 In $E_6$, deletion of node 2 leaves the chain $1,3,4,5,6$. Every further refinement in this chain is an ordinary relative Grassmannian by the argument for type A components below. This gives $2^5$ flag types from the adjoint quotient. Deleting node 3 leaves an isolated 1 and the chain $2,4,5,6$, so the same construction works from $E_6/P_3$. The diagram automorphism also gives $E_6/P_5$ and all its refinements. Thus $64-8=56$ types occur. Including the two [minuscule singletons](../) and the [quadric refinement](../similitudes.md) for $\{1,6\}$ gives 59 of the 63 nonempty types, with the indicated hypotheses. The remaining sets are $\{4\}$, $\{1,4\}$, $\{4,6\}$ and $\{1,4,6\}$.
 
@@ -145,11 +154,11 @@ For the full computation use the [pinned packages](../../requirements.txt), C++1
 
 ~~~sh
 scratch=$(mktemp -d)
-python3 rootdata.py G22 F41 F42 F43 F44 E71 E62 E63 B42 B43 B44 B52 B53 B54 B55 B63 B65 D53 D63 D64
-python3 basis.py "$scratch" G22 F41 F42 F43 F44 E71 E62 E63 B42 B43 B44 B52 B53 B54 B55 B63 B65 D53 D63 D64
-python3 euler.py "$scratch" G22 F41 F42 F43 F44 E71 E62 E63 B42 B43 B44 B52 B53 B54 B55 B63 B65 D53 D63 D64
-python3 schubert.py "$scratch" E88
-python3 schubert_weyl.py "$scratch" E88
+python3 rootdata.py G22 F41 F42 F43 F44 E71 E62 E63 B42 B43 B44 B52 B53 B54 B55 B63 B64 B65 D53 D63 D64
+python3 basis.py "$scratch" G22 F41 F42 F43 F44 E71 E62 E63 B42 B43 B44 B52 B53 B54 B55 B63 B64 B65 D53 D63 D64
+python3 euler.py "$scratch" G22 F41 F42 F43 F44 E71 E62 E63 B42 B43 B44 B52 B53 B54 B55 B63 B64 B65 D53 D63 D64
+python3 schubert.py "$scratch" E88 B66
+python3 schubert_weyl.py "$scratch" E88 B66
 g++ -std=c++17 -O3 -fopenmp -Wall -Wextra ../rank-seven/transport.cpp \
   -o "$scratch/rays" -lflint -lgmp -lmpfr
 python3 transport.py "$scratch" "$scratch/rays" 920 500 1 G22 F41 F42 F43 F44
@@ -158,7 +167,8 @@ python3 transport.py "$scratch" "$scratch/rays" 960 535 1 B42 B43 B44 B52 B53 B5
 python3 transport.py "$scratch" "$scratch/rays" 1170 660 1 B63 B65
 python3 fold.py "$scratch" "$scratch/rays" 920 500 1 E62
 python3 fold.py "$scratch" "$scratch/rays" 1150 655 1 D53 D63 D64
-python3 transport.py "$scratch" "$scratch/rays" 1320 770 1 E63
+python3 transport.py "$scratch" "$scratch/rays" 1320 770 1 E63 B64
+python3 joint.py "$scratch"
 python3 transport.py "$scratch" "$scratch/rays" 1720 980 1 E88
 python3 sector_checks.py "$scratch"
 ~~~

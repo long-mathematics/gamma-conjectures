@@ -12,6 +12,7 @@ P = "parabolic-paths/checks"
 # Each tuple is (directory, transcript or None, commands in transcript order).
 quick = [
     ("hu-special-correlator", None, ["check_correlator.py"]),
+    ("conifold", "check.log", ["check.py"]),
     ("archive", None, ["check_two_rows.py"]),
     ("archive", "check-results.txt", ["check_even.py", "check_mutations.py"]),
     ("virtual-schubert", "checks.txt", [

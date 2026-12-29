@@ -10,6 +10,8 @@ The [weighted complete intersection notes](weighted/) give a proposed full spect
 
 The [rank-seven computation](rank-seven/) gives exact mutation certificates for three- and six-planes and describes their analytic inputs. The main open step is to realize the asymptotic classes by exceptional objects on arbitrary symplectic Grassmannians. [Block rotation and descent](block-rotation/) describes a sufficient categorical compatibility condition and an obstruction to proving it by braid relations alone.
 
+The [exceptional minuscule calculation](homogeneous/) gives a proposed Gamma II proof for the Cayley plane and Freudenthal variety. It recovers individual classes at repeated Euler values from the Lie algebra and the principal Gamma class, and checks their realization by mutations.
+
 This collection includes submitted manuscripts, working drafts, automated proof audits and reproducible calculations. The manuscripts were developed with AI assistance. The proofs require independent mathematical review. Submission records establish deposit only.
 
 ## Submitted manuscripts

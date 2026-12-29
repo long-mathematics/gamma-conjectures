@@ -53,6 +53,8 @@ def evaluation(X):
 
 
 def tangent(X,w):
+    if hasattr(X, "tangent"):
+        return X.tangent(w)
     x,y = w[:X.k], w[X.k:]
     roots = [i+j for p,i in enumerate(x) for j in x[p:]]
     roots.extend(i+s*j for i in x for j in y for s in (1,-1))

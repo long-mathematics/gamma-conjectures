@@ -36,6 +36,7 @@ The $k=1$ quotient is projective space. For $k=4$ the [local pairing](local-stok
 
 | Family | Main check |
 | --- | --- |
+| [Cayley plane and Freudenthal variety](homogeneous/) | Check the Lie normalization, the two auxiliary sectors, the zero-block marking and the reference on the parabolic. The [reverse calculation](homogeneous/audit.md) tests both stabilizers directly. |
 | [Even-dimensional intersections of two quadrics](gamma-ii-quadrics/) | The fourfold uses Hu's calculation. In dimension $2n\ge6$ audit the [signed primitive correlator](hu-special-correlator/) $(-1)^n/2$, especially specialization, gluing and twisted localization, then the analytic comparison. |
 | [Complete and consecutive symplectic flags](symplectic-flags/), [ranks four and five](ranks-four-five/), [rank six and lower ranks](rank-six/) | Check horizontal multiplication, uniform asymptotics, the integrality input, common phase and identification of the reference classes. |
 | [Two-planes, the threefolds $V_5$ and $V_{22}$, and projective bundles over odd quadrics](seven/) | Check the central limit and exceptional objects, reflection normalization, and the winding argument, respectively. |

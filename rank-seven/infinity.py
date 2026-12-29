@@ -37,7 +37,7 @@ def infinity(X,phase,limit=320):
     groups=[[d for d in range(F+1) if (d-a)%r==0] for a in range(r)]
     def block(M,d,e):
         return acb_mat([[M[i,j] for j in levels[e]] for i in levels[d]])
-    left={d:[(e,block(A,d,e)) for e in groups[(d-1)%r] if d-e in (1,1-r,1-2*r)]
+    left={d:[(e,block(A,d,e)) for e in groups[(d-1)%r] if d-e <= 1]
           for d in range(F+1)}
     right=[block(R,e+1,e) for e in range(F)]
     zero=lambda d,e:acb_mat(len(levels[d]),len(levels[e]))

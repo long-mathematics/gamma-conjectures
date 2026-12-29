@@ -15,6 +15,8 @@ choices={(6,3):(0,26350),(7,3):(8903,11279),(7,4):(25260,22667),
 
 
 def angles(X):
+    if hasattr(X, "sector_angles"):
+        return X.sector_angles()
     c,p=choices[X.n,X.k]
     return arb(c)/100000,arb(p)/100000
 

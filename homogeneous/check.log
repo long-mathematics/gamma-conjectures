@@ -1,0 +1,25 @@
+E6P1 Lie dimension 78 centralizer degrees [1, 4, 5, 7, 8, 11]
+E6P1 ray 1 stabilizer dimension 19 trace rank 6
+E6P1 ray -1 stabilizer dimension 19 trace rank 6
+E6P1 marked columns 27 zero positions [13, 14, 15]
+E6P1 sector [{'15': 1}, {'27': 1}]
+E6P6 Lie dimension 78 centralizer degrees [1, 4, 5, 7, 8, 11]
+E6P6 ray 1 stabilizer dimension 19 trace rank 6
+E6P6 ray -1 stabilizer dimension 19 trace rank 6
+E6P6 marked columns 27 zero positions [13, 14, 15]
+E6P6 sector [{'13': 1}, {'27': 1}]
+E7P7 Lie dimension 133 centralizer degrees [1, 5, 7, 9, 11, 13, 17]
+E7P7 ray 1 stabilizer dimension 33 trace rank 7
+E7P7 ray -1 stabilizer dimension 33 trace rank 7
+E7P7 marked columns 56 zero positions [28, 29]
+E7P7 sector [{'34': 1}, {'38': 1}, {'56': 1}]
+E6P1 columns 27 reference moves 169 analytic moves 151 total 320
+E6P6 columns 27 reference moves 168 analytic moves 151 total 319
+E7P7 columns 56 reference moves 855 analytic moves 815 total 1670
+E6P1 Lie dimension 78 centralizer degrees [1, 4, 5, 7, 8, 11]
+E6P1 all stabilizers triangular, two separators, spectrum scale^r (-13/1871953121312243712)*x^3 + 13/935976560656121856*x + 5/415989582513831936
+E6P6 Lie dimension 78 centralizer degrees [1, 4, 5, 7, 8, 11]
+E6P6 all stabilizers triangular, two separators, spectrum scale^r (-13/1871953121312243712)*x^3 + 13/935976560656121856*x + 5/415989582513831936
+Cayley plane diagram involution agrees at every position up to sign
+E7P7 Lie dimension 133 centralizer degrees [1, 5, 7, 9, 11, 13, 17]
+E7P7 all stabilizers triangular, two separators, spectrum scale^r (-19/228396176222275362549715282427904)*x^5 + (-323/7308677639112811601590889037692928)*x^4 + 931/7308677639112811601590889037692928*x^2 + 931/7308677639112811601590889037692928*x + 1229/10963016458669217402386333556539392

@@ -43,6 +43,7 @@ CASES = {
     'D8P3': (448, 33, 12, 37, -6, 236, 115908, (16, 4, 24)),
     'E7P2': (576, 42, 14, 41, -7, 574, 174448, (4, 2, 2)),
     'B8P3': (448, 36, 13, 34, -6, 442, 122700, (7, 21, 16807)),
+    'E6P4': (720, 29, 7, 101, -4, 707, 285977, 'wild 455'),
 }
 
 
@@ -69,6 +70,22 @@ def forward(G, T, word, signs):
         assert e[j][i] == 0 and e[i][i] == e[j][j] == 1
     assert fmpz_mat(e) == V.transpose()*G*V
     assert all(T[i, j] == signs[j]*V[i, j] for i in range(n) for j in range(n))
+
+
+def wild(E, change):
+    """Identify the complete Euler form of the indefinite (4,5,5) star."""
+    U = fmpz_mat(change)
+    assert E.nrows() == E.ncols() == U.nrows() == U.ncols() == 13
+    assert U.det() == 1
+    R = fmpz_mat(13, 13)
+    for i in range(13):
+        R[i, i] = 1
+    for start, stop in [(0, 3), (3, 7), (7, 11)]:
+        R[start, 11] = R[start, 12] = -1
+        for i in range(start, stop-1):
+            R[i, i+1] = -1
+    R[11, 12] = 2
+    assert U.transpose()*E*U == R
 
 
 def check(name, settings, scratch=None):
@@ -106,6 +123,8 @@ def check(name, settings, scratch=None):
         assert m == 8 and min(minors) > 0 and minors[-1] == 1
         assert list((-E.inv(integer=True)*E.transpose()).charpoly()) == [
             1, 1, 0, -1, -1, -1, 0, 1, 1]
+    elif center == 'wild 455':
+        wild(Z.transpose()*G*Z, data['star_change'])
     elif center:
         finite_orbit(Z.transpose()*G*Z, center)
     else:

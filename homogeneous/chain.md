@@ -1,6 +1,6 @@
 # An outgoing calculation with a length-two Jordan block
 
-29 December 2026. Extension of the [transport calculation](../rank-seven/transport.md) for the fourth maximal quotient in type $E_6$. This is an algorithm and spectral checkpoint. A Stokes identification and a categorical comparison require additional work.
+29 December 2026. Extension of the [transport calculation](../rank-seven/transport.md) for the fourth maximal quotient in type $E_6$. The [sector argument](sectors/README.md#analytic-and-geometric-inputs) now gives a proposed conditional Gamma II comparison. It assumes the numerical Gamma II input at a nearby tame marking and the geometric reference, with the two-ray and rotation arguments there. Independent review is open.
 
 ## The exact obstruction
 
@@ -43,6 +43,14 @@ $$
                      \frac{a(m+c+1/2)}{383(m-f-c)} .
 $$
 Indeed inversion of the right row operator costs at most $1/(m-f-c)$ by the geometric bound. The program requires $a\le150$ and takes at least 320 terms. It extends the truncation until this decreasing bound at the first omitted term is below $3/4$. Use one last-term bound for the tail if the ratio is below $1/2$, and three otherwise. The size of the last term is tested separately.
+
+## Extraction and integral comparison
+
+The three settings in the [sector table](sectors/README.md) use lower step thresholds of $93,70,0$ on the plus space and $90,64,0$ on the minus space, in descending priority. The recorded computation used CPU balls for 17 plus and 41 minus paths and the [adaptive fixed-point implementation](../rank-seven/fixed.md) with 185 extra bits for the other 40 plus and 3 minus paths. On plus paths 43 and 21 and minus paths 22, 16 and 32 (zero-based), all entries overlapped between the two implementations. This checks both types of resolvent. They share input and calibration.
+
+The endpoint tail was below $2^{-944}$. The [diagram argument](sectors/fold.md) gives 44 pairs and thirteen single columns in a sector, so the seven twists give 707 exterior columns. All $720\cdot101=72\,720$ seed coordinates isolated integers with final radii below $2^{-509}$. The pure plus test excluded diagonal action on every double group. For the reference, a change in 713 reduced expressions in [K-localization](schubert_weyl.py) gives the same Euler and twist matrices.
+
+Use twists $-4$ through $2$ and place the central group at the end. The [exact replay](sector_checks.py) checks the [285,977-letter word](sectors/E6P4.json) in both directions and the determinant-one isometry of the residual Euler form to the star with weights $(4,5,5)$. The [indefinite transitivity proof](../local-stokes/wild.md) then permits any integral upper unitriangular basis of that residual group. Thus no choice of an individual asymptotic solution in the length-two chain is required. Deletion of 4 leaves $A_2+A_1+A_2$, so the ordinary Grassmannian transfer gives all flag types containing 4.
 
 ## Reproduction
 

@@ -22,7 +22,7 @@ Use a diagram automorphism fixing the crossed node of $X=G/P$. Choose the repres
 
 Assume the following properties of $A=c_1(X)\star$ at this point.
 
-* On each parity space every nonzero value is simple and the kernel dimension is the algebraic multiplicity of zero.
+* On each parity space every nonzero value is simple. We allow a generalized zero space, keeping the whole group at zero together in the two filtrations.
 * Every nonzero value in the minus space is also in the plus space.
 
 On a nonzero eigenspace take the $J$-normalized eigenvectors in each parity present. Orthogonality of the parity spaces and self-adjointness of $A$ give a nonzero square on every such line. The compression of $\mu$ to that eigenspace is zero, by parity and skew-adjointness. Each parity separately gives the ordinary regular outgoing germ at a simple pole. In the coordinate $t=1/z$, the corresponding Laplace solution is
@@ -54,6 +54,8 @@ and checks the kernel dimension, squarefreeness, nonvanishing constant term and 
 After the two separate continuations, restore the full Schubert coordinates, apply (1) and use the **full** calibrated frame for extraction. As a second check, each shared pole's pure plus vector has a coordinate at distance greater than $1/100$ from every integer. The program shows distance between $1/100$ and $51/100$ from one integer. Every other integer is at distance greater than $49/100$. This independently excludes diagonal signs in the lattice lemma under the same integrality hypothesis.
 
 For $E_6/P_2$ the automorphism exchanges $1,6$ and $3,5$. The dimensions are 48 and 24, the kernels have dimensions 4 and 2 and the polynomial degrees are 4 and 2. Thus there are 22 double and 22 single nonzero values. In decreasing sector height, the first and third of the four distinct plus representatives have partners. In one-based reference coordinates 31 and 32 respectively, the real parts of their pure plus indices are between $0.70$ and $0.71$. After (1), the six seed columns in the file are determined up to the allowed choices. The central orbit test and the mutation comparison are in [the tables](README.md).
+
+For $E_6/P_4$ the same exchanges as for $E_6/P_2$ give dimensions 408 and 312. The kernel dimensions are 8 and 4, the generalized zero dimensions 9 and 4, and the nonzero polynomial degrees 57 and 44. Thus there are $7\cdot44=308$ double and $7\cdot13=91$ single nonzero values. The pure plus exclusion succeeds on all 44 shared representatives. The [resolvent and extraction check](../chain.md) includes the extra off-diagonal entry on the plus space.
 
 For $D_5/P_3$ exchange the two spin nodes. The dimensions are 56 and 24, the kernels have dimensions 2 and 0, and the polynomial degrees are 9 and 4. There are 24 double and 30 single nonzero values. The first, second, fifth and sixth distinct representatives have partners. The excluded pure plus indices have real parts in $(0.70,0.71)$ in coordinates 23, 38 and 59 for representatives one, two and six, respectively, and in $(-1.42,-1.41)$ in coordinate 46 for representative five.
 

@@ -1,0 +1,26 @@
+supports 479
+a A C sign -9 -3 0 -1 count 6
+a A C sign -9 -3 0 1 count 5
+a A C sign -6 -2 0 1 count 63
+a A C sign -4 -2 1 1 count 1
+a A C sign -3 -1 0 -1 count 38
+a A C sign -3 -1 0 1 count 55
+a A C sign -1 -1 1 -1 count 5
+a A C sign -1 -1 1 1 count 9
+a A C sign -1 1 -2 1 count 2
+a A C sign 0 0 0 -1 count 41
+a A C sign 0 0 0 1 count 113
+a A C sign 2 0 1 1 count 38
+a A C sign 3 1 0 -1 count 60
+a A C sign 3 1 0 1 count 43
+pairs 445
+largest a -9 count 11
+largest a -6 count 58
+largest a -4 count 1
+largest a -3 count 88
+largest a -1 count 13
+largest a 0 count 142
+largest a 2 count 32
+largest a 3 count 100
+uniform obstruction 132
+linear test 313

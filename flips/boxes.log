@@ -1,0 +1,15 @@
+D 2 dimension 2 vertices 6 prescribed stages 0 recursive operations 0 2 2
+P 2 dimension 2 vertices 5 prescribed stages 0 recursive operations 0 1 2
+B 2 dimension 4 vertices 21 prescribed stages 1 recursive operations 1 1 6
+D 4 dimension 4 vertices 30 prescribed stages 0 recursive operations 6 3 3
+P 4 dimension 4 vertices 23 prescribed stages 0 recursive operations 3 2 3
+A 4 dimension 5 vertices 48 prescribed stages 1 recursive operations 4 2 10
+B 4 dimension 6 vertices 100 prescribed stages 2 recursive operations 8 2 15
+D 6 dimension 6 vertices 140 prescribed stages 0 recursive operations 30 4 4
+P 6 dimension 6 vertices 102 prescribed stages 0 recursive operations 16 3 4
+A 6 dimension 7 vertices 220 prescribed stages 2 recursive operations 21 3 29
+B 6 dimension 8 vertices 455 prescribed stages 3 recursive operations 37 3 44
+D 8 dimension 8 vertices 630 prescribed stages 0 recursive operations 120 5 5
+P 8 dimension 8 vertices 443 prescribed stages 0 recursive operations 65 4 5
+A 8 dimension 9 vertices 980 prescribed stages 3 recursive operations 86 4 96
+B 8 dimension 10 vertices 2016 prescribed stages 4 recursive operations 149 4 145

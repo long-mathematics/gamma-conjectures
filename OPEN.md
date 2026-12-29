@@ -36,6 +36,7 @@ The $k=1$ quotient is projective space. For $k=4$ the full computed central symm
 
 | Family | Main check |
 | --- | --- |
+| [Toric Fanos with opposite rays spanning codimension at most one](flips/paired.md) | Check the [twist list](toric-list/paired.md), the height variation on all faces and both terminal intervals in (59). The [principal line](toric-list/paired.md) concerns a particular real marking. |
 | [Standard flips in simple VGIT and smooth toric Fanos through dimension six](flips/) | Review the GYY specialization, the [two boundary constants](flips/family.md), the coalescing groups and [non-Fano inputs](blowups/radius.md). Recheck the [fan reductions](flips/fans.md) including projectivity and center identification, and the [one-ray criterion](flips/sweep.md). |
 | [Ordinary Grassmann and partial flag bundles in vector bundles](flag-bundles/grassmann.md) | Check [the reverse convergence argument](flag-bundles/convergence.md), virtual pullback (40a), section class (41), absolute convergence under (42), and (46) on repeated eigenspaces. |
 | [Projective bundles of vector bundles over Fano bases](flag-bundles/projective.md) | Check the analytic factorization from Iritani–Koto, the determinant lift and each phase in (39), the two half-sectors and the mutations. Both base and total space are assumed Fano. |

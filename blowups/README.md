@@ -21,6 +21,8 @@ The [higher-codimension argument](higher.md) gives a transfer criterion in codim
 
 For [Gamma II in any codimension](collection.md), we impose a Fano center, proportional anticanonical restriction and simple spectra on the two inputs. The [extension to coalescing values](coalescence.md) needs semisimple input algebras. The [exceptional component](satellite.md) also gives a [principal object at negative exceptional weight](collection.md#the-principal-object-at-negative-exceptional-weight).
 
+The [convergence argument](analytic.md) proves a separate claim on the formal decomposition. For Fano inputs with convergent big products it gives analytic parameters, factorial bounds on each $z$ coefficient of the splitting, and generic semisimplicity if both inputs have it. It requires neither proportional restriction nor semisimple small algebras.
+
 ## The two scales
 
 Set $Q^d=\exp(L\cdot d)$ for curve degrees on $X$ and allow a horizontal multiplier $h$, so $Q_h^d=h^{c\cdot d}Q^d$. On $Y$ take the weights of pushforward degrees, so the exceptional weight is fixed at one. Write

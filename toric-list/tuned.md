@@ -303,4 +303,4 @@ $$
                   -\lambda\delta\Re\tau+
                        O(\delta^2+\lambda^2|\delta|).
 $$
-If $|\delta|/\lambda^3$ were unbounded, some branch would beat the order-$\epsilon$ displacement along a subsequence. This proves (11). Substitution of (9) gives (12).
+If $|\delta|/\lambda^3$ were unbounded, some branch would beat the order-$\epsilon$ displacement along a subsequence. This proves (11). Substitution of (9) gives (12). See the [32 sixfold applications](strips.md) for an exact local SR test.

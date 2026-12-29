@@ -12,7 +12,7 @@ For [one flag of Picard rank one](rank-one.md), the original Property $\mathcal 
 
 The [coupled proof](coupled.md) treats products of arbitrary Picard-rank-one flags at all ones, including equations involving several factors. It uses [one more quantum power](factors.md) in each factor and the angular inequalities for [products of projective spaces](../products/peripheral.md). The [direct comparison](coupled.log) covers 698 examples independently of those inequalities.
 
-For flags with several omitted nodes, the [two bounds on the spectral loss](multinode.md) give the original conjectures whenever each column contributing to the scalar shift contains a degree at least three or two degrees at least two. This estimate holds at arbitrary positive ambient weights.
+For flags with several omitted nodes, the [two bounds on the spectral loss](multinode.md) give the original conjectures whenever each column contributing to the scalar shift contains a degree at least three or two degrees at least two. This estimate holds at arbitrary positive ambient weights. With a linear shift the extension to all positive weights [fails near projective contractions](linear-boundary.md), including a Hirzebruch surface at weights $(1,1/1000)$.
 
 ## The positive chart argument
 

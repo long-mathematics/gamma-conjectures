@@ -10,6 +10,8 @@ $$
 $$
 Let $Q=Q^N$ be the quadric of isotropic lines in the same space. Write $h$ for its hyperplane class, $U$ for the tautological plane on $Y$, $x,y$ for the roots of $U^\vee$ and $H=x+y$. Thus $c_1(Q)=Nh$, $c_1(Y)=rH$, and $\dim Y=D$, by the normal sequences for a quadric and for the section of $\operatorname{Sym}^2 U^\vee$ on $\operatorname{Gr}(2,N+2)$. These hyperplane classes are primitive. The cohomology ranks are $N+1$ and $2n(n-1)=rn$ by the cell decompositions, the second using the Weyl quotient by type $A_1\times B_{n-2}$.
 
+The [relative argument](relative.md) extends the construction to two-plane steps over an odd orthogonal flag, with the base dependence of the spinor matched to the section operator.
+
 ## 1. The two series
 
 Use the modified character $\operatorname{Ch}(E)=\sum_i e^{2\pi i e_i}$ for Chern roots $e_i$ and put $B_X(E)=\widehat\Gamma_X\operatorname{Ch}(E)$. At the small point of a Fano $X$ of dimension $f$, use

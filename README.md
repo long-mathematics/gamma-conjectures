@@ -18,13 +18,13 @@ The [product calculation](products/) gives a proposed [proof of Property $\mathc
 
 The [rank-seven computation](rank-seven/) gives exact mutation certificates for three-, four- and six-planes and describes their analytic inputs. The main open step is to realize the asymptotic classes by exceptional objects on arbitrary symplectic Grassmannians. [Block rotation and descent](block-rotation/) describes a sufficient categorical compatibility condition and an obstruction to proving it by braid relations alone.
 
-The [odd orthogonal two-plane argument](odd-lines/) proposes Gamma II in every rank $n\ge3$ using the odd quadric, its spinor solution and Kuznetsov’s rectangular collection.
+The [odd orthogonal two-plane argument](odd-lines/) proposes Gamma II in every rank $n\ge3$ using the odd quadric, its spinor solution and Kuznetsov’s rectangular collection. Its [two-plane bundle version](odd-lines/relative.md) gives a conditional proof for odd orthogonal flags in every rank when the selected dimensions increase by one or two, starting at zero.
 
 The [even orthogonal two-plane argument](even-lines/) recovers whole Stokes summands including the residual $D_n$ category. The individual Gamma II columns additionally use nearby integrality.
 
 The [exceptional minuscule calculation](homogeneous/) gives a proposed Gamma II proof for the Cayley plane and Freudenthal variety. It recovers individual classes at repeated Euler values from the Lie algebra and the principal Gamma class, and checks their realization by mutations.
 
-The [sector comparisons](homogeneous/sectors/) give conditional results for all nonempty flag types of $B_4,B_5,B_6,D_4,D_5,D_6,F_4$, at least 75 types of $B_7$, 105 types of $D_7$, 203 types of $D_8$, 59 types of $E_6$, 17 types from the adjoint $E_7/P_1$ and the adjoint $E_8/P_8$. This includes the [recovery of a repeated pair](homogeneous/sectors/joint.md) and the [line-valued quadric argument](homogeneous/similitudes.md). They compare both directions of each mutation word and address the central bases by enumeration, [finite transitivity](homogeneous/sectors/finite.md) or the [elliptic comparison](local-stokes/tubular.md).
+The [sector comparisons](homogeneous/sectors/) give conditional results for all nonempty flag types of $B_4,B_5,B_6,D_4,D_5,D_6,F_4$, at least 96 types of $B_7$, 105 types of $D_7$, 203 types of $D_8$, 59 types of $E_6$, 17 types from the adjoint $E_7/P_1$ and the adjoint $E_8/P_8$. This includes the [recovery of a repeated pair](homogeneous/sectors/joint.md) and the [line-valued quadric argument](homogeneous/similitudes.md). They compare both directions of each mutation word and address the central bases by enumeration, [finite transitivity](homogeneous/sectors/finite.md) or the [elliptic comparison](local-stokes/tubular.md).
 
 This collection includes submitted manuscripts, working drafts, automated proof audits and reproducible calculations. The manuscripts were developed with AI assistance. The proofs require independent mathematical review. Submission records establish deposit only.
 

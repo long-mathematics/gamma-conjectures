@@ -44,6 +44,7 @@ extended = [
     ("even-lines", "check.log", ["check.py"]),
     ("odd-lines", "check.log", ["check.py"]),
     ("odd-lines", "compare.log", ["compare.py"]),
+    ("odd-lines", "relative.log", ["relative.py"]),
     ("products", "check.log", ["check.py"]),
     ("products", "origin.log", ["origin.py"]),
     ("products", "faces.log", ["faces.py"]),

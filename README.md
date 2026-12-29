@@ -2,7 +2,7 @@
 
 Research on **Gamma Conjecture II for Fano varieties** by Christopher D. Long. The central question is when the asymptotic basis of the quantum connection comes from a full exceptional collection via the Gamma class. The general conjecture remains open in this program.
 
-The [open questions and review status](OPEN.md) separate the general existence problem, individual families and stronger mutation questions.
+The [open questions and review status](OPEN.md) separate the general existence problem, individual families and stronger mutation questions. The [research queue](QUEUE.md) also tracks the related Gamma I, Apéry and Stokes block questions.
 
 **Start with the three symplectic flag papers.** [Complete flags in all ranks](symplectic-flags/) treats complete flags and consecutive dimensions starting at one. [All flag types in ranks four and five](ranks-four-five/) gives a computer-assisted argument for all 46 nonempty dimension sets in the two ranks. The [integer certificates](anc/certificates.json) and [verifier](anc/flags45.py) accompany the second paper. [Rank six](rank-six/) covers all 63 nonempty types in that rank and gives the reduction from arbitrary flags to maximal quotients.
 

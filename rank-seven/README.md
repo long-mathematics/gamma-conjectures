@@ -144,7 +144,7 @@ python3 confirm.py "$scratch" 4
 
 The independent Weyl calculation agrees with the raw Euler matrix and twist. The assembled Gamma pairing passes the twist and half-turn checks. The endpoint tail is below $2^{-894}$ and the maximum radius on the 50 recovered seed columns is below $2^{-118}$. They have 177 nonzero integer coordinates. Some paths in this run resumed from saved intermediate balls with the same path and precision. The reproduction commands recompute them from their initial conditions.
 
-For five-planes the three calls below use disjoint seed indices. They can all use the CPU transport. The recorded computation used the [optional fixed-point implementation](fixed.md) with 185 extra bits for the last eight indices of the second call. For a literal split, put those eight indices in a separate call at the same precision and order with the fixed-point executable. Both implementations were also run on index 43 of that call. All 672 pairs of intervals overlapped.
+For five-planes the three calls below use disjoint seed indices. They can all use the CPU transport. The recorded computation used the [optional fixed-point implementation](fixed.md) with 185 extra bits for the last eight indices of the second call. For a literal split, put those eight indices in a separate call at the same precision and order with the fixed-point executable. For a second check, CPU continuation was completed for all these indices as well. On the nine shared paths 43, 8, 19, 2, 4, 44, 22, 36 and 40, all 6,048 fixed-point balls contained their CPU counterparts.
 
 ~~~bash
 python3 geometry.py 7,5

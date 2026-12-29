@@ -64,6 +64,18 @@ Every integral upper unitriangular central basis has a reflection factorization 
 
 The 550 exterior columns leave 145 coordinates after eliminating visible matches. Short mutations on both sides followed by further elimination leave ten. At this last step the Euler form on the target remainder equals $E_{\rm tub}$. Replacing its basis by the corresponding reference vectors suggests the change of basis on the center. The actual verification only uses the resulting square matrix and the word. Forward mutation from the reference and reverse replay from $T$ both match all 560 columns with 303 negative signs. There are 173,365 mutations in 1,234 runs. This gives the conditional Gamma II comparison for the quotient and, by subspace insertion, the eight dimension sets with maximum four.
 
+## Five-planes
+
+The [five-plane certificate](ig5.json) covers all 672 columns of $\operatorname{IG}(5,14)$ with the [same conditional inputs](#conditional-implication). The sector has center $0.10191$ and width $2\pi/10$ with phase $0.35862$. The list of nonzero indices is $(L^{-5}D,\ldots,L^4D)$ for the 67 ordered seed columns $D$. Insert the central columns $Z$ after the first 613 exterior columns.
+
+| Dimension | Index | Nonzero values | Sector size | Zero multiplicity | First twist | Cut |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 35 | 10 | 670 | 67 | 2 | −5 | 613 |
+
+The resulting matrix $T$ is unimodular with $T^\mathsf{T}GT$ upper unitriangular. As for three-planes, $Z$ spans the full integral complement cut out by the two triangularity conditions. The checker finds $Z^\mathsf{T}GZ=I_2$. There are only two possible ordered central bases modulo signs, interchanged by a single mutation.
+
+The initial common-column elimination leaves 108 columns. Short mutations on either list, interleaved with further common-column eliminations, complete the comparison in 86 additional stages. The resulting word has length 286,166, compressed to 1,548 runs. The [forward computation](../rank-six/replay.py) and the [inverse replay](replay.py) agree on all 672 columns with 326 negative signs. Subject to the inputs above this gives Gamma II on the quotient and, by subspace insertion, on all 16 dimension sets with largest member five.
+
 ## Six-planes
 
 The [six-plane certificate](ig6.json) compares all 448 columns of $\operatorname{IG}(6,14)$, with the same [conditional inputs](#conditional-implication). Its sector has center $0.29943$ and width $2\pi/9$ at phase $0.52131$. The list is $(L^{-4}D,\ldots,L^4D)$ with $D$ the 49 ordered seeds. Insert the seven central columns after the first 399 exterior columns.
@@ -132,6 +144,28 @@ python3 confirm.py "$scratch" 4
 
 The independent Weyl calculation agrees with the raw Euler matrix and twist. The assembled Gamma pairing passes the twist and half-turn checks. The endpoint tail is below $2^{-894}$ and the maximum radius on the 50 recovered seed columns is below $2^{-118}$. They have 177 nonzero integer coordinates. Some paths in this run resumed from saved intermediate balls with the same path and precision. The reproduction commands recompute them from their initial conditions.
 
+For five-planes the three calls below use disjoint seed indices. They can all use the CPU transport. The recorded computation used the [optional fixed-point implementation](fixed.md) with 185 extra bits for the last eight indices of the second call. For a literal split, put those eight indices in a separate call at the same precision and order with the fixed-point executable. Both implementations were also run on index 43 of that call. All 672 pairs of intervals overlapped.
+
+~~~bash
+python3 geometry.py 7,5
+python3 weights.py "$scratch" "$workers" 7,5
+python3 reference.py "$scratch" 7,5
+python3 weyl.py "$scratch" 7,5
+python3 assemble.py "$scratch" frame 7,5
+python3 infinity.py "$scratch" 7,5
+python3 rays.py "$scratch/transport" "$scratch/7-5" 7 5 1760 1040 "$workers" \
+    --only 13 16 28
+python3 rays.py "$scratch/transport" "$scratch/7-5" 7 5 1640 965 "$workers" \
+    --only 26 10 30 17 21 41 33 24 29 20 37 47 12 5 50 43 8 19 2 4 44 22 36 40
+python3 rays.py "$scratch/transport" "$scratch/7-5" 7 5 1330 770 "$workers" \
+    --only 23 9 25 7 34 48 27 56 60 57 42 15 46 54 49 31 63 1 3 18 \
+           45 11 58 51 62 39 0 53 32 61 6 64 35 14 55 52 66 59 38 65
+python3 assemble.py "$scratch" pair 7,5
+python3 confirm.py "$scratch" 5
+~~~
+
+The two Euler calculations agree. The endpoint tail was below $2^{-867}$ and every one of the 45,024 seed coordinates had radius below $2^{-136}$ upon assembly. The 67 columns contain 196 nonzero integers. The translated and half-turned Gamma frames reproduce the twist and Euler data.
+
 For six-planes use the same build and scratch directory. The two transport calls below use disjoint seed indices and must run successively if using the same output folder. The spectral setup and path files are regenerated each time. Their precision is specific to each invocation.
 
 ~~~bash
@@ -152,4 +186,4 @@ python3 confirm.py "$scratch" 6
 
 The independent Weyl calculation agrees with both raw Euler matrices, and the assembled Gamma frame passes the twist and half-turn checks. The endpoint tail is below $2^{-896}$ and the maximum radius on the assembled 49 seed columns is below $2^{-148}$. The 49 seeds have 154 nonzero integer coordinates in total. One can run a slower dense transport check with the alternative path by adding the command `python3 dense.py --k 6 "$scratch" 11 48`.
 
-See the [analytic details](transport.md) for the coordinate change, rounding and truncation bounds. The scripts contain parameter choices for further cases in progress. A parameter choice alone carries no conclusion.
+See the [analytic details](transport.md) for the coordinate change, rounding and truncation bounds.

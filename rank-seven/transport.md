@@ -50,6 +50,8 @@ $$
 $$
 For a rotated row with a central input one may replace this coefficient by $2|C_{il}|$. The native code checks finite small exponents for the upward-rounded magnitude operations. Thus both the uncertain operators and the uncertain inputs are included. Precision may vary with the Taylor term. Nothing is discarded on that account.
 
+An [optional fixed-point implementation](fixed.md) gives a second enclosure method for these recurrences with componentwise error estimates in complex modulus. The five-plane experiment uses it for eight of the 67 seed columns.
+
 ## Pairing
 
 Let $g=(2\pi)^{-f/2}\widehat\Gamma\,\operatorname{Ch}$ in the ordered reference. For the integrated calibration $p$ of the rank-six manuscript the answer is

@@ -10,7 +10,7 @@ This is a map of the claims in this repository. Several rows overlap. An open it
 
 | Question | What is missing |
 | --- | --- |
-| Symplectic Grassmannians $\operatorname{IG}(k,2n)$ in arbitrary rank | The main intermediate cases start at $n=7$, $3\le k<n$. Match the ordered analytic classes to objects of a full exceptional collection. For the Lagrangian boundary $k=n$ see the separate [sector criterion](sector-blocks/). |
+| Symplectic Grassmannians $\operatorname{IG}(k,2n)$ in arbitrary rank | The intermediate cases without a proposed comparison here start at $n=8$, $3\le k<n$. Match the ordered analytic classes to objects of a full exceptional collection. For the Lagrangian boundary $k=n$ see the separate [sector criterion](sector-blocks/). |
 | Symplectic partial flags in arbitrary rank | [Theorem 2 of the rank-six paper](rank-six/) reduces a nonempty dimension set to its largest dimension. It does not realize the classes on that maximal quotient. |
 | General rational homogeneous spaces $G/P$ | The [numerical result](flag-fibrations/) still requires a categorical lift. In particular, the complete-flag constructions leave other orthogonal and exceptional partial flags to address. |
 | General Fano manifolds under the hypotheses above | The [reconstruction criterion](archive/gamma-ii-reconstruction.md) requires analytic data and a candidate collection. A full general argument or a counterexample is missing. |
@@ -28,7 +28,7 @@ The [cyclic divisor calculation](sector-blocks/check.log) gives the following co
 | 6 | 448 | 9 | 49 | 7 | 32 |
 | 7 | 128 | 8 | 16 | 0 | 64 |
 
-For $k=3$ the [new comparison](rank-seven/) isolates 23 seed columns, obtains an identity central pairing and verifies a word of 50,422 elementary mutations. For $k=4$ the [560-column comparison](rank-seven/#four-planes) uses 50 seeds, an integral congruence to the full two-center elliptic $E_8$ form and 173,365 mutations. For $k=6$ the [448-column comparison](rank-seven/#six-planes) uses 49 seeds, all 26,250 possible ordered central bases up to signs, and 130,161 mutations. The analytic and categorical inputs remain under review.
+For $k=3$ the [new comparison](rank-seven/) isolates 23 seed columns, obtains an identity central pairing and verifies a word of 50,422 elementary mutations. For $k=4$ the [560-column comparison](rank-seven/#four-planes) uses 50 seeds, an integral congruence to the full two-center elliptic $E_8$ form and 173,365 mutations. For $k=5$ the [672-column comparison](rank-seven/#five-planes) uses 67 seeds, an identity central pairing and 286,166 mutations. For $k=6$ the [448-column comparison](rank-seven/#six-planes) uses 49 seeds, all 26,250 possible ordered central bases up to signs, and 130,161 mutations. The analytic and categorical inputs remain under review.
 
 The $k=1$ quotient is projective space. For $k=4$ the full computed central symmetrization has a two-dimensional radical. Review the [reducedness and generation argument](local-stokes/elliptic.md) used to compare its infinitely many bases. For $k=6$ the origin factor has length four inside a zero space of dimension seven. In this case the entire seven-dimensional complement has positive definite symmetrization of determinant 40. The definite enumeration does not apply unchanged to the four-plane case. An Euler eigenvalue calculation alone gives no Gamma column.
 

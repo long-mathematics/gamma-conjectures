@@ -266,6 +266,7 @@ struct Model {
     }
 };
 
+#ifndef TRANSPORT_MODEL_ONLY
 int main(int argc,char **argv){
     assert(argc==4);
     ifstream file(argv[1]);
@@ -307,3 +308,4 @@ int main(int argc,char **argv){
         cout<<"elapsed "<<omp_get_wtime()-start<<endl;
     }
 }
+#endif

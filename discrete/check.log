@@ -1,0 +1,14 @@
+n=1, degrees 0..100, exact shifts and sums agree
+n=2, degrees 0..100, exact shifts and sums agree
+n=3, degrees 0..100, exact shifts and sums agree
+  log step at 100 = 1.65585346, at 20000 = 1.71270520, limit = 1.71270521
+n=4, degrees 0..100, exact shifts and sums agree
+  log step at 100 = 4.25417445, at 20000 = 3.87771934, limit = 3.87771935
+n=5, degrees 0..100, exact shifts and sums agree
+  log step at 100 = 4.97727204, at 20000 = 6.30838606, limit = 6.30838607
+n=6, degrees 0..100, exact shifts and sums agree
+  log step at 100 = 10.66362102, at 20000 = 8.94998030, limit = 8.94998032
+n=7, degrees 0..100, exact shifts and sums agree
+  log step at 100 = 8.11040956, at 20000 = 11.76624067, limit = 11.76624070
+n=8, degrees 0..100, exact shifts and sums agree
+  log step at 100 = 23.51816047, at 20000 = 14.73150602, limit = 14.73150605

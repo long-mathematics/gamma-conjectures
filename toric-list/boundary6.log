@@ -1,0 +1,346 @@
+8 O- rank 20 face 7 half 2 0 0 0 0 0 0 0 0 cells 18 interior 7 depth 8
+9 O- rank 25 face 1 half 0 0 2 0 0 0 0 0 0 0 cells 20 interior 7 depth 8
+10 O- rank 28 face 1 half 0 0 0 2 0 0 0 0 0 0 cells 22 interior 6 depth 5
+11 O- rank 28 face 8 half 0 0 0 2 0 0 2 0 0 0 cells 23 interior 6 depth 5
+12 O- rank 20 face 8 half 2 0 0 0 0 0 0 0 0 cells 21 interior 6 depth 5
+14 O- rank 28 face 7 half 0 2 0 0 0 0 0 0 0 0 cells 19 interior 7 depth 8
+17 O- rank 20 face 4 half 2 0 0 0 0 0 0 0 0 cells 18 interior 7 depth 8
+20 O- rank 35 face 5 8 half 0 2 0 0 0 0 0 0 0 0 cells 3 interior 1 depth 0
+21 O- rank 35 face 4 7 half 0 2 0 0 0 0 0 0 0 0 cells 6 interior 1 depth 0
+22 O- rank 27 face 3 4 half 2 0 0 0 0 0 0 0 0 cells 2 interior 1 depth 0
+23 R- rank 25 face 3 5 half 2 0 0 0 0 0 0 0 0 0 cells 2 interior 1 depth 0
+24 R- rank 30 face 0 4 half 0 2 0 0 0 0 0 0 0 0 0 cells 3 interior 1 depth 0
+25 R- rank 25 face 2 4 half 2 0 0 0 0 0 0 0 0 0 cells 2 interior 1 depth 0
+26 R- rank 28 face 2 7 half 0 2 0 0 0 0 0 0 0 0 cells 2 interior 1 depth 0
+27 R- rank 25 face 3 5 half 0 0 0 0 2 0 0 0 0 0 cells 2 interior 1 depth 0
+28 R- rank 20 face 3 4 half 2 0 0 0 0 0 0 0 0 cells 1 interior 1 depth 0
+29 O- rank 28 face 1 9 half 0 0 0 2 0 0 0 0 0 0 cells 2 interior 1 depth 0
+30 O- rank 20 face 2 7 half 2 0 0 0 0 0 0 0 0 cells 1 interior 1 depth 0
+31 O- rank 25 face 1 3 half 0 0 2 0 0 0 0 0 0 0 cells 2 interior 1 depth 0
+32 O- rank 39 face 4 8 half 0 2 0 0 0 0 0 0 0 0 0 cells 4 interior 1 depth 0
+33 O- rank 34 face 4 7 half 2 0 0 0 0 0 0 0 0 0 cells 2 interior 1 depth 0
+34 O- rank 28 face 7 9 half 0 2 0 0 0 0 0 0 0 0 cells 2 interior 1 depth 0
+35 O- rank 23 face 6 7 half 2 0 0 0 0 0 0 0 0 cells 2 interior 1 depth 0
+36 O- rank 31 face 8 9 half 2 0 0 0 0 0 0 0 0 0 cells 4 interior 1 depth 0
+37 O- rank 34 face 2 6 half 2 0 0 0 0 0 0 0 0 0 cells 6 interior 1 depth 0
+38 O- rank 28 face 2 7 half 0 2 0 0 0 0 0 0 0 0 cells 2 interior 1 depth 0
+39 O- rank 28 face 2 7 half 0 2 0 0 0 0 0 0 0 0 cells 4 interior 1 depth 0
+40 O- rank 23 face 4 6 half 2 0 0 0 0 0 0 0 0 cells 2 interior 1 depth 0
+41 O- rank 23 face 4 5 half 2 0 0 0 0 0 0 0 0 cells 2 interior 1 depth 0
+42 O- rank 20 face 3 4 half 2 0 0 0 0 0 0 0 0 cells 1 interior 1 depth 0
+43 O- rank 25 face 3 5 half 0 0 0 0 2 0 0 0 0 0 cells 3 interior 1 depth 0
+44 O- rank 20 face 1 7 half 2 0 0 0 0 0 0 0 0 cells 2 interior 1 depth 0
+45 O- rank 20 face 3 4 half 2 0 0 0 0 0 0 0 0 cells 2 interior 1 depth 0
+46 O- rank 15 face 0 7 half 0 0 0 2 0 0 0 0 cells 1 interior 1 depth 0
+47 O- rank 35 face 4 7 half 0 2 0 0 0 0 0 0 0 0 cells 4 interior 1 depth 0
+48 O- rank 39 face 0 6 half 0 2 0 0 0 0 0 0 0 0 cells 6 interior 1 depth 0
+49 O- rank 35 face 0 4 half 0 2 0 0 0 0 0 0 0 0 cells 3 interior 1 depth 0
+50 O- rank 43 face 4 5 half 0 0 0 2 0 0 0 0 0 0 0 cells 9 interior 1 depth 0
+51 O- rank 35 face 4 5 half 2 0 0 0 0 0 0 0 0 0 cells 6 interior 1 depth 0
+52 O- rank 27 face 3 4 half 2 0 0 0 0 0 0 0 0 cells 2 interior 1 depth 0
+53 O- rank 25 face 3 5 half 2 0 0 0 0 0 0 0 0 0 cells 2 interior 1 depth 0
+54 O- rank 30 face 0 5 half 0 2 0 0 0 0 0 0 0 0 0 cells 3 interior 1 depth 0
+55 O- rank 28 face 2 7 half 0 2 0 0 0 0 0 0 0 0 cells 2 interior 1 depth 0
+56 O- rank 25 face 2 4 half 0 0 0 2 0 0 0 0 0 0 cells 2 interior 1 depth 0
+57 O- rank 20 face 3 4 half 2 0 0 0 0 0 0 0 0 cells 1 interior 1 depth 0
+58 O- rank 39 face 3 5 half 2 0 0 0 0 0 0 0 0 0 0 cells 4 interior 1 depth 0
+59 O- rank 34 face 4 7 half 2 0 0 0 0 0 0 0 0 0 cells 2 interior 1 depth 0
+60 O- rank 31 face 0 4 half 0 0 0 2 0 0 0 0 0 0 cells 4 interior 1 depth 0
+61 O- rank 34 face 2 5 half 2 0 0 0 0 0 0 0 0 0 cells 6 interior 1 depth 0
+62 O- rank 28 face 7 9 half 0 2 0 0 0 0 0 0 0 0 cells 2 interior 1 depth 0
+63 O- rank 28 face 3 7 half 0 2 0 0 0 0 0 0 0 0 cells 4 interior 1 depth 0
+64 O- rank 23 face 4 6 half 2 0 0 0 0 0 0 0 0 cells 2 interior 1 depth 0
+65 O- rank 23 face 5 8 half 2 0 0 0 0 0 0 0 0 cells 2 interior 1 depth 0
+66 O- rank 20 face 3 4 half 2 0 0 0 0 0 0 0 0 cells 1 interior 1 depth 0
+67 O- rank 25 face 2 4 half 0 0 0 2 0 0 0 0 0 0 cells 3 interior 1 depth 0
+68 O- rank 20 face 1 7 half 2 0 0 0 0 0 0 0 0 cells 2 interior 1 depth 0
+69 O- rank 15 face 0 7 half 0 0 0 2 0 0 0 0 cells 1 interior 1 depth 0
+245 O- rank 32 face 0 half 0 1 1 0 0 0 0 0 0 0 cells 23 interior 6 depth 4
+246 O- rank 32 face 1 half 1 0 0 1 0 0 0 0 0 0 cells 23 interior 6 depth 4
+247 O- rank 33 face 7 half 1 0 0 0 1 0 0 0 0 0 cells 23 interior 6 depth 4
+248 O- rank 24 face 7 half 1 0 1 0 0 0 0 0 0 cells 22 interior 6 depth 4
+253 O- rank 32 face 0 half 0 1 0 0 0 0 0 0 0 0 cells 32 interior 7 depth 4
+254 O- rank 32 face 0 half 0 1 0 0 0 0 0 0 0 0 cells 34 interior 7 depth 4
+255 O- rank 32 face 0 half 0 1 0 2 0 0 0 0 0 0 cells 31 interior 7 depth 4
+256 O- rank 24 face 7 half 1 2 0 0 0 0 0 0 0 cells 30 interior 7 depth 4
+272 O- rank 36 face 7 half 0 1 0 0 0 0 0 0 0 1 cells 515 interior 78 depth 12
+279 O- rank 36 face 0 half 0 1 0 0 0 1 0 0 0 0 cells 515 interior 78 depth 12
+506 O- rank 44 face 0 half 0 0 0 0 1 0 0 0 0 0 0 cells 4855 interior 611 depth 20
+507 O- rank 44 face 3 half 1 1 0 0 0 0 0 0 0 0 0 cells 5681 interior 768 depth 20
+511 O- rank 44 face 0 half 0 0 1 0 0 0 0 0 0 0 0 cells 3333 interior 473 depth 17
+512 R- rank 44 face 0 half 0 1 0 0 0 0 0 0 0 0 0 cells 4295 interior 695 depth 18
+514 R- rank 36 face 5 half 0 1 0 0 0 0 1 0 0 0 cells 557 interior 102 depth 12
+551 O- rank 44 face 3 half 0 1 0 0 0 0 0 0 0 0 0 cells 4193 interior 667 depth 17
+554 O- rank 36 face 2 half 1 0 0 0 0 0 0 0 0 1 cells 557 interior 102 depth 12
+568 O- rank 44 face 10 half 0 1 0 0 0 0 0 0 0 0 0 cells 4975 interior 640 depth 20
+579 O- rank 44 face 4 half 1 1 0 0 0 0 0 0 0 0 0 cells 5515 interior 757 depth 19
+601 O- rank 49 face 9 half 0 0 1 0 0 0 0 0 0 0 0 cells 599 interior 80 depth 11
+616 O- rank 36 face 1 half 1 0 0 0 0 0 0 0 0 0 cells 563 interior 80 depth 11
+960 O- rank 36 face 8 half 0 1 1 0 0 0 0 0 0 0 cells 88 interior 19 depth 11
+961 O- rank 45 face 5 half 0 0 1 0 0 0 0 1 0 0 0 cells 90 interior 19 depth 11
+962 O- rank 48 face 2 half 0 1 0 0 1 0 0 1 0 0 0 cells 152 interior 34 depth 10
+963 O- rank 48 face 7 half 0 0 1 1 0 0 1 0 0 0 0 cells 153 interior 34 depth 10
+964 O- rank 48 face 5 half 1 0 1 0 0 0 0 0 0 0 1 cells 153 interior 34 depth 10
+965 O- rank 36 face 8 half 1 1 0 0 0 0 0 1 0 0 cells 151 interior 34 depth 10
+967 O- rank 48 face 7 half 0 0 0 1 1 0 0 0 0 0 0 cells 89 interior 19 depth 11
+970 O- rank 36 face 0 half 0 0 1 0 0 0 1 0 0 0 cells 88 interior 19 depth 11
+973 O- rank 51 face 0 7 half 0 1 1 0 0 0 0 0 0 0 0 cells 72 interior 3 depth 5
+974 O- rank 39 face 0 7 half 0 0 0 1 1 0 0 0 0 0 cells 18 interior 3 depth 3
+980 O- rank 48 face 6 half 0 2 0 1 0 1 0 0 0 0 0 cells 431 interior 87 depth 13
+981 O- rank 48 face 5 half 1 1 0 0 0 0 0 0 0 0 0 cells 492 interior 101 depth 13
+984 O- rank 48 face 3 half 0 1 0 0 0 0 0 0 0 0 0 cells 9812 interior 1225 depth 21
+988 O- rank 36 face 1 half 1 0 0 1 2 0 0 0 0 0 cells 421 interior 81 depth 13
+995 O- rank 48 face 3 half 1 0 0 0 1 2 0 0 0 0 0 cells 160 interior 21 depth 9
+996 O- rank 48 face 3 half 1 2 1 0 0 0 0 0 0 0 0 cells 169 interior 21 depth 9
+997 O- rank 36 face 7 half 1 0 0 1 2 0 0 0 0 0 cells 143 interior 21 depth 9
+1004 O- rank 48 face 2 half 2 0 0 0 1 0 0 0 0 0 0 cells 200 interior 37 depth 9
+1005 O- rank 48 face 5 half 2 2 0 0 1 0 0 0 0 0 0 cells 341 interior 49 depth 11
+1008 O- rank 48 face 4 half 0 2 0 0 0 1 0 0 0 0 0 cells 183 interior 34 depth 9
+1011 O- rank 36 face 8 half 0 0 1 0 0 0 0 0 0 0 cells 162 interior 31 depth 9
+1012 O- rank 45 face 3 half 1 0 0 0 0 0 0 0 0 0 0 cells 194 interior 33 depth 9
+1013 O- rank 48 face 0 half 0 1 0 0 0 0 0 0 0 0 0 cells 206 interior 37 depth 9
+1014 O- rank 48 face 3 half 2 0 0 0 0 0 0 0 0 0 1 cells 194 interior 37 depth 9
+1015 O- rank 36 face 1 half 1 0 0 0 0 0 0 0 1 0 cells 192 interior 37 depth 9
+1016 O- rank 48 face 3 half 1 0 0 0 0 0 0 0 0 0 0 cells 360 interior 49 depth 11
+1018 O- rank 48 face 4 half 1 0 0 0 0 0 0 0 0 0 0 cells 179 interior 33 depth 9
+1021 O- rank 36 face 8 half 2 0 0 0 0 0 1 0 0 0 cells 327 interior 49 depth 11
+1023 O- rank 36 face 9 half 1 0 0 0 0 0 0 0 0 0 cells 172 interior 33 depth 9
+1027 R- rank 51 face 0 3 half 0 0 0 0 1 0 0 1 0 0 0 cells 11 interior 3 depth 3
+1028 O- rank 55 face 1 4 half 1 0 1 0 0 0 0 0 0 0 0 cells 16 interior 3 depth 3
+1032 O- rank 63 face 1 8 half 1 0 1 0 0 0 0 0 0 0 0 0 cells 18 interior 3 depth 3
+1033 O- rank 51 face 1 6 half 1 0 1 0 0 0 0 0 0 0 0 cells 14 interior 3 depth 3
+1034 O- rank 55 face 4 6 half 1 0 1 0 0 0 0 0 0 0 0 cells 12 interior 3 depth 3
+1035 O- rank 51 face 2 6 half 1 0 0 1 0 0 0 0 0 0 0 cells 10 interior 3 depth 3
+1038 O- rank 69 face 4 9 half 0 1 0 1 0 0 0 0 0 0 0 0 cells 13 interior 3 depth 3
+1041 O- rank 51 face 1 5 half 0 0 1 1 0 0 0 0 0 0 0 cells 17 interior 3 depth 3
+1042 O- rank 39 face 2 7 half 1 0 0 1 0 0 0 0 0 0 cells 10 interior 3 depth 3
+1043 O- rank 51 face 0 7 half 0 0 1 0 0 1 0 0 0 0 0 cells 17 interior 3 depth 3
+1044 O- rank 39 face 2 8 half 1 0 0 1 0 0 0 0 0 0 cells 14 interior 3 depth 3
+1045 O- rank 51 face 3 8 half 1 0 1 0 0 0 0 0 0 0 0 cells 12 interior 3 depth 3
+1046 O- rank 39 face 1 7 half 1 0 0 1 0 0 0 0 0 0 cells 11 interior 3 depth 3
+1055 O- rank 36 face 0 6 half 0 1 1 0 0 0 0 0 0 0 cells 10 interior 3 depth 3
+1056 O- rank 45 face 5 6 half 1 0 0 1 0 0 0 0 0 0 0 cells 11 interior 3 depth 3
+1057 R- rank 51 face 3 7 half 0 1 1 0 0 0 0 0 0 0 0 cells 10 interior 3 depth 3
+1061 O- rank 54 face 4 6 half 1 0 1 0 0 0 0 0 0 0 0 cells 15 interior 3 depth 3
+1063 O- rank 54 face 3 6 half 0 1 1 0 0 0 0 0 0 0 0 cells 11 interior 3 depth 3
+1065 O- rank 55 face 6 7 half 1 0 0 1 0 0 0 0 0 0 0 cells 11 interior 3 depth 3
+1066 O- rank 51 face 0 6 half 0 0 1 1 0 0 0 0 0 0 0 cells 14 interior 3 depth 3
+1068 O- rank 39 face 0 8 half 0 1 0 1 0 0 0 0 0 0 cells 14 interior 3 depth 3
+1070 O- rank 51 face 0 7 half 0 1 0 0 0 0 1 0 0 0 0 cells 11 interior 3 depth 3
+1072 O- rank 51 face 0 6 half 0 1 1 0 0 0 0 0 0 0 0 cells 15 interior 3 depth 3
+1073 O- rank 54 face 0 2 half 0 0 0 1 1 0 0 0 0 0 0 cells 18 interior 3 depth 3
+1074 O- rank 48 face 5 6 half 1 1 0 0 0 0 0 0 0 0 0 cells 11 interior 3 depth 3
+1075 O- rank 48 face 4 7 half 1 0 0 0 0 0 1 0 0 0 0 cells 13 interior 3 depth 3
+1076 O- rank 39 face 0 8 half 0 1 0 1 0 0 0 0 0 0 cells 11 interior 3 depth 3
+1080 O- rank 55 face 7 10 half 1 0 0 0 0 0 0 0 0 1 0 cells 18 interior 3 depth 3
+1081 O- rank 48 face 5 9 half 1 0 0 1 0 0 0 0 0 0 0 cells 11 interior 3 depth 3
+1082 O- rank 48 face 4 9 half 1 0 1 0 0 0 0 0 0 0 0 cells 11 interior 3 depth 3
+1083 O- rank 48 face 2 8 half 1 1 0 0 0 0 0 0 0 0 0 cells 13 interior 3 depth 3
+1084 O- rank 39 face 6 7 half 1 1 0 0 0 0 0 0 0 0 cells 11 interior 3 depth 3
+1085 O- rank 39 face 0 9 half 0 0 1 0 0 1 0 0 0 0 cells 14 interior 3 depth 3
+1086 O- rank 36 face 0 3 half 0 0 1 0 0 0 1 0 0 0 cells 10 interior 3 depth 3
+1087 O- rank 45 face 3 7 half 0 1 1 0 0 0 0 0 0 0 0 cells 14 interior 3 depth 3
+1088 O- rank 36 face 6 7 half 0 1 1 0 0 0 0 0 0 0 cells 13 interior 3 depth 3
+1089 O- rank 36 face 0 3 half 0 0 1 0 0 0 1 0 0 0 cells 11 interior 3 depth 3
+1090 O- rank 27 face 0 8 half 0 1 1 0 0 0 0 0 0 cells 10 interior 3 depth 3
+1112 O- rank 51 face 2 3 half 0 1 0 0 0 1 0 0 0 0 0 cells 30 interior 3 depth 4
+1113 O- rank 63 face 0 5 half 0 0 0 0 1 0 1 0 0 0 0 0 cells 34 interior 3 depth 4
+1117 O- rank 51 face 2 9 half 1 1 0 0 0 0 0 0 0 0 0 cells 34 interior 3 depth 3
+1191 O- rank 48 face 9 half 1 0 0 0 0 1 0 0 1 0 0 cells 12615 interior 1601 depth 19
+1192 O- rank 36 face 9 half 0 1 1 0 0 0 0 0 0 0 cells 649 interior 127 depth 12
+1193 O- rank 45 face 2 half 0 1 0 0 0 0 0 0 0 0 0 cells 640 interior 120 depth 12
+1194 O- rank 64 face 1 half 1 0 0 0 0 1 0 0 0 0 0 0 cells 12506 interior 1586 depth 19
+1196 O- rank 64 face 11 half 1 0 0 1 0 0 0 0 0 0 0 0 cells 12218 interior 1593 depth 19
+1198 O- rank 48 face 10 half 0 0 0 1 0 0 0 0 0 0 0 cells 12707 interior 1622 depth 19
+1200 R- rank 48 face 6 half 1 0 0 0 0 0 0 0 0 0 0 cells 314 interior 36 depth 10
+1201 O- rank 48 face 1 half 2 0 0 1 0 0 0 1 0 0 0 cells 321 interior 36 depth 10
+1202 O- rank 36 face 9 half 2 0 1 1 0 0 0 0 0 0 cells 304 interior 36 depth 10
+1203 O- rank 48 face 5 half 0 1 0 0 0 0 0 0 0 1 0 cells 590 interior 104 depth 12
+1207 O- rank 48 face 5 half 1 0 0 1 0 0 0 0 0 0 0 cells 645 interior 120 depth 12
+1210 O- rank 48 face 7 half 0 0 1 1 0 0 0 0 0 0 1 cells 587 interior 104 depth 12
+1211 O- rank 48 face 1 half 1 0 1 0 0 0 0 0 0 0 0 cells 571 interior 104 depth 12
+1212 O- rank 36 face 3 half 1 0 0 0 0 1 0 0 0 0 cells 570 interior 104 depth 12
+1218 O- rank 36 face 3 half 0 0 1 0 0 0 0 0 0 0 cells 631 interior 120 depth 12
+1220 O- rank 36 face 9 half 0 0 1 0 0 0 0 0 0 0 cells 631 interior 120 depth 12
+1281 O- rank 36 face 8 half 0 1 1 0 0 0 0 0 0 0 cells 162 interior 32 depth 9
+1282 O- rank 45 face 6 half 0 1 0 0 0 0 0 1 0 0 0 cells 176 interior 32 depth 9
+1283 O- rank 48 face 5 half 0 1 0 1 0 0 1 0 0 0 0 cells 381 interior 66 depth 11
+1284 O- rank 48 face 4 half 0 0 0 1 0 0 0 1 0 0 0 cells 354 interior 65 depth 11
+1285 O- rank 36 face 7 half 1 1 0 0 0 1 0 0 0 0 cells 367 interior 66 depth 11
+1287 O- rank 48 face 9 half 1 1 0 0 0 0 0 0 0 0 0 cells 199 interior 39 depth 9
+1288 O- rank 48 face 8 half 1 1 0 0 0 0 0 0 0 0 0 cells 203 interior 39 depth 9
+1289 O- rank 48 face 1 half 1 0 0 0 1 0 0 0 0 0 0 cells 196 interior 39 depth 9
+1290 O- rank 36 face 9 half 1 1 0 0 0 0 0 0 0 0 cells 195 interior 39 depth 9
+1291 O- rank 48 face 3 half 1 1 0 0 0 0 0 0 0 0 0 cells 138 interior 30 depth 8
+1294 O- rank 48 face 9 half 1 1 0 0 0 0 0 0 0 0 0 cells 166 interior 32 depth 9
+1297 O- rank 36 face 6 half 0 1 0 0 0 0 0 1 0 0 cells 136 interior 30 depth 8
+1298 O- rank 48 face 6 half 0 1 1 0 0 0 0 0 0 0 0 cells 162 interior 32 depth 9
+1302 O- rank 36 face 6 half 0 1 0 0 0 0 0 0 0 0 cells 162 interior 32 depth 9
+1375 O- rank 39 face 6 9 half 0 0 2 0 0 0 0 0 0 0 cells 4 interior 1 depth 0
+1378 R- rank 39 face 0 6 half 0 0 1 1 0 0 0 0 0 0 cells 8 interior 2 depth 2
+1395 O- rank 39 face 5 9 half 0 2 0 0 0 0 0 0 0 0 cells 4 interior 1 depth 0
+1723 R- rank 33 face 3 half 1 0 0 0 0 0 0 0 0 0 cells 26 interior 5 depth 5
+1741 R- rank 60 face 8 half 1 0 0 0 0 0 0 0 0 0 0 0 cells 95886 interior 12428 depth 31
+1743 R- rank 60 face 8 half 0 1 0 0 0 0 0 0 0 0 0 0 cells 96982 interior 14404 depth 29
+1744 R- rank 48 face 7 half 0 1 0 0 0 0 0 0 0 0 0 cells 3268 interior 494 depth 20
+1748 O- rank 60 face 0 half 0 0 0 1 0 0 0 0 0 0 0 0 cells 89620 interior 13068 depth 28
+1749 O- rank 60 face 2 half 0 0 0 0 1 0 0 0 0 0 0 0 cells 92346 interior 12238 depth 29
+1751 O- rank 60 face 3 half 0 0 0 0 0 1 0 0 0 0 0 0 cells 96444 interior 14275 depth 29
+1760 O- rank 60 face 1 half 0 0 0 1 0 0 0 0 0 0 0 0 cells 95418 interior 13968 depth 28
+1761 O- rank 63 face 1 5 half 0 0 1 0 0 0 1 0 0 0 0 0 cells 50 interior 3 depth 3
+1769 O- rank 48 face 1 half 1 0 0 0 0 0 0 0 0 0 0 cells 3268 interior 494 depth 20
+1770 O- rank 64 face 8 half 1 0 0 1 0 0 0 1 0 0 0 1 cells 3977 interior 719 depth 18
+1771 O- rank 64 face 8 half 1 0 1 0 1 1 0 0 0 0 0 0 cells 3960 interior 719 depth 18
+1772 O- rank 48 face 9 half 0 1 0 0 0 0 0 0 0 0 0 cells 3909 interior 757 depth 19
+1782 R- rank 48 face 8 half 0 1 0 0 0 0 0 0 0 0 0 cells 6440 interior 1016 depth 20
+1783 O- rank 60 face 9 half 1 0 0 0 0 0 0 0 0 0 0 0 cells 83948 interior 12279 depth 27
+1784 O- rank 60 face 1 half 1 0 0 0 0 0 0 0 0 0 0 0 cells 91752 interior 12643 depth 26
+1785 O- rank 48 face 8 half 0 0 0 1 0 0 0 0 0 0 0 cells 6478 interior 998 depth 20
+1794 O- rank 60 face 8 half 1 0 0 0 0 0 0 0 0 0 0 0 cells 86332 interior 12424 depth 26
+1795 O- rank 60 face 9 half 0 1 0 0 0 0 0 0 0 0 0 0 cells 88104 interior 12409 depth 25
+1798 O- rank 60 face 9 half 0 1 0 0 0 0 0 0 0 0 0 0 cells 88104 interior 12409 depth 25
+1801 O- rank 48 face 7 half 0 0 0 1 0 0 0 0 0 0 0 cells 7462 interior 964 depth 18
+1802 O- rank 48 face 9 half 0 0 0 1 0 0 0 0 0 0 0 cells 7554 interior 1053 depth 19
+1803 O- rank 48 face 8 half 0 0 0 1 0 0 0 0 0 0 0 cells 5002 interior 798 depth 20
+1804 O- rank 60 face 5 half 0 0 1 0 0 0 0 0 0 0 0 0 cells 4668 interior 768 depth 19
+1810 O- rank 48 face 6 half 0 0 0 1 0 1 0 1 0 0 0 cells 449 interior 76 depth 11
+1812 O- rank 48 face 7 half 1 0 0 0 0 0 0 0 0 0 0 cells 2328 interior 440 depth 17
+1819 O- rank 36 face 1 half 0 0 1 0 0 0 0 0 0 0 cells 260 interior 47 depth 12
+1821 O- rank 48 face 4 half 0 0 0 0 0 1 0 0 0 0 0 cells 6380 interior 940 depth 20
+1822 O- rank 60 face 5 half 0 1 0 0 0 0 0 0 0 0 0 0 cells 85402 interior 12423 depth 27
+1823 O- rank 64 face 11 half 1 1 0 1 0 0 0 0 0 0 0 0 cells 7983 interior 1244 depth 19
+1824 O- rank 64 face 3 half 1 0 0 0 1 0 0 0 1 1 0 0 cells 8012 interior 1270 depth 19
+1825 O- rank 48 face 8 half 0 1 1 0 0 0 1 1 0 0 0 cells 7905 interior 1244 depth 19
+1844 O- rank 60 face 0 half 0 0 1 0 0 0 0 0 0 0 0 0 cells 95718 interior 12915 depth 25
+1851 O- rank 48 face 8 half 0 0 0 0 1 0 1 1 0 0 0 cells 3680 interior 598 depth 16
+1852 O- rank 60 face 2 half 0 1 0 0 1 1 0 0 0 0 0 0 cells 4088 interior 643 depth 17
+1856 O- rank 48 face 8 half 0 1 0 1 0 0 0 0 0 0 0 cells 462 interior 76 depth 11
+1858 O- rank 48 face 2 half 1 0 0 0 0 0 0 0 0 0 0 cells 2464 interior 473 depth 18
+1861 O- rank 48 face 2 half 1 0 0 0 0 0 0 0 0 0 0 cells 2394 interior 351 depth 15
+1894 O- rank 48 face 10 half 1 0 1 0 1 0 0 0 0 0 0 cells 12517 interior 1617 depth 19
+1911 O- rank 48 face 4 half 0 0 0 0 0 1 0 0 1 0 0 cells 5140 interior 838 depth 20
+1913 O- rank 51 face 2 9 half 1 0 0 0 0 1 0 0 0 0 0 cells 23 interior 3 depth 3
+1914 O- rank 48 face 8 half 0 0 1 0 0 0 0 0 0 0 0 cells 7320 interior 1023 depth 19
+1919 O- rank 48 face 3 half 1 0 0 0 0 0 0 0 0 0 0 cells 2392 interior 451 depth 18
+1921 O- rank 36 face 3 half 0 1 0 0 0 0 0 0 0 0 cells 260 interior 47 depth 12
+1922 O- rank 64 face 4 half 1 0 1 0 0 0 1 1 0 0 0 0 cells 3593 interior 624 depth 17
+1923 O- rank 64 face 3 half 1 0 0 0 0 0 1 1 0 1 0 0 cells 3598 interior 641 depth 17
+1924 O- rank 48 face 10 half 1 1 0 0 0 0 0 1 0 0 0 cells 2631 interior 457 depth 18
+1925 O- rank 64 face 8 half 1 0 1 0 0 0 0 1 0 0 0 0 cells 4808 interior 799 depth 17
+1928 O- rank 64 face 8 half 0 1 1 0 0 0 0 0 0 0 0 0 cells 4642 interior 744 depth 19
+1931 O- rank 64 face 10 half 1 0 0 0 0 0 0 0 1 0 0 0 cells 6508 interior 1179 depth 18
+1932 O- rank 64 face 8 half 0 0 1 0 0 0 0 0 0 1 0 0 cells 6080 interior 1062 depth 17
+1933 O- rank 48 face 6 half 1 0 0 0 0 0 0 1 0 0 0 cells 5364 interior 939 depth 17
+1935 O- rank 64 face 1 half 1 0 0 0 0 0 1 0 0 0 0 0 cells 4492 interior 732 depth 19
+1938 O- rank 48 face 2 half 1 0 0 0 1 0 0 0 0 0 0 cells 4596 interior 740 depth 19
+1939 O- rank 60 face 2 half 0 0 0 1 0 1 0 0 0 0 0 0 cells 5180 interior 838 depth 20
+1940 O- rank 48 face 9 half 1 0 0 1 0 0 0 0 0 0 0 cells 4566 interior 726 depth 19
+1944 O- rank 64 face 0 half 0 0 1 0 1 0 0 0 0 0 1 0 cells 3350 interior 538 depth 17
+1946 O- rank 64 face 7 half 1 0 1 0 0 0 0 0 1 0 0 0 cells 3794 interior 596 depth 16
+1949 O- rank 64 face 11 half 1 1 0 0 0 0 0 0 0 0 1 0 cells 3204 interior 511 depth 17
+1951 O- rank 64 face 2 half 1 0 0 1 0 0 0 1 0 0 0 0 cells 3992 interior 646 depth 16
+1954 O- rank 48 face 6 half 1 0 0 0 0 0 0 0 0 0 0 cells 3174 interior 514 depth 17
+1956 O- rank 48 face 2 half 0 1 0 0 0 0 0 0 0 0 0 cells 3934 interior 638 depth 16
+1974 O- rank 48 face 6 half 0 1 0 0 0 1 0 0 0 1 0 cells 459 interior 76 depth 11
+1979 O- rank 48 face 9 half 1 1 0 0 0 0 0 0 0 0 1 cells 456 interior 76 depth 11
+2003 O- rank 36 face 5 half 0 0 1 1 0 0 0 1 0 0 cells 443 interior 76 depth 11
+2025 O- rank 48 face 9 half 1 0 0 0 0 0 1 0 0 0 1 cells 1444 interior 280 depth 15
+2026 O- rank 60 face 1 half 0 0 0 1 0 0 0 0 0 1 1 0 cells 1572 interior 292 depth 15
+2028 O- rank 48 face 9 half 1 0 1 0 0 0 0 0 0 0 0 cells 2708 interior 548 depth 16
+2029 O- rank 60 face 8 half 0 1 0 1 0 0 0 0 0 0 0 0 cells 2870 interior 558 depth 16
+2034 O- rank 48 face 8 half 1 0 0 0 1 0 1 0 0 0 0 cells 406 interior 69 depth 10
+2035 O- rank 48 face 10 half 1 1 0 1 0 0 0 0 0 0 0 cells 170 interior 35 depth 9
+2037 O- rank 48 face 7 half 1 1 0 0 0 0 0 0 0 0 0 cells 243 interior 50 depth 8
+2039 O- rank 48 face 8 half 0 0 0 0 1 0 0 0 0 0 0 cells 1740 interior 326 depth 15
+2040 O- rank 60 face 2 half 0 0 0 1 0 0 0 0 0 0 0 0 cells 1762 interior 318 depth 16
+2042 O- rank 48 face 5 half 1 0 0 0 1 0 0 0 0 0 0 cells 180 interior 34 depth 8
+2044 O- rank 36 face 7 half 1 0 0 0 0 1 0 0 0 0 cells 156 interior 34 depth 8
+2048 O- rank 33 face 2 half 1 0 0 0 1 0 0 0 0 0 cells 8 interior 2 depth 2
+2051 O- rank 33 face 6 half 0 2 0 0 0 1 0 0 0 0 cells 26 interior 6 depth 4
+2055 O- rank 33 face 4 half 1 0 0 1 0 0 0 0 0 0 cells 24 interior 5 depth 3
+2059 O- rank 36 face 8 half 0 0 0 1 0 0 0 0 0 0 cells 318 interior 68 depth 11
+2076 O- rank 36 face 7 half 0 1 0 0 0 0 0 0 0 0 cells 318 interior 68 depth 11
+2080 O- rank 36 face 5 half 1 0 0 1 0 0 0 0 0 0 cells 218 interior 47 depth 9
+2081 O- rank 45 face 10 half 1 0 0 0 0 0 1 0 0 0 0 cells 232 interior 50 depth 10
+2082 O- rank 48 face 5 half 0 0 0 1 1 0 0 0 0 0 0 cells 229 interior 44 depth 10
+2086 O- rank 48 face 9 half 0 1 0 0 0 0 0 0 0 0 0 cells 1146 interior 211 depth 15
+2091 O- rank 36 face 1 half 0 0 1 0 0 0 0 0 0 0 cells 106 interior 23 depth 8
+2100 O- rank 36 face 8 half 0 0 0 1 0 0 0 0 0 0 cells 106 interior 23 depth 8
+2104 O- rank 33 face 4 half 0 1 0 0 0 0 0 1 0 0 cells 24 interior 5 depth 3
+2110 O- rank 24 face 5 half 0 0 0 1 0 0 0 0 0 cells 10 interior 3 depth 3
+2111 R- rank 64 face 8 half 1 0 0 0 0 0 0 0 0 0 0 0 cells 1184 interior 192 depth 15
+2112 O- rank 64 face 4 half 1 0 1 1 0 0 0 0 0 1 0 0 cells 1327 interior 226 depth 15
+2113 O- rank 48 face 10 half 1 0 0 0 1 0 1 0 0 1 0 cells 1161 interior 192 depth 15
+2114 O- rank 64 face 4 half 1 0 0 0 0 0 0 0 0 0 0 0 cells 1568 interior 290 depth 16
+2117 O- rank 64 face 9 half 1 1 0 0 1 0 0 0 0 0 0 0 cells 1539 interior 292 depth 15
+2120 O- rank 64 face 9 half 1 0 1 1 0 0 0 0 0 0 0 0 cells 1492 interior 276 depth 16
+2121 O- rank 64 face 5 half 0 0 1 0 0 0 0 0 0 0 0 0 cells 1544 interior 288 depth 16
+2122 O- rank 48 face 3 half 0 1 0 0 0 0 0 1 1 0 0 cells 1494 interior 279 depth 15
+2124 O- rank 64 face 8 half 1 0 1 1 0 0 0 0 0 0 0 0 cells 1463 interior 280 depth 15
+2128 O- rank 48 face 9 half 1 1 0 0 0 0 0 0 1 0 0 cells 1444 interior 280 depth 15
+2131 O- rank 64 face 3 half 1 1 0 0 0 0 0 0 0 0 0 0 cells 1676 interior 333 depth 14
+2134 O- rank 64 face 10 half 1 1 0 0 0 0 0 0 0 0 0 0 cells 2734 interior 545 depth 16
+2137 O- rank 48 face 7 half 0 1 1 0 0 0 0 0 0 0 0 cells 137 interior 30 depth 8
+2150 O- rank 48 face 5 half 1 0 1 0 1 0 0 0 0 0 0 cells 391 interior 69 depth 10
+2152 O- rank 48 face 6 half 1 1 0 0 0 0 0 1 0 0 0 cells 168 interior 35 depth 9
+2155 O- rank 48 face 5 half 0 0 0 1 0 0 0 0 0 0 0 cells 236 interior 50 depth 8
+2157 O- rank 64 face 7 half 0 1 1 0 0 0 0 0 0 0 0 0 cells 1761 interior 320 depth 15
+2163 O- rank 48 face 9 half 0 0 1 0 1 0 0 0 0 0 0 cells 165 interior 34 depth 8
+2166 O- rank 48 face 1 half 0 0 1 0 0 0 0 0 1 0 0 cells 1786 interior 362 depth 14
+2167 O- rank 64 face 9 half 0 1 0 1 0 0 0 0 0 0 0 0 cells 2720 interior 545 depth 16
+2170 O- rank 48 face 3 half 0 1 0 0 0 0 0 0 1 0 0 cells 2710 interior 555 depth 16
+2181 O- rank 48 face 1 half 0 0 1 0 1 1 0 0 0 0 0 cells 390 interior 69 depth 10
+2182 O- rank 48 face 5 half 0 0 1 0 1 0 0 0 1 0 0 cells 165 interior 35 depth 9
+2184 O- rank 48 face 8 half 1 0 0 1 0 0 0 0 0 0 0 cells 244 interior 50 depth 8
+2187 O- rank 64 face 1 half 1 0 0 0 0 0 1 0 0 0 0 0 cells 1755 interior 324 depth 16
+2190 O- rank 48 face 6 half 1 1 0 0 0 0 0 0 0 0 0 cells 232 interior 50 depth 8
+2195 O- rank 48 face 4 half 1 0 0 1 0 0 0 0 0 0 0 cells 163 interior 34 depth 8
+2202 O- rank 36 face 8 half 0 1 1 1 0 0 0 0 0 0 cells 377 interior 69 depth 10
+2203 O- rank 36 face 3 half 0 1 0 0 0 0 0 1 0 1 cells 153 interior 27 depth 9
+2205 O- rank 36 face 1 half 1 0 0 0 0 0 0 0 1 0 cells 232 interior 50 depth 8
+2207 O- rank 48 face 2 half 1 0 0 0 1 0 0 0 0 0 0 cells 1728 interior 316 depth 15
+2213 O- rank 36 face 5 half 1 0 0 0 0 0 0 0 0 0 cells 156 interior 34 depth 8
+2218 O- rank 32 face 3 half 0 1 1 0 0 0 0 0 0 0 cells 8 interior 2 depth 2
+2219 O- rank 36 face 9 half 1 1 0 0 0 0 1 0 0 0 cells 382 interior 50 depth 11
+2220 O- rank 32 face 4 half 0 1 0 0 0 0 0 0 0 0 cells 24 interior 6 depth 4
+2224 O- rank 32 face 5 half 2 0 0 0 0 0 1 0 0 0 cells 25 interior 6 depth 4
+2233 O- rank 32 face 7 half 1 1 0 0 0 0 0 0 0 0 cells 23 interior 5 depth 3
+2263 O- rank 48 face 2 half 0 1 0 0 0 0 1 0 0 0 0 cells 223 interior 44 depth 10
+2271 O- rank 48 face 5 half 1 1 0 0 0 0 0 0 0 0 0 cells 233 interior 49 depth 10
+2289 O- rank 32 face 3 half 1 1 0 0 0 0 0 0 0 0 cells 20 interior 5 depth 3
+2294 O- rank 32 face 3 half 1 0 0 0 0 0 0 1 0 0 cells 22 interior 5 depth 3
+2295 O- rank 32 face 2 half 1 0 0 1 0 0 0 0 0 0 cells 23 interior 5 depth 3
+2308 O- rank 24 face 6 half 1 0 0 1 0 0 0 0 0 cells 7 interior 2 depth 2
+2309 O- rank 24 face 8 half 1 0 0 0 0 0 0 0 0 cells 23 interior 5 depth 5
+2310 O- rank 24 face 8 half 2 0 0 1 0 0 0 0 0 cells 21 interior 6 depth 4
+2312 O- rank 24 face 6 half 1 0 0 1 0 0 0 0 0 cells 19 interior 5 depth 3
+2323 O- rank 36 face 2 half 0 0 0 1 0 0 0 0 0 0 cells 218 interior 47 depth 9
+2343 O- rank 24 face 8 half 1 0 0 1 0 0 0 0 0 cells 19 interior 5 depth 3
+2386 R- rank 45 face 6 8 half 0 0 1 0 1 0 0 0 0 0 0 cells 8 interior 2 depth 2
+2388 R- rank 48 face 4 6 half 0 1 1 0 0 0 0 0 0 0 0 cells 8 interior 2 depth 2
+2390 R- rank 36 face 0 3 half 0 1 1 0 0 0 0 0 0 0 cells 7 interior 2 depth 2
+2886 O- rank 39 face 2 9 half 0 0 0 0 2 0 0 0 0 0 cells 6 interior 1 depth 0
+3190 O- rank 36 face 4 half 1 0 1 0 0 0 0 0 0 0 cells 515 interior 78 depth 12
+3191 O- rank 35 face 0 2 half 0 0 0 0 0 0 0 2 0 0 cells 6 interior 1 depth 0
+3192 O- rank 43 face 8 9 half 0 0 0 0 0 0 0 2 0 0 0 cells 9 interior 1 depth 0
+4053 O- rank 33 face 3 half 1 0 0 0 0 0 0 0 0 0 cells 21 interior 4 depth 4
+5098 O- rank 35 face 4 8 half 0 0 0 0 0 0 2 0 0 0 cells 4 interior 1 depth 0
+5217 O- rank 24 face 8 half 1 0 0 1 0 0 0 0 0 cells 19 interior 4 depth 4
+5530 R- rank 44 face 1 half 0 0 0 1 0 0 0 0 0 0 0 cells 134 interior 26 depth 9
+5935 O- rank 44 face 8 half 0 0 0 1 1 0 0 0 0 0 0 cells 192 interior 31 depth 9
+6007 O- rank 44 face 1 half 0 0 0 1 0 0 0 1 0 0 0 cells 3672 interior 459 depth 15
+6207 O- rank 44 face 6 half 0 0 1 0 0 0 0 0 0 0 0 cells 3401 interior 489 depth 17
+6264 O- rank 44 face 3 half 1 0 0 0 0 0 0 0 0 0 0 cells 4843 interior 620 depth 20
+6268 O- rank 44 face 9 half 0 1 0 0 0 0 0 0 0 0 0 cells 3465 interior 501 depth 17
+6279 R- rank 40 face 4 half 1 0 0 0 0 0 0 0 0 0 0 cells 4854 interior 803 depth 17
+6497 O- rank 32 face 6 half 1 0 0 0 0 0 0 0 0 0 cells 135 interior 28 depth 9
+6684 O- rank 44 face 1 half 0 0 0 1 0 0 0 0 1 0 0 cells 5783 interior 822 depth 20
+6792 O- rank 44 face 3 half 0 1 0 0 0 0 0 0 0 0 0 cells 3638 interior 461 depth 15
+6952 O- rank 32 face 8 half 0 1 0 0 0 0 0 0 0 0 cells 180 interior 30 depth 8
+6956 O- rank 32 face 3 half 0 0 1 0 0 0 0 0 0 0 cells 144 interior 29 depth 8
+7042 O- rank 28 face 4 5 half 2 0 0 0 0 0 0 0 0 0 cells 4 interior 1 depth 0
+7043 O- rank 31 face 1 5 half 2 0 0 0 0 0 0 0 0 0 cells 4 interior 1 depth 0
+7054 O- rank 32 face 3 half 0 1 0 0 0 0 0 0 0 0 cells 311 interior 48 depth 11
+7384 R- rank 17 face 4 half 2 0 0 0 0 0 0 0 0 cells 2 interior 1 depth 0
+7552 O- rank 12 face 7 half 0 2 0 0 0 0 0 0 cells 1 interior 1 depth 0
+all checked in dimension 6

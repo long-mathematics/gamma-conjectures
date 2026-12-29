@@ -90,16 +90,38 @@ def nonnegative(p):
     return min(z.coeffs(),default=0)>=0
 
 
+def positive_on_interval(f,depth,strict=False):
+    """Test nonnegativity by subdivision at dyadic points."""
+    if strict and (f(0)<=0 or f(1)<=0):
+        return False
+    if nonnegative(f):
+        return True
+    if not depth:
+        return False
+    h=fmpz_poly([v*2**(f.degree()-k) for k,v in enumerate(f.coeffs())])
+    return (h(1)>=0 and positive_on_interval(h,depth-1,strict)
+            and positive_on_interval(h(fmpz_poly([1,1])),depth-1,strict))
+
+
 def separate(coeff,a,b):
-    """Certify that P(s,z) is nonzero at z=a/b+iy/b over the entire interval."""
+    """Certify nonvanishing along a constant or moving vertical line."""
     n=len(coeff)-1
-    assert a>0 and b>0
-    p=[sum(coeff[i]*comb(i,k)*a**(i-k)*b**(n-i)
+    if isinstance(a,list):
+        a0,a1=a
+        a=fmpz_poly([a0,a1-a0])
+    else:
+        a0=a1=a
+    assert a0>0 and a1>0 and b>0
+    powers=[a**k for k in range(n+1)]
+    d=[coeff[i]*b**(n-i) for i in range(n+1)]
+    p=[sum(d[i]*comb(i,k)*powers[i-k]
            for i in range(k,n+1)) for k in range(n+1)]
-    q=[sum(p[i]*p[2*k-i]*(1 if i==k else 2)*(1 if (i-k)%2==0 else -1)
-           for i in range(max(0,2*k-n),k+1)) for k in range(n+1)]
-    assert q[0](0)>0 and q[0](1)>0 and q[-1]==1
-    assert all(nonnegative(f) for f in q)
+    assert p[0](0)*p[0](1)>0
+    for k in range(n+1):
+        q=sum(p[i]*p[2*k-i]*(1 if i==k else 2)*(1 if (i-k)%2==0 else -1)
+              for i in range(max(0,2*k-n),k+1))
+        # For the y^0 coefficient we must exclude zeros, even at breakpoints.
+        assert positive_on_interval(q,5,strict=(k==0))
 
 
 @cache
@@ -205,9 +227,10 @@ def replay(d,entry,raw=None):
     P=fmpz_poly([f(1) for f in coeff])
     Q=fmpz_poly([f(0) for f in coeff])
     code,_,_,_,leader=classify_polynomial(X,P,details=True)
-    assert code in ("O-","R-") and leader*b>a
-    assert sum(int(m) for z,m in P.complex_roots() if z.real*b>a)==1
-    assert all(z.real*b>a or z.real*b<a for z,m in P.complex_roots())
+    a1=a[1] if isinstance(a,list) else a
+    assert code in ("O-","R-") and leader*b>a1
+    assert sum(int(m) for z,m in P.complex_roots() if z.real*b>a1)==1
+    assert all(z.real*b>a1 or z.real*b<a1 for z,m in P.complex_roots())
     separate(coeff,a,b)
     assert any(z.real*v>u for z,m in Q.complex_roots())
     R=fmpq(u,v)
@@ -220,7 +243,10 @@ def read_cases(d):
     data=json.loads(Path(__file__).with_name("boundary%d.json"%d).read_text())
     from table import witness_list
     flags=witness_list(Path(__file__).with_name("witnesses.csv"))
-    assert [v[0] for v in data]==sorted(j for (k,j),(n,r,code,W) in flags.items()
+    extra=[]
+    if d==6:
+        extra=[v[0] for v in json.loads(Path(__file__).with_name("dual6.json").read_text())]
+    assert sorted([v[0] for v in data]+extra)==sorted(j for (k,j),(n,r,code,W) in flags.items()
                                       if d==k and code in ("O-","R-"))
     return data
 

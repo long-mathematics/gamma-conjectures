@@ -30,6 +30,8 @@ quick = [
 extended = [
     ("toric-list", "check.log", ["four.py", "direct.py"]),
     ("toric-list", "boundary5.log", ["boundary.py 5"]),
+    ("toric-list", "boundary6.log", ["boundary.py 6"]),
+    ("toric-list", "dual6.log", ["six.py"]),
     ("flag-bundles", "check.log", ["check.py"]),
     ("sections", "perron.log", ["perron.py"]),
     ("sections", "diagonal.log", ["diagonal.py"]),

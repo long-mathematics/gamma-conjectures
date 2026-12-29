@@ -2,7 +2,7 @@
 
 29 December 2026. Proposed conditional Gamma II results with AI assistance. Independent review is outstanding.
 
-**Claim subject to the inputs below.** Gamma II holds for the quotients in the table. Using the bundle transfers in [the flag-fibration argument](../../flag-fibrations/main.tex), this gives all nonempty flag types of $B_4,B_5,D_4,D_5,F_4$ and the 32 types containing node 2 of $E_6$. The [diagram argument](fold.md) treats the repeated exterior values of $E_6/P_2$ and $D_5/P_3$. We include $G_2/P_2$ as a control with a [separate construction](../../g2/). The calculation here uses an integrality assertion. The [minuscule proof](../) has a different argument for identifying classes.
+**Claim subject to the inputs below.** Gamma II holds for the quotients in the table. Using the bundle transfers in [the flag-fibration argument](../../flag-fibrations/main.tex), this gives all nonempty flag types of $B_4,B_5,D_4,D_5,F_4$ and the 56 types containing at least one of nodes 2, 3 and 5 of $E_6$. The [diagram argument](fold.md) treats the repeated exterior values of $E_6/P_2$ and $D_5/P_3$. We include $G_2/P_2$ as a control with a [separate construction](../../g2/). The calculation here uses an integrality assertion. The [minuscule proof](../) has a different argument for identifying classes.
 
 ## Data
 
@@ -16,6 +16,7 @@ We use the omitted node in [these Cartan conventions](../reference.md). The two 
 | [F₄/P₃](F4P3.json) | 96 | 20 | 7 | 13 | 5 | −3 | 48 | 4,013 |
 | [F₄/P₄](F4P4.json) | 24 | 15 | 11 | 2 | 2 | −6 | 2 | 377 |
 | [E₆/P₂](E6P2.json) | 72 | 21 | 11 | 6 | 6 | −6 | 6 | 3,600 |
+| [E₆/P₃](E6P3.json) | 216 | 25 | 9 | 24 | 0 | −4 | 216 | 25,320 |
 | [B₄/P₂](B4P2.json) | 24 | 11 | 6 | 4 | 0 | −3 | 24 | 357 |
 | [B₄/P₃](B4P3.json) | 32 | 12 | 5 | 6 | 2 | −2 | 0 | 616 |
 | [B₄/P₄](B4P4.json) | 16 | 10 | 8 | 2 | 0 | −4 | 16 | 159 |
@@ -28,7 +29,7 @@ We use the omitted node in [these Cartan conventions](../reference.md). The two 
 
 ## Analytic and geometric inputs
 
-1. Use the full exceptional collection, the line twist $L$ and the Euler form $G$ of [the reference calculation](../reference.md). This uses [Samokhin and van der Kallen, v5](https://arxiv.org/pdf/2407.13653v5), including the comparison with objects on the full flag. The argument identifying the projected characters applies to arbitrary maximal quotients. The divisor rule allows all coroot degrees in these examples. The separate [Weyl localization test](../euler.py) agrees for both $G$ and $L$.
+1. Use the full exceptional collection, the line twist $L$ and the Euler form $G$ of [the reference calculation](../reference.md). This uses [Samokhin and van der Kallen, v5](https://arxiv.org/pdf/2407.13653v5), including the comparison with objects on the full flag. The argument identifying the projected characters applies to arbitrary maximal quotients. The divisor rule allows all coroot degrees in these examples. The separate [Weyl localization test](../euler.py) agrees for both $G$ and $L$. The [dual Schubert construction](../schubert.md) recovers the same reference without enumerating the Demazure weights.
 2. Use numerical Gamma II for flag manifolds in [the flag-fibration argument](../../flag-fibrations/main.tex) and the specialization of isolated simple outgoing solutions as in Lemma 6 of [the ranks four and five manuscript](../../ranks-four-five/main.tex). The required conclusion is integrality of normalized Gamma-framed indices for a nearby tame basis and of the isolated outgoing columns in the small limit, up to signs. Convergence and generic semisimplicity are as in [Li, Liu, Yu and Zhang](https://arxiv.org/abs/2610.28418v1). For specialization, take a ray from a simple pole missing the others. In the Laplace equation the normalized regular germ and its continuation on any compact initial path vary continuously by simplicity and separation. At infinity the coefficient is uniformly $O(1/|\lambda|)$, giving a uniform polynomial bound on the tail. Thus the Laplace solutions, and then their framing columns, have continuous limits. The discrete lattice makes them locally constant up to signs. This does not require resolving the Stokes paths internal to the cluster at zero.
 3. Apply the outgoing sector proposition of [the rank-six paper, §3](../../rank-six/main.tex) with the ample generator in place of the Plücker line. Its proof uses $c_1=r c_1(L)$, the grading modulo $r$, the calibration at zero logarithm, separation of the exterior poles and the mutation rule of [GGI, §2.6](https://arxiv.org/pdf/1404.6407v4). Indeed $s_{L^jv}(t)=e^{2\pi i j\mu/r}s_v(e^{-2\pi i j/r}t)$ with $t=1/z$. The angular width $2\pi/r$ is less than $\pi$ in every row. The two half-plane sweeps in that proposition use just these conditions, with all remaining poles in a disk about zero after perturbation. In particular the result concerns a mutation of one nearby tame list. The different twists need not be outgoing at the same phase.
 
@@ -46,6 +47,7 @@ Take the sector of center $11/100$ and half width $\pi/r$, with outgoing phase $
 | F₄/P₃ | 920 | 500 | $2^{-204}$ |
 | F₄/P₄ | 920 | 500 | $2^{-653}$ |
 | E₆/P₂ | 920 | 500 | $2^{-549}$ |
+| E₆/P₃ | 1320 | 770 | $2^{-183}$ |
 | B₄/P₂ | 960 | 535 | $2^{-721}$ |
 | B₄/P₃ | 960 | 535 | $2^{-677}$ |
 | B₄/P₄ | 960 | 535 | $2^{-756}$ |
@@ -91,7 +93,7 @@ For $B_n$ with $n=4,5$ start at the largest crossed node $k$. For $k=1$ this is 
 
 For $D_4,D_5$ with neither spin node crossed, begin with the largest crossed node as above. Use the quadric at node 1, the [two-plane result](../../even-lines/) at node 2 and the table at node 3 of $D_5$. The smaller dimensions are ordinary Grassmannian refinements. If there is a spin node in the set, begin there. In $D_4$ triality gives the quadric. In $D_5$ either spin quotient is isomorphic to $B_4/P_4$. In fact, in dimension $2n$ fix a nonisotropic vector and take the hyperplane perpendicular to it. A maximal isotropic space meets the hyperplane in dimension $n-1$. Conversely each isotropic $(n-1)$-space there has two maximal extensions, the isotropic lines of the nondegenerate two-dimensional quotient of its perpendicular by itself. They are interchanged by reflection in the fixed vector, which interchanges the two families since the stabilizer of a maximal space has determinant one. The map from either family is therefore proper and quasi-finite of degree one onto the smooth odd orthogonal Grassmannian, hence an isomorphism. Deleting the chosen spin node leaves $A_{n-1}$, so all further refinements, including the other spin node if present, are ordinary relative Grassmannians. This gives the $15+31$ nonempty types.
 
-In $E_6$, deletion of node 2 leaves the chain $1,3,4,5,6$. Every further refinement in this chain is an ordinary relative Grassmannian by the argument for type A components below. This gives $2^5$ flag types from the adjoint quotient.
+In $E_6$, deletion of node 2 leaves the chain $1,3,4,5,6$. Every further refinement in this chain is an ordinary relative Grassmannian by the argument for type A components below. This gives $2^5$ flag types from the adjoint quotient. Deleting node 3 leaves an isolated 1 and the chain $2,4,5,6$, so the same construction works from $E_6/P_3$. The diagram automorphism also gives $E_6/P_5$ and all its refinements. Thus $64-8=56$ types occur. Including the two [minuscule singletons](../), this gives 58 of the 63 nonempty types, with the indicated hypotheses. The remaining sets are $\{4\}$, $\{1,4\}$, $\{4,6\}$, $\{1,4,6\}$ and $\{1,6\}$.
 
 ## All partial flags of type F₄
 
@@ -119,9 +121,9 @@ For the full computation use the [pinned packages](../../requirements.txt), C++1
 
 ~~~sh
 scratch=$(mktemp -d)
-python3 rootdata.py G22 F41 F42 F43 F44 E71 E62 B42 B43 B44 B52 B53 B54 B55 D53
-python3 basis.py "$scratch" G22 F41 F42 F43 F44 E71 E62 B42 B43 B44 B52 B53 B54 B55 D53
-python3 euler.py "$scratch" G22 F41 F42 F43 F44 E71 E62 B42 B43 B44 B52 B53 B54 B55 D53
+python3 rootdata.py G22 F41 F42 F43 F44 E71 E62 E63 B42 B43 B44 B52 B53 B54 B55 D53
+python3 basis.py "$scratch" G22 F41 F42 F43 F44 E71 E62 E63 B42 B43 B44 B52 B53 B54 B55 D53
+python3 euler.py "$scratch" G22 F41 F42 F43 F44 E71 E62 E63 B42 B43 B44 B52 B53 B54 B55 D53
 g++ -std=c++17 -O3 -fopenmp -Wall -Wextra ../rank-seven/transport.cpp \
   -o "$scratch/rays" -lflint -lgmp -lmpfr
 python3 transport.py "$scratch" "$scratch/rays" 920 500 1 G22 F41 F42 F43 F44
@@ -129,6 +131,7 @@ python3 transport.py "$scratch" "$scratch/rays" 1140 660 1 E71
 python3 transport.py "$scratch" "$scratch/rays" 960 535 1 B42 B43 B44 B52 B53 B54 B55
 python3 fold.py "$scratch" "$scratch/rays" 920 500 1 E62
 python3 fold.py "$scratch" "$scratch/rays" 1150 655 1 D53
+python3 transport.py "$scratch" "$scratch/rays" 1320 770 1 E63
 python3 sector_checks.py "$scratch"
 ~~~
 

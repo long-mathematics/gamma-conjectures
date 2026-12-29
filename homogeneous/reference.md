@@ -12,6 +12,9 @@ For each positive non-Levi root $\alpha$ put $d=\langle\alpha^\vee,\omega_k\rang
 
 ## The projected classes
 
+The [dual Schubert construction](schubert.md) gives a second input basis with the same triangular projection and a computation that avoids enumerating the weights.
+
+
 Write $\lambda_w=\sum_{s_iw<w}\omega_i$ and $\epsilon_w=w^{-1}\lambda_w$. Before projection use the virtual bundle with character
 $$
                     T_w=P(-\epsilon_w)^* .

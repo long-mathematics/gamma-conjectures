@@ -1,0 +1,58 @@
+G2P1 extra 2 sizes 6 2 degrees 0 1 blocks 7 differences 6 gcd 1
+G2P2 extra 1 sizes 6 2 degrees 0 1 2 blocks 10 differences 4 gcd 1
+B4P1 extra 2 sizes 8 6 degrees 0 1 blocks 9 differences 8 gcd 5
+B4P1 extra 3 sizes 8 12 degrees 0 1 blocks 9 differences 8 gcd 8
+B4P1 extra 4 sizes 8 8 degrees 0 1 blocks 9 differences 8 gcd 4
+B4P2 extra 1 sizes 24 2 degrees 0 1 2 blocks 48 differences 6 gcd 1
+B4P2 extra 3 sizes 24 4 degrees 0 1 2 blocks 48 differences 6 gcd 3
+B4P2 extra 4 sizes 24 4 degrees 0 1 2 blocks 48 differences 6 gcd 2
+B4P3 extra 1 sizes 32 3 degrees 0 1 2 blocks 76 differences 11 gcd 1
+B4P3 extra 2 sizes 32 3 degrees 0 1 2 blocks 76 differences 11 gcd 1
+B4P3 extra 4 sizes 32 2 degrees 0 1 2 blocks 76 differences 4 gcd 1
+B4P4 extra 1 sizes 16 4 degrees 0 1 blocks 24 differences 11 gcd 2
+B4P4 extra 2 sizes 16 6 degrees 0 1 blocks 24 differences 11 gcd 5
+B4P4 extra 3 sizes 16 4 degrees 0 1 blocks 24 differences 11 gcd 2
+C4P1 extra 2 sizes 8 6 degrees 0 1 blocks 8 differences 7 gcd 6
+C4P1 extra 3 sizes 8 12 degrees 0 1 blocks 8 differences 7 gcd 12
+C4P1 extra 4 sizes 8 8 degrees 0 1 blocks 8 differences 7 gcd 8
+C4P2 extra 1 sizes 24 2 degrees 0 1 blocks 43 differences 4 gcd 1
+C4P2 extra 3 sizes 24 4 degrees 0 1 blocks 43 differences 5 gcd 4
+C4P2 extra 4 sizes 24 4 degrees 0 1 blocks 43 differences 5 gcd 4
+C4P3 extra 1 sizes 32 3 degrees 0 1 blocks 70 differences 7 gcd 1
+C4P3 extra 2 sizes 32 3 degrees 0 1 blocks 70 differences 7 gcd 1
+C4P3 extra 4 sizes 32 2 degrees 0 1 blocks 70 differences 3 gcd 2
+C4P4 extra 1 sizes 16 4 degrees 0 1 blocks 28 differences 11 gcd 1
+C4P4 extra 2 sizes 16 6 degrees 0 1 blocks 28 differences 11 gcd 3
+C4P4 extra 3 sizes 16 4 degrees 0 1 blocks 28 differences 11 gcd 1
+D4P1 extra 2 sizes 8 6 degrees 0 1 blocks 10 differences 7 gcd 5
+D4P1 extra 3 sizes 8 4 degrees 0 1 blocks 10 differences 7 gcd 2
+D4P1 extra 4 sizes 8 4 degrees 0 1 blocks 10 differences 7 gcd 2
+D4P2 extra 1 sizes 24 2 degrees 0 1 2 blocks 53 differences 4 gcd 1
+D4P2 extra 3 sizes 24 2 degrees 0 1 2 blocks 53 differences 4 gcd 1
+D4P2 extra 4 sizes 24 2 degrees 0 1 2 blocks 53 differences 4 gcd 1
+D4P3 extra 1 sizes 8 4 degrees 0 1 blocks 10 differences 7 gcd 2
+D4P3 extra 2 sizes 8 6 degrees 0 1 blocks 10 differences 7 gcd 5
+D4P3 extra 4 sizes 8 4 degrees 0 1 blocks 10 differences 7 gcd 2
+D4P4 extra 1 sizes 8 4 degrees 0 1 blocks 10 differences 7 gcd 2
+D4P4 extra 2 sizes 8 6 degrees 0 1 blocks 10 differences 7 gcd 5
+D4P4 extra 3 sizes 8 4 degrees 0 1 blocks 10 differences 7 gcd 2
+F4P1 extra 2 sizes 24 8 degrees 0 1 2 blocks 43 differences 16 gcd 4
+F4P1 extra 3 sizes 24 12 degrees 0 1 2 blocks 43 differences 16 gcd 7
+F4P1 extra 4 sizes 24 6 degrees 0 1 2 blocks 43 differences 16 gcd 3
+F4P2 extra 1 sizes 96 2 degrees 0 1 2 3 blocks 314 differences 7 gcd 1
+F4P2 extra 3 sizes 96 3 degrees 0 1 2 3 blocks 314 differences 9 gcd 1
+F4P2 extra 4 sizes 96 3 degrees 0 1 2 3 blocks 314 differences 9 gcd 1
+F4P3 extra 1 sizes 96 3 degrees 0 1 2 blocks 280 differences 15 gcd 1
+F4P3 extra 2 sizes 96 3 degrees 0 1 2 blocks 280 differences 15 gcd 1
+F4P3 extra 4 sizes 96 2 degrees 0 1 2 blocks 280 differences 4 gcd 1
+F4P4 extra 1 sizes 24 6 degrees 0 1 blocks 38 differences 16 gcd 5
+F4P4 extra 2 sizes 24 12 degrees 0 1 blocks 38 differences 16 gcd 8
+F4P4 extra 3 sizes 24 8 degrees 0 1 blocks 38 differences 16 gcd 4
+D6P1 extra 3 sizes 12 40 degrees 0 1 blocks 14 differences 11 gcd 33
+C6P1 extra 6 sizes 12 32 degrees 0 1 blocks 12 differences 11 gcd 32
+B6P1 extra 6 sizes 12 32 degrees 0 1 blocks 13 differences 12 gcd 16
+E6P1 extra 2 sizes 27 16 degrees 0 1 blocks 42 differences 17 gcd 4
+E6P6 extra 3 sizes 27 40 degrees 0 1 blocks 42 differences 17 gcd 25
+E7P7 extra 1 sizes 56 27 degrees 0 1 blocks 96 differences 28 gcd 10
+E7P7 extra 6 sizes 56 27 degrees 0 1 blocks 96 differences 28 gcd 10
+E8P8 extra 7 sizes 240 56 degrees 0 1 2 blocks 529 differences 58 gcd 28

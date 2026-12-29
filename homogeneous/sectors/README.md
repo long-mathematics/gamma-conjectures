@@ -1,4 +1,4 @@
-# Sector comparisons for orthogonal and exceptional flags
+# Sector comparisons for classical and exceptional flags
 
 29 December 2026. Proposed conditional Gamma II results with AI assistance. Independent review is outstanding.
 
@@ -37,10 +37,11 @@ We use the omitted node in [these Cartan conventions](../reference.md). The two 
 | [D₇/P₃](D7P3.json) | 280 | 27 | 10 | 28 | 0 | −5 | 280 | 43,902 |
 | [E₇/P₁](E7P1.json) | 126 | 33 | 17 | 7 | 7 | −9 | 11 | 11,454 |
 | [E₈/P₈](E8P8.json) | 240 | 57 | 29 | 8 | 8 | −15 | 13 | 42,350 |
+| [C₈/P₃](C8P3.json) | 448 | 36 | 14 | 32 | 0 | −7 | 448 | 131,361 |
 
 ## Analytic and geometric inputs
 
-1. Use the full exceptional collection, the line twist $L$ and the Euler form $G$ of [the reference calculation](../reference.md). This uses [Samokhin and van der Kallen, v5](https://arxiv.org/pdf/2407.13653v5), including the comparison with objects on the full flag. The argument identifying the projected characters applies to arbitrary maximal quotients. The divisor rule allows all coroot degrees in these examples. The separate [Weyl localization test](../euler.py) agrees for both $G$ and $L$ on the Demazure inputs. The [dual Schubert construction](../schubert.md) recovers the same reference without enumerating the Demazure weights. On $E_8/P_8$, $B_6/P_6$ and $B_7/P_7$ it supplies the primary reference, with a [K-theoretic localization check](../schubert_weyl.py) from other words.
+1. Use the full exceptional collection, the line twist $L$ and the Euler form $G$ of [the reference calculation](../reference.md). This uses [Samokhin and van der Kallen, v5](https://arxiv.org/pdf/2407.13653v5), including the comparison with objects on the full flag. The argument identifying the projected characters applies to arbitrary maximal quotients. The divisor rule allows all coroot degrees in these examples. The separate [Weyl localization test](../euler.py) agrees for both $G$ and $L$ on the Demazure inputs. The [dual Schubert construction](../schubert.md) recovers the same reference without enumerating the Demazure weights. On $E_8/P_8$, $B_6/P_6$, $B_7/P_7$, $D_7/P_3$, $B_8/P_8$, $B_7/P_3$ and $C_8/P_3$ it supplies the primary reference, with a [K-theoretic localization check](../schubert_weyl.py) from other words.
 2. Use numerical Gamma II for flag manifolds in [the flag-fibration argument](../../flag-fibrations/main.tex) and the specialization of isolated simple outgoing solutions as in Lemma 6 of [the ranks four and five manuscript](../../ranks-four-five/main.tex). The required conclusion is integrality of normalized Gamma-framed indices for a nearby tame basis and of the isolated outgoing columns in the small limit, up to signs. Convergence and generic semisimplicity are as in [Li, Liu, Yu and Zhang](https://arxiv.org/abs/2610.28418v1). For specialization, take a ray from a simple pole missing the others. In the Laplace equation the normalized regular germ and its continuation on any compact initial path vary continuously by simplicity and separation. At infinity the coefficient is uniformly $O(1/|\lambda|)$, giving a uniform polynomial bound on the tail. Thus the Laplace solutions, and then their framing columns, have continuous limits. The discrete lattice makes them locally constant up to signs. This does not require resolving the Stokes paths internal to the cluster at zero.
 3. Apply the outgoing sector proposition of [the rank-six paper, §3](../../rank-six/main.tex) with the ample generator in place of the Plücker line. Its proof uses $c_1=r c_1(L)$, the grading modulo $r$, the calibration at zero logarithm, separation of the exterior poles and the mutation rule of [GGI, §2.6](https://arxiv.org/pdf/1404.6407v4). Indeed $s_{L^jv}(t)=e^{2\pi i j\mu/r}s_v(e^{-2\pi i j/r}t)$ with $t=1/z$. The angular width $2\pi/r$ is less than $\pi$ in every row. The two half-plane sweeps in that proposition use just these conditions, with all remaining poles in a disk about zero after perturbation. In particular the result concerns a mutation of one nearby tame list. The different twists need not be outgoing at the same phase.
 
@@ -50,7 +51,7 @@ At $B_6/P_6$ use [joint recovery of an integral pair](joint.md), which gives fiv
 
 Except for the separately described $B_6/P_6$, in the direct calculation or in each parity separately, the exact characteristic polynomial is $x^m P(x^r)$ with $P$ squarefree of degree $s$ and $P(0)\ne0$. The kernel dimension of the divisor operator is $m$ in each calculation. Diagonalizability of the operator at zero would not by itself imply that the local algebra is reduced. We use only the separated nonzero poles and the entire remaining span.
 
-Take the sector of center $11/100$ and half width $\pi/r$, with outgoing phase $\phi=13/100$ in radians, subject to the following exceptions. For $E_8/P_8$ both center and phase are $5752/100000$, for $B_7/P_3$ both are $11608/100000$, for $B_7/P_7$ both are $16814/100000$, for $B_8/P_8$ both are $16677/100000$, and for $D_7/P_3$ both are $27226/100000$. The $s$ columns of $D$ are its normalized indices in decreasing order of $\Im(e^{-i\phi}u)$. Use the full calculation in [the transport note](../../rank-seven/transport.md), replacing the Schubert and character input by [the Cartan construction](../reference.md), including the cocharacter $2\rho^\vee$. The moduli are below 50 and the height tests against other distinct values, including zero when present, are strict in ball arithmetic. The residue degree blocks give the Fourier coordinates of the integrated Laplace equation. At a simple pole the diagonal of the grading in these coordinates vanishes by skew-adjointness, and the initial vector is normalized by its Poincaré square. The two segments end at $u+110d$ and $384d$ for $d=e^{i\phi}$. The second is beyond all poles in projection. The transport estimates with step ratios below $3/8$ and the calibration bound from order 320 apply unchanged. The programs check the hypotheses on norms, dimension, order and inverse matrices. The calibrated twist and half-turn pairing are also tested.
+Take the sector of center $11/100$ and half width $\pi/r$, with outgoing phase $\phi=13/100$ in radians, subject to the following exceptions. For $E_8/P_8$ both center and phase are $5752/100000$, for $C_8/P_3$ both are $10238/100000$, for $B_7/P_3$ both are $11608/100000$, for $B_7/P_7$ both are $16814/100000$, for $B_8/P_8$ both are $16677/100000$, and for $D_7/P_3$ both are $27226/100000$. The $s$ columns of $D$ are its normalized indices in decreasing order of $\Im(e^{-i\phi}u)$. Use the full calculation in [the transport note](../../rank-seven/transport.md), replacing the Schubert and character input by [the Cartan construction](../reference.md), including the cocharacter $2\rho^\vee$. The moduli are below 50 and the height tests against other distinct values, including zero when present, are strict in ball arithmetic. The residue degree blocks give the Fourier coordinates of the integrated Laplace equation. At a simple pole the diagonal of the grading in these coordinates vanishes by skew-adjointness, and the initial vector is normalized by its Poincaré square. The two segments end at $u+110d$ and $384d$ for $d=e^{i\phi}$. The second is beyond all poles in projection. The transport estimates with step ratios below $3/8$ and the calibration bound from order 320 apply unchanged. The programs check the hypotheses on norms, dimension, order and inverse matrices. The calibrated twist and half-turn pairing are also tested.
 
 | Quotient | Transport bits | Taylor order | Upper bound for final coordinate radii |
 | --- | ---: | ---: | ---: |
@@ -81,6 +82,7 @@ Take the sector of center $11/100$ and half width $\pi/r$, with outgoing phase $
 | D₇/P₃ | 1540 | 910 | $2^{-582}$ |
 | E₇/P₁ | 1140 | 660 | $2^{-411}$ |
 | E₈/P₈ | 1720 | 980 | $2^{-309}$ |
+| C₈/P₃ | 2160/1780/1500 | 1260/1040/880 | $2^{-507}$ |
 
 Each tested coordinate isolates a unique integer. After the indicated recovery, signs are chosen to make the first nonzero coordinate of each column positive. To infer the actual answer here we need input 2. Without it a small interval containing a lattice point leaves an identification problem.
 
@@ -119,6 +121,12 @@ For $D_6/P_4$ the symmetric matrix has rank seven on the nine-dimensional center
 Thus every allowed central list lies in the same mutation orbit as $Z$ up to signs. The word stored in the data takes the geometric reference to $T$ up to signs. A positive letter $j$ acts at positions $j,j+1$ by $(v,w)\mapsto(w,v-\chi(v,w)w)$ and a negative letter is its inverse. Positions start at one, and runs give pairs of signed endpoints inclusively in steps of minus one. The reverse computation maintains $V,GV$ on the columns of $T$ and checks that the result is diagonal with entries $\pm1$. The forward computation starts at the identity and updates the Gram matrix by congruence, then checks every column. These verifications do not depend on how a word was discovered.
 
 Lift the word on the full reference collection to categorical mutations, adjust by shifts, apply the central mutations for the actual unknown list, and undo the sector mutations. Fullness is preserved, and shifts supply any signs since these travel with the labels through the mutations. This gives the asserted conditional Gamma II comparisons.
+
+## Symplectic three-planes
+
+For $C_8/P_3=\operatorname{IG}(3,16)$ there are 32 distinct simple inputs. All $14\,336$ coordinates isolate integers. There is no central ambiguity. The other Schubert words differ in 432 positions and yield the same Euler and twist matrices by K-localization. By [Grassmannian insertion](../../rank-six/), one can add either or both of dimensions 1 and 2. This gives the four dimension sets with maximum 3.
+
+For this row the three pairs of numerical settings apply to paths with at least 100 steps, 77 through 99 steps and fewer than 77 steps, respectively. The [fixed-point calculation](../../rank-seven/fixed.md) with 185 extra bits gives an endpoint tail below $2^{-893}$. The adaptive version overlapped in every coordinate on path 15, numbered from zero. The commands below specify the ball-arithmetic route to the same integral inputs. Further parameter sets in the [batch script](../batches.py) are for experiments. Only rows with certificates have a claimed comparison.
 
 ## Orthogonal refinements and the adjoint quotient of E₆
 
@@ -175,8 +183,8 @@ scratch=$(mktemp -d)
 python3 rootdata.py G22 F41 F42 F43 F44 E71 E62 E63 B42 B43 B44 B52 B53 B54 B55 B63 B64 B65 D53 D63 D64
 python3 basis.py "$scratch" G22 F41 F42 F43 F44 E71 E62 E63 B42 B43 B44 B52 B53 B54 B55 B63 B64 B65 D53 D63 D64
 python3 euler.py "$scratch" G22 F41 F42 F43 F44 E71 E62 E63 B42 B43 B44 B52 B53 B54 B55 B63 B64 B65 D53 D63 D64
-python3 schubert.py "$scratch" E88 B66 B77 D73 B88 B73
-python3 schubert_weyl.py "$scratch" E88 B66 B77 D73 B88 B73
+python3 schubert.py "$scratch" E88 B66 B77 D73 B88 B73 C83
+python3 schubert_weyl.py "$scratch" E88 B66 B77 D73 B88 B73 C83
 g++ -std=c++17 -O3 -fopenmp -Wall -Wextra ../rank-seven/transport.cpp \
   -o "$scratch/rays" -lflint -lgmp -lmpfr
 python3 transport.py "$scratch" "$scratch/rays" 920 500 1 G22 F41 F42 F43 F44
@@ -192,6 +200,8 @@ python3 transport.py "$scratch" "$scratch/rays" 1720 980 1 E88
 python3 transport.py "$scratch" "$scratch/rays" 1300 755 1 B77
 python3 transport.py "$scratch" "$scratch/rays" 1500 880 1 B73
 python3 transport.py "$scratch" "$scratch/rays" 1730 1010 1 B88
+python3 batches.py "$scratch" C83 --exe "$scratch/rays"
+python3 batches.py "$scratch" C83 --finish
 python3 sector_checks.py "$scratch"
 ~~~
 

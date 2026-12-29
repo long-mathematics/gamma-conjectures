@@ -10,7 +10,7 @@ This is a map of the claims in this repository. Several rows overlap. An open it
 
 | Question | What is missing |
 | --- | --- |
-| Symplectic Grassmannians $\operatorname{IG}(k,2n)$ in arbitrary rank | The intermediate cases without a proposed comparison here start at $n=8$, $3\le k<n$. Match the ordered analytic classes to objects of a full exceptional collection. For the Lagrangian boundary $k=n$ see the separate [sector criterion](sector-blocks/). |
+| Symplectic Grassmannians $\operatorname{IG}(k,2n)$ in arbitrary rank | The intermediate cases without a proposed comparison here are $4\le k\le7$ at $n=8$ and $3\le k<n$ for $n\ge9$. Match the ordered analytic classes to objects of a full exceptional collection. For the Lagrangian boundary $k=n$ see the separate [sector criterion](sector-blocks/). |
 | Symplectic partial flags in arbitrary rank | [Theorem 2 of the rank-six paper](rank-six/) reduces a nonempty dimension set to its largest dimension. It does not realize the classes on that maximal quotient. |
 | General rational homogeneous spaces $G/P$ | The [numerical result](flag-fibrations/) still requires a categorical lift. In particular, the complete-flag constructions leave other orthogonal and exceptional partial flags to address. |
 | General Fano manifolds under the hypotheses above | The [reconstruction criterion](archive/gamma-ii-reconstruction.md) requires analytic data and a candidate collection. A full general argument or a counterexample is missing. |
@@ -43,6 +43,7 @@ The $k=1$ quotient is projective space. For $k=4$ the full computed central symm
 | [Cayley plane and Freudenthal variety](homogeneous/) | Check the Lie normalization, the two auxiliary sectors, the zero-block marking and the reference on the parabolic. The [reverse calculation](homogeneous/audit.md) tests both stabilizers directly. |
 | [Even-dimensional intersections of two quadrics](gamma-ii-quadrics/) | The fourfold uses Hu's calculation. In dimension $2n\ge6$ audit the [signed primitive correlator](hu-special-correlator/) $(-1)^n/2$, especially specialization, gluing and twisted localization, then the analytic comparison. |
 | [Complete and consecutive symplectic flags](symplectic-flags/), [ranks four and five](ranks-four-five/), [rank six and lower ranks](rank-six/) | Check horizontal multiplication, uniform asymptotics, the integrality input, common phase and identification of the reference classes. |
+| [Symplectic three-planes in rank eight and the four dimension sets ending at 3](homogeneous/sectors/#symplectic-three-planes) | Review the 32 sector columns, integrality, twist and the 131,361 mutations. |
 | [Two-planes, the threefolds $V_5$ and $V_{22}$, and projective bundles over odd quadrics](seven/) | Check the central limit and exceptional objects, reflection normalization, and the winding argument, respectively. |
 | [Ordinary partial flags, complete classical flags, $G_2$ and the stated fibrations](flag-fibrations/) | Check transfer at repeated fiber values and the base hypotheses of each application. The [adjoint fivefold argument](g2/) has separate absolute and relative parts. |
 

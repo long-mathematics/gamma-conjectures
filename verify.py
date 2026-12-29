@@ -28,6 +28,7 @@ quick = [
     (M, "twist.log", ["twist.py 7 2 3 4 5 6"]),
 ]
 extended = [
+    ("toric-bundles", "check.log", ["check.py"]),
     ("even-lines", "check.log", ["check.py"]),
     ("odd-lines", "check.log", ["check.py"]),
     ("odd-lines", "compare.log", ["compare.py"]),

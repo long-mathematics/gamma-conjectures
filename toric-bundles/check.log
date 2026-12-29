@@ -1,0 +1,8 @@
+F1 scale 1 integral 0.2940484213 absolute series / sum above 10^2
+F1 scale 7 integral 0.1644710378 absolute series / sum above 10^4
+F1 scale 1000000000 integral 0.3484745279 absolute series / sum above 10^20
+F1 scale 100000000 integral 0.1305946145 absolute series / sum above 10^16
+mixed signs t = 0.75 normalized 0.00031068411
+mixed signs t = 3 normalized 0.00017544301
+mixed signs t = 9 normalized 0.00016000242
+mixed signs t = 24 normalized 0.00015573285

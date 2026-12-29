@@ -17,6 +17,10 @@
 
 Under SR the sign $+$ is equivalent to having the principal Gamma line. Thus **four is the smallest toric dimension with a failure of Gamma I under Property $\mathcal O$**. The [fourfold argument](four.md) gives all four exceptional sheaves and an elementary radius-seven example. This gives the exceptional-object assertion of [Question 6.13](https://arxiv.org/pdf/2405.16979v4#page=30) at zero through dimension four. The [orbit closure criterion](boundary.md) adds all 35 cases in dimension five, so every fivefold with SR at zero has a proposed exceptional representative as well. The [sixfold classification](six.md) gives 7,385 more, with the 379 nonstandard classes represented by 263 prime divisors, 114 pairwise intersections and two unions. For comparison [GHIKLS, Theorem 1.1](https://arxiv.org/pdf/2405.16979v4#page=3) gives a family of failures under Property $\mathcal O$ starting in dimension five, and failures of $\mathcal O$ with the Gamma line starting in dimension four. Our table makes no novelty claim about any individual example.
 
+## A dimension-free family
+
+The [opposite-ray theorem](paired.md) handles every dimension when the opposite pairs span a subspace of codimension at most one. The positive mirror minimum is strictly rightmost at all ones. The [large-imbalance bounds](paired-estimates.md) complement a finite [root test](paired.py). A [transition starting in dimension 19](paired-discrete.md) gives the sheaf on the opposite ray and the exact exponential rate and leading constant in a divergent discrete ratio.
+
 ## Reading the certificates
 
 The [witness list](witnesses.csv) contains exactly the 1,895 cases outside O+ in dimensions three through six. Unlisted rows use all ones. The number is the integer in the filename of the [Paffenholz smooth reflexive list](https://polymake.org/polytopes/paffenholz/www/fano.html), starting at zero. Rank means total cohomology dimension. In the last column read each character as a base-36 digit $h_i$ in the order of the **facet rows** in the source file. Preserve leading zeros. With $D_i$ the corresponding invariant divisor take

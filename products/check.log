@@ -1,0 +1,13 @@
+incidence flags, independent Chevalley polynomials, m = 2 through 7
+equal 2 3 [2] dimension 3 Euler -12 rank 24 away 3 shift 4
+equal 2 4 [1, 1] dimension 4 Euler 12 rank 12 away 6 shift 0
+equal 2 4 [3] dimension 5 Euler -3492 rank 3516 away 3 shift 12
+equal 2 5 [2, 2] dimension 6 Euler 11120 rank 11120 away 5 shift 8
+equal 3 3 [2] dimension 5 Euler -1170 rank 1210 away 7 shift 6
+equal 3 3 [1, 1] dimension 4 Euler 45 rank 45 away 7 shift 3
+equal 4 2 [1] dimension 3 Euler 8 rank 12 away 5 shift 4
+equal 5 2 [1] dimension 4 Euler 40 rank 40 away 16 shift 5
+mixed (6, 5) [(5, 2)] dimension 8 Euler 869149 rank 869149 away 18 shift 120
+mixed (11, 7) [(4, 2), (6, 2)] dimension 14 Euler 8174706982440 rank 8174706982440 away 33 shift 17280
+mixed (4, 5, 3) [(1, 2, 1), (2, 2, 1)] dimension 7 Euler -46604 rank 46680 away 20 shift 7
+bidegree (1,1), weights 1 and 121/1000000, T 43/100 and a value below -47/50

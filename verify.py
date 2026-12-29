@@ -27,6 +27,7 @@ quick = [
     (M, "twist.log", ["twist.py 7 2 3 4 5 6"]),
 ]
 extended = [
+    ("products", "check.log", ["check.py"]),
     ("homogeneous", "check.log", ["recover.py", "match.py", "audit.py"]),
     ("toric-sections", "check.log", ["check.py", "contour.py"]),
     ("sector-blocks", "check.log", ["check.py"]),

@@ -112,5 +112,5 @@ Consequently a reduction of a nonface monomial to an equal exponent in a cone ha
 With the input folder of the [list instructions](README.md#completeness-and-reproduction) run the following for the [transcript](projection.log).
 
 ~~~sh
-python projection.py "$folder" 3 4 5
+python projection.py "$folder" 3 4 5 6
 ~~~

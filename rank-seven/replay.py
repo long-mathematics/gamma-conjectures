@@ -123,6 +123,25 @@ def finite_orbit(E, expected):
           f"lists in one orbit {len(seen)}")
 
 
+def elliptic(E, change):
+    """Integral congruence with the full Euler form of local-stokes/elliptic.md."""
+    assert len(change) == 10 and all(len(row) == 10 for row in change)
+    assert all(type(x) is int for row in change for x in row)
+    P = fmpz_mat(change)
+    assert abs(P.det()) == 1
+    star = fmpz_mat(10, 10)
+    for i in range(10):
+        star[i, i] = 1
+    for i in (0, 1, 3):
+        star[i, 8] = star[i, 9] = -1
+    for i in (1, 3, 4, 5, 6):
+        star[i, i+1] = -1
+    star[8, 9] = 2
+    assert P.transpose() * E * P == star
+    assert E.det() == 1 and (E+E.transpose()).rank() == 8
+    print("central Euler determinant 1  symmetric rank 8  integral elliptic E8 form")
+
+
 def check(k, n, dim, s, m, p, cut, moves):
     record = json.loads((HERE / f"ig{k}.json").read_text())
     assert (record["n"], record["k"], record["first_twist"], record["cut"]) == (7, k, p, cut)
@@ -148,7 +167,9 @@ def check(k, n, dim, s, m, p, cut, moves):
     assert abs(T.det()) == 1
     E = Z.transpose() * G * Z
     # With E=I every square-one integral vector is a signed coordinate vector.
-    if k == 6:
+    if k == 4:
+        elliptic(E, record["tubular_change"])
+    elif k == 6:
         finite_orbit(E, (40, 13, 26250))
     else:
         assert E.is_one()
@@ -163,4 +184,5 @@ if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Enable assertions.")
     check(3, 280, 30, 23, 4, -6, 260, 50422)
+    check(4, 560, 34, 50, 10, -5, 550, 173365)
     check(6, 448, 33, 49, 7, -4, 399, 130161)

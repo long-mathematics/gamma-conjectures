@@ -43,6 +43,8 @@ def setup(X,center,phase):
     omega=[cis(2*a*arb.pi()/r) for a in range(r)]
     poles = [z*u for z in omega for u in base]
     assert len(poles)+m==N and all(0<abs(z)<90 for z in poles)
+    if isinstance(X, Space) and X.n == 7 and X.k in (3, 4, 5, 6) and not hasattr(X, "kind"):
+        assert all(abs(z) < 50 for z in poles)
     heights = sorted([(z/d).imag for z in poles]+[arb(0)],key=float)
     gap = min((b-a for a,b in pairwise(heights)),key=float)
     assert all(b-a>arb('1e-12') for a,b in pairwise(heights))

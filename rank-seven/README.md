@@ -42,9 +42,31 @@ by Hermite normal form. Reduction of its symmetrized Euler form gives four ortho
 
 In the transition matrix from one list to the other, a column supported at one row with entry $\pm1$ gives a common class up to sign. Move that entry of each list to the front by positive mutations, keeping the selected vector fixed. The new comparison on the remaining columns deletes this row and column, since the mutations only change other vectors by the selected vector. The Euler form on the remainder is the Schur complement at the selected entry. Repetition reduces the initial problem to 23 dimensions. When no common column is visible, short mutations on **either** list expose further matches. In this case the successive residual sizes before those short words are 23, 18, 17, 14, 12, 11, 7 and 6. Concatenating the operations on the first list with the inverse of the operations on the second gives the certificate. Verification does not depend on this search heuristic.
 
+## Four-planes
+
+The [four-plane certificate](ig4.json) compares all 560 columns on $\operatorname{IG}(4,14)$ subject to the [conditional inputs](#conditional-implication). Take the 50 ordered seeds at phase $0.22667$ in the sector of center $0.25260$ and width $2\pi/11$. Put the ten central columns at the end of $(L^{-5}D,\ldots,L^5 D)$.
+
+| Dimension | Index | Nonzero values | Sector size | Zero multiplicity | First twist | Cut |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 34 | 11 | 550 | 50 | 10 | −5 | 550 |
+
+### The whole central lattice
+
+Write $T=(M,Z)$ for the displayed list, $E=Z^\mathsf{T}GZ$. The [replay](replay.py) verifies that $T$ is unimodular with upper unitriangular Euler matrix. Thus $Z$ is a basis of the full integral lattice $z^\mathsf{T}GM=0$, by expansion in $T$. The replay also checks the integral matrix $P$ stored in the certificate under `tubular_change`. It satisfies
+$$
+ |\det P|=1,\qquad P^\mathsf{T}EP=E_{\rm tub},
+$$
+where $E_{\rm tub}$ is the two-center upper unitriangular matrix in the [elliptic calculation](../local-stokes/elliptic.md). The arms have lengths $1,2,5$, ordered from the inside out. Its symmetrization has a two-dimensional radical, so the enumeration for six-planes would not terminate here. This computation checks the **bilinear** form and integral index, without assuming a local model for the zero component.
+
+Every integral upper unitriangular central basis has a reflection factorization of the same Coxeter transformation. In the indicated elliptic lattice these factorizations are reduced and generating. The [argument for both assertions](../local-stokes/elliptic.md) uses the absence of a root in the image of $1-C$ and the generation of all radical translates, respectively. The [residue test](../local-stokes/elliptic.py) checks the first obstruction separately. [Baumeister–Wegener–Yahiatene, Theorem 1.3](https://arxiv.org/pdf/1808.05083v5#page=5) gives a single Hurwitz orbit for this tubular $E_8^{(1,1)}$ system. Lifting the moves to bases leaves just independent signs. Thus one central list suffices for every allowed analytic marking. This step uses the elliptic theorem in addition to the common inputs.
+
+### Comparison with the reference
+
+The 550 exterior columns leave 145 coordinates after eliminating visible matches. Short mutations on both sides followed by further elimination leave ten. At this last step the Euler form on the target remainder equals $E_{\rm tub}$. Replacing its basis by the corresponding reference vectors suggests the change of basis on the center. The actual verification only uses the resulting square matrix and the word. Forward mutation from the reference and reverse replay from $T$ both match all 560 columns with 303 negative signs. There are 173,365 mutations in 1,234 runs. This gives the conditional Gamma II comparison for the quotient and, by subspace insertion, the eight dimension sets with maximum four.
+
 ## Six-planes
 
-The [second certificate](ig6.json) compares all 448 columns of $\operatorname{IG}(6,14)$, with the same [conditional inputs](#conditional-implication). Its sector has center $0.29943$ and width $2\pi/9$ at phase $0.52131$. The list is $(L^{-4}D,\ldots,L^4D)$ with $D$ the 49 ordered seeds. Insert the seven central columns after the first 399 exterior columns.
+The [six-plane certificate](ig6.json) compares all 448 columns of $\operatorname{IG}(6,14)$, with the same [conditional inputs](#conditional-implication). Its sector has center $0.29943$ and width $2\pi/9$ at phase $0.52131$. The list is $(L^{-4}D,\ldots,L^4D)$ with $D$ the 49 ordered seeds. Insert the seven central columns after the first 399 exterior columns.
 
 | Dimension | Index | Nonzero values | Sector size | Zero multiplicity | First twist | Cut |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -87,6 +109,28 @@ python3 confirm.py "$scratch" 3
 ```
 
 The verification of the complete characteristic polynomial is included in the first and last commands. To compare selected rays against the older dense Python transport using an intermediate point at distance 120 instead of 110, run `python3 dense.py "$scratch" 7 20`. These indices are zero-based. In a second run the dense transport matched both seed 7 (83 steps) and seed 20 (18 steps), with maximal index enclosure errors below $2^{-262}$ and $2^{-718}$ respectively. This checks the transport and path choice with the same geometric inputs. The full forward calculation is substantially longer than the integer replay.
+
+For four-planes the following disjoint lists give the three choices of working precision and step order. Use this order of commands in one scratch directory.
+
+~~~bash
+python3 geometry.py 7,4
+python3 weights.py "$scratch" "$workers" 7,4
+python3 reference.py "$scratch" 7,4
+python3 weyl.py "$scratch" 7,4
+python3 assemble.py "$scratch" frame 7,4
+python3 infinity.py "$scratch" 7,4
+python3 rays.py "$scratch/transport" "$scratch/7-4" 7 4 1690 980 "$workers" \
+    --only 17 12 23
+python3 rays.py "$scratch/transport" "$scratch/7-4" 7 4 1530 910 "$workers" \
+    --only 30 21 16 37 20 32 22 29 28 39 19 41 36 25
+python3 rays.py "$scratch/transport" "$scratch/7-4" 7 4 1300 750 "$workers" \
+    --only 35 9 8 18 11 3 33 4 15 45 5 42 31 40 24 14 44 47 1 46 26 7 38 \
+           13 48 6 27 34 2 0 10 43 49
+python3 assemble.py "$scratch" pair 7,4
+python3 confirm.py "$scratch" 4
+~~~
+
+The independent Weyl calculation agrees with the raw Euler matrix and twist. The assembled Gamma pairing passes the twist and half-turn checks. The endpoint tail is below $2^{-894}$ and the maximum radius on the 50 recovered seed columns is below $2^{-118}$. They have 177 nonzero integer coordinates. Some paths in this run resumed from saved intermediate balls with the same path and precision. The reproduction commands recompute them from their initial conditions.
 
 For six-planes use the same build and scratch directory. The two transport calls below use disjoint seed indices and must run successively if using the same output folder. The spectral setup and path files are regenerated each time. Their precision is specific to each invocation.
 

@@ -6,8 +6,26 @@ Use [the projection](projection.md) and [the local analysis](tuned.md). Set the 
 | ---: | ---: | ---: | ---: | ---: |
 | 4 | 27 | 27 | 0 | 0 |
 | 5 | 232 | 175 | 57 | 0 |
+| 6 | 2,542 | 1,510 | 1,027 | 5 |
 
-In particular **in dimension five this path works exactly when no even circuit has a polar segment of length one**. This is for the complete list of smooth toric Fano fivefolds. Among the 57 failures the numbers with one, two and three such segments are respectively 46, 3 and 8. Every one of these failures persists for arbitrary horizontal coefficients in a compact positive set by [the varying-weight argument](tuned.md#5-allowing-the-weights-to-vary). The successes refer to the specified path. On success the principal line is Gamma. Failure here means a strictly larger real part than that of the positive minimum, without a claim that the competing leader is simple.
+In particular **in dimension five this path works exactly when no even circuit has a polar segment of length one**. This is for the complete list of smooth toric Fano fivefolds. Among the 57 failures the numbers with one, two and three such segments are respectively 46, 3 and 8. Every one of these failures persists for arbitrary horizontal coefficients in a compact positive set by [the varying-weight argument](tuned.md#5-allowing-the-weights-to-vary). The successes refer to the specified path. On success the principal line is Gamma. Failure here means a strictly larger real part than that of the positive minimum. The fast test alone does not require simplicity of the competing leader.
+
+In dimension six the separate [calculation from the fan](links.py) agrees with the polynomial on the fastest scale and the number of roots at it in all 2,542 cases. Of the 137 square-root splittings, 105 have a leader strictly to the right of the positive minimum. The other 32 have purely imaginary leading terms and the positive minimum wins at linear order. For those 32 see the [analytic strips](strips.md) for varying coefficients. All 749 splittings at exponent $2/3$ and all 173 at $4/5$ have a competitor strictly to the right. Of the 1,483 cases with only linear or smaller shifts, 1,478 have the Gamma line. Thus the nef exponent alone does not decide the comparison.
+
+### The five failures at linear order
+
+Here are the [additional exact tests](linear_leaders.py) and their [transcript](linear_leaders.log). In the table the pair is in the original zero-based ray labeling. The real and positive imaginary entries printed to six decimal places give strict lower bounds with error less than $10^{-6}$. They are coefficients in $2+\epsilon y+o(\epsilon)$. A zero imaginary part is exact.
+
+| Fan and pair | Positive minimum coefficient | Rightmost coefficient(s) | Outcome for small positive $\epsilon$ |
+| --- | ---: | ---: | --- |
+| 272 (5,8), 279 (6,9), 3190 (3,8) | 6.464801 | 7.876867 | Simple rightmost, principal line different from Gamma |
+| 1255 (6,9), 2038 (3,10) | 7.848295 | $7.938178\pm 1.410040 i$ | No simple rightmost value |
+
+In the first row, up to a nonzero constant, the polynomial $A_1$ defined below is
+$$
+      (y^2-4)^6 Q(y)Q(-y),\qquad Q(y)=y^4+8y^3-8y^2-288y-1712 .
+$$
+The marked minimum comes from $Q$, the larger root from $Q(-y)$. In the second row a degree-16 irreducible factor supplies both winning roots. In both rows all listed leaders are simple at this order, with every other real part separated below them. The single real root stays simple and real, and the nonreal pair stays conjugate. The Gamma-line assertion follows from the [positive-minimum criterion](projection.md#statement). This calculation uses the direct integer characteristic polynomials in FLINT, independently of the modular interpolation used for the main list. The two checks share the fan and multiplication formulas. No claim about other paths is needed.
 
 ## The polynomial at the corner
 
@@ -54,13 +72,16 @@ Use the [input folder and pinned packages](README.md#completeness-and-reproducti
 
 ~~~sh
 g++ -O3 -std=c++17 -Wall curvefast.cpp -o "$folder/curve" -lflint -lgmp
-python links.py "$folder" 4 5 > "$folder/geometry"
+python links.py "$folder" 4 5 6 > "$folder/geometry"
 python collision.py "$folder" 4 > "$folder/four"
 python collision.py "$folder" 5 --exe "$folder/curve" > "$folder/five"
-cat "$folder/four" "$folder/five" > "$folder/collision"
+python collision.py "$folder" 6 --exe "$folder/curve" > "$folder/six"
+cat "$folder/four" "$folder/five" "$folder/six" > "$folder/collision"
 python compare_links.py "$folder/geometry" "$folder/collision"
 diff -u links.log "$folder/geometry"
 diff -u collision.log "$folder/collision"
+python linear_leaders.py "$folder" > "$folder/leaders"
+diff -u linear_leaders.log "$folder/leaders"
 ~~~
 
 Omit **--exe** to use Python with FLINT for interpolation. The code also supports a partition by fan number using **--part** with a residue and modulus. Reassemble the files sorted numerically by dimension, fan label and the two ray labels.

@@ -31,6 +31,7 @@ CASES = {
     'D6P3': (160, 21, 8, 20, -4, 160, 13527, None),
     'D6P4': (240, 22, 7, 33, -4, 231, 31649, 'E7'),
     'E7P1': (126, 33, 17, 7, -9, 11, 11454, (2, 63, 1062882)),
+    'E8P8': (240, 57, 29, 8, -15, 13, 42350, 'finite E8'),
 }
 
 
@@ -85,6 +86,15 @@ def check(name, settings, scratch=None):
     unitriangular(T.transpose()*G*T)
     if center == 'E7':
         elliptic(Z.transpose()*G*Z, data['tubular_change'], (1, 3, 3))
+    elif center == 'finite E8':
+        E = Z.transpose()*G*Z
+        unitriangular(E)
+        B = E+E.transpose()
+        minors = [int(fmpz_mat([[B[i, j] for j in range(k)]
+                                for i in range(k)]).det()) for k in range(1, m+1)]
+        assert m == 8 and min(minors) > 0 and minors[-1] == 1
+        assert list((-E.inv(integer=True)*E.transpose()).charpoly()) == [
+            1, 1, 0, -1, -1, -1, 0, 1, 1]
     elif center:
         finite_orbit(Z.transpose()*G*Z, center)
     else:

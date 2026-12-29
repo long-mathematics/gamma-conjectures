@@ -2,7 +2,7 @@
 
 29 December 2026. Proposed conditional Gamma II results with AI assistance. Independent review is outstanding.
 
-**Claim subject to the inputs below.** Gamma II holds for the quotients in the table. Using the bundle transfers in [the flag-fibration argument](../../flag-fibrations/main.tex), this gives all nonempty flag types of $B_4,B_5,D_4,D_5,D_6,F_4$ and the 56 types containing at least one of nodes 2, 3 and 5 of $E_6$. The [diagram argument](fold.md) treats the repeated exterior values of $E_6/P_2$, $D_5/P_3$, $D_6/P_3$ and $D_6/P_4$. We include $G_2/P_2$ as a control with a [separate construction](../../g2/). The calculation here uses an integrality assertion. The [minuscule proof](../) has a different argument for identifying classes.
+**Claim subject to the inputs below.** Gamma II holds for the quotients in the table. Using the bundle transfers in [the flag-fibration argument](../../flag-fibrations/main.tex), this gives all nonempty flag types of $B_4,B_5,D_4,D_5,D_6,F_4$ and the 56 types containing at least one of nodes 2, 3 and 5 of $E_6$. The table also includes the adjoint $E_8/P_8$ with a rank-eight central lattice. The [diagram argument](fold.md) treats the repeated exterior values of $E_6/P_2$, $D_5/P_3$, $D_6/P_3$ and $D_6/P_4$. We include $G_2/P_2$ as a control with a [separate construction](../../g2/). The calculation here uses an integrality assertion. The [minuscule proof](../) has a different argument for identifying classes.
 
 ## Data
 
@@ -29,18 +29,19 @@ We use the omitted node in [these Cartan conventions](../reference.md). The two 
 | [D₆/P₃](D6P3.json) | 160 | 21 | 8 | 20 | 0 | −4 | 160 | 13,527 |
 | [D₆/P₄](D6P4.json) | 240 | 22 | 7 | 33 | 9 | −4 | 231 | 31,649 |
 | [E₇/P₁](E7P1.json) | 126 | 33 | 17 | 7 | 7 | −9 | 11 | 11,454 |
+| [E₈/P₈](E8P8.json) | 240 | 57 | 29 | 8 | 8 | −15 | 13 | 42,350 |
 
 ## Analytic and geometric inputs
 
-1. Use the full exceptional collection, the line twist $L$ and the Euler form $G$ of [the reference calculation](../reference.md). This uses [Samokhin and van der Kallen, v5](https://arxiv.org/pdf/2407.13653v5), including the comparison with objects on the full flag. The argument identifying the projected characters applies to arbitrary maximal quotients. The divisor rule allows all coroot degrees in these examples. The separate [Weyl localization test](../euler.py) agrees for both $G$ and $L$. The [dual Schubert construction](../schubert.md) recovers the same reference without enumerating the Demazure weights.
+1. Use the full exceptional collection, the line twist $L$ and the Euler form $G$ of [the reference calculation](../reference.md). This uses [Samokhin and van der Kallen, v5](https://arxiv.org/pdf/2407.13653v5), including the comparison with objects on the full flag. The argument identifying the projected characters applies to arbitrary maximal quotients. The divisor rule allows all coroot degrees in these examples. The separate [Weyl localization test](../euler.py) agrees for both $G$ and $L$ on the Demazure inputs. The [dual Schubert construction](../schubert.md) recovers the same reference without enumerating the Demazure weights. On $E_8/P_8$ it supplies the primary reference, with a [K-theoretic localization check](../schubert_weyl.py) from other words.
 2. Use numerical Gamma II for flag manifolds in [the flag-fibration argument](../../flag-fibrations/main.tex) and the specialization of isolated simple outgoing solutions as in Lemma 6 of [the ranks four and five manuscript](../../ranks-four-five/main.tex). The required conclusion is integrality of normalized Gamma-framed indices for a nearby tame basis and of the isolated outgoing columns in the small limit, up to signs. Convergence and generic semisimplicity are as in [Li, Liu, Yu and Zhang](https://arxiv.org/abs/2610.28418v1). For specialization, take a ray from a simple pole missing the others. In the Laplace equation the normalized regular germ and its continuation on any compact initial path vary continuously by simplicity and separation. At infinity the coefficient is uniformly $O(1/|\lambda|)$, giving a uniform polynomial bound on the tail. Thus the Laplace solutions, and then their framing columns, have continuous limits. The discrete lattice makes them locally constant up to signs. This does not require resolving the Stokes paths internal to the cluster at zero.
 3. Apply the outgoing sector proposition of [the rank-six paper, §3](../../rank-six/main.tex) with the ample generator in place of the Plücker line. Its proof uses $c_1=r c_1(L)$, the grading modulo $r$, the calibration at zero logarithm, separation of the exterior poles and the mutation rule of [GGI, §2.6](https://arxiv.org/pdf/1404.6407v4). Indeed $s_{L^jv}(t)=e^{2\pi i j\mu/r}s_v(e^{-2\pi i j/r}t)$ with $t=1/z$. The angular width $2\pi/r$ is less than $\pi$ in every row. The two half-plane sweeps in that proposition use just these conditions, with all remaining poles in a disk about zero after perturbation. In particular the result concerns a mutation of one nearby tame list. The different twists need not be outgoing at the same phase.
 
-For $E_6/P_2$, $D_5/P_3$, $D_6/P_3$ and $D_6/P_4$, replace the simple-pole steps in inputs 2 and 3 by the [two-ray and involution argument](fold.md). It requires the same nearby integrality. The double groups give six columns per sector from four distinct values for $E_6/P_2$, thirteen from nine for $D_5/P_3$ twenty from fifteen for $D_6/P_3$ and thirty-three from twenty-two for $D_6/P_4$. Apply the following polynomial and continuation calculations on each parity separately, restoring the full coordinates before the final calibration. In the other cases apply them directly.
+For $E_6/P_2$, $D_5/P_3$, $D_6/P_3$ and $D_6/P_4$, replace the simple-pole steps in inputs 2 and 3 by the [two-ray and involution argument](fold.md). It requires the same nearby integrality. The double groups give six columns per sector from four distinct values for $E_6/P_2$, thirteen from nine for $D_5/P_3$, twenty from fifteen for $D_6/P_3$ and thirty-three from twenty-two for $D_6/P_4$. Apply the following polynomial and continuation calculations on each parity separately, restoring the full coordinates before the final calibration. In the other cases apply them directly.
 
 In the direct calculation or in each parity separately, the exact characteristic polynomial is $x^m P(x^r)$ with $P$ squarefree of degree $s$ and $P(0)\ne0$. The kernel dimension of the divisor operator is $m$ in each calculation. Diagonalizability of the operator at zero would not by itself imply that the local algebra is reduced. We use only the separated nonzero poles and the entire remaining span.
 
-Take the sector of center $11/100$ and half width $\pi/r$, with outgoing phase $13/100$ in radians. The $s$ columns of $D$ are its normalized indices in decreasing order of $\Im(e^{-13i/100}u)$. Use the full calculation in [the transport note](../../rank-seven/transport.md), replacing the Schubert and character input by [the Cartan construction](../reference.md), including the cocharacter $2\rho^\vee$. The moduli are below 50 and the height tests against other distinct values, including zero when present, are strict in ball arithmetic. The residue degree blocks give the Fourier coordinates of the integrated Laplace equation. At a simple pole the diagonal of the grading in these coordinates vanishes by skew-adjointness, and the initial vector is normalized by its Poincaré square. The two segments end at $u+110d$ and $384d$ for $d=e^{13i/100}$. The second is beyond all poles in projection. The transport estimates with step ratios below $3/8$ and the calibration bound from order 320 apply unchanged. The programs check the hypotheses on norms, dimension, order and inverse matrices. The calibrated twist and half-turn pairing are also tested.
+Take the sector of center $11/100$ and half width $\pi/r$, with outgoing phase $\phi=13/100$ in radians, except that for $E_8/P_8$ both center and phase are $5752/100000$. The $s$ columns of $D$ are its normalized indices in decreasing order of $\Im(e^{-i\phi}u)$. Use the full calculation in [the transport note](../../rank-seven/transport.md), replacing the Schubert and character input by [the Cartan construction](../reference.md), including the cocharacter $2\rho^\vee$. The moduli are below 50 and the height tests against other distinct values, including zero when present, are strict in ball arithmetic. The residue degree blocks give the Fourier coordinates of the integrated Laplace equation. At a simple pole the diagonal of the grading in these coordinates vanishes by skew-adjointness, and the initial vector is normalized by its Poincaré square. The two segments end at $u+110d$ and $384d$ for $d=e^{i\phi}$. The second is beyond all poles in projection. The transport estimates with step ratios below $3/8$ and the calibration bound from order 320 apply unchanged. The programs check the hypotheses on norms, dimension, order and inverse matrices. The calibrated twist and half-turn pairing are also tested.
 
 | Quotient | Transport bits | Taylor order | Upper bound for final coordinate radii |
 | --- | ---: | ---: | ---: |
@@ -63,6 +64,7 @@ Take the sector of center $11/100$ and half width $\pi/r$, with outgoing phase $
 | D₆/P₃ | 1150 | 655 | $2^{-555}$ |
 | D₆/P₄ | 1150 | 655 | $2^{-361}$ |
 | E₇/P₁ | 1140 | 660 | $2^{-411}$ |
+| E₈/P₈ | 1720 | 980 | $2^{-309}$ |
 
 Each coordinate isolates a unique integer, with the first nonzero coordinate made positive. To infer the actual answer here we need input 2. Without it a small interval containing a lattice point leaves an identification problem.
 
@@ -74,7 +76,7 @@ $$
 $$
 With the supplied center $Z$, the [checker](../sector_checks.py) verifies that $T=(M_+,Z,M_-)$ is unimodular and $T^\mathsf{T}GT$ is upper unitriangular. In $T$-coordinates the two triangular exterior diagonal blocks force exactly the exterior coefficients to vanish in the displayed lattice. Thus $Z$ is a basis of the whole lattice.
 
-Write $E=Z^\mathsf{T}GZ$. For $m>0$ except in $D_6/P_4$ the leading minors of $B=E+E^\mathsf{T}$ are positive. If $x^\mathsf{T}Ex=1$ then $x_j^2\le 2(B^{-1})_{jj}$ by Cauchy–Schwarz. Enumerate the entire resulting box up to signs, and recursively extend every list by all roots left orthogonal to its previous entries. A list reaching length $m$ is automatically unimodular by determinants. Independently close the coordinate list under all positive adjacent mutations modulo individual signs. The [two finite sets](../../rank-seven/replay.py) agree by exact set equality.
+Write $E=Z^\mathsf{T}GZ$. For $m>0$ except in $D_6/P_4$ the leading minors of $B=E+E^\mathsf{T}$ are positive. If $x^\mathsf{T}Ex=1$ then $x_j^2\le 2(B^{-1})_{jj}$ by Cauchy–Schwarz. For the smaller centers in the table below enumerate the entire resulting box up to signs, and recursively extend every list by all roots left orthogonal to its previous entries. A list reaching length $m$ is automatically unimodular by determinants. Independently close the coordinate list under all positive adjacent mutations modulo individual signs. The [two finite sets](../../rank-seven/replay.py) agree by exact set equality.
 
 | Center | $\det B$ | Roots modulo sign | Ordered lists modulo signs | Orbits |
 | --- | ---: | ---: | ---: | ---: |
@@ -90,7 +92,9 @@ Write $E=Z^\mathsf{T}GZ$. For $m>0$ except in $D_6/P_4$ the leading minors of $B
 | D₅/P₃ | 4 | 2 | 2 | 1 |
 | E₇/P₁ | 2 | 63 | 1,062,882 | 1 |
 
-For $D_6/P_4$ the symmetric matrix has rank seven on the nine-dimensional center. The checker verifies an integral change of basis with determinant $\pm1$ carrying $E$ to the full two-center Euler form with arm lengths $1,3,3$. The [elliptic argument](../../local-stokes/tubular.md) proves minimality and generation for every integral semiorthonormal basis there. Transitivity for $E_7^{(1,1)}$ then follows from [Baumeister–Wegener–Yahiatene, Theorem 1.3](https://arxiv.org/pdf/1808.05083v5#page=5). This step replaces the finite enumeration only in that case.
+For $E_8/P_8$ the checker verifies the eight leading minors are positive, $\det B=1$, and the characteristic polynomial of $-E^{-1}E^\mathsf{T}$ is $\Phi_{30}$. We use [the finite reflection argument](finite.md), which only needs positivity, integrality and upper unitriangularity. This handles every central basis without enumerating the lists.
+
+For $D_6/P_4$ the symmetric matrix has rank seven on the nine-dimensional center. The checker verifies an integral change of basis with determinant $\pm1$ carrying $E$ to the full two-center Euler form with arm lengths $1,3,3$. The [elliptic argument](../../local-stokes/tubular.md) proves minimality and generation for every integral semiorthonormal basis there. Transitivity for $E_7^{(1,1)}$ then follows from [Baumeister–Wegener–Yahiatene, Theorem 1.3](https://arxiv.org/pdf/1808.05083v5#page=5).
 
 Thus every allowed central list lies in the same mutation orbit as $Z$ up to signs. The word stored in the data takes the geometric reference to $T$ up to signs. A positive letter $j$ acts at positions $j,j+1$ by $(v,w)\mapsto(w,v-\chi(v,w)w)$ and a negative letter is its inverse. Positions start at one, and runs give pairs of signed endpoints inclusively in steps of minus one. The reverse computation maintains $V,GV$ on the columns of $T$ and checks that the result is diagonal with entries $\pm1$. The forward computation starts at the identity and updates the Gram matrix by congruence, then checks every column. These verifications do not depend on how a word was discovered.
 
@@ -139,6 +143,8 @@ scratch=$(mktemp -d)
 python3 rootdata.py G22 F41 F42 F43 F44 E71 E62 E63 B42 B43 B44 B52 B53 B54 B55 B63 D53 D63 D64
 python3 basis.py "$scratch" G22 F41 F42 F43 F44 E71 E62 E63 B42 B43 B44 B52 B53 B54 B55 B63 D53 D63 D64
 python3 euler.py "$scratch" G22 F41 F42 F43 F44 E71 E62 E63 B42 B43 B44 B52 B53 B54 B55 B63 D53 D63 D64
+python3 schubert.py "$scratch" E88
+python3 schubert_weyl.py "$scratch" E88
 g++ -std=c++17 -O3 -fopenmp -Wall -Wextra ../rank-seven/transport.cpp \
   -o "$scratch/rays" -lflint -lgmp -lmpfr
 python3 transport.py "$scratch" "$scratch/rays" 920 500 1 G22 F41 F42 F43 F44
@@ -148,6 +154,7 @@ python3 transport.py "$scratch" "$scratch/rays" 1170 660 1 B63
 python3 fold.py "$scratch" "$scratch/rays" 920 500 1 E62
 python3 fold.py "$scratch" "$scratch/rays" 1150 655 1 D53 D63 D64
 python3 transport.py "$scratch" "$scratch/rays" 1320 770 1 E63
+python3 transport.py "$scratch" "$scratch/rays" 1720 980 1 E88
 python3 sector_checks.py "$scratch"
 ~~~
 

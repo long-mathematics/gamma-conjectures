@@ -12,6 +12,8 @@ The [product calculation](products/) treats the simple rightmost eigenvalue and 
 
 The [rank-seven computation](rank-seven/) gives exact mutation certificates for three- and six-planes and describes their analytic inputs. The main open step is to realize the asymptotic classes by exceptional objects on arbitrary symplectic Grassmannians. [Block rotation and descent](block-rotation/) describes a sufficient categorical compatibility condition and an obstruction to proving it by braid relations alone.
 
+The [odd orthogonal two-plane argument](odd-lines/) proposes Gamma II in every rank $n\ge3$ using the odd quadric, its spinor solution and Kuznetsov’s rectangular collection.
+
 The [exceptional minuscule calculation](homogeneous/) gives a proposed Gamma II proof for the Cayley plane and Freudenthal variety. It recovers individual classes at repeated Euler values from the Lie algebra and the principal Gamma class, and checks their realization by mutations.
 
 This collection includes submitted manuscripts, working drafts, automated proof audits and reproducible calculations. The manuscripts were developed with AI assistance. The proofs require independent mathematical review. Submission records establish deposit only.

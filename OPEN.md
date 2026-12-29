@@ -28,6 +28,8 @@ The [cyclic divisor calculation](sector-blocks/check.log) gives the following co
 | 6 | 448 | 9 | 49 | 7 | 32 |
 | 7 | 128 | 8 | 16 | 0 | 64 |
 
+For $k=3$ the [new comparison](rank-seven/) isolates 23 seed columns, obtains an identity central pairing and verifies a word of 50,422 elementary mutations. The analytic and categorical inputs remain under review.
+
 The $k=1$ quotient is projective space. For $k=4$ the [local pairing](local-stokes/) has a proposed two-dimensional radical. For $k=6$ the origin factor has length four inside a zero space of dimension seven. The positive definite enumeration in the rank-six paper needs separate justification in a new case. An Euler eigenvalue calculation alone gives no Gamma column.
 
 ## Proposed proofs with outstanding review

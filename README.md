@@ -6,7 +6,7 @@ The [open questions and review status](OPEN.md) separate the general existence p
 
 **Start with the three symplectic flag papers.** [Complete flags in all ranks](symplectic-flags/) treats complete flags and consecutive dimensions starting at one. [All flag types in ranks four and five](ranks-four-five/) gives a computer-assisted argument for all 46 nonempty dimension sets in the two ranks. The [integer certificates](anc/certificates.json) and [verifier](anc/flags45.py) accompany the second paper. [Rank six](rank-six/) covers all 63 nonempty types in that rank and gives the reduction from arbitrary flags to maximal quotients.
 
-The main open step is to realize the asymptotic classes by exceptional objects on arbitrary symplectic Grassmannians. [Block rotation and descent](block-rotation/) describes a sufficient categorical compatibility condition and an obstruction to proving it by braid relations alone.
+The [rank-seven computation](rank-seven/) gives an exact mutation certificate for three-planes and describes its analytic inputs. The main open step is to realize the asymptotic classes by exceptional objects on arbitrary symplectic Grassmannians. [Block rotation and descent](block-rotation/) describes a sufficient categorical compatibility condition and an obstruction to proving it by braid relations alone.
 
 This collection includes submitted manuscripts, working drafts, automated proof audits and reproducible calculations. The manuscripts were developed with AI assistance. The proofs require independent mathematical review. Submission records establish deposit only.
 

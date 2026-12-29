@@ -26,6 +26,8 @@ quick = [
 extended = [
     ("sector-blocks", "check.log", ["check.py"]),
     ("rank-six", "check.log", ["replay.py"]),
+    ("rank-seven", "check.log", ["replay.py"]),
+    ("discrete", "check.log", ["check.py"]),
     ("lg6", "check.log", ["verify_lg.py --replay certificate.json"]),
     ("local-stokes", "normal-forms.log", ["normal-forms.py"]),
     ("local-stokes", "check.log", ["kernels.py"]),

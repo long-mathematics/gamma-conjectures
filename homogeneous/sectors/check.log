@@ -25,5 +25,7 @@ B6P3 columns 160 seeds 17 central 7 moves 15749 negative 83
 central determinant 4  roots modulo sign 2  lists in one orbit 2
 D5P3 columns 80 seeds 13 central 2 moves 3639 negative 37
 D6P3 columns 160 seeds 20 central 0 moves 13527 negative 77
+central Euler determinant 1  symmetric rank 7  integral elliptic E7 form
+D6P4 columns 240 seeds 33 central 9 moves 31649 negative 116
 central determinant 2  roots modulo sign 63  lists in one orbit 1062882
 E7P1 columns 126 seeds 7 central 7 moves 11454 negative 56

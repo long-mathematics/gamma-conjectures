@@ -7,7 +7,7 @@ from flint import fmpz_mat
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent/'rank-seven'))
-from replay import read, letters, unitriangular, backwards, finite_orbit
+from replay import read, letters, unitriangular, backwards, finite_orbit, elliptic
 
 
 # rank K, dimension, index, sector size, start, cut, length, central test
@@ -29,6 +29,7 @@ CASES = {
     'B6P3': (160, 24, 9, 17, -4, 0, 15749, (40, 13, 26250)),
     'D5P3': (80, 15, 6, 13, -3, 2, 3639, (4, 2, 2)),
     'D6P3': (160, 21, 8, 20, -4, 160, 13527, None),
+    'D6P4': (240, 22, 7, 33, -4, 231, 31649, 'E7'),
     'E7P1': (126, 33, 17, 7, -9, 11, 11454, (2, 63, 1062882)),
 }
 
@@ -82,7 +83,9 @@ def check(name, settings, scratch=None):
     T = fmpz_mat(M[:cut]+Z.transpose().tolist()+M[cut:]).transpose()
     assert abs(T.det()) == 1
     unitriangular(T.transpose()*G*T)
-    if center:
+    if center == 'E7':
+        elliptic(Z.transpose()*G*Z, data['tubular_change'], (1, 3, 3))
+    elif center:
         finite_orbit(Z.transpose()*G*Z, center)
     else:
         assert not m

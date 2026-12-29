@@ -1,0 +1,6 @@
+E 6 rank 8 finite det 3 order 3 roots 72 occupied 8 zero 0
+gcd and multiplicity [((1, 9), 8)]
+E 7 rank 9 finite det 2 order 4 roots 126 occupied 15 zero 0
+gcd and multiplicity [((1, 8), 12), ((2, 10), 3)]
+E 8 rank 10 finite det 1 order 6 roots 240 occupied 35 zero 0
+gcd and multiplicity [((1, 6), 24), ((2, 9), 8), ((3, 8), 3)]

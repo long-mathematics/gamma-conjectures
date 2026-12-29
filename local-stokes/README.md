@@ -20,6 +20,8 @@ Theorem 11 uses integral normal forms and the Hurwitz action to compare **all in
 
 An [alternative proof](elliptic.md) checks minimal reflection length by residues modulo six and generation by lifting simple roots in the elliptic case. The [exact calculation](elliptic.py) records all 35 nonzero residue pairs and an index-five control.
 
+The [three tubular E diagrams](tubular.md) admit the same reducedness and generation argument. The [orthogonal four-plane computation](../homogeneous/sectors/) uses the rank-nine case.
+
 For $IG(4,14)$ the [rank-seven certificate](../rank-seven/#four-planes) now gives the full integral pairing directly and a comparison with the reference, subject to its analytic and categorical inputs.
 
 The origin factor need not exhaust the small zero eigenspace. The calculation for $IG(6,14)$ gives dimensions four and seven, respectively. The rank-four and rank-five method of enumerating unit vectors in a positive definite Euler complement cannot extend unchanged through the two corank-two examples.

@@ -123,23 +123,28 @@ def finite_orbit(E, expected):
           f"lists in one orbit {len(seen)}")
 
 
-def elliptic(E, change):
-    """Integral congruence with the full Euler form of local-stokes/elliptic.md."""
-    assert len(change) == 10 and all(len(row) == 10 for row in change)
+def elliptic(E, change, arms=(1, 2, 5)):
+    """Integral congruence with a two-center tubular Euler form."""
+    assert arms in ((1, 2, 5), (1, 3, 3), (2, 2, 2))
+    r = sum(arms)
+    n = r+2
+    assert len(change) == n and all(len(row) == n for row in change)
     assert all(type(x) is int for row in change for x in row)
     P = fmpz_mat(change)
     assert abs(P.det()) == 1
-    star = fmpz_mat(10, 10)
-    for i in range(10):
+    star = fmpz_mat(n, n)
+    for i in range(n):
         star[i, i] = 1
-    for i in (0, 1, 3):
-        star[i, 8] = star[i, 9] = -1
-    for i in (1, 3, 4, 5, 6):
-        star[i, i+1] = -1
-    star[8, 9] = 2
+    start = 0
+    for size in arms:
+        star[start, r] = star[start, r+1] = -1
+        for i in range(start, start+size-1):
+            star[i, i+1] = -1
+        start += size
+    star[r, r+1] = 2
     assert P.transpose() * E * P == star
-    assert E.det() == 1 and (E+E.transpose()).rank() == 8
-    print("central Euler determinant 1  symmetric rank 8  integral elliptic E8 form")
+    assert E.det() == 1 and (E+E.transpose()).rank() == r
+    print(f"central Euler determinant 1  symmetric rank {r}  integral elliptic E{r} form")
 
 
 def check(k, n, dim, s, m, p, cut, moves):

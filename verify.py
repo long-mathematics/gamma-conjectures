@@ -52,6 +52,7 @@ extended = [
     ("moduli", "bases.log", ["bases.py"]),
     ("lg6", "check.log", ["verify_lg.py --replay certificate.json"]),
     ("local-stokes", "elliptic.log", ["elliptic.py"]),
+    ("local-stokes", "tubular.log", ["tubular.py"]),
     ("local-stokes", "normal-forms.log", ["normal-forms.py"]),
     ("local-stokes", "check.log", ["kernels.py"]),
     ("local-stokes", "exterior.log", ["exterior.py"]),

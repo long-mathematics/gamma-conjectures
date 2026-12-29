@@ -1,0 +1,259 @@
+4 2 0 3 linear 0 point
+4 3 1 4 linear 0 point
+4 21 0 1 linear 0 point
+4 21 2 5 linear 0 point
+4 21 3 6 linear 0 point
+4 22 0 2 linear 0 point
+4 22 3 6 linear 0 point
+4 23 0 7 linear 0 point
+4 23 2 6 linear 0 point
+4 23 3 4 linear 0 point
+4 24 0 7 linear 0 point point point
+4 24 1 2 linear 0 point point point
+4 24 3 8 linear 0 point point point
+4 24 5 6 linear 0 point point point
+4 25 0 2 linear 0 point point point point point point
+4 25 1 5 linear 0 point point point point point point
+4 25 3 7 linear 0 point point point point point point
+4 25 4 8 linear 0 point point point point point point
+4 25 6 9 linear 0 point point point point point point
+4 26 1 4 linear 0 point
+4 27 2 7 linear 0 point
+4 33 1 7 linear 0 point
+4 34 0 8 linear 0 point
+4 34 5 6 linear 0 point
+4 39 0 7 linear 0 point
+4 63 1 7 linear 0 point
+4 63 4 8 linear 0 point
+5 2 1 3 linear 0 long-segment
+5 20 0 6 linear 0 long-segment long-segment
+5 20 2 9 linear 0 long-segment long-segment
+5 21 2 4 linear 0 long-segment long-segment
+5 22 0 4 linear 0 long-segment
+5 22 5 8 linear 0 long-segment
+5 23 0 4 linear 0 long-segment
+5 58 2 7 linear 0 long-segment
+5 58 5 8 linear 0 long-segment
+5 59 5 6 linear 0 long-segment
+5 60 3 5 linear 0 long-segment long-segment
+5 61 1 8 linear 0 long-segment
+5 61 4 6 linear 0 long-segment
+5 65 4 8 linear 0 long-segment
+5 66 5 6 linear 0 long-segment
+5 67 8 9 2/3 3 short-segment
+5 68 2 4 2/3 3 short-segment
+5 69 2 5 2/3 3 short-segment
+5 70 4 7 2/3 3 short-segment
+5 71 5 6 linear 0 long-segment
+5 73 4 9 linear 0 long-segment
+5 74 2 7 linear 0 long-segment
+5 76 5 8 linear 0 long-segment long-segment
+5 77 4 6 linear 0 long-segment
+5 78 3 5 linear 0 long-segment
+5 99 3 4 linear 0 long-segment
+5 99 5 7 linear 0 long-segment
+5 150 2 4 linear 0 long-segment
+5 161 5 9 linear 0 long-segment
+5 177 8 9 linear 0 long-segment
+5 207 2 8 linear 0 long-segment
+5 208 1 6 linear 0 long-segment
+5 208 2 7 linear 0 long-segment
+5 209 1 5 linear 0 long-segment long-segment
+5 209 2 8 linear 0 long-segment long-segment
+5 209 7 9 linear 0 long-segment long-segment
+5 210 1 8 linear 0 long-segment
+5 210 2 3 linear 0 long-segment
+5 212 3 6 linear 0 long-segment long-segment
+5 212 4 9 2/3 3 long-segment short-segment
+5 213 8 9 linear 0 long-segment long-segment
+5 215 8 9 linear 0 long-segment
+5 216 0 8 linear 0 long-segment
+5 222 2 8 linear 0 long-segment long-segment
+5 222 3 4 linear 0 long-segment
+5 223 2 6 linear 0 long-segment
+5 224 6 8 linear 0 long-segment
+5 227 6 9 linear 0 long-segment
+5 229 4 5 linear 0 long-segment
+5 230 1 8 linear 0 long-segment
+5 230 2 5 linear 0 long-segment long-segment
+5 230 4 7 linear 0 long-segment long-segment
+5 231 0 1 linear 0 long-segment long-segment long-segment long-segment
+5 231 3 10 linear 0 long-segment long-segment long-segment long-segment
+5 231 4 9 linear 0 long-segment long-segment long-segment long-segment
+5 231 7 8 linear 0 long-segment long-segment long-segment
+5 232 2 4 linear 0 long-segment long-segment
+5 232 3 7 linear 0 long-segment long-segment
+5 232 6 8 linear 0 long-segment long-segment
+5 235 1 9 2/3 3 short-segment
+5 235 2 5 linear 0 long-segment
+5 235 4 7 2/3 3 short-segment
+5 236 2 7 linear 0 long-segment
+5 236 4 5 2/3 3 short-segment
+5 237 0 8 2/3 3 long-segment short-segment
+5 238 3 8 2/3 3 short-segment
+5 238 4 7 2/3 3 short-segment
+5 239 1 7 2/3 3 short-segment
+5 239 3 4 2/3 3 short-segment
+5 239 6 9 linear 0 long-segment
+5 240 1 6 2/3 3 short-segment
+5 240 5 7 linear 0 long-segment
+5 241 2 6 2/3 3 short-segment
+5 241 3 7 2/3 3 short-segment
+5 241 4 9 2/3 3 short-segment
+5 242 4 7 2/3 3 short-segment
+5 242 6 8 2/3 3 short-segment
+5 243 2 9 2/3 3 short-segment
+5 243 3 4 2/3 3 short-segment
+5 243 5 6 2/3 3 short-segment
+5 244 0 4 2/3 9 short-segment short-segment short-segment
+5 244 1 10 2/3 9 short-segment short-segment short-segment
+5 244 3 7 2/3 9 short-segment short-segment short-segment
+5 244 5 9 2/3 9 short-segment short-segment short-segment
+5 245 0 4 2/3 9 long-segment long-segment long-segment short-segment short-segment short-segment
+5 245 1 11 2/3 9 long-segment long-segment long-segment short-segment short-segment short-segment
+5 245 3 7 2/3 9 long-segment long-segment long-segment short-segment short-segment short-segment
+5 245 5 8 linear 0 long-segment long-segment long-segment long-segment long-segment long-segment
+5 245 6 9 2/3 9 long-segment long-segment long-segment short-segment short-segment short-segment
+5 246 0 8 linear 0 long-segment long-segment long-segment
+5 246 2 5 2/3 3 long-segment long-segment short-segment
+5 246 3 9 2/3 3 long-segment long-segment short-segment
+5 246 6 7 2/3 3 long-segment long-segment short-segment
+5 247 0 6 2/3 6 long-segment short-segment short-segment
+5 247 2 5 2/3 6 long-segment short-segment short-segment
+5 247 3 8 linear 0 long-segment long-segment long-segment
+5 247 4 9 2/3 6 long-segment short-segment short-segment
+5 248 0 1 2/3 3 short-segment
+5 248 3 5 linear 0 long-segment
+5 248 4 6 2/3 3 short-segment
+5 249 2 4 linear 0 long-segment
+5 249 3 5 2/3 3 short-segment
+5 250 4 6 2/3 3 short-segment
+5 251 0 1 2/3 3 short-segment
+5 252 1 4 2/3 3 short-segment
+5 253 3 5 linear 0 long-segment
+5 254 6 9 linear 0 long-segment
+5 255 6 7 linear 0 long-segment
+5 256 0 6 linear 0 long-segment
+5 256 2 5 linear 0 long-segment
+5 256 3 7 linear 0 long-segment
+5 257 1 5 linear 0 long-segment
+5 257 2 3 linear 0 long-segment
+5 257 6 10 linear 0 long-segment
+5 258 0 4 linear 0 long-segment
+5 258 6 8 linear 0 long-segment
+5 259 3 5 linear 0 long-segment
+5 260 3 4 linear 0 long-segment
+5 261 0 2 linear 0 long-segment
+5 261 4 7 linear 0 long-segment
+5 262 3 8 linear 0 long-segment long-segment
+5 263 1 5 linear 0 long-segment
+5 263 2 9 linear 0 long-segment
+5 263 6 10 linear 0 long-segment
+5 264 3 7 linear 0 long-segment
+5 264 5 6 linear 0 long-segment
+5 265 0 2 linear 0 long-segment
+5 265 5 8 linear 0 long-segment
+5 266 0 6 linear 0 long-segment long-segment
+5 266 5 7 linear 0 long-segment long-segment
+5 267 3 6 linear 0 long-segment
+5 268 3 5 linear 0 long-segment
+5 269 2 6 linear 0 long-segment
+5 269 4 8 linear 0 long-segment
+5 269 5 9 linear 0 long-segment
+5 270 0 6 linear 0 long-segment long-segment long-segment
+5 270 2 7 linear 0 long-segment long-segment long-segment
+5 270 3 9 linear 0 long-segment long-segment long-segment
+5 270 4 10 linear 0 long-segment long-segment long-segment
+5 271 0 6 linear 0 long-segment long-segment long-segment long-segment long-segment long-segment
+5 271 2 8 linear 0 long-segment long-segment long-segment long-segment long-segment long-segment
+5 271 3 9 linear 0 long-segment long-segment long-segment long-segment long-segment long-segment
+5 271 4 7 linear 0 long-segment long-segment long-segment long-segment long-segment long-segment
+5 271 5 11 linear 0 long-segment long-segment long-segment long-segment long-segment long-segment
+5 272 1 6 linear 0 long-segment long-segment
+5 272 2 9 linear 0 long-segment long-segment
+5 272 3 8 linear 0 long-segment long-segment
+5 273 1 6 linear 0 long-segment
+5 273 2 8 linear 0 long-segment
+5 274 2 5 linear 0 long-segment
+5 274 7 8 linear 0 long-segment
+5 275 2 5 linear 0 long-segment
+5 275 7 8 linear 0 long-segment
+5 276 4 6 linear 0 long-segment
+5 277 1 8 linear 0 long-segment
+5 278 6 8 linear 0 long-segment long-segment
+5 279 5 8 linear 0 long-segment long-segment
+5 280 5 6 linear 0 long-segment
+5 315 0 9 2/3 3 short-segment
+5 316 3 9 2/3 3 short-segment
+5 316 5 8 2/3 3 short-segment
+5 317 1 9 2/3 3 short-segment
+5 317 6 10 linear 0 long-segment
+5 322 3 5 2/3 3 short-segment
+5 325 3 8 2/3 3 short-segment
+5 326 0 9 linear 0 long-segment
+5 326 7 10 2/3 3 short-segment
+5 343 0 7 linear 0 long-segment
+5 343 4 5 linear 0 long-segment
+5 362 2 8 linear 0 long-segment
+5 387 3 8 linear 0 long-segment
+5 388 2 7 linear 0 long-segment
+5 388 8 9 linear 0 long-segment
+5 393 0 1 linear 0 long-segment long-segment
+5 394 3 9 linear 0 long-segment
+5 395 0 4 linear 0 long-segment
+5 395 6 9 linear 0 long-segment
+5 395 7 8 linear 0 long-segment
+5 396 1 9 linear 0 long-segment
+5 396 4 8 linear 0 long-segment
+5 399 1 3 2/3 3 short-segment
+5 400 2 4 2/3 3 short-segment
+5 400 6 9 2/3 3 short-segment
+5 404 7 8 2/3 3 short-segment
+5 408 4 7 linear 0 long-segment
+5 409 4 8 linear 0 long-segment
+5 417 4 8 linear 0 long-segment long-segment
+5 418 0 5 linear 0 long-segment long-segment
+5 418 4 10 linear 0 long-segment long-segment
+5 420 0 4 linear 0 long-segment
+5 421 5 10 linear 0 long-segment
+5 421 7 9 linear 0 long-segment
+5 422 0 5 linear 0 long-segment
+5 423 1 7 linear 0 long-segment
+5 423 3 9 linear 0 long-segment
+5 424 7 8 linear 0 long-segment long-segment
+5 441 0 4 linear 0 long-segment
+5 441 1 9 linear 0 long-segment
+5 442 2 7 linear 0 long-segment
+5 443 1 3 linear 0 long-segment
+5 443 4 9 linear 0 long-segment
+5 445 2 6 linear 0 long-segment
+5 446 4 7 linear 0 long-segment long-segment
+5 448 4 5 linear 0 long-segment
+5 456 1 6 linear 0 long-segment
+5 464 1 8 linear 0 long-segment
+5 493 0 10 linear 0 long-segment
+5 493 3 9 linear 0 long-segment
+5 533 0 6 2/3 3 short-segment
+5 533 9 10 2/3 3 short-segment
+5 555 0 8 linear 0 long-segment
+5 565 0 9 linear 0 long-segment
+5 565 4 10 linear 0 long-segment
+5 566 3 5 linear 0 long-segment
+5 566 7 10 linear 0 long-segment
+5 577 4 10 2/3 3 short-segment
+5 577 5 8 2/3 3 short-segment
+5 581 1 4 linear 0 long-segment
+5 581 9 10 linear 0 long-segment
+5 600 6 10 linear 0 long-segment
+5 600 7 8 linear 0 long-segment
+5 604 2 8 linear 0 long-segment
+5 604 4 5 linear 0 long-segment
+5 604 7 10 linear 0 long-segment
+5 619 0 6 linear 0 long-segment
+5 619 9 10 linear 0 long-segment
+5 620 2 8 linear 0 long-segment long-segment
+5 620 4 9 linear 0 long-segment long-segment
+5 641 3 8 linear 0 long-segment
+5 708 0 5 linear 0 long-segment
+5 774 1 7 linear 0 long-segment
+5 774 5 6 linear 0 long-segment

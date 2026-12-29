@@ -1,0 +1,7 @@
+dimension 4 pairs 27 Gamma 27 other 0
+  Gamma-linear fast 0 cases 27
+dimension 5 pairs 232 Gamma 175 other 57
+  Gamma-linear fast 0 cases 175
+  faster-2/3 fast 3 cases 46
+  faster-2/3 fast 6 cases 3
+  faster-2/3 fast 9 cases 8

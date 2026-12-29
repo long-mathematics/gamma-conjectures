@@ -22,7 +22,7 @@ Under SR the sign $+$ is equivalent to having the principal Gamma line. Thus **f
 
 The [opposite-ray theorem](paired.md) handles every dimension when the opposite pairs span a subspace of codimension at most one. The positive mirror minimum is strictly rightmost at all ones. The [large-imbalance bounds](paired-estimates.md) complement a finite [root test](paired.py). A [transition starting in dimension 19](paired-discrete.md) gives the sheaf on the opposite ray and the exact exponential rate and leading constant in a divergent discrete ratio.
 
-For an arbitrary pair the [projection argument](projection.md) gives the full limiting characteristic polynomial at the associated nef boundary. It transfers real SR Gamma parameters whenever the projection is simplicial, including multiple lifts of a ray. A square face can give a strictly larger positive eigenvalue.
+For an arbitrary pair the [projection argument](projection.md) gives the full limiting characteristic polynomial at the associated nef boundary. It transfers real SR Gamma parameters whenever the projection is simplicial, including multiple lifts of a ray. A square face can give a strictly larger positive eigenvalue. Even when the weights force [a collision at two](tuned.md), a segment of lattice length one obstructs the Gamma line. The [exact calculation](collision.md) decides all the tuned projections through dimension five.
 
 ## Reading the certificates
 

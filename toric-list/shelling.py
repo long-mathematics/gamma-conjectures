@@ -70,7 +70,7 @@ class Fan:
             h &= self.mask[j]
         return (h & -h).bit_length()-1
 
-    def matrix(self,weights=None, reverse=False, *, boundary=None, symbolic=False):
+    def matrix(self,weights=None, reverse=False, *, boundary=None, symbolic=False, slope=1):
         """Return denominator times Euler matrix and positive common denominator."""
         if symbolic:
             assert boundary is not None and weights is None
@@ -136,7 +136,7 @@ class Fan:
             out = [fmpz_mat(self.n,self.n) for _ in range(degree+1)]
             for j,col in enumerate(cols):
                 for i,a in col:
-                    assert a.degree()<=len(basis[j])+1-len(basis[i])
+                    assert a.degree()<=slope*(len(basis[j])+1-len(basis[i]))
                     for k,c in enumerate(a.coeffs()):
                         out[k][i,j] = c
             reduce.cache_clear()

@@ -16,8 +16,8 @@ int main() {
     static_assert(FLINT_BITS==64);
     std::ios::sync_with_stdio(false);
     int n,k,m,bits;
-    if(!(std::cin>>n>>k>>m>>bits) || n<1 || n>256 || k<1 || k>10 ||
-       m<1 || m>n || bits<1 || bits>65536) return 1;
+    if(!(std::cin>>n>>k>>m>>bits) || n<1 || n>256 || k<1 || k>48 ||
+       m<1 || m>16*n || bits<1 || bits>65536) return 1;
     std::vector<slong> values(k*n*n);
     for(auto& v:values) if(!(std::cin>>v)) return 1;
     std::vector<ulong> xx(m+1),yy((m+1)*(n+1)),coeff(k*n*n);

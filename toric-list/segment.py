@@ -50,12 +50,12 @@ def fastcurve(A,m,exe):
     return P
 
 
-def segment(X,V,exe=None):
+def segment(X,V,exe=None, *, max_slope=1):
     slope=max(fmpq(a,d) for col in lifts(X,V) for a,d,row in col)
-    assert 0<slope<=1
+    assert 0<slope<=max_slope
     m=int(slope*X.n)
-    A=X.matrix(boundary=V,symbolic=True)
-    assert A==X.matrix(boundary=V,symbolic=True,reverse=True)
+    A=X.matrix(boundary=V,symbolic=True,slope=slope)
+    assert A==X.matrix(boundary=V,symbolic=True,reverse=True,slope=slope)
     out=exact(A,m) if exe is None else fastcurve(A,m,exe)
     assert len(out)==X.n+1 and out[-1]==1
     assert all(f.degree()<=int((X.n-i)*slope) for i,f in enumerate(out))

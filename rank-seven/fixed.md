@@ -61,3 +61,35 @@ $$
 For a Jordan pair, first add $X'_{\rm source}/z$ to $X'_{\rm target}$ and increase the latter error by $1+|1/z|e'_{\rm source}$. On the initial step compute the omitted seed row $i$ last, with its diagonal exactly zero. Its error is bounded by $1+\sum_{m\ne i}|C_{im}|e'_m/j$. Errors of terms contributing to the sum are added upward. The host requires finite positive output bounds for the sum and last term. Each bound in complex modulus can be used as an error in each component of the corresponding Arb output.
 
 Finally the row sum of the absolute resolvent times $|h|$, including any Jordan entry, is less than $3/8$ on the ordinary rows. Beyond the chosen order the other factor is bounded by two in row norm. The omitted pole row, when present, cannot increase that maximum since $\|C\|_\infty/j\le1$. As in the CPU code, add three times the maximum enclosed modulus of the last term to each component and apply the exact first-step factor $h^b/b!$ in ball arithmetic.
+
+## Shorter products and larger matrices
+
+In both modes, after centered carries we record the largest index with nonzero digit in either component. It is an upper bound for the corresponding index after long division, since the initial remainder is zero. Thus every subsequent convolution can stop at that index. A zero vector entry can skip the entire product. An ordinary row, the additional Jordan operation and the omitted seed row all update this bound when producing a new entry. The very first input to each step uses the full range.
+
+For a step with large input uncertainty, an additional optional reduction shortens the low end of the computation. To enable it, append **adaptive** after the extra bit count, for instance
+
+~~~sh
+"$folder/fixed" "$model" "$path_prefix" "$output_prefix" 185 adaptive
+~~~
+
+The default limits and estimates above apply without this argument. In the additional mode take $N\le1792$, with unchanged $L\le144$. Choose the error unit $u$ as before with initial minimum $2^{306}\delta$. Take the largest integer $0\le c\le F$ such that
+$$
+                         2^{306} B^c \delta\le u.
+$$
+Throughout that Taylor step keep only vector positions $c,\ldots,L-1$, without changing multiplier positions or the nominal value of a digit. The returned last term has zeros inserted at the omitted positions. The accumulated sum may retain all low positions of the original input, since no further term contributes there. This is an exact addition to the original rounded input.
+
+Write $\eta=B^c\delta$. Truncating the input for use in term one costs at most $4\eta$ in complex modulus including conversion. Thus the initial unit suffices for both versions of the input. For all new terms the same proof as above applies with the following explicit changes.
+
+* A multiplier digit has magnitude at most $B/2$ including the midpoint conversion at ties. The bound for either component at any level is $1792\cdot144 B^2<2^{62}$. All levels below $F+c$ together cost at most $1792\cdot144 B^2\eta/(B-1)$ in each component. Long division through digit $c$ costs at most $\eta/2$ per component.
+* The multiplier error is still at most $4\delta$. Thus a row of any of the three matrix operations acting on a stored center has local error below $(1792\cdot 4\cdot 2^{222}+2^{43})\eta<2^{235}\eta$.
+* Each row norm is less than $2^{34}$, so all three successive products cost less than $2^{235}(1+2^{34}+2^{68})\eta<2^{304}\eta$. The ratio, division, possible seed row and Jordan step are covered by the corresponding unit additions with $u\ge2^{306}\eta$. The linear combination before multiplication by the ratio is exact on the retained digits. The $C$ used to propagate existing error is unchanged.
+
+On the test with seed 8 of $B_7/P_7$, omitting the zero high positions gave byte-identical results to the original program at 185 extra bits. With the additional mode all entries overlapped in comparisons for that seed and for the following three controls. The $E_6/P_4$ test uses a two-dimensional Jordan block in the plus summand.
+
+| Space or summand | Seed, from zero | Steps | Coordinates | Comparison |
+| --- | ---: | ---: | ---: | --- |
+| $E_6/P_4$ plus | 36 | 77 | 408 | CPU balls |
+| $E_7/P_2$ | 11 | 103 | 576 | Original fixed point |
+| $C_8/P_3$ | 15 | 128 | 448 | Original fixed point |
+
+These comparisons concern only the transport on the supplied paths. They give no mathematical certificate for the choice of reference collection or its identification with the transported solutions.

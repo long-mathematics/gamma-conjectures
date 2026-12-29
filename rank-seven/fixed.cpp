@@ -7,7 +7,7 @@
 #include <gmp.h>
 extern "C" void fixed_start(int,int,const double*);
 extern "C" void fixed_layer(int,int,const int*,const int*);
-extern "C" void fixed_step(int,int,int,int,const int*,const double*,int*,double*,int*,double*);
+extern "C" void fixed_step(int,int,int,int,int,const int*,const double*,int*,double*,int*,double*);
 
 #if defined(NDEBUG) || defined(__FAST_MATH__)
 #error Use checked arithmetic, ordinary binary64 rounding and assertions.
@@ -20,6 +20,7 @@ static_assert(sizeof(int)==4);
 struct Calc {
     Model& A;
     int n,r,s,F,L,P;
+    bool adaptive;
     fmpz_t z;
     mpz_t g;
     vector<unsigned> w;
@@ -66,9 +67,9 @@ struct Calc {
             arb_mul_2exp_si(u,u,-P);
         }
     }
-    explicit Calc(Model& A):A(A),n(A.N),r(A.r),s(A.s),
-       F((A.prec-100+SHIFT-1)/SHIFT),L(F+HEAD),P(F*SHIFT),w(L+1) {
-        assert(n<=704 && L<=144 && A.prec>0);
+    Calc(Model& A,bool adaptive):A(A),n(A.N),r(A.r),s(A.s),
+       F((A.prec-100+SHIFT-1)/SHIFT),L(F+HEAD),P(F*SHIFT),adaptive(adaptive),w(L+1) {
+        assert(n<=1792 && L<=144 && A.prec>0);
         fmpz_init(z); mpz_init(g);
         vector<double> W(n*n);
         Bounds mag(1);
@@ -136,7 +137,8 @@ struct Calc {
             acb_sub(h,path[k],origin,P+80);
             assert(!acb_contains_zero(h));
             // One error unit covers all local rounding at each operation.
-            int unit=304-P;
+            const int allowance=adaptive?306:304;
+            int unit=allowance-P;
             for(int l=0;l<n;l++){
                 if(k||l!=i){
                     acb_sub(aux[1],origin,A.U[l],P+80);
@@ -167,10 +169,14 @@ struct Calc {
                 mag_add(m[4],m[4],m[5]);
                 assert(mag_cmp(m[4],m[3])<0);
             }
-            fixed_step(k?-1:i,A.b,A.order,A.source,Q.data(),Qabs.data(),V.data(),E.data(),T.data(),Et.data());
+            int cut=adaptive?min(F,(unit+P-allowance)/SHIFT):0;
+            assert(0<=cut && allowance+cut*SHIFT-P<=unit);
+            fixed_step(cut,k?-1:i,A.b,A.order,A.source,Q.data(),Qabs.data(),V.data(),E.data(),T.data(),Et.data());
             mag_zero(m[6]);
             for(int l=0;l<n;l++){
                 unpack(v[l],&V[2*l*L]);
+                // No low digits are written by the shortened kernels.
+                fill(T.begin()+2*l*L,T.begin()+2*l*L+2*cut,0);
                 unpack(last[l],&T[2*l*L]);
                 assert(E[l]>0 && Et[l]>0 && isfinite(E[l]) && isfinite(Et[l]));
                 mag_set_d(m[1],E[l]);mag_mul_2exp_si(m[1],m[1],unit);
@@ -210,16 +216,18 @@ struct Calc {
 };
 
 int main(int argc,char** argv){
-    assert(argc==4 || argc==5);
+    assert(argc>=4 && argc<=6);
+    const bool adaptive=argc==6;
+    if(adaptive)assert(string(argv[5])=="adaptive");
     ifstream f(argv[1]);
     int N,r,s,b,p,order;
     f>>N>>r>>s>>b>>p>>order;
-    assert(f && r>0 && r<=N && N<=704 && p>=128 && p<3000);
+    assert(f && r>0 && r<=N && N<=(adaptive?1792:704) && p>=128 && p<3000);
     string rest;getline(f,rest);
     vector<int> sizes(r);
     for(int& z:sizes)f>>z;
     assert(f);
-    int padding=argc==5?stoi(argv[4]):185;
+    int padding=argc>=5?stoi(argv[4]):185;
     assert(padding>=0 && padding<=500);
     Model A(f,N,r,s,b,p+padding+100,order,sizes);
     istringstream header(rest);
@@ -232,7 +240,7 @@ int main(int argc,char** argv){
         header>>ws;
         assert(header.eof());
     }
-    Calc c(A);
+    Calc c(A,adaptive);
     int n;f>>n;
     assert(f && n>0 && n<=s);
     vector<int> seeds(n);

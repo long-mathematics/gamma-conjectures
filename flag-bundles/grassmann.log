@@ -1,0 +1,13 @@
+rank 2 columns 2 sections 4 collisions 0 max block 1
+rank 3 columns 6 sections 18 collisions 0 max block 1
+rank 4 columns 14 sections 56 collisions 1 max block 2
+rank 5 columns 30 sections 150 collisions 0 max block 1
+rank 6 columns 62 sections 372 collisions 9 max block 3
+rank 7 columns 126 sections 882 collisions 0 max block 1
+rank 8 columns 254 sections 2032 collisions 43 max block 6
+rank 9 columns 510 sections 4590 collisions 20 max block 3
+rank 10 columns 1022 sections 10220 collisions 195 max block 10
+rank 11 columns 2046 sections 22506 collisions 0 max block 1
+rank 12 columns 4094 sections 49128 collisions 765 max block 24
+rank 13 columns 8190 sections 106470 collisions 0 max block 1
+totals 16356 196428 1033

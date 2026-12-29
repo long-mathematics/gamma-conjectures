@@ -10,6 +10,8 @@ The [Gamma II blowup theorem](blowups/germs.md) proposes transfer from a Fano va
 
 The [blowup argument](blowups/) proposes a transfer of the principal Gamma line and every strict real-part cut under Fano blowups along smooth centers of codimension two. The [exceptional divisor calculation](blowups/vertical.md) fixes the normalization of the pullback. The [higher-codimension analysis](blowups/higher.md) gives a sufficient condition in codimension three and an obstruction along the real degeneration in codimension four and above.
 
+The [Grassmann bundle comparison](flag-bundles/grassmann.md) proposes Gamma II for every ordinary partial flag bundle in a vector bundle with Fano total space, assuming the base has Gamma II. [Convergence in both directions](flag-bundles/convergence.md) uses two full flag towers and also treats the reverse implication for blowups.
+
 For [projective bundles](flag-bundles/projective.md) the proposed Gamma II transfer applies to any vector bundle with Fano base and total space. The proof uses the formal decomposition of Iritani and Koto, and a logarithmic lift for every twist in the projective bundle formula.
 
 The [principal flag bundle argument](flag-bundles/) transfers the principal Gamma line through any Fano tower of associated flag bundles at small horizontal scales, with [Stokes descent](flag-bundles/#applications) and a [comparison by homogeneous frames](flag-bundles/frames.md).

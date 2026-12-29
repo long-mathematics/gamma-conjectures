@@ -11,6 +11,8 @@ $$
 $$
 Use a consistent logarithmic lift. SR means a simple strictly rightmost Euler eigenvalue.
 
+The [ordinary Grassmann and partial flag comparison](grassmann.md) treats all columns and gives an exceptional collection if the base has Gamma II. The [two-way convergence proof](convergence.md) allows non-Fano intermediate full flag spaces.
+
 For [Gamma II for projective bundles](projective.md), assuming the base has Gamma II, a separate argument recovers all the ordered columns including the determinant lifts.
 
 ## Statement

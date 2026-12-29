@@ -1,0 +1,44 @@
+# Gamma II questions and review status
+
+29 December 2026
+
+This is a map of the claims in this repository. Several rows overlap. An open item here describes a gap in this program, without making a priority claim about the literature.
+
+[Galkin, Golyshev and Iritani, Conjecture 4.6.1](https://arxiv.org/pdf/1404.6407v4#page=35) assume a Fano manifold with a convergent semisimple quantum product at some point and an existing full exceptional collection. They ask whether **some** full exceptional collection gives the ordered asymptotic basis via the Gamma class and modified Chern character. The choice of point and admissible phase is addressed in Remark 4.6.3. A failure for a particular list or mutation search leaves the existence question open.
+
+## Open families
+
+| Question | What is missing |
+| --- | --- |
+| Symplectic Grassmannians $\operatorname{IG}(k,2n)$ in arbitrary rank | The main intermediate cases start at $n=7$, $3\le k<n$. Match the ordered analytic classes to objects of a full exceptional collection. For the Lagrangian boundary $k=n$ see the separate [sector criterion](sector-blocks/). |
+| Symplectic partial flags in arbitrary rank | [Theorem 2 of the rank-six paper](rank-six/) reduces a nonempty dimension set to its largest dimension. It does not realize the classes on that maximal quotient. |
+| General rational homogeneous spaces $G/P$ | The [numerical result](flag-fibrations/) still requires a categorical lift. In particular, the complete-flag constructions leave other orthogonal and exceptional partial flags to address. |
+| General Fano manifolds under the hypotheses above | The [reconstruction criterion](archive/gamma-ii-reconstruction.md) requires analytic data and a candidate collection. A full general argument or a counterexample is missing. |
+
+### Rank seven
+
+The [cyclic divisor calculation](sector-blocks/check.log) gives the following comparison sizes at the small point. Each nonzero value in this table is simple. A seed is one representative per rotation orbit. The number of dimension sets with maximum $k$ is $2^{k-1}$. Some of these already have other constructions.
+
+| $k$ | Rank of $K_0$ | Index | Nonzero seeds | Zero multiplicity | Dimension sets |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 2 | 84 | 13 | 6 | 6 | 2 |
+| 3 | 280 | 12 | 23 | 4 | 4 |
+| 4 | 560 | 11 | 50 | 10 | 8 |
+| 5 | 672 | 10 | 67 | 2 | 16 |
+| 6 | 448 | 9 | 49 | 7 | 32 |
+| 7 | 128 | 8 | 16 | 0 | 64 |
+
+The $k=1$ quotient is projective space. For $k=4$ the [local pairing](local-stokes/) has a proposed two-dimensional radical. For $k=6$ the origin factor has length four inside a zero space of dimension seven. The positive definite enumeration in the rank-six paper needs separate justification in a new case. An Euler eigenvalue calculation alone gives no Gamma column.
+
+## Proposed proofs with outstanding review
+
+| Family | Main check |
+| --- | --- |
+| [Even-dimensional intersections of two quadrics](gamma-ii-quadrics/) | The fourfold uses Hu's calculation. In dimension $2n\ge6$ audit the [signed primitive correlator](hu-special-correlator/) $(-1)^n/2$, especially specialization, gluing and twisted localization, then the analytic comparison. |
+| [Complete and consecutive symplectic flags](symplectic-flags/), [ranks four and five](ranks-four-five/), [rank six and lower ranks](rank-six/) | Check horizontal multiplication, uniform asymptotics, the integrality input, common phase and identification of the reference classes. |
+| [Two-planes, the threefolds $V_5$ and $V_{22}$, and projective bundles over odd quadrics](seven/) | Check the central limit and exceptional objects, reflection normalization, and the winding argument, respectively. |
+| [Ordinary partial flags, complete classical flags, $G_2$ and the stated fibrations](flag-fibrations/) | Check transfer at repeated fiber values and the base hypotheses of each application. The [adjoint fivefold argument](g2/) has separate absolute and relative parts. |
+
+## Stronger questions
+
+The [fixed-reference problem](parabolic-orbits/) asks for a word of mutations from a specified collection. [Projective cancellation](block-rotation/) asks for descent of actual subcategories after a refinement. [Simultaneous comparison](quotient-flags/) distinguishes a single local marking from separate analytic paths. These restrictions can fail for a particular construction while Gamma II still holds. In particular, classes alone do not determine descent of given objects, as the example in [Section 14 of the flag-fibration draft](flag-fibrations/) illustrates.

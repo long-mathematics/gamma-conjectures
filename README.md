@@ -2,6 +2,8 @@
 
 Research on **Gamma Conjecture II for Fano varieties** by Christopher D. Long. The central question is when the asymptotic basis of the quantum connection comes from a full exceptional collection via the Gamma class. The general conjecture remains open in this program.
 
+The [open questions and review status](OPEN.md) separate the general existence problem, individual families and stronger mutation questions.
+
 **Start with the three symplectic flag papers.** [Complete flags in all ranks](symplectic-flags/) treats complete flags and consecutive dimensions starting at one. [All flag types in ranks four and five](ranks-four-five/) gives a computer-assisted argument for all 46 nonempty dimension sets in the two ranks. The [integer certificates](anc/certificates.json) and [verifier](anc/flags45.py) accompany the second paper. [Rank six](rank-six/) covers all 63 nonempty types in that rank and gives the reduction from arbitrary flags to maximal quotients.
 
 The main open step is to realize the asymptotic classes by exceptional objects on arbitrary symplectic Grassmannians. [Block rotation and descent](block-rotation/) describes a sufficient categorical compatibility condition and an obstruction to proving it by braid relations alone.
@@ -12,11 +14,13 @@ This collection includes submitted manuscripts, working drafts, automated proof 
 
 | Manuscript | Hexagon ID | Role in the argument |
 | --- | --- | --- |
-| [Hu’s special correlator for even-dimensional intersections of two quadrics](hu-special-correlator/hu-special-correlator.pdf) · [Audit](hu-special-correlator/hu-special-correlator-audit.md) | 2612.02387 | Proposed proof of the signed special correlator in Hu’s real plane marking. |
-| [Gamma Conjecture II for even-dimensional intersections of two quadrics](gamma-ii-quadrics/gamma-ii-quadrics.pdf) · [Audit](gamma-ii-quadrics/gamma-ii-quadrics-audit.md) | 2612.02391 | Identifies the asymptotic classes assuming the marked correlator. In dimensions at least six the application depends on that separate input. |
-| [Gamma Conjecture II for complete symplectic flags](symplectic-flags/symplectic-flags.pdf) · [Audit](symplectic-flags/symplectic-flags-audit.md) | [2612.02702v1](https://hexagonmath.org/abs/2612.02702) | Complete and consecutive flags in all ranks. Gives a basis of equivariant classes for every symplectic parabolic. |
-| [Gamma Conjecture II for symplectic flags of ranks four and five](ranks-four-five/ranks-four-five.pdf) · [Audit](ranks-four-five/ranks-four-five-audit.md) | [2612.02741v1](https://hexagonmath.org/abs/2612.02741) | Seven maximal quotient computations, integral descent and transfer to every partial flag in types C₄ and C₅. |
-| [Gamma Conjecture II for symplectic flags of rank six](rank-six/rank-six.pdf) · [Audit](rank-six/rank-six-audit.md) | [2612.02777v1](https://hexagonmath.org/abs/2612.02777) | Grassmannian insertion in all ranks and the proposed result through rank six. [Certificates](anc/rank-six/) |
+| [Hu’s special correlator for even-dimensional intersections of two quadrics](hu-special-correlator/hu-special-correlator.pdf) · [Audit](hu-special-correlator/hu-special-correlator-audit.md) | [2612.02387v1](https://hexagonmath.org/2612.02387v1) | Proposed proof of the signed special correlator in Hu’s real plane marking. |
+| [Gamma Conjecture II for even-dimensional intersections of two quadrics](gamma-ii-quadrics/gamma-ii-quadrics.pdf) · [Audit](gamma-ii-quadrics/gamma-ii-quadrics-audit.md) | [2612.02391v1](https://hexagonmath.org/2612.02391v1) | Identifies the asymptotic classes assuming the marked correlator. In dimensions at least six the application depends on that separate input. |
+| [Gamma Conjecture II for complete symplectic flags](symplectic-flags/symplectic-flags.pdf) · [Audit](symplectic-flags/symplectic-flags-audit.md) | [2612.02702v2](https://hexagonmath.org/2612.02702v2) | Complete and consecutive flags in all ranks. Gives a basis of equivariant classes for every symplectic parabolic. |
+| [Gamma Conjecture II for symplectic flags of ranks four and five](ranks-four-five/ranks-four-five.pdf) · [Audit](ranks-four-five/ranks-four-five-audit.md) | [2612.02741v2](https://hexagonmath.org/2612.02741v2) | Seven maximal quotient computations, integral descent and transfer to every partial flag in types C₄ and C₅. |
+| [Gamma Conjecture II for symplectic flags of rank six](rank-six/rank-six.pdf) · [Audit](rank-six/rank-six-audit.md) | [2612.02777v2](https://hexagonmath.org/2612.02777v2) | Grassmannian insertion in all ranks and the proposed result through rank six. [Certificates](anc/rank-six/) |
+
+The table links to the current Hexagon versions checked on 29 December 2026. The three flag papers have second versions with revised bibliographies. Their author comments report unchanged mathematical results. The directories preserve the original submission files.
 
 The first four papers were submitted on 15 December 2026 in New York and the fifth on 16 December. All five use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Their declarations record primarily AI-generated text and no human verification. The submission directories preserve the source and the locally compiled PDF of each paper.
 
@@ -105,6 +109,5 @@ done
 ## Related projects
 
 - [Fano mirror symmetry](https://github.com/long-mathematics/fano-mirror-symmetry) studies the symplectic side, including signed disk counts and generation.
-- [Research radar](https://github.com/long-mathematics/research-radar) tracks related literature and possible transfers of methods.
 
 **Keywords** · Gamma Conjecture II · Fano varieties · algebraic geometry · quantum cohomology · Gromov–Witten theory · Stokes matrices · derived categories · exceptional collections · mutations · flag varieties · Grassmannians · Schubert calculus · mirror symmetry

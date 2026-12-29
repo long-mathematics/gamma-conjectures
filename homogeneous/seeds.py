@@ -13,7 +13,8 @@ import flags45 as f
 
 
 def angles(X=None):
-    values = {'E8P8': 5752, 'E7P2': 16883, 'E6P4': 8442}
+    values = {'E8P8': 5752, 'E7P2': 16883, 'E6P4': 8442,
+              'B7P7': 16814}
     if X is not None and X.name in values:
         phase = arb(values[X.name])/100000
         return phase, phase

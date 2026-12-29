@@ -58,10 +58,10 @@ If the reference file already exists, **schubert.py** requires equality of all t
 For the adjoint $E_8/P_8$ the dual Schubert calculation is the primary input. Run the following in an empty scratch folder.
 
 ~~~sh
-python3 schubert.py "$scratch" G22 F41 E88 B66
-python3 schubert_weyl.py "$scratch" G22 F41 E88 B66
+python3 schubert.py "$scratch" G22 F41 E88 B66 B77
+python3 schubert_weyl.py "$scratch" G22 F41 E88 B66 B77
 ~~~
 
-The [second program](schubert_weyl.py) takes the largest available initial descent instead of the smallest. This changes 231 of the 240 expressions on $E_8/P_8$ and 56 of 64 on $B_6/P_6$. It propagates signed heights by reflecting the cocharacter, and computes the restriction at a target label with a descent directly from that label and its predecessor. If $t$ is the monomial on that letter, the new target coefficient is $t a+(1-t)b$ from the old target and predecessor coefficients $a,b$. Both the class and its dual are computed by using opposite exponents.
+The [second program](schubert_weyl.py) takes the largest available initial descent instead of the smallest. This changes 231 of the 240 expressions on $E_8/P_8$, 56 of 64 on $B_6/P_6$ and 119 of 128 on $B_7/P_7$. It propagates signed heights by reflecting the cocharacter, and computes the restriction at a target label with a descent directly from that label and its predecessor. If $t$ is the monomial on that letter, the new target coefficient is $t a+(1-t)b$ from the old target and predecessor coefficients $a,b$. Both the class and its dual are computed by using opposite exponents.
 
 It then computes both Euler forms by equivariant fixed-point localization, without extracting the Chern character matrix or applying the ordinary Todd operator. Specifically clear the equivariant denominator at each point by the product over all positive roots. For each negative tangent weight $-a$, $a>0$, the quotient supplies $-t^{-a}$ from $(1-t^{-a})/(1-t^a)$. For each missing positive weight $a$, divide the factor $1-t^{-a}$ by $t-1$ first. Extract degree $\dim X$ in $t-1$ and divide by the product of all positive weights. This computes the ordinary pairing because the global denominator has leading coefficient that product at the order equal to the number of positive roots. The triangular projection is then carried out on these two forms. They recover exactly the stored Euler matrix and twist. See [the transcript](schubert_weyl.log). The comparison still shares the Schubert-sheaf formula and the geometric input.

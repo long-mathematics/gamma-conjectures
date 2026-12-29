@@ -2,7 +2,7 @@
 
 29 December 2026. Proposed conditional Gamma II results with AI assistance. Independent review is outstanding.
 
-**Claim subject to the inputs below.** Gamma II holds for the quotients in the table. Using the bundle transfers in [the flag-fibration argument](../../flag-fibrations/main.tex), this gives all nonempty flag types of $B_4,B_5,B_6,D_4,D_5,D_6,F_4$, 99 types of $D_7$ and the 56 types containing at least one of nodes 2, 3 and 5 of $E_6$. The table also includes the adjoint $E_8/P_8$ with a rank-eight central lattice. The [diagram argument](fold.md) treats the repeated exterior values of $E_6/P_2$, $D_5/P_3$, $D_6/P_3$ and $D_6/P_4$. We include $G_2/P_2$ as a control with a [separate construction](../../g2/). The calculation here uses an integrality assertion. The [minuscule proof](../) has a different argument for identifying classes.
+**Claim subject to the inputs below.** Gamma II holds for the quotients in the table. Using the bundle transfers in [the flag-fibration argument](../../flag-fibrations/main.tex), this gives all nonempty flag types of $B_4,B_5,B_6,D_4,D_5,D_6,F_4$, at least 75 types of $B_7$, 105 types of $D_7$, 203 types of $D_8$ and the 56 types containing at least one of nodes 2, 3 and 5 of $E_6$. The table also includes the adjoint $E_8/P_8$ with a rank-eight central lattice. The [diagram argument](fold.md) treats the repeated exterior values of $E_6/P_2$, $D_5/P_3$, $D_6/P_3$ and $D_6/P_4$. We include $G_2/P_2$ as a control with a [separate construction](../../g2/). The calculation here uses an integrality assertion. The [minuscule proof](../) has a different argument for identifying classes.
 
 ## Data
 
@@ -28,6 +28,7 @@ We use the omitted node in [these Cartan conventions](../reference.md). The two 
 | [B₆/P₄](B6P4.json) | 240 | 26 | 8 | 30 | 0 | −4 | 240 | 37,108 |
 | [B₆/P₅](B6P5.json) | 192 | 25 | 7 | 27 | 3 | −3 | 3 | 22,072 |
 | [B₆/P₆](B6P6.json) | 64 | 21 | 12 | 5 | 4 | −6 | 2 | 2,835 |
+| [B₇/P₇](B7P7.json) | 128 | 28 | 14 | 9 | 2 | −7 | 0 | 11,625 |
 | [D₅/P₃](D5P3.json) | 80 | 15 | 6 | 13 | 2 | −3 | 2 | 3,639 |
 | [D₆/P₃](D6P3.json) | 160 | 21 | 8 | 20 | 0 | −4 | 160 | 13,527 |
 | [D₆/P₄](D6P4.json) | 240 | 22 | 7 | 33 | 9 | −4 | 231 | 31,649 |
@@ -36,7 +37,7 @@ We use the omitted node in [these Cartan conventions](../reference.md). The two 
 
 ## Analytic and geometric inputs
 
-1. Use the full exceptional collection, the line twist $L$ and the Euler form $G$ of [the reference calculation](../reference.md). This uses [Samokhin and van der Kallen, v5](https://arxiv.org/pdf/2407.13653v5), including the comparison with objects on the full flag. The argument identifying the projected characters applies to arbitrary maximal quotients. The divisor rule allows all coroot degrees in these examples. The separate [Weyl localization test](../euler.py) agrees for both $G$ and $L$ on the Demazure inputs. The [dual Schubert construction](../schubert.md) recovers the same reference without enumerating the Demazure weights. On $E_8/P_8$ it supplies the primary reference, with a [K-theoretic localization check](../schubert_weyl.py) from other words.
+1. Use the full exceptional collection, the line twist $L$ and the Euler form $G$ of [the reference calculation](../reference.md). This uses [Samokhin and van der Kallen, v5](https://arxiv.org/pdf/2407.13653v5), including the comparison with objects on the full flag. The argument identifying the projected characters applies to arbitrary maximal quotients. The divisor rule allows all coroot degrees in these examples. The separate [Weyl localization test](../euler.py) agrees for both $G$ and $L$ on the Demazure inputs. The [dual Schubert construction](../schubert.md) recovers the same reference without enumerating the Demazure weights. On $E_8/P_8$, $B_6/P_6$ and $B_7/P_7$ it supplies the primary reference, with a [K-theoretic localization check](../schubert_weyl.py) from other words.
 2. Use numerical Gamma II for flag manifolds in [the flag-fibration argument](../../flag-fibrations/main.tex) and the specialization of isolated simple outgoing solutions as in Lemma 6 of [the ranks four and five manuscript](../../ranks-four-five/main.tex). The required conclusion is integrality of normalized Gamma-framed indices for a nearby tame basis and of the isolated outgoing columns in the small limit, up to signs. Convergence and generic semisimplicity are as in [Li, Liu, Yu and Zhang](https://arxiv.org/abs/2610.28418v1). For specialization, take a ray from a simple pole missing the others. In the Laplace equation the normalized regular germ and its continuation on any compact initial path vary continuously by simplicity and separation. At infinity the coefficient is uniformly $O(1/|\lambda|)$, giving a uniform polynomial bound on the tail. Thus the Laplace solutions, and then their framing columns, have continuous limits. The discrete lattice makes them locally constant up to signs. This does not require resolving the Stokes paths internal to the cluster at zero.
 3. Apply the outgoing sector proposition of [the rank-six paper, §3](../../rank-six/main.tex) with the ample generator in place of the Plücker line. Its proof uses $c_1=r c_1(L)$, the grading modulo $r$, the calibration at zero logarithm, separation of the exterior poles and the mutation rule of [GGI, §2.6](https://arxiv.org/pdf/1404.6407v4). Indeed $s_{L^jv}(t)=e^{2\pi i j\mu/r}s_v(e^{-2\pi i j/r}t)$ with $t=1/z$. The angular width $2\pi/r$ is less than $\pi$ in every row. The two half-plane sweeps in that proposition use just these conditions, with all remaining poles in a disk about zero after perturbation. In particular the result concerns a mutation of one nearby tame list. The different twists need not be outgoing at the same phase.
 
@@ -46,7 +47,7 @@ At $B_6/P_6$ use [joint recovery of an integral pair](joint.md), which gives fiv
 
 Except for the separately described $B_6/P_6$, in the direct calculation or in each parity separately, the exact characteristic polynomial is $x^m P(x^r)$ with $P$ squarefree of degree $s$ and $P(0)\ne0$. The kernel dimension of the divisor operator is $m$ in each calculation. Diagonalizability of the operator at zero would not by itself imply that the local algebra is reduced. We use only the separated nonzero poles and the entire remaining span.
 
-Take the sector of center $11/100$ and half width $\pi/r$, with outgoing phase $\phi=13/100$ in radians, except that for $E_8/P_8$ both center and phase are $5752/100000$. The $s$ columns of $D$ are its normalized indices in decreasing order of $\Im(e^{-i\phi}u)$. Use the full calculation in [the transport note](../../rank-seven/transport.md), replacing the Schubert and character input by [the Cartan construction](../reference.md), including the cocharacter $2\rho^\vee$. The moduli are below 50 and the height tests against other distinct values, including zero when present, are strict in ball arithmetic. The residue degree blocks give the Fourier coordinates of the integrated Laplace equation. At a simple pole the diagonal of the grading in these coordinates vanishes by skew-adjointness, and the initial vector is normalized by its Poincaré square. The two segments end at $u+110d$ and $384d$ for $d=e^{i\phi}$. The second is beyond all poles in projection. The transport estimates with step ratios below $3/8$ and the calibration bound from order 320 apply unchanged. The programs check the hypotheses on norms, dimension, order and inverse matrices. The calibrated twist and half-turn pairing are also tested.
+Take the sector of center $11/100$ and half width $\pi/r$, with outgoing phase $\phi=13/100$ in radians, with two exceptions. For $E_8/P_8$ both center and phase are $5752/100000$, and for $B_7/P_7$ both are $16814/100000$. The $s$ columns of $D$ are its normalized indices in decreasing order of $\Im(e^{-i\phi}u)$. Use the full calculation in [the transport note](../../rank-seven/transport.md), replacing the Schubert and character input by [the Cartan construction](../reference.md), including the cocharacter $2\rho^\vee$. The moduli are below 50 and the height tests against other distinct values, including zero when present, are strict in ball arithmetic. The residue degree blocks give the Fourier coordinates of the integrated Laplace equation. At a simple pole the diagonal of the grading in these coordinates vanishes by skew-adjointness, and the initial vector is normalized by its Poincaré square. The two segments end at $u+110d$ and $384d$ for $d=e^{i\phi}$. The second is beyond all poles in projection. The transport estimates with step ratios below $3/8$ and the calibration bound from order 320 apply unchanged. The programs check the hypotheses on norms, dimension, order and inverse matrices. The calibrated twist and half-turn pairing are also tested.
 
 | Quotient | Transport bits | Taylor order | Upper bound for final coordinate radii |
 | --- | ---: | ---: | ---: |
@@ -68,6 +69,7 @@ Take the sector of center $11/100$ and half width $\pi/r$, with outgoing phase $
 | B₆/P₄ | 1320 | 770 | $2^{-344}$ |
 | B₆/P₅ | 1170 | 660 | $2^{-430}$ |
 | B₆/P₆ | 1120 | 650 | $2^{-649}$ (tensor entries) |
+| B₇/P₇ | 1300 | 755 | $2^{-721}$ |
 | D₅/P₃ | 1150 | 655 | $2^{-771}$ |
 | D₆/P₃ | 1150 | 655 | $2^{-555}$ |
 | D₆/P₄ | 1150 | 655 | $2^{-361}$ |
@@ -99,6 +101,7 @@ Write $E=Z^\mathsf{T}GZ$. For $m>0$ except in $D_6/P_4$ the leading minors of $B
 | B₆/P₃ | 40 | 13 | 26,250 | 1 |
 | B₆/P₅ | 4 | 6 | 16 | 1 |
 | B₆/P₆ | 16 | 4 | 24 | 1 |
+| B₇/P₇ | 4 | 2 | 2 | 1 |
 | D₅/P₃ | 4 | 2 | 2 | 1 |
 | E₇/P₁ | 2 | 63 | 1,062,882 | 1 |
 
@@ -123,6 +126,10 @@ For $D_4,D_5$ with neither spin node crossed, begin with the largest crossed nod
 For $D_6$ the spin nodes reduce to $B_5/P_5$ by the same isomorphism. Without a spin node start at the largest crossed node, using the quadric, two-plane, three-plane and four-plane comparisons for nodes 1 through 4 respectively. The smaller subspaces are again ordinary Grassmannian refinements. This covers all 63 nonempty flag types, including the four with node 4, possibly 1 or 2, and no other nodes.
 
 For $D_7$ the same hyperplane isomorphism identifies either spin quotient with $B_6/P_6$. Further refinements use type A, so this gives all $128-32=96$ types containing at least one spin node. With neither spin node, the quadric, the [orthogonal two-plane result](../../even-lines/) and its projective bundle of lines add the three types supported in nodes 1 and 2.
+
+For $B_7/P_7$ all nine columns in the sector are individual reference classes up to sign, with one-based labels $53,73,77,82,76,87,92,114,128$ in that order. There are $9\cdot14=126$ exterior columns. The central Euler matrix is the identity in the checked basis. This gives the 64 types of $B_7$ containing node 7 and, by the hyperplane isomorphism, the $256-64=192$ types of $D_8$ containing a spin node.
+
+Here is a further count with no spin or maximal node required. For $B_7,D_7,D_8$ allow the quadric and the two types containing node 2 supported in nodes 1 and 2. From either of the latter bases one can add nodes $3,\ldots,h$ in sequence. At every step the next node is the isotropic line in $U^\perp/U$ for the last tautological subspace $U$. The [orthogonal flag proof](../../flag-fibrations/main.tex) uses the determinant of $U$ for the spin lift, and the matching, Fano and convergence arguments apply with or without a chosen line in the initial two-plane. The new relative quadric has dimension at least three up to $h=6,5,6$ respectively. Thus there are at least $64+3+8=75$ types of $B_7$, $96+3+6=105$ types of $D_7$ and $192+3+8=203$ types of $D_8$.
 
 In $E_6$, deletion of node 2 leaves the chain $1,3,4,5,6$. Every further refinement in this chain is an ordinary relative Grassmannian by the argument for type A components below. This gives $2^5$ flag types from the adjoint quotient. Deleting node 3 leaves an isolated 1 and the chain $2,4,5,6$, so the same construction works from $E_6/P_3$. The diagram automorphism also gives $E_6/P_5$ and all its refinements. Thus $64-8=56$ types occur. Including the two [minuscule singletons](../) and the [quadric refinement](../similitudes.md) for $\{1,6\}$ gives 59 of the 63 nonempty types, with the indicated hypotheses. The remaining sets are $\{4\}$, $\{1,4\}$, $\{4,6\}$ and $\{1,4,6\}$.
 
@@ -157,8 +164,8 @@ scratch=$(mktemp -d)
 python3 rootdata.py G22 F41 F42 F43 F44 E71 E62 E63 B42 B43 B44 B52 B53 B54 B55 B63 B64 B65 D53 D63 D64
 python3 basis.py "$scratch" G22 F41 F42 F43 F44 E71 E62 E63 B42 B43 B44 B52 B53 B54 B55 B63 B64 B65 D53 D63 D64
 python3 euler.py "$scratch" G22 F41 F42 F43 F44 E71 E62 E63 B42 B43 B44 B52 B53 B54 B55 B63 B64 B65 D53 D63 D64
-python3 schubert.py "$scratch" E88 B66
-python3 schubert_weyl.py "$scratch" E88 B66
+python3 schubert.py "$scratch" E88 B66 B77
+python3 schubert_weyl.py "$scratch" E88 B66 B77
 g++ -std=c++17 -O3 -fopenmp -Wall -Wextra ../rank-seven/transport.cpp \
   -o "$scratch/rays" -lflint -lgmp -lmpfr
 python3 transport.py "$scratch" "$scratch/rays" 920 500 1 G22 F41 F42 F43 F44
@@ -170,6 +177,7 @@ python3 fold.py "$scratch" "$scratch/rays" 1150 655 1 D53 D63 D64
 python3 transport.py "$scratch" "$scratch/rays" 1320 770 1 E63 B64
 python3 joint.py "$scratch"
 python3 transport.py "$scratch" "$scratch/rays" 1720 980 1 E88
+python3 transport.py "$scratch" "$scratch/rays" 1300 755 1 B77
 python3 sector_checks.py "$scratch"
 ~~~
 

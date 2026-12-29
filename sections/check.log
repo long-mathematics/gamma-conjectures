@@ -1,2 +1,5 @@
 Type A, n = 2 to 10: 1013 flags, 4097 cuts, 73505 numerator paths. All degree vectors agree.
 Gr(2,4), three hyperplanes: exact degree 0 to 100, c = 2, G* = 4, T = 2.
+B through rank 7 {'types': 246, 'minors': 768, 'paths': 753759}
+C through rank 7 {'types': 246, 'minors': 768, 'paths': 12302954}
+D through rank 7 {'types': 116, 'minors': 316, 'paths': 100369, 'slack': 56}

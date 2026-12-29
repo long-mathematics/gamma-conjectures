@@ -43,4 +43,4 @@ This proves (1). Adding the fixed class $\gamma$ is injective on homology classe
 
 Let $S=\{d>0:a_d>0\}$ and $h=\gcd S$. By the preceding construction $S$ is nonempty and closed under addition. Hence it contains every sufficiently large multiple of $h$. For example, after division by $h$ the residues modulo any one member form a subsemigroup of a finite cyclic group that generates the group, and so every residue has a representative. Adding the fixed member fills the tails of all residues.
 
-The Fano index $r$ divides $h$. Equality holds whenever the degrees of covering rational curves have gcd $r$. Another sufficient condition is Property $\mathcal O$ and a nonzero point component of the principal class, by the [coefficient theorem](../discrete/limit.md). No general identification of these two integers is used here.
+The Fano index $r$ divides $h$. A separate [marked sphere argument](index.md) gives equality for smooth Fano manifolds. An alternative sufficient condition is Property $\mathcal O$ and a nonzero point component of the principal class, by the [coefficient theorem](../discrete/limit.md). No general identification of these two integers is used here.

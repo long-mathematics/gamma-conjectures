@@ -53,4 +53,4 @@ The difference $j-i$ lies in a fixed finite set of supported positive degrees. F
 $$
  a_j\asymp T^j j^\alpha(\log j)^b\qquad(h\mid j,\ j\to\infty).
 $$
-Consequently $\lim_{l\to\infty}a_{hl}^{1/(hl)}=T$. This gives [GHIKLS (13)](https://arxiv.org/pdf/2405.16979v4#page=17) with the support gcd. Taking the Fano index in that formula requires equality of the two indices.
+Consequently $\lim_{l\to\infty}a_{hl}^{1/(hl)}=T$. This gives [GHIKLS (13)](https://arxiv.org/pdf/2405.16979v4#page=17) with the support gcd. The [marked sphere argument](index.md) gives $h=r$ and therefore the full limit at the Fano index, with that additional proof dependency.

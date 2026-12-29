@@ -1,0 +1,12 @@
+dimension 3 verified 18 signature pairs 0 max depth 5
+trees by number of flips [(0, 18)]
+steps [('blowup', 11), ('bundle', 52)]
+flip types (r,s,dim center) []
+dimension 4 verified 124 signature pairs 0 max depth 12
+trees by number of flips [(0, 120), (1, 2), (3, 1), (6, 1)]
+steps [('blowup', 159), ('bundle', 532), ('flip', 11)]
+flip types (r,s,dim center) [((3, 2, 0), 11)]
+dimension 5 verified 866 signature pairs 3 max depth 13
+trees by number of flips [(0, 819), (1, 38), (2, 2), (3, 5), (6, 2)]
+steps [('blowup', 1385), ('bundle', 5217), ('flip', 69)]
+flip types (r,s,dim center) [((3, 2, 0), 11), ((3, 2, 1), 41), ((4, 2, 0), 17)]

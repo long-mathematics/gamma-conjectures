@@ -19,6 +19,8 @@ In particular a real Gamma point on $X$ gives a real Gamma point on $Y$. The con
 
 The [higher-codimension argument](higher.md) gives a transfer criterion in codimension three, and a failure of the simple rightmost condition on this real path in every codimension at least four. It uses a [single integral for all codimensions](integral.md).
 
+For [Gamma II in any codimension](collection.md), we impose a Fano center, proportional anticanonical restriction and simple spectra on the two inputs. The [exceptional component](satellite.md) also gives a [principal object at negative exceptional weight](collection.md#the-principal-object-at-negative-exceptional-weight).
+
 ## The two scales
 
 Set $Q^d=\exp(L\cdot d)$ for curve degrees on $X$ and allow a horizontal multiplier $h$, so $Q_h^d=h^{c\cdot d}Q^d$. On $Y$ take the weights of pushforward degrees, so the exceptional weight is fixed at one. Write

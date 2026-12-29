@@ -1,0 +1,14 @@
+four points {0: 7}
+elliptic blowup {-1: 1, 0: 6, 1: 1}
+incidence over blowup {-1: 3, 0: 18, 1: 3}
+cubic threefold {-1: 5, 0: 4, 1: 5}
+cubic fourfold {-2: 1, 0: 25, 2: 1}
+two quadrics {-1: 1, 0: 2, 1: 1}
+product of elliptic curves {-2: 1, -1: 4, 0: 6, 1: 4, 2: 1}
+star {0: 24}
+degrees [(1, 1, 1), (1, 2, 1)] Euler -300 total 340 {-3: 5, -1: 155, 0: 20, 1: 155, 3: 5}
+degrees [(2, 1), (1, 2)] Euler 93 total 93 {-2: 8, 0: 77, 2: 8}
+degrees [(2, 2), (1, 2)] Euler -1058 total 1082 {-3: 25, -1: 510, 0: 12, 1: 510, 3: 25}
+degrees [(2, 1), (1, 1), (1, 1)] Euler 85 total 85 {-2: 7, 0: 71, 2: 7}
+degrees [(5, 2)] Euler 869149 total 869149 {-4: 9380, -2: 189980, 0: 470429, 2: 189980, 4: 9380}
+degrees [(2, 1, 0), (0, 1, 2), (1, 0, 1)] Euler 152 total 152 {-2: 15, 0: 122, 2: 15}

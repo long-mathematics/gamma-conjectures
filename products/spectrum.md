@@ -1,5 +1,7 @@
 # Recovering the spectrum with multiplicities
 
+For nonnegative multidegrees see the [general formula](faces.md). Here every entry of the degree matrix is positive.
+
 Under [the hypotheses on the product](README.md) define
 $$
   R_q=\mathbb C[x_1,\ldots,x_s]\big/

@@ -30,3 +30,14 @@ Start with the integral polynomial proportional to $P(Qx)$ and replace $A(x^2)+x
 The implemented sequence stores integers $F$ with an upper bound $E$ for the coefficient $\ell^1$ error relative to a nonzero scalar multiple of the exact iterate. Squaring the two parts as above raises the bound to at most $E(2\|F\|_1+E)$ by submultiplicativity and addition of the two errors. For a right shift by $s>0$ divide the target by $2^s$ and bound the new error by the shifted bound rounded up plus $N+1$, allowing one per coefficient. The strict test $2|F_{N-1}|>\|F\|_1+E$ suffices by the triangle inequality on the unit circle. It also works when the represented leading coefficient has rounded to zero, because the exact degree is known.
 
 The [transcript](origin.log) covers 379 input arrays, including 306 with a single contributing column and every $(1,1)$ case in $\mathbb P^1\times\mathbb P^m$ for $3\le m\le64$. These are finite checks on the equations. For the general proof, important points to review include the signs in (10), the small factorial exceptions, the ordering of factors in (13), and the zero and equality cases.
+
+## Nonnegative multidegrees
+
+Run
+
+~~~sh
+python3 faces.py
+python3 hodge.py
+~~~
+
+The [geometric comparisons](examples.md) include the two correspondences on a degree-five del Pezzo surface, an example with odd cohomology and 28 comparisons to toric Jacobian algebras. The [Hodge calculation](hodge.md) gives an independent check of the cohomology numbers in the formula. Review should especially target the virtual intersection over the diagonal of the base, the passage through every partial intersection, the point class in the face argument, and projection of the exceptional loci in the multiplicity proof.

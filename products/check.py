@@ -45,11 +45,15 @@ def diagonal(n):
     return fmpz_mat(n, n, [int(i == j) for i in range(n) for j in range(n)])
 
 
-def compute(K, d):
+def operators(K, d, q=None):
     s = len(K)
-    r = [a-sum(row) for a, row in zip(K, zip(*d))]
-    assert len(r) == s and min(r) > 0 and all(len(row) == s and min(row) > 0 for row in d)
-    c = sum(prod(map(factorial, col)) for col, t in zip(zip(*d), r) if t == 1)
+    if q is None:
+        q = (1,)*s
+    assert len(q) == s
+    columns = list(zip(*d)) if d else [()]*s
+    r = [a-sum(row) for a, row in zip(K, columns)]
+    assert len(r) == s and min(r) > 0 and all(len(row) == s and min(row) >= 0 and max(row) > 0 for row in d)
+    c = sum(b*prod(map(factorial, col)) for col, t, b in zip(columns, r, q) if t == 1)
     mon = list(product(*map(range, K)))
     N = len(mon)
     I = diagonal(N)
@@ -59,7 +63,7 @@ def compute(K, d):
         for row in d:
             for _ in range(row[i]):
                 p = multiply(p, row)
-        rel.append(p)
+        rel.append({k: a*q[i] for k, a in p.items() if q[i]})
 
     def build(order):
         @cache
@@ -85,8 +89,14 @@ def compute(K, d):
         val = I
         for row, y in zip(d, form):
             val = val*(y**row[i])
-        assert val == x**K[i]
+        assert q[i]*val == x**K[i]
     A = sum((x*y for x, y in zip(r, M)), -c*I)
+    return M, A, c
+
+
+def compute(K, d):
+    assert all(min(row) > 0 for row in d)
+    M, A, c = operators(K, d)
     n, chi, full = dimensions(K, d)
     Y = fmpz_poly([c, 1])
     P = A.charpoly()

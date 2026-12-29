@@ -2,7 +2,7 @@
 
 29 December 2026. Proposed result, developed with AI assistance and open for independent review.
 
-The [general split bundle calculation](split.md) gives the entire real Gamma chamber for arbitrarily many degrees. The [phase bound](envelope.md) and [discrete calculation](slice.md) also cover every real chamber for even multiplicities at the positive degrees. For two degrees the argument below includes the cases without that parity condition.
+The [general split bundle calculation](split.md) gives the entire real Gamma chamber for arbitrarily many degrees. The [phase bound](envelope.md) and [discrete calculation](slice.md) also cover every real chamber for even multiplicities at the positive degrees. For a Fano base see the [full spectrum calculation](base.md) and the [transfer under the base Gamma hypotheses](transfer.md), including an [eightfold over a Grassmannian](transfer.md#example-over-an-ordinary-grassmannian). For two degrees the argument below includes the cases without that parity condition.
 
 Consider, in the quotient convention,
 $$

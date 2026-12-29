@@ -1,0 +1,7 @@
+power 3 2 (0, 1, 1) rank 27 base zero 0
+power 4 2 (0, 1, 2) rank 48 base zero 4
+grassmannian 4 2 (0, 0, 1) rank 18 base zero 2
+grassmannian 5 2 (0, 1, 1, 2) rank 40 base zero 0
+grassmannian 6 3 (0, 1, 2, 2) rank 80 base zero 2
+grassmannian 6 2 (0, 0, 2, 3) rank 60 base zero 3
+total degrees 1092

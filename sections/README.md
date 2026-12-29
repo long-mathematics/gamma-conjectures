@@ -10,6 +10,8 @@ The proof uses [the saddle of the inverse fundamental matrix](matrix.md) and [a 
 
 For [one flag of Picard rank one](rank-one.md), the original Property $\mathcal O$ and Gamma I also follow when the residual coefficient equals one. The argument combines a [joint divisor test](symbols.md) with positivity on the variety of lines. The [38 examples](diagonal.log) check the residue block used here, including some in which other blocks would fail a stronger test.
 
+The [coupled proof](coupled.md) treats products of arbitrary Picard-rank-one flags at all ones, including equations involving several factors. It uses [one more quantum power](factors.md) in each factor and the angular inequalities for [products of projective spaces](../products/peripheral.md). The [direct comparison](coupled.log) covers 698 examples independently of those inequalities.
+
 ## The positive chart argument
 
 The following approach also allows arbitrary smooth projective toric factors under the stated positivity conditions. Its degree restrictions on flag types apply to this method.

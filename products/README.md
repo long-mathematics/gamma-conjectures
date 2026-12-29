@@ -35,6 +35,8 @@ The [spectrum formula](spectrum.md) gives the characteristic polynomial with all
 
 For bidegree $(1,1)$ in $\mathbb P^a\times\mathbb P^b$ with $a\ge b\ge2$, [Hu, Ke, Li and Song, Theorems 1.1–1.2 and Corollary 5.6](https://arxiv.org/pdf/2610.31150v1) already establish Gamma II, the principal class at every real parameter and Property $\mathcal O$ at all ones. See also their §4 on the spectrum and the mirror critical values. Here the restriction of the divisor equations to the extra cohomology and the full characteristic-polynomial comparison work for general positive multidegrees. No assertion of Gamma II for arbitrary complete intersections is made here.
 
+For products of Picard-rank-one homogeneous spaces see the [extension to flag factors](../sections/coupled.md), with a new estimate for the angles from their ambient spectra.
+
 ## Relations on the full space
 
 Let $S$ be the fundamental solution with $J=S^{-1}1$ and $z\partial_{\tau_i}S=-(H_i\star)S$. Use [Iritani, Corollary 2.5, Definition 4.5 and Corollary 4.8](https://arxiv.org/pdf/1101.4512v3). In this ordinary, convex, positive case the series is

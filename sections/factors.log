@@ -1,0 +1,21 @@
+E6 index, sum, grade one (12, 16, 16) (11, 22, 20) (9, 30, 20) (7, 42, 18) (9, 30, 20) (12, 16, 16)
+E7 index, sum, grade one (17, 34, 32) (14, 49, 35) (11, 66, 30) (8, 96, 24) (10, 75, 30) (13, 52, 32) (18, 27, 27)
+E8 index, sum, grade one (23, 92, 64) (17, 136, 56) (13, 182, 42) (9, 270, 30) (11, 220, 40) (14, 168, 48) (19, 114, 54) (29, 58, 56)
+A42 g 3, divisor characteristic polynomial x^2 + (-11)*x + (-1)
+A52 K 6 g 4 sigma 13 A at least 27
+A53 K 6 g 6 sigma 22 A at least 64
+A62 K 7 g 5 sigma 19 A at least 33
+A63 K 7 g 10 sigma 45 A at least 101
+B32 K 4 g 4 sigma 14 A at least 42
+D55 K 8 g 5 sigma 17 A at least 29
+C32 K 5 g 4 sigma 13 A at least 27
+C33 K 4 g 4 sigma 12 A at least 20
+C43 K 6 g 11 sigma 51 A at least 196
+C44 K 5 g 8 sigma 32 A at least 88
+C55 K 6 g 16 sigma 80 A at least 416
+F41 K 8 g 16 sigma 88 A at least 880
+F42 K 5 g 12 sigma 64 A at least 664
+F43 K 7 g 15 sigma 97 A at least 3636
+F44 K 11 g 12 sigma 57 A at least 213
+G22 K 3 g 3 sigma 9 A at least 19
+Gr(2,5) shared tests 12 all ratios above 9/5

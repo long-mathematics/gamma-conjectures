@@ -1,0 +1,4 @@
+mixed degree 1 [('nonreal', 398578), ('overlap', 1721), ('strict', 494195), ('tests', 409)]
+mixed degree 2 [('nonreal', 228414), ('overlap', 849), ('strict', 280683), ('tests', 187)]
+mixed degree 3 [('nonreal', 114402), ('overlap', 498), ('strict', 143826), ('tests', 102)]
+total [('nonreal', 741394), ('overlap', 3068), ('strict', 918704), ('tests', 698)]

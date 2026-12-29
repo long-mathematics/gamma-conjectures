@@ -44,6 +44,10 @@ The $k=1$ quotient is projective space. For $k=4$ the [local pairing](local-stok
 | [Two-planes, the threefolds $V_5$ and $V_{22}$, and projective bundles over odd quadrics](seven/) | Check the central limit and exceptional objects, reflection normalization, and the winding argument, respectively. |
 | [Ordinary partial flags, complete classical flags, $G_2$ and the stated fibrations](flag-fibrations/) | Check transfer at repeated fiber values and the base hypotheses of each application. The [adjoint fivefold argument](g2/) has separate absolute and relative parts. |
 
+## Arithmetic and topological tests
+
+The [number-field reduction](arithmetic/) would allow the universal comparison to be tested on varieties defined over number fields. The [Hodge-marked variant](arithmetic/hodge.md) uses extra hypotheses. The [topological conjectures](stokes/lattice.md) ask for an integral splitting, or for normalized integral columns in the semisimple case. The [correspondence argument](stokes/correspondences.md) addresses rational kernels, and the [product proof](stokes/products.md) rules out hiding an integral obstruction by taking products. The universal integrality and categorical questions remain open.
+
 ## Related small-point comparison
 
 The [Stokes specialization argument](stokes/) passes from nearby tame Gamma II realizations to semiorthogonal components at a collision. The [weighted complete intersection application](stokes/two-values.md) identifies the residual subcategory by orthogonality. Neither step constructs the individual members of a missing exceptional collection.

@@ -6,6 +6,8 @@ Let $X$ be a smooth complex Fano manifold. We use the convention $e^{-u/z}$ for 
 
 We address [Sanda–Shamoto, Definition 5.2](https://arxiv.org/pdf/1705.05989v2#page=32) and [GHIKLS, Question 6.13](https://arxiv.org/pdf/2405.16979v4#page=30). The main observation only uses estimates along two rays. Exponential separation **between** groups suffices even if the eigenvalues within one group coalesce nonsemisimply.
 
+For the topological and rational versions see [algebraic correspondences](correspondences.md), [integral lattice tests](lattice.md) and [products with repeated sums](products.md). A separate [arithmetic reduction](../arithmetic/) treats the existence of a categorical realization.
+
 ## Statement
 
 Suppose that the calibrated quantum connection is analytic in a neighborhood of a parameter $p$ and there are arbitrarily close tame points with the ordered exceptional realization of [GGI, Conjecture 4.6.1](https://arxiv.org/pdf/1404.6407v4#page=35). It suffices to have the needed realization after changing the admissible phase by mutation, as in GGI Remark 4.6.3. We work on the full cohomology, with a full exceptional collection giving a basis. Then the following implications hold.

@@ -57,6 +57,72 @@ def backwards(G, T, word):
     return signs
 
 
+def finite_orbit(E, expected):
+    """Check the entire signed orbit in a small positive definite complement."""
+    from itertools import product
+    from math import isqrt
+
+    n = E.nrows()
+    B = E + E.transpose()
+    indices = list(range(n))
+
+    def minor(I):
+        return int(fmpz_mat([[B[i, j] for j in I] for i in I]).det())
+
+    assert all(minor(indices[:i+1]) > 0 for i in indices)
+    # In the B-metric, x_i^2 <= (B^-1)_ii (x^T B x).
+    ranges = []
+    for i in indices:
+        m = isqrt(2 * minor(indices[:i] + indices[i+1:]) // minor(indices))
+        ranges.append(range(-m, m+1))
+
+    def sign(x):
+        return next((t for t in x if t), 0) > 0
+
+    def rep(x):
+        return x if sign(x) else tuple(-a for a in x)
+
+    form = [[int(E[i, j]) for j in indices] for i in indices]
+
+    def pair(x, y):
+        return sum(a * form[i][j] * b for i, a in enumerate(x) if a
+                   for j, b in enumerate(y) if b)
+
+    roots = [x for x in product(*ranges) if sign(x) and pair(x, x) == 1]
+    pos = {x: i for i, x in enumerate(roots)}
+    choices = set(range(len(roots)))
+    after = [{j for j in choices if pair(roots[j], x) == 0} for x in roots]
+
+    def extend(seq, remaining):
+        if len(seq) == n:
+            yield seq
+        for i in remaining:
+            yield from extend(seq + (i,), remaining & after[i])
+
+    lists = set(extend((), choices))
+    first = tuple(pos[tuple(int(i == j) for j in indices)] for i in indices)
+    moves = {}
+    for i, x in enumerate(roots):
+        for j in after[i]:
+            y = roots[j]
+            a = pair(x, y)
+            moves[i, j] = pos[rep(tuple(t-a*u for t, u in zip(x, y)))]
+
+    seen, todo = {first}, [first]
+    while todo:
+        w = todo.pop()
+        for p in range(n-1):
+            i, j = w[p:p+2]
+            step = w[:p] + (j, moves[i, j]) + w[p+2:]
+            if step not in seen:
+                todo.append(step)
+                seen.add(step)
+    assert seen == lists
+    assert (minor(indices), len(roots), len(seen)) == expected
+    print(f"central determinant {minor(indices)}  roots modulo sign {len(roots)}  "
+          f"lists in one orbit {len(seen)}")
+
+
 def check(k, n, dim, s, m, p, cut, moves):
     record = json.loads((HERE / f"ig{k}.json").read_text())
     assert (record["n"], record["k"], record["first_twist"], record["cut"]) == (7, k, p, cut)
@@ -82,7 +148,10 @@ def check(k, n, dim, s, m, p, cut, moves):
     assert abs(T.det()) == 1
     E = Z.transpose() * G * Z
     # With E=I every square-one integral vector is a signed coordinate vector.
-    assert E.is_one()
+    if k == 6:
+        finite_orbit(E, (40, 13, 26250))
+    else:
+        assert E.is_one()
     word = list(letters(record["runs"], n))
     assert len(word) == record["length"] == moves
     signs = backwards(G, T, word)
@@ -94,3 +163,4 @@ if __name__ == "__main__":
     if not __debug__:
         raise SystemExit("Enable assertions.")
     check(3, 280, 30, 23, 4, -6, 260, 50422)
+    check(6, 448, 33, 49, 7, -4, 399, 130161)

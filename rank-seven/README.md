@@ -42,6 +42,24 @@ by Hermite normal form. Reduction of its symmetrized Euler form gives four ortho
 
 In the transition matrix from one list to the other, a column supported at one row with entry $\pm1$ gives a common class up to sign. Move that entry of each list to the front by positive mutations, keeping the selected vector fixed. The new comparison on the remaining columns deletes this row and column, since the mutations only change other vectors by the selected vector. The Euler form on the remainder is the Schur complement at the selected entry. Repetition reduces the initial problem to 23 dimensions. When no common column is visible, short mutations on **either** list expose further matches. In this case the successive residual sizes before those short words are 23, 18, 17, 14, 12, 11, 7 and 6. Concatenating the operations on the first list with the inverse of the operations on the second gives the certificate. Verification does not depend on this search heuristic.
 
+## Six-planes
+
+The [second certificate](ig6.json) compares all 448 columns of $\operatorname{IG}(6,14)$, with the same [conditional inputs](#conditional-implication). Its sector has center $0.29943$ and width $2\pi/9$ at phase $0.52131$. The list is $(L^{-4}D,\ldots,L^4D)$ with $D$ the 49 ordered seeds. Insert the seven central columns after the first 399 exterior columns.
+
+| Dimension | Index | Nonzero values | Sector size | Zero multiplicity | First twist | Cut |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 33 | 9 | 441 | 49 | 7 | −4 | 399 |
+
+Here the central lattice is larger than the origin factor of length four. We can work with the whole lattice without determining which of its vectors belong to that factor. As for three-planes, the square matrix $T$ is unimodular and $T^\mathsf{T}GT$ upper unitriangular. The central columns $Z$ therefore span precisely the required simultaneous orthogonal complement. Put $E=Z^\mathsf{T}GZ$. The symmetrization $B=E+E^\mathsf{T}$ is positive definite, with determinant 40. The [replay](replay.py) checks the positive leading minors.
+
+For any integral column of Euler square one the Cauchy–Schwarz inequality in $B$ gives
+$$
+                  x_i^2\le 2(B^{-1})_{ii}.
+$$
+The program enumerates every integer point in this box and tests $x^\mathsf{T}E x=1$. Up to sign there are 13 possibilities. Extend a prefix by any root $x$ having $x^\mathsf{T}E y=0$ for every previous column $y$. At length seven this gives all 26,250 lists up to individual signs. Each is automatically a basis by the determinant of its triangular Gram matrix. A second calculation starts from the coordinate list, applies all adjacent positive moves, takes representatives modulo signs and repeats until the set stops growing. The sets agree exactly. The presence of an arbitrary central basis on the analytic side therefore creates no ambiguity for the mutation comparison.
+
+The common-column reduction at this cut leaves 67 columns. A sequence of 21 words of length one or two on the two lists, each followed by further common-column reduction, exhausts the comparison. The resulting word has length 130,161, stored in 886 runs. Forward replay by the [rank-six routine](../rank-six/replay.py) and reverse replay here match every column with the same 219 negative signs. Together with the orbit calculation, this gives Gamma II for the quotient subject to the stated inputs. The implication for all 32 dimension sets with maximum six additionally uses subspace insertion.
+
 ## Reproduction
 
 Use Python 3.12 with the [pinned packages](../requirements.txt). The integer replay only needs python-flint. Run the commands from this directory with assertions enabled.
@@ -69,5 +87,25 @@ python3 confirm.py "$scratch" 3
 ```
 
 The verification of the complete characteristic polynomial is included in the first and last commands. To compare selected rays against the older dense Python transport using an intermediate point at distance 120 instead of 110, run `python3 dense.py "$scratch" 7 20`. These indices are zero-based. In a second run the dense transport matched both seed 7 (83 steps) and seed 20 (18 steps), with maximal index enclosure errors below $2^{-262}$ and $2^{-718}$ respectively. This checks the transport and path choice with the same geometric inputs. The full forward calculation is substantially longer than the integer replay.
+
+For six-planes use the same build and scratch directory. The two transport calls below use disjoint seed indices and must run successively if using the same output folder. The spectral setup and path files are regenerated each time. Their precision is specific to each invocation.
+
+~~~bash
+python3 geometry.py 7,6
+python3 weights.py "$scratch" "$workers" 7,6
+python3 reference.py "$scratch" 7,6
+python3 weyl.py "$scratch" 7,6
+python3 assemble.py "$scratch" frame 7,6
+python3 infinity.py "$scratch" 7,6
+python3 rays.py "$scratch/transport" "$scratch/7-6" 7 6 1500 830 "$workers" \
+    --only 9 11 19 20 28
+python3 rays.py "$scratch/transport" "$scratch/7-6" 7 6 1250 737 "$workers" \
+    --only 0 1 2 3 4 5 6 7 8 10 12 13 14 15 16 17 18 21 22 23 24 25 26 27 \
+           29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48
+python3 assemble.py "$scratch" pair 7,6
+python3 confirm.py "$scratch" 6
+~~~
+
+The independent Weyl calculation agrees with both raw Euler matrices, and the assembled Gamma frame passes the twist and half-turn checks. The endpoint tail is below $2^{-896}$ and the maximum radius on the assembled 49 seed columns is below $2^{-148}$. The 49 seeds have 154 nonzero integer coordinates in total. One can run a slower dense transport check with the alternative path by adding the command `python3 dense.py --k 6 "$scratch" 11 48`.
 
 See the [analytic details](transport.md) for the coordinate change, rounding and truncation bounds. The scripts contain parameter choices for further cases in progress. A parameter choice alone carries no conclusion.

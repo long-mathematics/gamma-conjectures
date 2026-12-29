@@ -31,6 +31,7 @@ extended = [
     ("sections", "perron.log", ["perron.py"]),
     ("conifold", "residue.log", ["residue.py"]),
     ("toric-bundles", "check.log", ["check.py"]),
+    ("toric-bundles", "algebra.log", ["algebra.py"]),
     ("even-lines", "check.log", ["check.py"]),
     ("odd-lines", "check.log", ["check.py"]),
     ("odd-lines", "compare.log", ["compare.py"]),

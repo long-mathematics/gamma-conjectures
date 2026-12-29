@@ -59,6 +59,12 @@ $$
 $$
 The minimum is positive, unique and nondegenerate. In particular at $\lambda=0$ in this space the strong modified Gamma conjecture follows. Whenever the scalar value is simple strictly rightmost we obtain the principal Gamma line by [GHIKLS, Proposition 5.17](https://arxiv.org/pdf/2405.16979v4#page=25) and its identical fixed-parameter argument. The theorem allows leading eigenvalues of larger modulus or real part.
 
+## Algebra and collisions
+
+There is also a [description of the entire small even quantum ring](ring.md) using the base algebra on a Laurent torus and $f$ equations. It uses only the Fano toric bundle hypotheses and allows complex parameters. A [boundary calculation](pairing.md) determines the Poincaré weight of a simple factor.
+
+For towers over products of flags the [saddle calculation](saddle.md) gives the precise limit $e^{T_X/z}s_X\to p_X/C_X$ even at a collision of Euler values. Here $p_X$ is one simple joint divisor idempotent, and $C_X>0$ is the leading scalar constant. Both the scalar and the Poincaré weight transfer by a Hessian determinant. The [examples](examples.md) include an exact double conifold value on a threefold and all 32 weights of the mixed-sign example.
+
 ## Proof and scope
 
 * [Fan and cone](fan.md) gives the tangent input and the strict bound on growth at infinity. The only external toric bundle mirror input is Brown's cone theorem.

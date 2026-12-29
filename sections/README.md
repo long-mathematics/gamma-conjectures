@@ -8,6 +8,8 @@
 
 The proof uses [the saddle of the inverse fundamental matrix](matrix.md) and [a one-equation monodromy argument](descent.md). It does not need simultaneous grading of the monomials in the Lie-theoretic mirror. The [phase calculation](phase.md) bounds the shifted spectrum at complex weights.
 
+For [one flag of Picard rank one](rank-one.md), the original Property $\mathcal O$ and Gamma I also follow when the residual coefficient equals one. The argument combines a [joint divisor test](symbols.md) with positivity on the variety of lines. The [38 examples](diagonal.log) check the residue block used here, including some in which other blocks would fail a stronger test.
+
 ## The positive chart argument
 
 The following approach also allows arbitrary smooth projective toric factors under the stated positivity conditions. Its degree restrictions on flag types apply to this method.

@@ -29,6 +29,7 @@ quick = [
 ]
 extended = [
     ("sections", "perron.log", ["perron.py"]),
+    ("sections", "diagonal.log", ["diagonal.py"]),
     ("conifold", "residue.log", ["residue.py"]),
     ("toric-bundles", "check.log", ["check.py"]),
     ("toric-bundles", "algebra.log", ["algebra.py"]),

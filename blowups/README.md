@@ -17,6 +17,8 @@ Here $w$ is an arbitrary even complex cohomology class. More generally each stri
 
 In particular a real Gamma point on $X$ gives a real Gamma point on $Y$. The construction iterates along any such sequence of Fano blowups. An exceptional object giving the base class pulls back to one giving the new class, since $Rp_*\mathcal O_Y=\mathcal O_X$ and derived pullback is fully faithful. The argument asserts nothing about the value at all ones on $Y$.
 
+The [higher-codimension argument](higher.md) gives a transfer criterion in codimension three, and a failure of the simple rightmost condition on this real path in every codimension at least four. It uses a [single integral for all codimensions](integral.md).
+
 ## The two scales
 
 Set $Q^d=\exp(L\cdot d)$ for curve degrees on $X$ and allow a horizontal multiplier $h$, so $Q_h^d=h^{c\cdot d}Q^d$. On $Y$ take the weights of pushforward degrees, so the exceptional weight is fixed at one. Write

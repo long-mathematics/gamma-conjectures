@@ -3,3 +3,7 @@ Gr(2,4), three hyperplanes: exact degree 0 to 100, c = 2, G* = 4, T = 2.
 B through rank 7 {'types': 246, 'minors': 768, 'paths': 753759}
 C through rank 7 {'types': 246, 'minors': 768, 'paths': 12302954}
 D through rank 7 {'types': 116, 'minors': 316, 'paths': 100369, 'slack': 56}
+D5: four nonzero spin trails, four-by-four relation q4/q5.
+F4 chain criterion: 12 types, 28 minors, 16821 paths.
+E6 chain criterion: 32 types, 112 minors, 165934 paths.
+E7 chain criterion: 64 types, 256 minors, 1814100447 paths.

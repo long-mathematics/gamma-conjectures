@@ -11,7 +11,7 @@ P = "parabolic-paths/checks"
 
 # Each tuple is (directory, transcript or None, commands in transcript order).
 quick = [
-    ("sections", "check.log", ["check.py", "trails.py"]),
+    ("sections", "check.log", ["check.py", "trails.py", "chains.py"]),
     ("hu-special-correlator", None, ["check_correlator.py"]),
     ("conifold", "check.log", ["check.py"]),
     ("weighted", "check.log", ["check.py"]),

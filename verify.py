@@ -39,6 +39,7 @@ extended = [
     ("sections", "perron.log", ["perron.py"]),
     ("sections", "diagonal.log", ["diagonal.py"]),
     ("sections", "factors.log", ["factors.py"]),
+    ("sections", "fiber_bounds.log", ["fiber_bounds.py"]),
     ("sections", "coupled.log", ["coupled.py"]),
     ("conifold", "residue.log", ["residue.py"]),
     ("toric-bundles", "check.log", ["check.py"]),

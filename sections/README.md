@@ -2,6 +2,16 @@
 
 29 December 2026. Proposed proof developed with AI assistance. Independent review remains open.
 
+## Full result for flag factors
+
+[The real matrix transform](perron.md) gives a proposed proof of a positive simple strictly rightmost eigenvalue, Gamma I in the rightmost sense, and the strong modified conjecture for **all** smooth regular positive-dimensional nef complete intersections in products of flags with ample residual class. This includes every parabolic type and both spin degrees. If every residual coefficient is at least two it also gives Property $\mathcal O$.
+
+The proof uses [the saddle of the inverse fundamental matrix](matrix.md) and [a one-equation monodromy argument](descent.md). It does not need simultaneous grading of the monomials in the Lie-theoretic mirror. The [phase calculation](phase.md) bounds the shifted spectrum at complex weights.
+
+## The positive chart argument
+
+The following approach also allows arbitrary smooth projective toric factors under the stated positivity conditions. Its degree restrictions on flag types apply to this method.
+
 Let $X$ be a product of smooth projective toric varieties and complex flag varieties $G^\vee/P^\vee$ of simple groups, allowing just one factor. Let $\iota:Y\to X$ be the smooth connected zero locus of a regular section of a sum of $l$ nef line bundles. Write
 $$
  N=\dim X,\quad n=N-l>0,\quad \xi_j=c_1(L_j),\quad

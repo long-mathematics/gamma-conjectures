@@ -2,7 +2,7 @@
 
 29 December 2026. Proposed conditional Gamma II results with AI assistance. Independent review is outstanding.
 
-**Claim subject to the inputs below.** Gamma II holds for the quotients in the table. Using the bundle transfers in [the flag-fibration argument](../../flag-fibrations/main.tex), this gives all nonempty flag types of $B_4,B_5,B_6,D_4,D_5,D_6,F_4$, at least 96 types of $B_7$, 181 types of $B_8$, 111 types of $D_7$, 203 types of $D_8$, 397 types of $D_9$ and the 56 types containing at least one of nodes 2, 3 and 5 of $E_6$. The table also includes the adjoint $E_8/P_8$ with a rank-eight central lattice. The [diagram argument](fold.md) treats the repeated exterior values of $E_6/P_2$, $D_5/P_3$, $D_6/P_3$ and $D_6/P_4$. We include $G_2/P_2$ as a control with a [separate construction](../../g2/). The calculation here uses an integrality assertion. The [minuscule proof](../) has a different argument for identifying classes.
+**Claim subject to the inputs below.** Gamma II holds for the quotients in the table. Using the bundle transfers in [the flag-fibration argument](../../flag-fibrations/main.tex), this gives all nonempty flag types of $B_4,B_5,B_6,D_4,D_5,D_6,F_4$, at least 103 types of $B_7$, 181 types of $B_8$, 111 types of $D_7$, 203 types of $D_8$, 397 types of $D_9$ and the 56 types containing at least one of nodes 2, 3 and 5 of $E_6$. The table also includes the adjoint $E_8/P_8$ with a rank-eight central lattice. The [diagram argument](fold.md) treats the repeated exterior values of $E_6/P_2$, $D_5/P_3$, $D_6/P_3$ and $D_6/P_4$. We include $G_2/P_2$ as a control with a [separate construction](../../g2/). The calculation here uses an integrality assertion. The [minuscule proof](../) has a different argument for identifying classes.
 
 ## Data
 
@@ -28,6 +28,7 @@ We use the omitted node in [these Cartan conventions](../reference.md). The two 
 | [B₆/P₄](B6P4.json) | 240 | 26 | 8 | 30 | 0 | −4 | 240 | 37,108 |
 | [B₆/P₅](B6P5.json) | 192 | 25 | 7 | 27 | 3 | −3 | 3 | 22,072 |
 | [B₆/P₆](B6P6.json) | 64 | 21 | 12 | 5 | 4 | −6 | 2 | 2,835 |
+| [B₇/P₃](B7P3.json) | 280 | 30 | 11 | 25 | 5 | −5 | 11 | 48,320 |
 | [B₇/P₇](B7P7.json) | 128 | 28 | 14 | 9 | 2 | −7 | 0 | 11,625 |
 | [B₈/P₈](B8P8.json) | 256 | 36 | 16 | 16 | 0 | −8 | 256 | 46,599 |
 | [D₅/P₃](D5P3.json) | 80 | 15 | 6 | 13 | 2 | −3 | 2 | 3,639 |
@@ -49,7 +50,7 @@ At $B_6/P_6$ use [joint recovery of an integral pair](joint.md), which gives fiv
 
 Except for the separately described $B_6/P_6$, in the direct calculation or in each parity separately, the exact characteristic polynomial is $x^m P(x^r)$ with $P$ squarefree of degree $s$ and $P(0)\ne0$. The kernel dimension of the divisor operator is $m$ in each calculation. Diagonalizability of the operator at zero would not by itself imply that the local algebra is reduced. We use only the separated nonzero poles and the entire remaining span.
 
-Take the sector of center $11/100$ and half width $\pi/r$, with outgoing phase $\phi=13/100$ in radians, subject to the following exceptions. For $E_8/P_8$ both center and phase are $5752/100000$, for $B_7/P_7$ both are $16814/100000$, for $B_8/P_8$ both are $16677/100000$, and for $D_7/P_3$ both are $27226/100000$. The $s$ columns of $D$ are its normalized indices in decreasing order of $\Im(e^{-i\phi}u)$. Use the full calculation in [the transport note](../../rank-seven/transport.md), replacing the Schubert and character input by [the Cartan construction](../reference.md), including the cocharacter $2\rho^\vee$. The moduli are below 50 and the height tests against other distinct values, including zero when present, are strict in ball arithmetic. The residue degree blocks give the Fourier coordinates of the integrated Laplace equation. At a simple pole the diagonal of the grading in these coordinates vanishes by skew-adjointness, and the initial vector is normalized by its Poincaré square. The two segments end at $u+110d$ and $384d$ for $d=e^{i\phi}$. The second is beyond all poles in projection. The transport estimates with step ratios below $3/8$ and the calibration bound from order 320 apply unchanged. The programs check the hypotheses on norms, dimension, order and inverse matrices. The calibrated twist and half-turn pairing are also tested.
+Take the sector of center $11/100$ and half width $\pi/r$, with outgoing phase $\phi=13/100$ in radians, subject to the following exceptions. For $E_8/P_8$ both center and phase are $5752/100000$, for $B_7/P_3$ both are $11608/100000$, for $B_7/P_7$ both are $16814/100000$, for $B_8/P_8$ both are $16677/100000$, and for $D_7/P_3$ both are $27226/100000$. The $s$ columns of $D$ are its normalized indices in decreasing order of $\Im(e^{-i\phi}u)$. Use the full calculation in [the transport note](../../rank-seven/transport.md), replacing the Schubert and character input by [the Cartan construction](../reference.md), including the cocharacter $2\rho^\vee$. The moduli are below 50 and the height tests against other distinct values, including zero when present, are strict in ball arithmetic. The residue degree blocks give the Fourier coordinates of the integrated Laplace equation. At a simple pole the diagonal of the grading in these coordinates vanishes by skew-adjointness, and the initial vector is normalized by its Poincaré square. The two segments end at $u+110d$ and $384d$ for $d=e^{i\phi}$. The second is beyond all poles in projection. The transport estimates with step ratios below $3/8$ and the calibration bound from order 320 apply unchanged. The programs check the hypotheses on norms, dimension, order and inverse matrices. The calibrated twist and half-turn pairing are also tested.
 
 | Quotient | Transport bits | Taylor order | Upper bound for final coordinate radii |
 | --- | ---: | ---: | ---: |
@@ -71,6 +72,7 @@ Take the sector of center $11/100$ and half width $\pi/r$, with outgoing phase $
 | B₆/P₄ | 1320 | 770 | $2^{-344}$ |
 | B₆/P₅ | 1170 | 660 | $2^{-430}$ |
 | B₆/P₆ | 1120 | 650 | $2^{-649}$ (tensor entries) |
+| B₇/P₃ | 1500 | 880 | $2^{-559}$ |
 | B₇/P₇ | 1300 | 755 | $2^{-721}$ |
 | B₈/P₈ | 1730 | 1010 | $2^{-630}$ |
 | D₅/P₃ | 1150 | 655 | $2^{-771}$ |
@@ -105,6 +107,7 @@ Write $E=Z^\mathsf{T}GZ$. For $m>0$ except in $D_6/P_4$ the leading minors of $B
 | B₆/P₃ | 40 | 13 | 26,250 | 1 |
 | B₆/P₅ | 4 | 6 | 16 | 1 |
 | B₆/P₆ | 16 | 4 | 24 | 1 |
+| B₇/P₃ | 6 | 15 | 1,296 | 1 |
 | B₇/P₇ | 4 | 2 | 2 | 1 |
 | D₅/P₃ | 4 | 2 | 2 | 1 |
 | E₇/P₁ | 2 | 63 | 1,062,882 | 1 |
@@ -131,11 +134,13 @@ For $D_6$ the spin nodes reduce to $B_5/P_5$ by the same isomorphism. Without a 
 
 For $D_7$ the same hyperplane isomorphism identifies either spin quotient with $B_6/P_6$. Further refinements use type A, so this gives all $128-32=96$ types containing at least one spin node. With neither spin node, the quadric, the [orthogonal two-plane result](../../even-lines/) and its projective bundle of lines add the three types supported in nodes 1 and 2.
 
+For $B_7/P_3$ the 25 inputs in the sector determine 275 columns at nonzero values. The five central columns in the certificate have Euler form with ones on the diagonal and in the four positions $(1,2),(2,3),(3,4),(1,5)$, and zeros elsewhere. The symmetrization is the $A_5$ form up to permutation and sign changes. The orbit check includes all $1,296$ ordered choices modulo signs. We used the [fixed-point implementation](../../rank-seven/fixed.md) for all paths, with 185 extra bits. Every entry overlapped on control paths 6 and 11 (zero-based) computed with the CPU implementation. The endpoint tail was below $2^{-968}$.
+
 For $B_7/P_7$ all nine columns in the sector are individual reference classes up to sign, with one-based labels $53,73,77,82,76,87,92,114,128$ in that order. There are $9\cdot14=126$ exterior columns. The central Euler matrix is the identity in the checked basis. This gives the 64 types of $B_7$ containing node 7 and, by the hyperplane isomorphism, the $256-64=192$ types of $D_8$ containing a spin node.
 
 For $B_8/P_8$ the full 256-value spectrum is simple. The exterior list from twists $-8$ through $7$ has a complete common-column elimination. The [two integer replays](../sector_checks.py) and a new [reference check](../schubert_weyl.log) changing 246 reduced expressions agree. The recorded transport used the [fixed-point method](../../rank-seven/fixed.md) for fifteen seeds and CPU balls for the other. All 256 entries overlapped on a common test of zero-based seed 7. The endpoint tail was below $2^{-883}$. This adds the 128 flag types of $B_8$ containing node 8 and, by the hyperplane argument, $512-128=384$ types of $D_9$ containing a spin node.
 
-Here is a further count with no spin or maximal node required. For $B_7,D_7,D_8$ allow the quadric and the two types containing node 2 supported in nodes 1 and 2. From either of the latter bases one can add nodes $3,\ldots,h$ in sequence. At every step the next node is the isotropic line in $U^\perp/U$ for the last tautological subspace $U$. The [orthogonal flag proof](../../flag-fibrations/main.tex) uses the determinant of $U$ for the spin lift, and the matching, Fano and convergence arguments apply with or without a chosen line in the initial two-plane. The new relative quadric has dimension at least three up to $h=6,5,6$ respectively. For $D_7$ we may also start at node 3, insert any subset of nodes 1 and 2 by ordinary Grassmannians and extend consecutively up to 4 or 5. This gives $96+3+3\cdot4=111$ types of $D_7$. For $D_8$ the count is $192+3+8=203$. For $B_7$ the [relative two-plane argument](../../odd-lines/relative.md) also permits steps of length two. The numbers ending at nodes 1 through 6 with all jumps at most two from zero are $1,2,3,5,8,13$, by the two possible last jumps. Thus at least $64+32=96$ types of $B_7$ occur. Extending the same recurrence through 7 adds 21 in the analogous count for $B_8$, giving $128+32+21=181$. In $D_9$ take the quadric and the two types ending at 2, followed when desired by consecutive steps through any node from 3 to 7. This gives $384+3+10=397$ types.
+Here is a further count with no spin or maximal node required. For $B_7,D_7,D_8$ allow the quadric and the two types containing node 2 supported in nodes 1 and 2. From either of the latter bases one can add nodes $3,\ldots,h$ in sequence. At every step the next node is the isotropic line in $U^\perp/U$ for the last tautological subspace $U$. The [orthogonal flag proof](../../flag-fibrations/main.tex) uses the determinant of $U$ for the spin lift, and the matching, Fano and convergence arguments apply with or without a chosen line in the initial two-plane. The new relative quadric has dimension at least three up to $h=6,5,6$ respectively. For $D_7$ we may also start at node 3, insert any subset of nodes 1 and 2 by ordinary Grassmannians and extend consecutively up to 4 or 5. This gives $96+3+3\cdot4=111$ types of $D_7$. For $D_8$ the count is $192+3+8=203$. For $B_7$ the [relative two-plane argument](../../odd-lines/relative.md) also permits steps of length two. The numbers ending at nodes 1 through 6 with all jumps at most two from zero are $1,2,3,5,8,13$, by the two possible last jumps. For $B_7$ the three-plane result adds the option to start directly at node 3, inserting any subset of 1 and 2. There are then $1,2,4,6,10,16$ types ending at 1 through 6, by the same recurrence after node 3. This gives at least $64+39=103$ types. For $B_8$ use the original recurrence through 7, giving $128+32+21=181$. In $D_9$ take the quadric and the two types ending at 2, followed when desired by consecutive steps through any node from 3 to 7. This gives $384+3+10=397$ types.
 
 In $E_6$, deletion of node 2 leaves the chain $1,3,4,5,6$. Every further refinement in this chain is an ordinary relative Grassmannian by the argument for type A components below. This gives $2^5$ flag types from the adjoint quotient. Deleting node 3 leaves an isolated 1 and the chain $2,4,5,6$, so the same construction works from $E_6/P_3$. The diagram automorphism also gives $E_6/P_5$ and all its refinements. Thus $64-8=56$ types occur. Including the two [minuscule singletons](../) and the [quadric refinement](../similitudes.md) for $\{1,6\}$ gives 59 of the 63 nonempty types, with the indicated hypotheses. The remaining sets are $\{4\}$, $\{1,4\}$, $\{4,6\}$ and $\{1,4,6\}$.
 
@@ -170,8 +175,8 @@ scratch=$(mktemp -d)
 python3 rootdata.py G22 F41 F42 F43 F44 E71 E62 E63 B42 B43 B44 B52 B53 B54 B55 B63 B64 B65 D53 D63 D64
 python3 basis.py "$scratch" G22 F41 F42 F43 F44 E71 E62 E63 B42 B43 B44 B52 B53 B54 B55 B63 B64 B65 D53 D63 D64
 python3 euler.py "$scratch" G22 F41 F42 F43 F44 E71 E62 E63 B42 B43 B44 B52 B53 B54 B55 B63 B64 B65 D53 D63 D64
-python3 schubert.py "$scratch" E88 B66 B77 D73 B88
-python3 schubert_weyl.py "$scratch" E88 B66 B77 D73 B88
+python3 schubert.py "$scratch" E88 B66 B77 D73 B88 B73
+python3 schubert_weyl.py "$scratch" E88 B66 B77 D73 B88 B73
 g++ -std=c++17 -O3 -fopenmp -Wall -Wextra ../rank-seven/transport.cpp \
   -o "$scratch/rays" -lflint -lgmp -lmpfr
 python3 transport.py "$scratch" "$scratch/rays" 920 500 1 G22 F41 F42 F43 F44
@@ -185,6 +190,7 @@ python3 transport.py "$scratch" "$scratch/rays" 1320 770 1 E63 B64
 python3 joint.py "$scratch"
 python3 transport.py "$scratch" "$scratch/rays" 1720 980 1 E88
 python3 transport.py "$scratch" "$scratch/rays" 1300 755 1 B77
+python3 transport.py "$scratch" "$scratch/rays" 1500 880 1 B73
 python3 transport.py "$scratch" "$scratch/rays" 1730 1010 1 B88
 python3 sector_checks.py "$scratch"
 ~~~

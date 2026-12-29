@@ -1,0 +1,8 @@
+squared inequality, cleared degrees 10 8 nonnegative coefficients
+row sums [7168, 51328, 246288, 684928, 1147648, 1241472, 904704, 447744, 145152, 27648, 2304]
+column tests for H below 100 6595
+C and double flags (1, 0, 0) minimum at 2 0 ratio above 52067/50000
+C and double flags (2, 0, 0) minimum at 2 1 ratio above 33333/25000
+C and double flags (2, 1, 0) minimum at 2 0 ratio above 20833/20000
+C and double flags (2, 0, 1) minimum at 2 2 ratio above 102253/100000
+exponential and one-row rational thresholds checked

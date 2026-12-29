@@ -41,3 +41,14 @@ python3 hodge.py
 ~~~
 
 The [geometric comparisons](examples.md) include the two correspondences on a degree-five del Pezzo surface, an example with odd cohomology and 28 comparisons to toric Jacobian algebras. The [Hodge calculation](hodge.md) gives an independent check of the cohomology numbers in the formula. Review should especially target the virtual intersection over the diagonal of the base, the passage through every partial intersection, the point class in the face argument, and projection of the exceptional loci in the multiplicity proof.
+
+## The general modulus argument
+
+~~~sh
+python3 bounds.py
+python3 missing.py
+~~~
+
+[The inequality checker](bounds.py) verifies the coefficient signs after the two substitutions in (19), the 6,595 degree comparisons in (28), and the small exponential estimates, with [exact output](bounds.log). These finite calculations enter the proof. By contrast, [the spectral tests](missing.py) give a check by a separate method. They test every root of the full rectangular algebra, even those later canceled in (17), using the integer root-squaring test above. All [139 inputs](missing.log) have a strict separation. They include rows containing a large column with one or two slots charged at half weight in another column.
+
+Points for adversarial review include limiting zero coordinates, the number of leaves charged to the same neighbor, the distinction between the two directions of the monotonicity in (19), and the two components where the geometric index increases. The broad statement uses the geometric inputs of [the nef proof](nef.md) but does not use the formula (17) or any hypothesis about Hodge classes.

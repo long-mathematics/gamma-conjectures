@@ -2,7 +2,7 @@
 
 **Proposed theorem.** Under the [product hypotheses](README.md), at $q_1=\cdots=q_s=1$ the spectral radius is $T$. Its peripheral spectrum consists of the $r$ simple rotations of $T$ by $r$th roots of unity. In particular these complete intersections satisfy Gamma Conjecture I in the original sense.
 
-The proof treats every complex solution of
+For zero entries see [the extended proof](peripheral.md). The proof here treats every complex solution of
 $$
  x_i^{K_i}=q_i\prod_j L_j(x)^{d_{ji}},\qquad
  u=\sum_i r_i x_i-c(q).

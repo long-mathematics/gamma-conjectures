@@ -8,7 +8,7 @@ $$
 $$
 The restrictions need neither generate $H^2(Y)$ nor be independent. Weights are grouped by degrees in the ambient product, also when an effective class of the product has no representative in $Y$.
 
-**Proposed theorem.** Equations (1) and (2) give a positive, simple, strictly rightmost eigenvalue on the whole quantum cohomology. It is the inverse radius of the regularized scalar period. The principal class is $[\widehat\Gamma_Y]$ on the stated real lift. For nonzero complex parameters the ambient algebra agrees with the algebra of the divisor equations after inverting all $L_j(x)$, and every joint generalized eigenspace on this open set is ambient. The result gives $\mathcal O_A$ and the corresponding Gamma I assertion at the origin in logarithmic coordinates. It does not infer an absolute-value bound from rightmostness.
+**Proposed theorem.** Equations (1) and (2) give a positive, simple, strictly rightmost eigenvalue on the whole quantum cohomology. It is the inverse radius of the regularized scalar period. The principal class is $[\widehat\Gamma_Y]$ on the stated real lift. For nonzero complex parameters the ambient algebra agrees with the algebra of the divisor equations after inverting all $L_j(x)$, and every joint generalized eigenspace on this open set is ambient. The result gives $\mathcal O_A$ and the corresponding Gamma I assertion at the origin in logarithmic coordinates. The [separate proof of Property $\mathcal O$](peripheral.md) treats absolute values at all ones.
 
 The new point is simplicity in the presence of extra cohomology. The middle-degree argument for ample rows need not apply. We use all partial intersections and the [vertical degree-one formula](vertical.md) instead.
 

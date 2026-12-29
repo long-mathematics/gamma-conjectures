@@ -2,7 +2,7 @@
 
 29 December 2026. Proposed proof with AI assistance. Independent review remains outstanding. The principal class calculation concerns all positive real small parameters. We also propose a proof of Property $\mathcal O$ for every variety below at the origin of logarithmic coordinates.
 
-**Extension to nef equations.** For [nonnegative multidegrees](nef.md), the simple rightmost value and principal Gamma class still hold on the ambient real lift, including cases where the middle-degree proof below fails. We use a [relative two-point formula](vertical.md). The [spectrum with multiplicities](faces.md) then uses all coordinate faces and can be computed [by Hodge difference](hodge.md). The [examples](examples.md) show why a correction just at the scalar shift is insufficient. The unconditional size range of the modulus theorem here refers to the positive multidegrees below.
+**Extension to nef equations.** For [nonnegative multidegrees](nef.md), the simple rightmost value and principal Gamma class still hold on the ambient real lift, including cases where the middle-degree proof below fails. We use a [relative two-point formula](vertical.md). The [spectrum with multiplicities](faces.md) then uses all coordinate faces and can be computed [by Hodge difference](hodge.md). The [examples](examples.md) show why a correction just at the scalar shift is insufficient. The separate [modulus argument for nonnegative degrees](peripheral.md) proposes Property $\mathcal O$ and Gamma I at all ones in this full range. The shorter argument below uses the positive multidegrees.
 
 Let $Y$ be a smooth complete intersection of dimension $n\ge 3$ in
 $$

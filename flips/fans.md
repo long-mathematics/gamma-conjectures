@@ -1,14 +1,15 @@
-# Gamma II on the smooth toric Fano list through dimension five
+# Gamma II on the smooth toric Fano list through dimension six
 
-**Proposed corollary.** Every smooth complex toric Fano variety of dimension at most five has a convergent generically semisimple product and a full exceptional collection realizing Gamma II. The claim uses [the large-radius transfers](../blowups/radius.md) and [the standard flip comparison](README.md), including the formal GYY input. Independent mathematical review is open. The finite part provides a construction from points in each case. It does not check Stokes matrices numerically or assert semisimplicity at the all-ones point.
+**Proposed corollary.** Every smooth complex toric Fano variety of dimension at most six has a convergent generically semisimple product and a full exceptional collection realizing Gamma II. The claim uses [the large-radius transfers](../blowups/radius.md) and [the standard flip comparison](README.md), including the formal GYY input. Independent mathematical review is open. The finite part provides a construction from points in each case. A [second proof](sweep.md) uses a different recursion on the links of the original fan. It does not check Stokes matrices numerically or assert semisimplicity at the all-ones point.
 
 | Dimension | Varieties | Trees with no flips | Trees with flips | Most flips in a tree |
 | --- | ---: | ---: | ---: | ---: |
 | 3 | 18 | 18 | 0 | 0 |
 | 4 | 124 | 120 | 4 | 6 |
 | 5 | 866 | 819 | 47 | 6 |
+| 6 | 7,622 | 6,855 | 767 | 30 |
 
-In dimension one take $\mathbb P^1$. In dimension two take $\mathbb P^2$, $\mathbb P^1\times\mathbb P^1$ and the blowups of $\mathbb P^2$ at one, two or three torus fixed points. These exhaust the five types by the same [classification count](https://arxiv.org/pdf/0704.0049v1#page=15). In higher dimensions use the [input verification](../toric-list/README.md#completeness-and-reproduction) and the records for [threefolds](trees3.jsonl), [fourfolds](trees4.jsonl) and [fivefolds](trees5.jsonl). There are no numerical approximations in the construction replay. The counts of flips are for the supplied trees, with repeats in separate branches counted. We make no minimality claim.
+In dimension one take $\mathbb P^1$. In dimension two take $\mathbb P^2$, $\mathbb P^1\times\mathbb P^1$ and the blowups of $\mathbb P^2$ at one, two or three torus fixed points. These exhaust the five types by the same [classification count](https://arxiv.org/pdf/0704.0049v1#page=15). In higher dimensions use the [input verification](../toric-list/README.md#completeness-and-reproduction) and the records for [threefolds](trees3.jsonl), [fourfolds](trees4.jsonl), [fivefolds](trees5.jsonl) and [sixfolds](trees6.jsonl). There are no numerical approximations in the construction replay. The counts of flips are for the supplied trees, with repeats in separate branches counted. We make no minimality claim.
 
 ## Reading a tree
 
@@ -63,7 +64,7 @@ The center quotient has the fan $\mathcal L$ in the indicated quotient lattice. 
 The [checker](fans.py) needs Python with python-flint, and the original Paffenholz archives used for [the toric list](../toric-list/README.md#completeness-and-reproduction). Set the first argument to their directory. It checks the archive digests, the list indices, each root fan, inequivalence within each signature class, the full recursive identities and all wall inequalities. No flip search is involved.
 
 ~~~sh
-python3 fans.py "$folder" 3 4 5 > "$folder/trees.log"
+python3 fans.py "$folder" 3 4 5 6 > "$folder/trees.log"
 diff -u fans.log "$folder/trees.log"
 ~~~
 

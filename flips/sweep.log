@@ -1,0 +1,12 @@
+dimension 3 half-open range 0 18 pairs 0
+flips, blowups, bundles 0 22 48
+histogram by flips [(0, 18)]
+dimension 4 half-open range 0 124 pairs 0
+flips, blowups, bundles 29 203 511
+histogram by flips [(0, 105), (1, 16), (3, 1), (4, 1), (6, 1)]
+dimension 5 half-open range 0 866 pairs 3
+flips, blowups, bundles 321 1917 5146
+histogram by flips [(0, 646), (1, 159), (2, 39), (3, 14), (4, 4), (5, 1), (6, 2), (9, 1)]
+dimension 6 half-open range 0 7622 pairs 33
+flips, blowups, bundles 4950 22739 63595
+histogram by flips [(0, 4710), (1, 1694), (2, 767), (3, 284), (4, 97), (5, 17), (6, 38), (7, 5), (8, 2), (9, 2), (10, 2), (14, 1), (18, 2), (30, 1)]

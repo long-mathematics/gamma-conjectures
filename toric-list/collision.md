@@ -66,6 +66,8 @@ By (1) of [the local analysis](tuned.md), $\min P_1$ is a real root of $A_1$. Dr
 
 The verifier requires exactly one possible real root in this interval, with multiplicity one. It compares with the real parts of all other linear corrections, including the translated group when present. Success requires every one to lie strictly below the lower bound. Failure at linear order requires at least one to lie strictly above the upper bound. An inconclusive comparison stops the computation.
 
+[The independent extraction of the linear polynomial](saturation.md) uses invariant lattices over power series rings and agrees coefficient by coefficient on all 1,685 cases with no faster displacement.
+
 ## Replay
 
 Use the [input folder and pinned packages](README.md#completeness-and-reproduction). With assertions enabled run

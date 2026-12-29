@@ -1,0 +1,9 @@
+model rank 9 positive rank 1 depth 0 exact
+model rank 2 positive rank 2 depth 1 exact
+model rank 9 positive rank 5 depth 4 exact
+model rank 19 positive rank 7 depth 6 exact
+model rank 31 positive rank 12 depth 11 exact
+model rank 53 positive rank 21 depth 20 exact
+model rank 256 positive rank 4 depth 3 exact
+model rank 257 positive rank 4 depth 3 exact
+square-root example rejected by depth test

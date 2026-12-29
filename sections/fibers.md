@@ -144,4 +144,4 @@ In all 57 remaining tests, take the grade-one residue block $M$ of the $K$-th di
 python ../verify.py --only sections/fiber_bounds
 ~~~
 
-This leaves the indicated small fibers for the general all-ones question. The [projective contraction bound](linear-boundary.md) shows that a uniform extension to all positive weights for arbitrary linear projective fibers is impossible.
+The [shared row calculation](mixed.md) also allows $\operatorname{Gr}(2,5)$ and its dual with all linear slots at all ones. The [projective contraction bound](linear-boundary.md) shows that a uniform extension to all positive weights for arbitrary linear projective fibers is impossible.

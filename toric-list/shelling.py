@@ -70,8 +70,10 @@ class Fan:
             h &= self.mask[j]
         return (h & -h).bit_length()-1
 
-    def matrix(self,weights=None, reverse=False, *, boundary=None):
+    def matrix(self,weights=None, reverse=False, *, boundary=None, symbolic=False):
         """Return denominator times Euler matrix and positive common denominator."""
+        if symbolic:
+            assert boundary is not None and weights is None
         W = None if weights is None else tuple(fmpq(x) for x in weights)
         if W is not None:
             assert len(W)==self.m and min(W)>0
@@ -96,6 +98,8 @@ class Fan:
                 if boundary is not None:
                     exponent = sum(boundary[k] for k in x)-sum(boundary[k] for k in y)
                     assert exponent>=0
+                    if symbolic:
+                        return tuple((j,a.left_shift(exponent)) for j,a in reduce(y))
                     if exponent>0:
                         return ()
                 r = reduce(y)
@@ -104,7 +108,7 @@ class Fan:
                 c = prod((W[k] for k in x),start=fmpq(1))/prod((W[k] for k in y),start=fmpq(1))
                 return tuple((j,c*a) for j,a in r)
             if x==basis[i]:
-                return ((i,1),)
+                return ((i,fmpz_poly([1]) if symbolic else 1),)
             left = list(x)
             for k in basis[i]:
                 left.remove(k)
@@ -127,6 +131,16 @@ class Fan:
             else:
                 col = linear(x, [(k,c) for k,c in enumerate(self.slack[j]) if c])
             cols.append(col)
+        if symbolic:
+            degree = max(a.degree() for col in cols for i,a in col)
+            out = [fmpz_mat(self.n,self.n) for _ in range(degree+1)]
+            for j,col in enumerate(cols):
+                for i,a in col:
+                    assert a.degree()<=len(basis[j])+1-len(basis[i])
+                    for k,c in enumerate(a.coeffs()):
+                        out[k][i,j] = c
+            reduce.cache_clear()
+            return out
         den = 1 if W is None else lcm(*(int(a.denominator) for col in cols for _,a in col))
         A = fmpz_mat(self.n,self.n)
         for j,col in enumerate(cols):

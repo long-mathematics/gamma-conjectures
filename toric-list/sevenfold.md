@@ -27,6 +27,8 @@ For the other 51,726 varieties take $\tau=0$. This verifies the existence part o
 | 13 | 2 | 0 | 0 | 0 | 0 | 0 |
 | **Total** | **51,726** | **3,355** | **12,669** | **461** | **3,650** | **395** |
 
+For 2,209 of the 3,816 rank-zero cases the [nef wall calculation](wall7.md) identifies an explicit exceptional sheaf, with 1,208 prime divisors and 1,001 pairwise intersections as supports.
+
 In particular, **Picard rank at least ten suffices for SR with the Gamma line at zero in dimension seven**. This bound is sharp. There are thirteen failures even under $\mathcal O$ at rank nine. The [transcript](sevenfold.log) also groups the results by Fano index. Five of the O− cases have index two.
 
 ## Numbering and exhaustiveness

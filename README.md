@@ -20,7 +20,7 @@ The [even orthogonal two-plane argument](even-lines/) recovers whole Stokes summ
 
 The [exceptional minuscule calculation](homogeneous/) gives a proposed Gamma II proof for the Cayley plane and Freudenthal variety. It recovers individual classes at repeated Euler values from the Lie algebra and the principal Gamma class, and checks their realization by mutations.
 
-The [sector comparisons](homogeneous/sectors/) give conditional results for all nonempty flag types of $B_4,B_5,D_4,D_5,D_6,F_4$, seven types of $B_6$, 59 types of $E_6$, 17 types from the adjoint $E_7/P_1$ and the adjoint $E_8/P_8$. This includes the [line-valued quadric argument](homogeneous/similitudes.md). They compare both directions of each mutation word and address the central bases by enumeration or the [elliptic comparison](local-stokes/tubular.md).
+The [sector comparisons](homogeneous/sectors/) give conditional results for all nonempty flag types of $B_4,B_5,D_4,D_5,D_6,F_4$, 47 types of $B_6$, 59 types of $E_6$, 17 types from the adjoint $E_7/P_1$ and the adjoint $E_8/P_8$. This includes the [line-valued quadric argument](homogeneous/similitudes.md). They compare both directions of each mutation word and address the central bases by enumeration, [finite transitivity](homogeneous/sectors/finite.md) or the [elliptic comparison](local-stokes/tubular.md).
 
 This collection includes submitted manuscripts, working drafts, automated proof audits and reproducible calculations. The manuscripts were developed with AI assistance. The proofs require independent mathematical review. Submission records establish deposit only.
 

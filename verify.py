@@ -36,6 +36,7 @@ extended = [
     ("toric-list", "dual6.log", ["six.py"]),
     ("toric-list", "supports7.log", ["supports7.py"]),
     ("toric-list", "compare_links.log", ["compare_links.py"]),
+    ("flag-bundles", "projective.log", ["projective.py"]),
     ("flag-bundles", "check.log", ["check.py"]),
     ("sections", "perron.log", ["perron.py"]),
     ("sections", "diagonal.log", ["diagonal.py"]),

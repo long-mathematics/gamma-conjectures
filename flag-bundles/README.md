@@ -11,6 +11,8 @@ $$
 $$
 Use a consistent logarithmic lift. SR means a simple strictly rightmost Euler eigenvalue.
 
+For [Gamma II for projective bundles](projective.md), assuming the base has Gamma II, a separate argument recovers all the ordered columns including the determinant lifts.
+
 ## Statement
 
 If the base at $L$ has SR with value $u$, then $X$ at $\tau_\varepsilon$ has SR, with value

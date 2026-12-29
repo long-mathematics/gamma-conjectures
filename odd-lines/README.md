@@ -324,3 +324,39 @@ Indeed the two ratios $z$ and $z^{-1}$ give the same $-4(1+z)^N$ for each unorde
 * In the same ranks compare the scalar part of (1) through curve degree ten to the flat recurrence. For the row of scalar coefficients of $t^{-D/2}M_Y(t)t^{\deg}$, where $\deg$ is complex codimension, the equation is $q\partial_q R=R(H\star_q)$ with $q=t^r$. Its degree-zero row is projection onto the unit. Write $H\star_q=H\cup+\sum_{j>0}q^j H_j$. Solve $R_m(mI-H\cup)=\sum_{j>0}R_{m-j}H_j$ by triangular substitution. The entry on the unit is the desired scalar coefficient. The series calculation separately evaluates the removable diagonal at $x=y=0$ by differentiation.
 
 These computations are consistency checks from the same project. In an independent audit, in particular challenge (1) on the nonabelian stable locus, the lower endpoint in (4), the half-turn in (7), the signs and indices in the spinor recurrence, and conversion of the two flags to one full collection. The numerical tests alone cannot establish any analytic identification.
+
+## A comparison in the full integral lattice
+
+[compare.py](compare.py) tests the candidate classes against the [42 transported columns](sectors.json) for $3\le n\le9$. It uses $q=0,\dots,r-1$ in (9) as a fixed integral basis, including the positive spinor last in each block. These are the coordinates in the file. Each column is stored sparsely with one-based indices.
+
+The fast test computes the Euler matrix $G$ directly from the characters by Borel–Weil–Bott. For $\chi(E_{k,d},E_{k',e})$, set $a=k'-k$. The table gives the first two weights before adding $(a,a)$ and the remaining $n-2$ coordinates of each summand. Repetition exponents denote a list.
+
+| Condition | First two | Tail | Range |
+| --- | --- | --- | --- |
+| $d,e>0$ | $(e-1-j,j-d+1)$ | $0^{n-2}$ | $0\le j<\min(d,e)$ |
+| $d=0<e$ | $(e-1/2,1/2)$ | $(1/2)^{n-2}$ | once |
+| $e=0<d$ | $(-1/2,1/2-d)$ | $(1/2)^{n-2}$ | once |
+| $d=e=0$ | $(0,0)$ | $1^j,0^{n-2-j}$ | $0\le j\le n-2$ |
+
+The last row follows from the Clifford description of the tensor square of the spin representation in odd dimension $2n-3$. Its endomorphism algebra is the even Clifford algebra, which as a representation is the sum of even exterior powers. Duality replaces the higher powers by the complementary odd powers. The signed dimension polynomial for highest weight $\lambda$ is $\Delta(\lambda+\rho)/\Delta(\rho)$ with $\Delta(x)=\prod_i x_i\prod_{i<j}(x_i^2-x_j^2)$. It gives zero at singular weights. Repeating after increasing $a$ by one gives $GL$ for the line twist $L$.
+
+At $\theta=1/(2r)$ sort by the two heights of §6 and do the prefix and suffix moves of §7. In this step a desired vector is kept fixed as it passes other entries. Then increase the phase in $z$ from $-\pi/2-\theta$ to $13/100$. The change is less than $\pi$, so exactly the inverted pairs cross, each once. At a crossing the earlier pole has larger forward projection since the derivative of the height is minus that projection. Its vector stays fixed and the later vector changes. Thus the operation at every crossing is
+$$
+               (v,w)\mapsto(w-\chi(v,w)v,v).
+$$
+One can sort directly by moving each desired next label to the front of the remaining list. Indeed any reduced sorting words differ by commutations and braid relations, which these operations satisfy. Multiple simultaneous crossings can also be separated by a small tame perturbation with the end orders unchanged. The program checks the three ordered Gram matrices, identifies the sector representatives by the independently isolated characteristic roots and compares every coordinate up to sign.
+
+Run **python3 compare.py** in this directory for the short test. The [transcript](compare.log) is included. For regeneration, run the following in **homogeneous**, using [the transport setup](../homogeneous/sectors/README.md#reproduction).
+
+~~~sh
+scratch=$(mktemp -d)
+python3 basis.py "$scratch" B32 B42 B52 B62 B72 B82 B92
+python3 euler.py "$scratch" B32 B42 B52 B62 B72 B82 B92
+g++ -std=c++17 -O3 -fopenmp -Wall -Wextra ../rank-seven/transport.cpp \
+  -o "$scratch/rays" -lflint -lgmp -lmpfr
+python3 transport.py "$scratch" "$scratch/rays" 960 535 1 B32 B42 B52 B62
+python3 transport.py "$scratch" "$scratch/rays" 1170 660 1 B72 B82 B92
+python3 ../odd-lines/compare.py "$scratch"
+~~~
+
+With that argument the same test also computes the Chern moments of the geometric labels at every fixed point, changes basis to the projected reference, and compares the two Euler matrices and the two line operators. It expresses the calibrated transport outputs directly in the rectangle and checks equality to the supplied file **before** the sign comparison with the prediction. The maximum coordinate radius in the transported reference indices is below $2^{-383}$ throughout this range. The test is sensitive to the spinor twist, the order of the two half-plane moves, the lift of the phase and the direction of the Stokes mutations. It shares the Cartan and Chern conventions with the transport computation. Agreement is a test of the proposed proof, with no integrality assumption added to that proof.

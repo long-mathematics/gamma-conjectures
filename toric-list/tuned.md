@@ -1,6 +1,6 @@
 # The collision at the positive vertical value
 
-Proposed extension of [the opposite-pair projection](projection.md), 29 December 2026. This concerns the existence problem [GHIKLS, Question 6.12](https://arxiv.org/pdf/2405.16979v4#page=30) along a specified real path. We distinguish failure on the path from failure of existence.
+Proposed extension of [the opposite-pair projection](projection.md), 29 December 2026. This concerns the existence problem [GHIKLS, Question 6.12](https://arxiv.org/pdf/2405.16979v4#page=30) along a specified real path. We distinguish failure on the path from failure of existence. See also the [nef value theorem](adjoint.md) for the general bound and generic sharpness.
 
 We retain the notation of that projection. The dimension is $d+1$. The potential is
 $$

@@ -1,0 +1,8 @@
+q2 5/64 T 3/2 time 8 error ceilings x 10^7 213215 163300
+q2 5/64 T 3/2 time 16 error ceilings x 10^7 96481 36945
+q2 5/64 T 3/2 time 32 error ceilings x 10^7 48307 18830
+q2 5/64 T 3/2 time 64 error ceilings x 10^7 24115 9419
+q2 2673/4096 T 117/32 time 8 error ceilings x 10^7 85231 32670
+q2 2673/4096 T 117/32 time 16 error ceilings x 10^7 42484 16416
+q2 2673/4096 T 117/32 time 32 error ceilings x 10^7 21178 8185
+q2 2673/4096 T 117/32 time 64 error ceilings x 10^7 10570 4083

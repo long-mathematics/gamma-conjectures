@@ -2,6 +2,8 @@
 
 **Proposed corollary.** Every smooth complex toric Fano variety of dimension at most six has a convergent generically semisimple product and a full exceptional collection realizing Gamma II. The claim uses [the large-radius transfers](../blowups/radius.md) and [the standard flip comparison](README.md), including the formal GYY input. Independent mathematical review is open. The finite part provides a construction from points in each case. A [second proof](sweep.md) uses a different recursion on the links of the original fan. It does not check Stokes matrices numerically or assert semisimplicity at the all-ones point.
 
+For the existing toric Gamma II theorem see [Fang–Zhou, Theorem 6.4](https://arxiv.org/pdf/1903.05300v1#page=22). Our constructions produce collections by specified geometric operations and mutations. They extend to [dimension seven](sweep.md#sevenfolds) by combining the two methods.
+
 | Dimension | Varieties | Trees with no flips | Trees with flips | Most flips in a tree |
 | --- | ---: | ---: | ---: | ---: |
 | 3 | 18 | 18 | 0 | 0 |

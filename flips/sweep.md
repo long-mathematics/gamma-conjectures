@@ -49,7 +49,7 @@ Take heights one. At each vertex the heights of the pair lie in $\{-1,0,1\}$. Fo
 
 ## Exact recursion
 
-The [checker](sweep.py) operates on the original fan and does not read the construction trees. For a face $D$ it takes all maximal cones containing $D$. The other rays in these cones are exactly the rays of the quotient fan on $V(D)$, with their original labels. Smoothness shows that each image is primitive. There are no repeated rays, by the star construction. To express an image in a quotient basis, delete just the $D$ entries from its original coordinate row. These observations allow recursion on sets of original labels, with no further lattice inversions after the initial fan verification.
+The [checker](sweep.py) operates on the original fan and in dimensions three through six does not read the construction trees. For a face $D$ it takes all maximal cones containing $D$. The other rays in these cones are exactly the rays of the quotient fan on $V(D)$, with their original labels. Smoothness shows that each image is primitive. There are no repeated rays, by the star construction. To express an image in a quotient basis, delete just the $D$ entries from its original coordinate row. These observations allow recursion on sets of original labels, with no further lattice inversions after the initial fan verification.
 
 For each quotient the program tries labels in increasing order, requiring (57) on every basis missing the label. It obtains $T$ from the nonpositive expansion and the distinct lists for $U$ from the others. All required children are checked recursively. A call at a maximal cone succeeds as a point. The code checks the original input lists, smoothness and pairwise distinctness as in [the tree proof](fans.md). Success on a single range only tests distinctness within that range.
 
@@ -61,3 +61,21 @@ diff -u sweep.log "$folder/sweep.log"
 ~~~
 
 The [second transcript](sweep.log) verifies the proposition recursively on each of the 8,630 fans of dimensions three through six. The counts of operations differ from the [first transcript](fans.log) because the order of choice is different. In dimension six alone this second argument uses 4,950 flips instead of 1,148. It gives an independent finite reduction to the same analytic and categorical transfer statements. Neither reduction constitutes external mathematical review of those statements.
+
+## Sevenfolds
+
+**Proposed construction.** All 72,256 smooth toric Fano sevenfolds admit a construction from points by the three operations in [the tree description](fans.md). Hence they inherit the marking property, subject to the transfer arguments above. For existence of a Gamma II collection on smooth toric Fanos by homological mirror symmetry, see [Fang–Zhou, Theorem 6.4](https://arxiv.org/pdf/1903.05300v1#page=22). Our additional statement concerns building such collections by mutations from projective bundle, blowup and standard flip collections. The construction is independent of a choice of thimbles in a mirror.
+
+Use the [same sevenfold input and labels](../toric-list/sevenfold.md). There are 72,254 successes by (57) alone. The other two give a sharp limitation of this particular recursion. **Every** ray has a coordinate of absolute value at least two in some maximal basis. At these two roots use [the short construction trees](exceptions7.jsonl) instead, verified by [the tree checker](fans.py).
+
+* For 26245 undo the blowup at the cone on rays 3 and 8, removing ray 9. The next step removes ray 3 by contracting toward the cone on 4, 8, 9 in the new list.
+* For 26254 the first removal is ray 2 for the cone on 4, 7. The next removal is ray 3 for the cone on 5, 6, 9 in the new list.
+
+At each step the checker takes the quotient link separately for the center. Thus each tree has two blowups and seven projectivizations, including the projectivizations in the center subtrees. This does not assert either of the two blowdowns has Fano target. Projectivity follows in the reverse direction by building from points.
+
+~~~sh
+python3 sweep.py "$folder" 7 > "$folder/sweep7"
+diff -u sweep7.log "$folder/sweep7"
+~~~
+
+The [transcript](sweep7.log) counts both kinds of construction. In particular the two trees contribute four blowups and fourteen bundles to the totals. The full range matters for checking inequivalence by signatures and lattice maps. The recursion starts at a Fano fan, but uses both parts of (57) on every descendant.

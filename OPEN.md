@@ -1,6 +1,6 @@
 # Gamma II questions and review status
 
-29 December 2026
+30 December 2026
 
 This is a map of the claims in this repository. Several rows overlap. An open item here describes a gap in this program, without making a priority claim about the literature.
 
@@ -37,7 +37,7 @@ The $k=1$ quotient is projective space. For $k=4$ the full computed central symm
 | Family | Main check |
 | --- | --- |
 | [Toric Fanos with opposite rays spanning codimension at most one](flips/paired.md) | Check the [twist list](toric-list/paired.md), the height variation on all faces and both terminal intervals in (59). The [principal line](toric-list/paired.md) concerns a particular real marking. |
-| [Standard flips in simple VGIT and smooth toric Fanos through dimension six](flips/) | Review the GYY specialization, the [two boundary constants](flips/family.md), the coalescing groups and [non-Fano inputs](blowups/radius.md). Recheck the [fan reductions](flips/fans.md) including projectivity and center identification, and the [one-ray criterion](flips/sweep.md). |
+| [Standard flips in simple VGIT and constructions on smooth toric Fanos through dimension seven](flips/) | Review the GYY specialization, the [two boundary constants](flips/family.md), the coalescing groups and [non-Fano inputs](blowups/radius.md). Recheck the [fan reductions](flips/fans.md) including projectivity and center identification, and the [one-ray criterion](flips/sweep.md) with its [two sevenfold exceptions](flips/sweep.md#sevenfolds). |
 | [Ordinary Grassmann and partial flag bundles in vector bundles](flag-bundles/grassmann.md) | Check [the reverse convergence argument](flag-bundles/convergence.md), virtual pullback (40a), section class (41), absolute convergence under (42), and (46) on repeated eigenspaces. |
 | [Projective bundles of vector bundles over Fano bases](flag-bundles/projective.md) | Check the analytic factorization from Iritani–Koto, the determinant lift and each phase in (39), the two half-sectors and the mutations. Both base and total space are assumed Fano. |
 | [Fano blowups with smooth connected Fano center](blowups/germs.md) | For the [small case](blowups/collection.md) check the two simple-spectrum hypotheses, the [normalization on each angular lift](blowups/satellite.md), estimate (24) on the faster subspace and the two orders of mutations. Check the [repeated-spectrum extension](blowups/coalescence.md) and its uniform bounds. Audit the [convergence proof](blowups/analytic.md), especially (32) and the recovery of the original variables. In the general case check [the dual growth bound](stokes/arcs.md), (34) on the quotient, the lift in (36), the limit in (37) and the sorting of the two ends. |

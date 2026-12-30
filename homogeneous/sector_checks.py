@@ -48,6 +48,8 @@ CASES = {
     'D7P5': (672, 30, 8, 84, -4, 672, 230236, None),
     'C9P3': (672, 42, 16, 42, -8, 672, 288764, None),
     'B7P6': (448, 33, 8, 56, -4, 448, 121611, None),
+    'D7P4': (560, 30, 9, 60, -6, 540, 170904, 'indefinite 1280'),
+    'B9P3': (672, 42, 15, 44, -7, 660, 260975, 'finite 256'),
 }
 
 
@@ -129,6 +131,34 @@ def check(name, settings, scratch=None):
             1, 1, 0, -1, -1, -1, 0, 1, 1]
     elif center == 'wild 455':
         wild(Z.transpose()*G*Z, data['star_change'])
+    elif center == 'finite 256':
+        E = Z.transpose()*G*Z
+        unitriangular(E)
+        B = E+E.transpose()
+        minors = [int(fmpz_mat([[B[i, j] for j in range(k)]
+                                for i in range(k)]).det()) for k in range(1, m+1)]
+        assert m == 12 and min(minors) > 0 and minors[-1] == 256
+        # Directed tree on eight vertices plus five disjoint edges.
+        incidence = fmpz_mat(18, m)
+        edges = [(0, 2), (0, 3), (8, 9), (0, 1), (10, 11), (12, 13),
+                 (0, 4), (5, 1), (14, 15), (6, 1), (16, 17), (7, 1)]
+        for j, (i, k) in enumerate(edges):
+            incidence[i, j], incidence[k, j] = 1, -1
+        assert incidence.transpose()*incidence == B
+    elif center == 'indefinite 1280':
+        # The comparison with the actual Stokes basis also uses quadrangle.py.
+        E = Z.transpose()*G*Z
+        unitriangular(E)
+        B = E+E.transpose()
+        C = -E.inv(integer=True)*E.transpose()
+        assert m == 20 and B.det() == 1280
+        assert C**10 == C**0
+        assert (C+C**0).rank() == 12 and (C**5-C**0).rank() == 16
+        # Two sign changes in the leading principal determinants.
+        minors = [int(fmpz_mat([[B[i, j] for j in range(k)]
+                                 for i in range(k)]).det()) for k in range(1, m+1)]
+        assert all(minors)
+        assert sum(a*b < 0 for a, b in zip([1]+minors, minors)) == 2
     elif center:
         finite_orbit(Z.transpose()*G*Z, center)
     else:

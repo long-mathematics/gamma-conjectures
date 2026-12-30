@@ -65,6 +65,16 @@ For $D_6/P_4$ the two dimensions are 160 and 80, the kernel dimensions 6 and 3, 
 
 For $D_7/P_3$ the summands have dimensions 220 and 60, with zero kernels and polynomial degrees 22 and 6. Thus there are 60 double and 160 single values. In one-based indexing the shared plus representatives are 6, 7, 9, 14, 17 and 20. The real parts of their pure plus coordinates 101, 137, 119, 133, 144 and 216 respectively are in $(0.70,0.71)$, $(-0.71,-0.70)$, $(0.70,0.71)$, $(-0.71,-0.70)$, $(1.41,1.42)$ and $(-0.71,-0.70)$. Both summands use the full calibration after restoring the coordinates. The endpoint tail was below $2^{-1018}$, and the assembled column radii were below $2^{-582}$. For the plus summand the recorded computation used the [fixed-point continuation](../../rank-seven/fixed.md) with 185 extra bits on all but one path. At plus seed 14 every coordinate overlapped a second continuation with the CPU implementation. The six minus paths used the CPU implementation.
 
+For $D_7/P_4$ the two dimensions are 400 and 160. The kernel dimensions equal the algebraic zero multiplicities 13 and 7. The two polynomial degrees are 43 and 17, hence 153 double and 234 simple exterior values. The following rows give shared plus representatives, a coordinate for each and the approximate real parts there multiplied by $\sqrt2$. Both label rows are one-based.
+
+~~~
+1 3 6 8 9 11 12 17 19 21 23 25 26 29 30 37 38
+90 151 123 253 221 189 275 244 252 317 232 376 232 339 362 349 407
+-1 1 1 1 -1 -2 -1 -1 2 1 1 1 1 -2 -1 2 1
+~~~
+
+Use the three settings of the [table](README.md) in descending priority at thresholds 105, 76 and 0 steps for both parts. The [adaptive calculation](../../rank-seven/fixed.md) with 185 extra bits gave a tail below $2^{-945}$ and final radii below $2^{-537}$. On the short zero-based test paths 41 in plus and 1 in minus, all 400 and 160 fixed-point enclosures respectively contained the CPU balls. K-localization changed 552 words with the same two reference matrices. For the twenty remaining columns see [the local comparison](quadrangle.md).
+
 For $D_7/P_5$ the summands have dimensions 432 and 240 with no kernel, of polynomial degrees 54 and 30 respectively. Thus 240 values are double and 192 are simple. The three lines below give the shared plus representatives, a coordinate for each and the approximate real parts in those coordinates multiplied by $\sqrt2$. Both label rows are one-based.
 
 ~~~

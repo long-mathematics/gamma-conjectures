@@ -62,6 +62,7 @@ extended = [
     ("homogeneous", "similitudes.log", ["similitudes.py"]),
     ("homogeneous", "schubert.log", ["schubert_checks.py"]),
     ("homogeneous", "sectors/check.log", ["sector_checks.py"]),
+    ("homogeneous", "sectors/quadrangle.log", ["quadrangle.py"]),
     ("homogeneous", "check.log", ["recover.py", "match.py", "audit.py"]),
     ("toric-sections", "check.log", ["check.py", "contour.py"]),
     ("sector-blocks", "check.log", ["check.py"]),
